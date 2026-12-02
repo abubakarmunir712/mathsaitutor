@@ -28,6 +28,8 @@ const schema = z.object({
   CREDIT_COST_CHECKER: int(3),
   PAYSTACK_SECRET_KEY: z.string().default(''),
   PAYSTACK_PUBLIC_KEY: z.string().default(''),
+  // Paystack signs webhooks with the secret key; set this only if yours differs.
+  PAYSTACK_WEBHOOK_SECRET: z.string().default(''),
   MAX_UPLOAD_MB: int(4),
   RATE_LIMIT_PER_MIN: int(30),
   AI_RATE_LIMIT_PER_MIN: int(8),
