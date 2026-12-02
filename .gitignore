@@ -11,3 +11,4 @@ server/uploads/
 .vscode/
 .idea/
 server/src/generated/
+*.tsbuildinfo
