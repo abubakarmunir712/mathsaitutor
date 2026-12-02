@@ -9,6 +9,15 @@ import { Login, Register } from './pages/AuthPages'
 
 const Home = lazy(() => import('./pages/Home'))
 const Privacy = lazy(() => import('./pages/Privacy'))
+const Learn = lazy(() => import('./pages/Learn'))
+const Topic = lazy(() => import('./pages/Topic'))
+const Lesson = lazy(() => import('./pages/Lesson'))
+const RetestRun = lazy(() => import('./pages/Retest').then((m) => ({ default: m.RetestRun })))
+const RetestResult = lazy(() => import('./pages/Retest').then((m) => ({ default: m.RetestResultPage })))
+const Tutor = lazy(() => import('./pages/Tutor'))
+const DiagnosticIntro = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticIntro })))
+const DiagnosticRun = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticRun })))
+const DiagnosticResult = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticResult })))
 
 function RequireAuth({ children }: { children: ReactNode }) {
   const { data: me, isPending, isError, error, refetch } = useMe()
@@ -36,6 +45,15 @@ export default function App() {
           <Route path="/privacy" element={<Privacy />} />
           <Route element={<RequireAuth><Layout /></RequireAuth>}>
             <Route path="/home" element={<Home />} />
+            <Route path="/tutor" element={<Tutor />} />
+            <Route path="/learn" element={<Learn />} />
+            <Route path="/topics/:slug" element={<Topic />} />
+            <Route path="/lessons/:id" element={<Lesson />} />
+            <Route path="/retest/:id" element={<RetestRun />} />
+            <Route path="/retest/:id/result" element={<RetestResult />} />
+            <Route path="/diagnostic" element={<DiagnosticIntro />} />
+            <Route path="/diagnostic/:id" element={<DiagnosticRun />} />
+            <Route path="/diagnostic/:id/result" element={<DiagnosticResult />} />
           </Route>
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

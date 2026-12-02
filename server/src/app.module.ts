@@ -9,6 +9,13 @@ import { PrismaModule } from './prisma/prisma.module.js';
 import { AuthModule } from './auth/auth.module.js';
 import { UsersModule } from './users/users.module.js';
 import { CreditsModule } from './credits/credits.module.js';
+import { AiModule } from './ai/ai.module.js';
+import { MasteryModule } from './mastery/mastery.module.js';
+import { TopicsModule } from './topics/topics.module.js';
+import { DiagnosticsModule } from './diagnostics/diagnostics.module.js';
+import { LearningModule } from './learning/learning.module.js';
+import { RetestsModule } from './retests/retests.module.js';
+import { TutorModule } from './tutor/tutor.module.js';
 import { HealthController } from './health/health.controller.js';
 
 @Module({
@@ -18,6 +25,13 @@ import { HealthController } from './health/health.controller.js';
     CreditsModule,
     AuthModule,
     UsersModule,
+    AiModule,
+    MasteryModule,
+    TopicsModule,
+    DiagnosticsModule,
+    LearningModule,
+    RetestsModule,
+    TutorModule,
   ],
   controllers: [HealthController],
   providers: [
