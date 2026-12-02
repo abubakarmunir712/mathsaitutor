@@ -36,7 +36,7 @@ const schema = z.object({
   STRONG_FROM: z.coerce.number().default(0.75),
   MIN_ATTEMPTS: int(3),
   RETEST_PASS_MARK: z.coerce.number().default(0.7),
-  DIAGNOSTIC_QUESTIONS: int(18),
+  DIAGNOSTIC_QUESTIONS: int(20),
   RETEST_QUESTIONS: int(6),
 });
 

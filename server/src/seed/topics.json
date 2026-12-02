@@ -1,0 +1,679 @@
+{
+  "source": "docs/cirriculum.pdf — Nigeria Secondary School Mathematics Curriculum JSS1–SS3 (SS2 section + foundational JSS1–SS1 topics)",
+  "topics": [
+    {
+      "slug": "whole-number-operations",
+      "title": "Whole numbers: the four operations",
+      "classLevel": "JSS1",
+      "strand": "Number and numeration",
+      "description": "Adding, subtracting, multiplying and dividing whole numbers accurately, including long multiplication and division.",
+      "subtopics": [
+        "Place value",
+        "Addition and subtraction of whole numbers",
+        "Multiplication of whole numbers",
+        "Division of whole numbers",
+        "Order of operations (BODMAS)"
+      ],
+      "prerequisites": [],
+      "diagnostic": false,
+      "orderIndex": 0
+    },
+    {
+      "slug": "factors-hcf-lcm",
+      "title": "Factors, multiples, HCF and LCM",
+      "classLevel": "JSS1",
+      "strand": "Number and numeration",
+      "description": "Finding factors and multiples, prime factors, common factors, the Highest Common Factor and Lowest Common Multiple.",
+      "subtopics": [
+        "Factors and multiples",
+        "Prime and composite numbers",
+        "Prime factorisation",
+        "Highest Common Factor (HCF)",
+        "Lowest Common Multiple (LCM)",
+        "Applications of HCF and LCM"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": true,
+      "orderIndex": 1
+    },
+    {
+      "slug": "fractions",
+      "title": "Fractions",
+      "classLevel": "JSS1",
+      "strand": "Number and numeration",
+      "description": "Equivalent fractions, simplifying, mixed numbers, and adding, subtracting, multiplying and dividing fractions.",
+      "subtopics": [
+        "Proper and improper fractions",
+        "Mixed numbers",
+        "Equivalent fractions",
+        "Simplification of fractions",
+        "Addition and subtraction of fractions",
+        "Multiplication and division of fractions",
+        "Word problems involving fractions"
+      ],
+      "prerequisites": [
+        "factors-hcf-lcm"
+      ],
+      "diagnostic": true,
+      "orderIndex": 2
+    },
+    {
+      "slug": "directed-numbers",
+      "title": "Directed (negative) numbers",
+      "classLevel": "JSS2",
+      "strand": "Number and numeration",
+      "description": "Positive and negative numbers on the number line and the rules for adding, subtracting, multiplying and dividing them.",
+      "subtopics": [
+        "Number line",
+        "Addition of directed numbers",
+        "Subtraction of directed numbers",
+        "Multiplication of directed numbers",
+        "Division of directed numbers"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": true,
+      "orderIndex": 3
+    },
+    {
+      "slug": "approximation-basics",
+      "title": "Rounding and approximation",
+      "classLevel": "JSS2",
+      "strand": "Number and numeration",
+      "description": "Rounding off, decimal places, significant figures and estimation.",
+      "subtopics": [
+        "Rounding off numbers",
+        "Decimal places",
+        "Significant figures",
+        "Estimation in calculations"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 4
+    },
+    {
+      "slug": "ratio-percentages",
+      "title": "Ratio, proportion and percentages",
+      "classLevel": "JSS2",
+      "strand": "Commercial arithmetic",
+      "description": "Simplifying ratios, sharing in a ratio, direct proportion, and percentage increase and decrease.",
+      "subtopics": [
+        "Simplification of ratios",
+        "Sharing quantities in a given ratio",
+        "Direct proportion",
+        "Conversion of fractions and decimals to percentages",
+        "Percentage increase and decrease",
+        "Profit and loss"
+      ],
+      "prerequisites": [
+        "fractions"
+      ],
+      "diagnostic": false,
+      "orderIndex": 5
+    },
+    {
+      "slug": "algebra-basics",
+      "title": "Algebra basics",
+      "classLevel": "JSS1",
+      "strand": "Algebraic processes",
+      "description": "Using letters for numbers, like and unlike terms, and simplifying algebraic expressions.",
+      "subtopics": [
+        "Use of letters and symbols",
+        "Coefficients and constants",
+        "Like and unlike terms",
+        "Collection of like terms",
+        "Simplification of algebraic expressions"
+      ],
+      "prerequisites": [
+        "directed-numbers",
+        "fractions"
+      ],
+      "diagnostic": true,
+      "orderIndex": 6
+    },
+    {
+      "slug": "expansion-substitution",
+      "title": "Expanding brackets and substitution",
+      "classLevel": "JSS2",
+      "strand": "Algebraic processes",
+      "description": "Removing brackets, multiplying algebraic terms and substituting values into expressions.",
+      "subtopics": [
+        "Expansion of simple brackets",
+        "Expansion of two brackets",
+        "Substitution into expressions",
+        "Multiplication of algebraic terms"
+      ],
+      "prerequisites": [
+        "algebra-basics"
+      ],
+      "diagnostic": false,
+      "orderIndex": 7
+    },
+    {
+      "slug": "linear-equations",
+      "title": "Linear equations",
+      "classLevel": "JSS2",
+      "strand": "Algebraic processes",
+      "description": "Solving linear equations, including those with brackets and fractions, and word problems.",
+      "subtopics": [
+        "Solving simple linear equations",
+        "Equations involving brackets",
+        "Equations involving fractions",
+        "Forming equations from word problems",
+        "Verification of solutions"
+      ],
+      "prerequisites": [
+        "expansion-substitution",
+        "fractions"
+      ],
+      "diagnostic": true,
+      "orderIndex": 8
+    },
+    {
+      "slug": "linear-inequalities",
+      "title": "Linear inequalities",
+      "classLevel": "SS1",
+      "strand": "Algebraic processes",
+      "description": "Inequality symbols, solving linear inequalities and showing them on a number line.",
+      "subtopics": [
+        "Inequality symbols",
+        "Solving simple inequalities",
+        "Reversing the sign when multiplying by a negative",
+        "Representing inequalities on a number line"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "directed-numbers"
+      ],
+      "diagnostic": false,
+      "orderIndex": 9
+    },
+    {
+      "slug": "factorisation",
+      "title": "Factorisation",
+      "classLevel": "JSS3",
+      "strand": "Algebraic processes",
+      "description": "Taking out common factors, grouping, factorising simple quadratics and the difference of two squares.",
+      "subtopics": [
+        "Common factor method",
+        "Factorisation by grouping",
+        "Factorisation of simple quadratic expressions",
+        "Difference of two squares"
+      ],
+      "prerequisites": [
+        "factors-hcf-lcm",
+        "expansion-substitution"
+      ],
+      "diagnostic": true,
+      "orderIndex": 10
+    },
+    {
+      "slug": "simultaneous-linear-equations",
+      "title": "Simultaneous linear equations",
+      "classLevel": "JSS3",
+      "strand": "Algebraic processes",
+      "description": "Solving two linear equations together by elimination, substitution and graphs.",
+      "subtopics": [
+        "Elimination method",
+        "Substitution method",
+        "Graphical method",
+        "Word problems"
+      ],
+      "prerequisites": [
+        "linear-equations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 11
+    },
+    {
+      "slug": "indices",
+      "title": "Indices",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "The laws of indices including zero, negative and fractional indices.",
+      "subtopics": [
+        "Meaning of indices",
+        "Laws of indices",
+        "Zero indices",
+        "Negative indices",
+        "Fractional indices",
+        "Simplification using indices"
+      ],
+      "prerequisites": [
+        "directed-numbers",
+        "fractions"
+      ],
+      "diagnostic": true,
+      "orderIndex": 12
+    },
+    {
+      "slug": "logarithms-basics",
+      "title": "Introduction to logarithms",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "What a logarithm is, the link between indices and logarithms, and the laws of logarithms.",
+      "subtopics": [
+        "Relationship between indices and logarithms",
+        "Laws of logarithms",
+        "Common logarithms",
+        "Logarithmic calculations"
+      ],
+      "prerequisites": [
+        "indices"
+      ],
+      "diagnostic": false,
+      "orderIndex": 13
+    },
+    {
+      "slug": "coordinates-graphs",
+      "title": "Coordinates and simple graphs",
+      "classLevel": "JSS2",
+      "strand": "Algebraic processes",
+      "description": "Ordered pairs, plotting points on the Cartesian plane and drawing simple linear graphs from a table of values.",
+      "subtopics": [
+        "Ordered pairs",
+        "Cartesian coordinates",
+        "Plotting points",
+        "Table of values",
+        "Simple linear graphs"
+      ],
+      "prerequisites": [
+        "directed-numbers",
+        "expansion-substitution"
+      ],
+      "diagnostic": false,
+      "orderIndex": 14
+    },
+    {
+      "slug": "angles-polygons",
+      "title": "Angles and plane shapes",
+      "classLevel": "JSS2",
+      "strand": "Geometry and mensuration",
+      "description": "Angles on a line and at a point, angles in parallel lines, triangles, quadrilaterals and polygons.",
+      "subtopics": [
+        "Angles on a straight line",
+        "Angles at a point",
+        "Vertically opposite angles",
+        "Angles in parallel lines",
+        "Angles in triangles",
+        "Properties of quadrilaterals and polygons"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 15
+    },
+    {
+      "slug": "basic-trigonometry",
+      "title": "Basic trigonometry (SOH-CAH-TOA)",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Sine, cosine and tangent in right-angled triangles, Pythagoras' theorem, and finding unknown sides and angles.",
+      "subtopics": [
+        "Pythagoras' theorem",
+        "Sine, cosine and tangent",
+        "SOH-CAH-TOA",
+        "Finding unknown sides",
+        "Finding unknown angles",
+        "Angles of elevation and depression"
+      ],
+      "prerequisites": [
+        "angles-polygons",
+        "linear-equations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 16
+    },
+    {
+      "slug": "area-perimeter",
+      "title": "Perimeter and area of plane shapes",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Perimeter and area of rectangles, triangles, parallelograms, trapeziums, circles and compound shapes.",
+      "subtopics": [
+        "Perimeter",
+        "Area of rectangles and triangles",
+        "Area of parallelograms and trapeziums",
+        "Area and circumference of circles",
+        "Compound shapes"
+      ],
+      "prerequisites": [
+        "whole-number-operations",
+        "fractions"
+      ],
+      "diagnostic": false,
+      "orderIndex": 17
+    },
+    {
+      "slug": "solids-basics",
+      "title": "Surface area and volume basics",
+      "classLevel": "SS1",
+      "strand": "Geometry and mensuration",
+      "description": "Surface area and volume of cubes, cuboids and prisms.",
+      "subtopics": [
+        "Surface area of cubes and cuboids",
+        "Volume of cubes and cuboids",
+        "Volume of prisms",
+        "Units of volume and capacity"
+      ],
+      "prerequisites": [
+        "area-perimeter"
+      ],
+      "diagnostic": false,
+      "orderIndex": 18
+    },
+    {
+      "slug": "averages-data",
+      "title": "Averages and data presentation",
+      "classLevel": "JSS3",
+      "strand": "Statistics",
+      "description": "Frequency tables, bar and pie charts, and the mean, median and mode of ungrouped data.",
+      "subtopics": [
+        "Frequency tables",
+        "Bar charts and pie charts",
+        "Mean",
+        "Median",
+        "Mode"
+      ],
+      "prerequisites": [
+        "fractions",
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 19
+    },
+    {
+      "slug": "basic-probability",
+      "title": "Basic probability",
+      "classLevel": "JSS2",
+      "strand": "Statistics and probability",
+      "description": "Outcomes, certain and impossible events, and simple probability as a fraction.",
+      "subtopics": [
+        "Meaning of probability",
+        "Possible outcomes",
+        "Certain and impossible events",
+        "Simple probability calculations"
+      ],
+      "prerequisites": [
+        "fractions"
+      ],
+      "diagnostic": false,
+      "orderIndex": 20
+    },
+    {
+      "slug": "ss2-approximation-errors",
+      "title": "Approximation and errors",
+      "classLevel": "SS2",
+      "strand": "Number and numeration",
+      "description": "Upper and lower bounds, absolute error, relative error and percentage error.",
+      "subtopics": [
+        "Significant figures and decimal places",
+        "Upper and lower bounds",
+        "Absolute error",
+        "Relative error",
+        "Percentage error"
+      ],
+      "prerequisites": [
+        "approximation-basics",
+        "ratio-percentages"
+      ],
+      "diagnostic": true,
+      "orderIndex": 21
+    },
+    {
+      "slug": "ss2-logarithms",
+      "title": "Logarithms and indices",
+      "classLevel": "SS2",
+      "strand": "Number and numeration",
+      "description": "Advanced laws of indices, exponential and logarithmic equations, and calculations with logarithms.",
+      "subtopics": [
+        "Advanced laws of indices",
+        "Exponential equations",
+        "Logarithmic equations",
+        "Calculations involving logarithms",
+        "Applications of logarithms"
+      ],
+      "prerequisites": [
+        "indices",
+        "logarithms-basics"
+      ],
+      "diagnostic": true,
+      "orderIndex": 22
+    },
+    {
+      "slug": "ss2-sequences-series",
+      "title": "Sequences and series (AP and GP)",
+      "classLevel": "SS2",
+      "strand": "Number and numeration",
+      "description": "Arithmetic and geometric progressions: common difference/ratio, nth term and sum of terms.",
+      "subtopics": [
+        "Meaning of sequences",
+        "Arithmetic progression (AP)",
+        "Nth term of an AP",
+        "Sum of an AP",
+        "Geometric progression (GP)",
+        "Nth term of a GP",
+        "Sum of a GP",
+        "Applications"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "indices"
+      ],
+      "diagnostic": true,
+      "orderIndex": 23
+    },
+    {
+      "slug": "ss2-quadratic-equations",
+      "title": "Quadratic equations",
+      "classLevel": "SS2",
+      "strand": "Algebraic processes",
+      "description": "Solving quadratics by factorisation, completing the square and the formula; the discriminant and nature of roots.",
+      "subtopics": [
+        "Solving by factorisation",
+        "Completing the square",
+        "Quadratic formula",
+        "Nature of roots and the discriminant",
+        "Sum and product of roots",
+        "Forming quadratic equations from roots"
+      ],
+      "prerequisites": [
+        "factorisation",
+        "linear-equations"
+      ],
+      "diagnostic": true,
+      "orderIndex": 24
+    },
+    {
+      "slug": "ss2-quadratic-graphs",
+      "title": "Graphs of quadratic functions",
+      "classLevel": "SS2",
+      "strand": "Algebraic processes",
+      "description": "Plotting parabolas, turning points, maximum and minimum values, and solving equations graphically.",
+      "subtopics": [
+        "Table of values for quadratics",
+        "Plotting quadratic graphs",
+        "Turning points",
+        "Maximum and minimum values",
+        "Roots and intercepts",
+        "Graphical solutions of equations"
+      ],
+      "prerequisites": [
+        "ss2-quadratic-equations",
+        "coordinates-graphs"
+      ],
+      "diagnostic": true,
+      "orderIndex": 25
+    },
+    {
+      "slug": "ss2-simultaneous-equations",
+      "title": "Simultaneous equations (linear and quadratic)",
+      "classLevel": "SS2",
+      "strand": "Algebraic processes",
+      "description": "Solving pairs of linear equations and one linear with one quadratic equation, algebraically and graphically.",
+      "subtopics": [
+        "Linear and linear equations",
+        "Linear and quadratic equations",
+        "Algebraic methods",
+        "Graphical methods"
+      ],
+      "prerequisites": [
+        "simultaneous-linear-equations",
+        "ss2-quadratic-equations"
+      ],
+      "diagnostic": true,
+      "orderIndex": 26
+    },
+    {
+      "slug": "ss2-coordinate-geometry",
+      "title": "Straight lines and coordinate geometry",
+      "classLevel": "SS2",
+      "strand": "Algebraic processes",
+      "description": "Gradient, intercepts, equation of a straight line, distance between two points and midpoint of a line segment.",
+      "subtopics": [
+        "Gradient of a straight line",
+        "Equation of a straight line",
+        "Intercepts",
+        "Parallel and perpendicular lines",
+        "Distance between two points",
+        "Midpoint of a line segment"
+      ],
+      "prerequisites": [
+        "coordinates-graphs",
+        "linear-equations"
+      ],
+      "diagnostic": true,
+      "orderIndex": 27
+    },
+    {
+      "slug": "ss2-linear-programming",
+      "title": "Linear programming",
+      "classLevel": "SS2",
+      "strand": "Algebraic processes",
+      "description": "Forming inequalities from constraints, shading feasible regions and finding maximum or minimum values.",
+      "subtopics": [
+        "Formulation of inequalities",
+        "Constraints",
+        "Feasible regions",
+        "Graphical representation",
+        "Optimisation"
+      ],
+      "prerequisites": [
+        "linear-inequalities",
+        "ss2-coordinate-geometry"
+      ],
+      "diagnostic": true,
+      "orderIndex": 28
+    },
+    {
+      "slug": "ss2-circle-geometry",
+      "title": "Circle geometry",
+      "classLevel": "SS2",
+      "strand": "Geometry and mensuration",
+      "description": "Chords, arcs, sectors, tangents and the circle theorems including cyclic quadrilaterals.",
+      "subtopics": [
+        "Chords, arcs and sectors",
+        "Angle at the centre is twice the angle at the circumference",
+        "Angles in the same segment",
+        "Angle in a semicircle",
+        "Cyclic quadrilaterals",
+        "Tangents"
+      ],
+      "prerequisites": [
+        "angles-polygons"
+      ],
+      "diagnostic": true,
+      "orderIndex": 29
+    },
+    {
+      "slug": "ss2-trigonometry",
+      "title": "Trigonometry: sine rule, cosine rule and bearings",
+      "classLevel": "SS2",
+      "strand": "Geometry and mensuration",
+      "description": "Special angles, the sine and cosine rules, area of a triangle, bearings, and heights and distances.",
+      "subtopics": [
+        "Special angles (30°, 45°, 60°)",
+        "Sine rule",
+        "Cosine rule",
+        "Area of a triangle (½ab sin C)",
+        "Bearings",
+        "Angles of elevation and depression"
+      ],
+      "prerequisites": [
+        "basic-trigonometry"
+      ],
+      "diagnostic": true,
+      "orderIndex": 30
+    },
+    {
+      "slug": "ss2-mensuration-solids",
+      "title": "Mensuration of solids",
+      "classLevel": "SS2",
+      "strand": "Geometry and mensuration",
+      "description": "Surface area and volume of cylinders, cones, spheres, hemispheres and compound solids.",
+      "subtopics": [
+        "Surface area of cylinders",
+        "Volume of cylinders",
+        "Surface area of cones",
+        "Volume of cones",
+        "Spheres and hemispheres",
+        "Compound solids"
+      ],
+      "prerequisites": [
+        "solids-basics",
+        "area-perimeter"
+      ],
+      "diagnostic": true,
+      "orderIndex": 31
+    },
+    {
+      "slug": "ss2-statistics",
+      "title": "Statistics: grouped data and dispersion",
+      "classLevel": "SS2",
+      "strand": "Statistics and probability",
+      "description": "Grouped frequency tables, cumulative frequency, mean/median/mode of grouped data, range, quartiles, variance and standard deviation.",
+      "subtopics": [
+        "Grouped data and class intervals",
+        "Class boundaries",
+        "Cumulative frequency and ogives",
+        "Histograms and frequency polygons",
+        "Mean of grouped data",
+        "Median and mode of grouped data",
+        "Range, quartiles and interquartile range",
+        "Variance and standard deviation"
+      ],
+      "prerequisites": [
+        "averages-data"
+      ],
+      "diagnostic": true,
+      "orderIndex": 32
+    },
+    {
+      "slug": "ss2-probability",
+      "title": "Probability",
+      "classLevel": "SS2",
+      "strand": "Statistics and probability",
+      "description": "Experimental and theoretical probability, sample spaces, mutually exclusive and independent events.",
+      "subtopics": [
+        "Experimental probability",
+        "Theoretical probability",
+        "Sample spaces",
+        "Mutually exclusive events",
+        "Independent events",
+        "Combined events"
+      ],
+      "prerequisites": [
+        "basic-probability",
+        "fractions"
+      ],
+      "diagnostic": true,
+      "orderIndex": 33
+    }
+  ]
+}

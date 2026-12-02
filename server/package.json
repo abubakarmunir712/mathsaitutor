@@ -22,7 +22,11 @@
     "test:e2e": "vitest run --config ./vitest.config.e2e.ts",
     "postinstall": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
-    "prisma:deploy": "prisma migrate deploy"
+    "prisma:deploy": "prisma migrate deploy",
+    "seed": "tsx src/seed/seed.ts",
+    "seed:lessons": "tsx src/seed/gen-lessons.ts",
+    "seed:questions": "tsx src/seed/gen-questions.ts",
+    "admin": "tsx src/seed/grant-credits.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
