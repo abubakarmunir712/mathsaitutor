@@ -17,6 +17,8 @@ import { LearningModule } from './learning/learning.module.js';
 import { RetestsModule } from './retests/retests.module.js';
 import { TutorModule } from './tutor/tutor.module.js';
 import { CheckerModule } from './checker/checker.module.js';
+import { ProgressModule } from './progress/progress.module.js';
+import { PaymentsModule } from './payments/payments.module.js';
 import { HealthController } from './health/health.controller.js';
 
 @Module({
@@ -34,6 +36,8 @@ import { HealthController } from './health/health.controller.js';
     RetestsModule,
     TutorModule,
     CheckerModule,
+    ProgressModule,
+    PaymentsModule,
   ],
   controllers: [HealthController],
   providers: [

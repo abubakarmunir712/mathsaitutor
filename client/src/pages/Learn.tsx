@@ -38,7 +38,7 @@ export function PathCard({ item, step }: { item: PathItem; step?: number }) {
           <Link to={`/topics/${item.slug}`} className="text-lg font-bold text-slate-900 underline-offset-2 hover:underline">
             {item.topic.title}
           </Link>
-          <p className="text-xs text-slate-500">{item.topic.classLevel}</p>
+          {item.topic.classLevel && <p className="text-xs text-slate-500">{item.topic.classLevel}</p>}
         </div>
         <StatusBadge status={item.status} />
       </div>

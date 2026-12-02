@@ -17,6 +17,7 @@ const RetestResult = lazy(() => import('./pages/Retest').then((m) => ({ default:
 const Tutor = lazy(() => import('./pages/Tutor'))
 const Checker = lazy(() => import('./pages/Checker'))
 const CheckerResult = lazy(() => import('./pages/Checker').then((m) => ({ default: m.CheckerResultPage })))
+const Progress = lazy(() => import('./pages/Progress'))
 const DiagnosticIntro = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticIntro })))
 const DiagnosticRun = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticRun })))
 const DiagnosticResult = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticResult })))
@@ -50,6 +51,7 @@ export default function App() {
             <Route path="/tutor" element={<Tutor />} />
             <Route path="/check" element={<Checker />} />
             <Route path="/check/:id" element={<CheckerResult />} />
+            <Route path="/progress" element={<Progress />} />
             <Route path="/learn" element={<Learn />} />
             <Route path="/topics/:slug" element={<Topic />} />
             <Route path="/lessons/:id" element={<Lesson />} />
