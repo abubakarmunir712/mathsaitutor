@@ -27,31 +27,25 @@ export default function Tutor() {
   const [params, setParams] = useSearchParams()
   const conversationId = params.get('c')
   const [topicSlug, setTopicSlug] = useState(params.get('topic') ?? '')
-  const [messages, setMessages] = useState<Message[]>([])
+  // Messages of the conversation being typed into here (id null = new chat). Any other
+  // conversation in the URL is shown from the server until the student replies to it.
+  const [local, setLocal] = useState<{ id: string | null; messages: Message[] }>({ id: null, messages: [] })
   const [draft, setDraft] = useState('')
   const [showHistory, setShowHistory] = useState(false)
   const bottom = useRef<HTMLDivElement>(null)
-  // Conversation started in this view: its messages are already on screen.
-  const createdHere = useRef<string | null>(null)
   const qc = useQueryClient()
   const refreshCredits = useRefreshCredits()
   const { data: me } = useMe()
 
+  const isLocal = local.id === conversationId
   const topics = useQuery({ queryKey: ['topics'], queryFn: () => api<TopicSummary[]>('/topics') })
   const history = useQuery({ queryKey: ['tutor', 'conversations'], queryFn: () => api<Conversation[]>('/tutor/conversations'), enabled: showHistory })
   const loaded = useQuery({
     queryKey: ['tutor', 'conversation', conversationId],
     queryFn: () => api<{ topicSlug: string | null; messages: Message[] }>(`/tutor/conversations/${conversationId}`),
-    enabled: !!conversationId && conversationId !== createdHere.current,
+    enabled: !!conversationId && !isLocal,
   })
-
-  useEffect(() => {
-    if (conversationId && conversationId === createdHere.current) return
-    if (loaded.data) {
-      setMessages(loaded.data.messages)
-      setTopicSlug(loaded.data.topicSlug ?? '')
-    } else if (!conversationId) setMessages([])
-  }, [loaded.data, conversationId])
+  const messages = isLocal ? local.messages : (loaded.data?.messages ?? [])
 
   const ask = useMutation({
     mutationFn: (message: string) =>
@@ -60,15 +54,16 @@ export default function Tutor() {
         json: { message, conversationId: conversationId ?? undefined, topicSlug: topicSlug || undefined },
       }),
     onSuccess: (res) => {
-      setMessages((m) => [...m, res.message])
-      if (res.conversationId !== conversationId) {
-        createdHere.current = res.conversationId
-        setParams({ c: res.conversationId }, { replace: true })
-      }
+      setLocal((l) => ({ id: res.conversationId, messages: [...l.messages, res.message] }))
+      if (res.conversationId !== conversationId) setParams({ c: res.conversationId }, { replace: true })
       refreshCredits()
       qc.invalidateQueries({ queryKey: ['tutor', 'conversations'] })
     },
-    onError: () => setMessages((m) => m.slice(0, -1)),
+    onError: (_e, message) => {
+      // Don't lose what the student typed (e.g. when they need to top up first).
+      setLocal((l) => ({ ...l, messages: l.messages.slice(0, -1) }))
+      setDraft(message)
+    },
   })
 
   useEffect(() => {
@@ -78,7 +73,7 @@ export default function Tutor() {
   function send(text: string) {
     const message = text.trim()
     if (message.length < 2 || ask.isPending) return
-    setMessages((m) => [...m, { id: `local-${Date.now()}`, role: 'user', content: message }])
+    setLocal({ id: conversationId, messages: [...messages, { id: `local-${Date.now()}`, role: 'user', content: message }] })
     setDraft(message === draft.trim() ? '' : draft)
     ask.mutate(message)
   }
@@ -89,8 +84,7 @@ export default function Tutor() {
   }
 
   function newChat() {
-    createdHere.current = null
-    setMessages([])
+    setLocal({ id: null, messages: [] })
     setParams(topicSlug ? { topic: topicSlug } : {})
     ask.reset()
   }

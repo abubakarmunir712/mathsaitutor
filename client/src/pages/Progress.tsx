@@ -1,7 +1,11 @@
 import { lazy, Suspense, useState } from 'react'
-import { Link } from 'react-router'
+import { useQueryClient } from '@tanstack/react-query'
+import { Link, useNavigate } from 'react-router'
+import { Icon } from '../components/Icon'
 import { Card, ErrorState, LinkButton, PageHeader, PageSkeleton, Skeleton, StatusBadge } from '../components/ui'
-import { errorMessage } from '../lib/api'
+import { api, errorMessage } from '../lib/api'
+import { useMe } from '../lib/auth'
+import { t } from '../lib/strings'
 import { useHistory, useSummary, type HistoryPoint, type TopicStat } from '../lib/progress'
 
 const ScoreChart = lazy(() => import('../components/ScoreChart'))
@@ -53,7 +57,33 @@ export default function Progress() {
           <TopicList title="Strong" topics={s.strengths} empty="Keep practising — your strong topics will show here." />
         </>
       )}
+      <Account />
     </div>
+  )
+}
+
+function Account() {
+  const { data: me } = useMe()
+  const qc = useQueryClient()
+  const navigate = useNavigate()
+  async function logout() {
+    await api('/auth/logout', { method: 'POST' }).catch(() => undefined)
+    qc.clear()
+    navigate('/', { replace: true })
+  }
+  return (
+    <Card className="space-y-2">
+      <p className="text-sm text-slate-600">
+        Logged in as <strong className="text-slate-900">{me?.name}</strong> ({me?.email}) · {me?.classLevel}
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <Link to="/credits" className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-brand-800 hover:bg-brand-50">Credits &amp; top up</Link>
+        <Link to="/privacy" className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-brand-800 hover:bg-brand-50">Privacy</Link>
+        <button onClick={logout} className="flex min-h-11 items-center gap-1 rounded-xl px-3 text-sm font-semibold text-red-700 hover:bg-red-50">
+          <Icon name="logout" className="h-5 w-5" /> {t.auth.logout}
+        </button>
+      </div>
+    </Card>
   )
 }
 
