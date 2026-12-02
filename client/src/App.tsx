@@ -15,6 +15,8 @@ const Lesson = lazy(() => import('./pages/Lesson'))
 const RetestRun = lazy(() => import('./pages/Retest').then((m) => ({ default: m.RetestRun })))
 const RetestResult = lazy(() => import('./pages/Retest').then((m) => ({ default: m.RetestResultPage })))
 const Tutor = lazy(() => import('./pages/Tutor'))
+const Checker = lazy(() => import('./pages/Checker'))
+const CheckerResult = lazy(() => import('./pages/Checker').then((m) => ({ default: m.CheckerResultPage })))
 const DiagnosticIntro = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticIntro })))
 const DiagnosticRun = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticRun })))
 const DiagnosticResult = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticResult })))
@@ -46,6 +48,8 @@ export default function App() {
           <Route element={<RequireAuth><Layout /></RequireAuth>}>
             <Route path="/home" element={<Home />} />
             <Route path="/tutor" element={<Tutor />} />
+            <Route path="/check" element={<Checker />} />
+            <Route path="/check/:id" element={<CheckerResult />} />
             <Route path="/learn" element={<Learn />} />
             <Route path="/topics/:slug" element={<Topic />} />
             <Route path="/lessons/:id" element={<Lesson />} />

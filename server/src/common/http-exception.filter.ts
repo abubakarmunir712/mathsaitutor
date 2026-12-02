@@ -30,6 +30,7 @@ export class HttpExceptionFilter implements ExceptionFilter {
         if (b.code) code = b.code;
       }
       if (statusCode === 429) message = 'Too many requests. Please wait a moment and try again.';
+      if (statusCode === 413) message = 'That photo is too big. Please take a smaller picture and try again.';
       res.status(statusCode).json({ statusCode, message, code });
       return;
     }
