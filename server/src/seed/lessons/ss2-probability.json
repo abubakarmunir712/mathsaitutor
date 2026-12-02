@@ -1,27 +1,24 @@
 {
-  "title": "Mastering Probability in SS2",
-  "contentMarkdown": "Knowing your chances of winning a game of ludo or predicting if it will rain before you leave your house in Lagos helps you make smart choices. ## Key ideas - Experimental probability is based on actual trials and experiments. - Theoretical probability is what should happen in theory using $P(E) = \\frac{\\text{number of required outcomes}}{\\text{total number of possible outcomes}}$. - A sample space is the set of all possible outcomes. - Mutually exclusive events cannot happen at the same time. - Independent events do not affect each other. ## How to do it 1. Identify the total sample space for the event. 2. Count the number of successful outcomes for your specific question. 3. Apply the correct probability formula. 4. For independent events, multiply their individual probabilities. 5. Simplify your final fraction. ## Common mistakes - Adding probabilities of mutually exclusive events when you should find them separately. - Forgetting that probabilities must always lie between $0$ and $1$. - Confusing independent events with dependent events. ## Quick check - What is the probability of tossing a fair coin and getting a head? [1/2] - If two events cannot happen together, they are called what? [Mutually exclusive]oods",
+  "title": "Mastering Probability",
+  "contentMarkdown": "**Why this matters:** Imagine you are playing Ludo with your friends in Lagos and you need a six to win; knowing your chances helps you plan your next move.\n\n## Key ideas\n\n- Theoretical probability is what should happen based on possible outcomes.\n- Experimental probability is what actually happens when you perform an experiment or trial.\n- A sample space is the set of all possible outcomes of an experiment.\n- Mutually exclusive events cannot happen at the same time.\n- Independent events do not affect each other's outcomes.\n\n## How to do it\n\n1. Identify the total number of possible outcomes in the sample space.\n2. Identify the number of required outcomes for your specific event.\n3. Divide the number of required outcomes by the total number of outcomes to get the fraction.\n4. Simplify the fraction to its lowest terms or convert to a decimal or percentage if needed.\n\n## Common mistakes\n\n- **Adding probabilities of mutually exclusive events incorrectly.** — For mutually exclusive events A and B, you add their probabilities $P(A \\cup B) = P(A) + P(B)$, not multiply them.\n- **Confusing independent and dependent events.** — Independent events do not change the total number for the next pick, unlike sampling without replacement.\n\n## Quick check\n\n1. What is the sample space for tossing a single fair coin? *(Answer: Head, Tail)*\n2. Find the theoretical probability of getting an even number when rolling a fair six-sided die. *(Answer: 1/2)*",
   "workedExamples": [
     {
-      "problem": "Find the theoretical probability of rolling an even number on a standard 6-sided die.",
+      "problem": "Find the probability of picking a red biro from a bag containing 3 red biros and 2 blue biros.",
       "steps": [
-        "Write the sample space: $\\text{Sample space} = \\{1, 2, 3, 4, 5, 6\\}$.",
-        "Count total possible outcomes: $6$.",
-        "Identify even numbers: $\\{2, 4, 6\\}$, which is $3$ outcomes.",
-        "Calculate probability: $\\frac{3}{6} = \\frac{1}{2}$."
+        "Total number of biros = $3 + 2 = 5$.",
+        "Number of red biros = $3$.",
+        "Probability = $3 / 5$."
       ],
-      "answer": "1/2"
+      "answer": "3/5"
     },
     {
-      "problem": "A bag contains 3 red pens and 2 blue pens. What is the probability of picking a red pen, replacing it, and picking another red pen?",
+      "problem": "Two fair coins are tossed. What is the probability of getting at least one head?",
       "steps": [
-        "Total pens initially = $3 + 2 = 5$.",
-        "Probability of first red pen = $\\frac{3}{5}$.",
-        "Since it is replaced, total pens remain $5$.",
-        "Probability of second red pen = $\\frac{3}{5}$.",
-        "Multiply independent probabilities: $\\frac{3}{5} \\times \\frac{3}{5} = \\frac{9}{25}$."
+        "Sample space = {(H,H), (H,T), (T,H), (T,T)}, total is 4 outcomes.",
+        "Outcomes with at least one head = {(H,H), (H,T), (T,H)}, total is 3 outcomes.",
+        "Probability = $3 / 4$."
       ],
-      "answer": "9/25"
+      "answer": "3/4"
     }
   ]
 }

@@ -1,34 +1,26 @@
 {
   "title": "Rounding and Approximation",
-  "contentMarkdown": "Why this matters: When you go to Bodija market in Ibadan to buy plantain and peppers, you do not always need exact change down to the last kobo; quick approximation helps you know if your ₦1,000 note is enough!\n\n## Key ideas\n- Rounding off makes big numbers simpler by looking at the digit next door.\n- Decimal places count digits strictly after the dot, like $0.25$ has two decimal places.\n- Significant figures count from the first non-zero digit, no matter where the decimal point is hiding.\n- Estimation helps us check if our maths makes sense before we even calculate.\n\n## How to do it\n1. Locate the target place value, decimal place, or significant figure you are asked to round to.\n2. Look at the digit immediately to the right of your target.\n3. If that digit is $5$ or more, give the target digit a boost by adding $1$.\n4. If that digit is $4$ or less, leave the target digit exactly as it is.\n5. Drop any digits after the target if they are decimals, or replace them with zeros if they are whole numbers.\n\n## Common mistakes\n- Starting to count significant figures from a zero at the front of a decimal like $0.0045$. Remember, leading zeros are just placeholders and do not count.\n- Forgetting to change whole number place holders to zeros after rounding, turning ₦4,600 into ₦5 instead of ₦5,000.\n- Confusing decimal places with significant figures.\n\n## Quick check\n- Round 467 to the nearest hundred. [500]\n- Write 0.038 to 1 significant figure. [0.04]",
+  "contentMarkdown": "**Why this matters:** Imagine you go to Bodija market in Ibadan to buy plantain and beef, and the total is ₦1,287. The seller tells you to just pay ₦1,300 because small change is scarce! That everyday shortcut is called rounding.\n\n## Key ideas\n\n- Rounding makes numbers simpler while keeping them close to their original value.\n- Look at the digit immediately to the right of the target place value to decide whether to round up or down.\n- If the digit is $5$ or more, round up by adding $1$ to the target digit.\n- If the digit is less than $5$, leave the target digit alone and replace the rest with zeros or drop them.\n\n## How to do it\n\n1. Identify the digit in the required place value or decimal place.\n2. Look at the very next digit to the right.\n3. Apply the rule: $5$ or more, raise the score by one; $4$ or less, let it rest.\n4. Write down your final rounded number, making sure to keep placeholders like zeros for whole numbers.\n\n## Common mistakes\n\n- **Rounding down when the next digit is $5$.** — Any digit $5$ or greater must always round up. For example, $45$ rounded to the nearest ten is $50$, not $40$.\n- **Dropping decimal zeros that are needed for accuracy.** — When rounding to decimal places, trailing zeros matter. $3.47$ rounded to $1$ decimal place is $3.5$, not just $3.50$ if trailing zeros are demanded by the question format.\n\n## Quick check\n\n1. Round $478$ to the nearest hundred. *(Answer: 500)*\n2. Round $3.68$ to $1$ decimal place. *(Answer: 3.7)*",
   "workedExamples": [
     {
-      "problem": "Round 74 to the nearest 10.",
+      "problem": "Round $4,623$ to the nearest thousand.",
       "steps": [
-        "Locate the tens digit, which is 7.",
-        "Look at the digit to the right, which is 4.",
-        "Since 4 is less than 5, leave 7 alone and change 4 to 0."
+        "Identify the thousands digit, which is $4$.",
+        "Look at the digit to its right, which is $6$.",
+        "Since $6$ is greater than $5$, round up by adding $1$ to $4$, giving $5$.",
+        "Replace the remaining digits with zeros to get $5,000$."
       ],
-      "answer": "70"
+      "answer": "5,000"
     },
     {
-      "problem": "Round 3.472 to 2 decimal places.",
+      "problem": "Round $14.376$ to $2$ decimal places.",
       "steps": [
-        "Locate the second decimal place, which is 7.",
-        "Look at the digit to its right, which is 2.",
-        "Since 2 is less than 5, keep 7 the same and drop the 2."
+        "Identify the second decimal place digit, which is $7$.",
+        "Look at the digit to its right, which is $6$.",
+        "Since $6$ is $5$ or more, add $1$ to $7$ to make it $8$.",
+        "Write the final rounded number as $14.38$."
       ],
-      "answer": "3.47"
-    },
-    {
-      "problem": "Round 0.00568 to 2 significant figures.",
-      "steps": [
-        "Find the first non-zero digit, which is 5.",
-        "Count the second significant figure, which is 6.",
-        "Look at the digit to the right of 6, which is 8.",
-        "Since 8 is 5 or more, round 6 up to 7 and drop the rest."
-      ],
-      "answer": "0.0057"
+      "answer": "14.38"
     }
   ]
 }

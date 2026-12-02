@@ -1,27 +1,26 @@
 {
   "title": "Algebra Basics: Using Letters for Numbers",
-  "contentMarkdown": "Have you ever gone to Bodija market in Ibadan to buy tubers of yam and fresh tomatoes, and the market woman writes $y$ for yam and $t$ for tomatoes on her paper? That is algebra! Algebra simply means using letters to stand for unknown numbers so we can solve daily problems easily.\n\n## Key ideas\n* **Use of letters:** We use letters like $x$, $y$, or $a$ to represent numbers we do not know yet.\n* **Coefficients and constants:** The number beside a letter is the coefficient (like the $3$ in $3x$), while a plain number without a letter is the constant (like $5$).\n* **Like and unlike terms:** Like terms have the exact same letters (e.g., $4x$ and $7x$). Unlike terms do not (e.g., $4x$ and $7y$).\n* **Collection of like terms:** We can only add or subtract terms that are alike.\n* **Simplification:** Collecting all like terms together to make an expression shorter and neat.\n\n## How to do it\n1. Identify the like terms in the given expression by checking their letters.\n2. Group the like terms together, making sure you carry the sign ($+$ or $-$) that is directly in front of each term.\n3. Add or subtract the coefficients of the like terms while keeping the letter unchanged.\n4. Write down your final simplified expression.\n\n## Common mistakes\n* Adding unlike terms together, like saying $3x + 2y$ is $5xy$. Remember, you cannot add yam and tomatoes together to get one thing!\n* Forgetting to include the sign in front of a number when moving it during collection.\n* Getting confused by the coefficient of a single letter like $x$, forgetting it is actually $1x$.\n\n## Quick check\n1. Simplify: $5x + 3x - 2x$. [Answer: $6x$]\n2. Simplify: $4a + 2b + 3a - b$. [Answer: $7a + b$]",
+  "contentMarkdown": "**Why this matters:** Have you ever wondered how Mama Ngozi calculates her profit when selling bags of rice and tubers of yam at the market? In algebra, we use letters to stand for unknown numbers so we can solve everyday puzzles easily.\n\n## Key ideas\n\n- Letters like $x$ or $y$ are used to represent unknown numbers.\n- A coefficient is the number attached to a letter, like $3$ in $3x$.\n- A constant is a plain number all by itself without any letter.\n- Like terms have the exact same letters, while unlike terms do not.\n\n## How to do it\n\n1. Identify the letters and numbers in the expression.\n2. Group the like terms together, making sure to keep the sign (+ or -) in front of each term.\n3. Add or subtract the coefficients of the like terms.\n4. Write down the final simplified expression.\n\n## Common mistakes\n\n- **Adding unlike terms like $3x + 2y$ to get $5xy$.** — You cannot combine terms with different letters because they represent different quantities.\n- **Forgetting the negative sign when collecting terms, such as writing $+3x$ instead of $-3x$.** — The sign always belongs to the term immediately that follows it to its right, so be very careful.\n\n## Quick check\n\n1. Simplify $4x + 3x$. *(Answer: $7x$)*\n2. What is the coefficient of $y$ in $-5y + 2$? *(Answer: $-5$)*",
   "workedExamples": [
     {
-      "problem": "Simplify $7x + 3x$",
+      "problem": "Simplify $5x + 2y + 3x - y$.",
       "steps": [
-        "Check if the terms are like terms. Both have the letter $x$.",
-        "Add their coefficients: $7 + 3 = 10$.",
-        "Attach the letter $x$ to the result."
+        "Group like terms together: $5x + 3x + 2y - y$.",
+        "Simplify the $x$ terms: $5x + 3x = 8x$.",
+        "Simplify the $y$ terms: $2y - y = y$.",
+        "Combine them to get the final answer: $8x + y$."
       ],
-      "answer": "$10x$"
+      "answer": "$8x + y$"
     },
     {
-      "problem": "Simplify $5a + 2b + 3a - b$",
+      "problem": "Simplify $7a - 4 + 2a + 6$.",
       "steps": [
-        "Identify like terms for $a$: $5a$ and $+3a$.",
-        "Identify like terms for $b$: $+2b$ and $-b$ (which is $-1b$).",
-        "Group them together: $5a + 3a + 2b - 1b$.",
-        "Simplify the $a$ terms: $5a + 3a = 8a$.",
-        "Simplify the $b$ terms: $2b - 1b = 1b$ or just $b$.",
-        "Combine both results: $8a + b$."
+        "Group the like letter terms and number terms: $7a + 2a - 4 + 6$.",
+        "Simplify the $a$ terms: $7a + 2a = 9a$.",
+        "Simplify the constants: $-4 + 6 = 2$.",
+        "Combine them to get the final answer: $9a + 2$."
       ],
-      "answer": "$8a + b$"
+      "answer": "$9a + 2$"
     }
   ]
 }

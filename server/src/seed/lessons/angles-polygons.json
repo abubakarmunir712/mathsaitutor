@@ -1,26 +1,25 @@
 {
   "title": "Angles and Plane Shapes",
-  "contentMarkdown": "Angles are everywhere around us, from the corner of your classroom whiteboard in Lagos to the way an okada rider turns a sharp corner on the street. ## Key ideas - Angles on a straight line always add up to $180^\\circ$. - Angles at a point make a full circle and add up to $360^\\circ$. - Vertically opposite angles are equal when two straight lines cross. - Alternate and corresponding angles are equal when a transversal line cuts parallel lines. - The angles inside any triangle always add up to $180^\\circ$. ## How to do it 1. Identify the geometric rule that fits the diagram. 2. Write down the equation using the known and unknown angles. 3. Solve the simple linear equation to find the missing angle. ## Common mistakes - Forgetting that angles on a straight line equal $180^\\circ$ instead of $360^\\circ$. - Mixing up alternate angles with co-interior angles which add up to $180^\\circ$. - Assuming all quadrilaterals have equal sides instead of just equal opposite sides in some cases. ## Quick check - What is the missing angle on a straight line if one angle is $70^\\circ$? [110 degrees] - What is the sum of angles in a triangle? [180 degrees]",
+  "contentMarkdown": "**Why this matters:** Imagine you are building a new gate for your compound in Ibadan and need to cut the iron rods at precise angles so they fit together. Knowing your angles and shapes helps you measure accurately without wasting materials!\n\n## Key ideas\n\n- Angles on a straight line always add up to $180^\\circ$.\n- Angles at a point add up to $360^\\circ$.\n- Vertically opposite angles are equal when two straight lines cross.\n- Parallel lines crossed by a transversal create special equal or supplementary angles like alternate and corresponding angles.\n- The interior angles of any triangle always add up to $180^\\circ$.\n\n## How to do it\n\n1. Identify the geometric rule that applies to your given diagram.\n2. Set up an equation using the sum of the angles, such as $x + 50^\\circ = 180^\\circ$ for a straight line.\n3. Solve the simple linear equation to find the missing value.\n4. Check your addition or subtraction to ensure accuracy.\n\n## Common mistakes\n\n- **Assuming all angles around a point add up to $180^\\circ$.** — Angles on a straight line add up to $180^\\circ$, but a full rotation around a point is $360^\\circ$.\n- **Forgetting that the sum of angles in a triangle is $180^\\circ$.** — Students sometimes use $360^\\circ$ for triangles by confusing them with quadrilaterals.\n\n## Quick check\n\n1. What is the missing angle on a straight line if one angle is $70^\\circ$? *(Answer: $110^\\circ$)*\n2. What is the sum of angles in a triangle? *(Answer: $180^\\circ$)*",
   "workedExamples": [
     {
-      "problem": "Find the missing angle $x$ on a straight line if the other angle is $115^\\circ$.",
+      "problem": "Find the unknown angle $x$ on a straight line if the other angle is $115^\\circ$.",
       "steps": [
         "Recall that angles on a straight line sum to $180^\\circ$.",
-        "Set up the equation: $x + 115^\\circ = 180^\\circ$.",
+        "Write the equation: $x + 115^\\circ = 180^\\circ$.",
         "Subtract $115^\\circ$ from $180^\\circ$: $x = 180 - 115$.",
         "Calculate the final value: $x = 65^\\circ$."
       ],
-      "answer": "65^\\circ"
+      "answer": "$65^\\circ$"
     },
     {
-      "problem": "In a triangle, two angles are $50^\\circ$ and $60^\\circ$. Find the third angle $y$.",
+      "problem": "Find the third angle of a triangle whose other two angles are $50^\\circ$ and $60^\\circ$.",
       "steps": [
-        "Recall that angles in a triangle sum to $180^\\circ$.",
-        "Set up the equation: $50^\\circ + 60^\\circ + y = 180^\\circ$.",
-        "Add the known angles: $110^\\circ + y = 180^\\circ$.",
-        "Subtract $110^\\circ$ from $180^\\circ$: $y = 70^\\circ$."
+        "Recall that the sum of angles in a triangle is $180^\\circ$.",
+        "Add the two known angles: $50^\\circ + 60^\\circ = 110^\\circ$.",
+        "Subtract from the total sum: $180^\\circ - 110^\\circ = 70^\\circ$."
       ],
-      "answer": "70^\\circ"
+      "answer": "$70^\\circ$"
     }
   ]
 }

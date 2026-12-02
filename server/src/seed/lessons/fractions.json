@@ -1,34 +1,25 @@
 {
-  "title": "Mastering Fractions in JSS1",
-  "contentMarkdown": "Fractions help us share things fairly, like dividing a big plot of land in Abuja or sharing pieces of meat in a delicious pot of Lagos jollof rice! ## Key ideas - A proper fraction has a numerator smaller than the denominator, like $\\frac{3}{4}$. - An improper fraction has a bigger top number, like $\\frac{7}{4}$. - A mixed number has a whole number and a fraction, like $1 \\frac{3}{4}$. - Equivalent fractions represent the same amount, like $\\frac{1}{2}$ and $\\frac{2}{4}$. ## How to do it - To simplify a fraction, divide the numerator and denominator by their highest common factor (HCF). - To add or subtract, find the lowest common multiple (LCM) of the denominators to get a common denominator. - To multiply, multiply numerators together and denominators together. - To divide, turn the second fraction upside down and multiply (Reciprocal method). ## Common mistakes - Adding both the numerators and denominators together directly instead of finding a common denominator. - Forgetting to change mixed numbers to improper fractions before multiplying or dividing. - Leaving answers unsimplified, like leaving $\\frac{4}{8}$ instead of reducing to $\\frac{1}{2}$. ## Quick check - What is $\\frac{1}{3} + \\frac{1}{3}$? [$\\frac{2}{3}$] - Simplify $\\frac{10}{15}$. [$\\frac{2}{3}$]",
+  "title": "Mastering Fractions",
+  "contentMarkdown": "**Why this matters:** Have you ever shared a big pan of party jollof rice or divided ₦500 among friends? Fractions are just parts of a whole that help us share things fairly in the market and at home!\n\n## Key ideas\n\n- A proper fraction has a numerator smaller than its denominator, like $\\frac{3}{4}$.\n- An improper fraction has a numerator bigger than its denominator, like $\\frac{7}{4}$.\n- Equivalent fractions have the same value even if the numbers look different, like $\\frac{1}{2}$ and $\\frac{2}{4}$.\n- To add or subtract fractions, you must first find a common denominator using LCM.\n\n## How to do it\n\n1. To simplify a fraction, divide both the numerator and the denominator by their HCF.\n2. To change an improper fraction to a mixed number, divide the numerator by the denominator.\n3. To add or subtract fractions, find the LCM of the denominators to make them the same.\n4. To multiply fractions, multiply the numerators together and the denominators together.\n5. To divide fractions, turn the second fraction upside down and multiply.\n\n## Common mistakes\n\n- **Adding the denominators together when adding fractions like $\\frac{1}{4} + \\frac{1}{4} = \\frac{2}{8}$.** — The denominator tells you the size of the pieces, so it stays the same. You only add the numerators to get $\\frac{2}{4}$.\n- **Forgetting to flip the second fraction when dividing.** — Division of fractions requires the \"multiply by the reciprocal\" method, meaning you must invert the second fraction.\n\n## Quick check\n\n1. Simplify $\\frac{4}{8}$ to its lowest term. *(Answer: $\\frac{1}{2}$)*\n2. What is $\\frac{1}{3} + \\frac{1}{3}$? *(Answer: $\\frac{2}{3}$)*",
   "workedExamples": [
     {
-      "problem": "Simplify $\\frac{12}{18}$",
+      "problem": "Simplify $\\frac{6}{12}$ completely.",
       "steps": [
-        "Find the HCF of 12 and 18, which is 6.",
-        "Divide the numerator by 6: $12 \\div 6 = 2$.",
-        "Divide the denominator by 6: $18 \\div 6 = 3$."
+        "Find the HCF of 6 and 12, which is 6.",
+        "Divide the numerator 6 by 6 to get 1.",
+        "Divide the denominator 12 by 6 to get 2."
       ],
-      "answer": "$\\frac{2}{3}$"
+      "answer": "$\\frac{1}{2}$"
     },
     {
-      "problem": "Calculate $\\frac{1}{4} + \\frac{1}{3}$",
+      "problem": "Evaluate $\\frac{1}{4} + \\frac{1}{2}$.",
       "steps": [
-        "Find the LCM of 4 and 3, which is 12.",
-        "Convert fractions: $\\frac{3}{12} + \\frac{4}{12}$.",
-        "Add the numerators: $3 + 4 = 7$."
+        "Find the LCM of 4 and 2, which is 4.",
+        "Convert $\\frac{1}{2}$ to $\\frac{2}{4}$.",
+        "Add the numerators: $1 + 2 = 3$.",
+        "Keep the denominator as 4."
       ],
-      "answer": "$\\frac{7}{12}$"
-    },
-    {
-      "problem": "Evaluate $\\frac{2}{3} \\div \\frac{4}{5}$",
-      "steps": [
-        "Keep the first fraction: $\\frac{2}{3}$.",
-        "Flip the second fraction to get its reciprocal: $\\frac{5}{4}$.",
-        "Multiply: $\\frac{2 \\times 5}{3 \\times 4} = \\frac{10}{12}$.",
-        "Simplify by dividing by 2: $\\frac{5}{6}$."
-      ],
-      "answer": "$\\frac{5}{6}$"
+      "answer": "$\\frac{3}{4}$"
     }
   ]
 }

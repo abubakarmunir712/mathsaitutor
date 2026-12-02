@@ -1,37 +1,27 @@
 {
   "title": "Whole Numbers: The Four Operations",
-  "contentMarkdown": "Knowing how to add, subtract, multiply, and divide whole numbers is like knowing how to count your change after buying plantain and groundnut at the Oshodi market. ## Key ideas - Every digit in a whole number has a place value, from units to millions. - Addition and subtraction must always line up by place value, starting from the right. - Multiplication is repeated addition, and long multiplication helps us multiply big numbers step by step. - Division shares a total into equal parts, and long division breaks it down chunk by chunk. - BODMAS tells us which operation to do first when we have a mix of them: Brackets, Orders, Division, Multiplication, Addition, Subtraction. ## How to do it 1. To add or subtract, write the numbers vertically so that units are under units, tens under tens, and hundreds under hundreds. 2. Carry over when an addition column goes past 9, or borrow when a subtraction column is too small. 3. To multiply large numbers, multiply the top number by each digit of the bottom number from right to left, then add your partial products. 4. To divide using long division, see how many times the divisor fits into the first part of the dividend, write the result on top, subtract, and bring down the next digit. 5. When solving a mixed sum, always follow BODMAS to avoid mistakes. ## Common mistakes - Lining up numbers from the left instead of the right when adding or subtracting. - Forgetting to carry over or borrow properly, which spoils the final answer. - Doing addition before multiplication in a long sum that does not have brackets. ## Quick check 1. What is $450 + 235$? [685] 2. What is $12 - 3 \times 2$? [6]",
+  "contentMarkdown": "**Why this matters:** Imagine you are sharing ₦1,200 among 4 friends after selling pure water in traffic at Oshodi. Knowing your operations and BODMAS helps you share the money correctly without cheating anyone!\n\n## Key ideas\n\n- Place value helps us know the exact worth of a digit based on its position, like units, tens, and hundreds.\n- Always align numbers by their place values when adding or subtracting vertically.\n- BODMAS tells us the correct order to solve sums with mixed operations: Brackets, Orders, Division, Multiplication, Addition, Subtraction.\n\n## How to do it\n\n1. Write numbers on top of each other, aligning digits from the right starting with the units column.\n2. Add or subtract column by column, carrying over or borrowing when a column goes above 9 or below 0.\n3. For multiplication, multiply each digit of the top number by each digit of the bottom number and add the partial products.\n4. For division, use long division to find how many times the divisor fits into each part of the dividend.\n5. Apply BODMAS strictly when solving problems with more than one type of operation.\n\n## Common mistakes\n\n- **Aligning numbers to the left instead of the right during addition or subtraction.** — This mixes up place values, adding tens to hundreds and giving a totally wrong answer.\n- **Adding before multiplying when both appear in a sum without brackets.** — BODMAS rules state that multiplication must be done before addition.\n\n## Quick check\n\n1. What is the place value of 5 in the number 4,520? *(Answer: 5 hundreds (or 500))*\n2. Evaluate using BODMAS: $12 + 4 \\times 2$ *(Answer: 20)*",
   "workedExamples": [
     {
-      "problem": "Add $3,421$ and $1,568$.",
+      "problem": "Add 4,532 and 1,245",
       "steps": [
-        "Write the numbers vertically aligning the place values.",
-        "Add the units: $1 + 8 = 9$.",
-        "Add the tens: $2 + 6 = 8$.",
-        "Add the hundreds: $4 + 5 = 9$.",
-        "Add the thousands: $3 + 1 = 4$."
+        "Write vertically aligning place values: $4532 + 1245$",
+        "Add units: $2 + 5 = 7$",
+        "Add tens: $3 + 4 = 7$",
+        "Add hundreds: $5 + 2 = 7$",
+        "Add thousands: $4 + 1 = 5$"
       ],
-      "answer": "$4,989$"
+      "answer": "5,777"
     },
     {
-      "problem": "Multiply $24$ by $13$.",
+      "problem": "Evaluate $20 - 4 \\times 3 + 6$",
       "steps": [
-        "Multiply $24$ by the units digit $3$: $24 \times 3 = 72$.",
-        "Multiply $24$ by the tens digit $1$ (which is $10$): $24 \times 10 = 240$.",
-        "Add the two results together: $72 + 240 = 312$."
+        "Apply BODMAS by doing multiplication first: $4 \\times 3 = 12$",
+        "Rewrite the expression: $20 - 12 + 6$",
+        "Perform addition and subtraction from left to right: $20 - 12 = 8$",
+        "Finish the addition: $8 + 6 = 14$"
       ],
-      "answer": "$312$"
-    },
-    {
-      "problem": "Simplify $15 + 10 \times 2 - 5$ using BODMAS.",
-      "steps": [
-        "Identify the operations: addition, multiplication, subtraction.",
-        "Perform multiplication first according to BODMAS: $10 \times 2 = 20$.",
-        "Rewrite the expression: $15 + 20 - 5$.",
-        "Perform addition and subtraction from left to right: $15 + 20 = 35$.",
-        "Finally, subtract $5$: $35 - 5 = 30$."
-      ],
-      "answer": "$30$"
+      "answer": "14"
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "title": "Simultaneous Equations: Linear and Quadratic",
-  "contentMarkdown": "Why this matters: Imagine you are buying plantain and meat at Bodija market in Ibadan, where the total cost mixes both items, and the pricing has a square relationship. We use simultaneous equations to find the exact price of each item! ## Key ideas - A linear equation gives a straight line on a graph, like $y = 2x + 1$. - A quadratic equation gives a curved U-shape, like $y = x^2$. - Solving them simultaneously means finding the points where the line and the curve cross each other. - We can solve them using substitution algebraically or by drawing them on graph paper. ## How to do it - Step 1: Look at your two equations, one linear and one quadratic. - Step 2: Make $y$ or $x$ the subject of the formula in the linear equation. - Step 3: Substitute this expression into the quadratic equation. - Step 4: Rearrange the new equation into standard quadratic form: $ax^2 + bx + c = 0$. - Step 5: Solve the quadratic equation by factorisation or formula to find two values. - Step 6: Substitute these values back into the linear equation to find the corresponding pairs. ## Common mistakes - Forgetting to find the matching second variable for each answer. You need both $x$ and $y$. - Making mistakes with negative signs when substituting into brackets. - Mixing up the points of intersection with the axes on a graph. ## Quick check - If $y = x + 2$ and $y = x^2$, what is the first substitution step? ($x + 2 = x^2$) - How many possible sets of answers can a linear and quadratic equation have at most? (Two sets)",
+  "contentMarkdown": "**Why this matters:** Imagine you are running a small provision store in computer village, Lagos, and you need to find two unknown prices where the sum and the product follow two different rules. Solving simultaneous linear and quadratic equations gives you the exact superpower to crack such puzzles!\n\n## Key ideas\n\n- A linear equation represents a straight line on a graph.\n- A quadratic equation represents a curve (parabola) on a graph.\n- Solving simultaneously means finding the points where the line and curve intersect.\n- Substitution method is best when one equation is linear and the other is quadratic.\n\n## How to do it\n\n1. Look at the linear equation and make one variable the subject of the formula.\n2. Substitute this expression into the quadratic equation in place of that variable.\n3. Expand and simplify the resulting equation into standard quadratic form $ax^2 + bx + c = 0$.\n4. Solve the quadratic equation by factorisation or formula to get two values for the first variable.\n5. Substitute each value back into the rearranged linear equation to find the corresponding values for the second variable.\n\n## Common mistakes\n\n- **Forgetting to pair the correct $x$ value with its correct $y$ value.** — Quadratic equations give two $x$ values, so you must substitute each one separately to get its unique matching $y$ value.\n- **Making sign errors when substituting a negative linear expression into a quadratic equation.** — Failing to use brackets around substituted expressions leads to wrong signs during expansion.\n\n## Quick check\n\n1. If $y = 2x$ and $y = x^2 - 3$, what is the first step using substitution? *(Answer: Substitute $2x$ in place of $y$ in the second equation to get $2x = x^2 - 3$.)*\n2. How many intersection points can a straight line and a parabola have at most? *(Answer: Two points.)*",
   "workedExamples": [
     {
-      "problem": "Solve simultaneously: $y = x + 1$ and $y = x^2 - 5$",
+      "problem": "Solve the simultaneous equations: $y = x + 1$ and $y = x^2 - 5$",
       "steps": [
-        "Equate the two expressions for $y$ since $x + 1 = x^2 - 5$.",
-        "Rearrange to quadratic form: $x^2 - x - 6 = 0$.",
-        "Factorise the quadratic: $(x - 3)(x + 2) = 0$.",
-        "Find $x$ values: $x = 3$ or $x = -2$.",
-        "Find corresponding $y$ values: when $x = 3$, $y = 4$; when $x = -2$, $y = -1$."
+        "Substitute $x + 1$ for $y$ in the second equation: $x + 1 = x^2 - 5$",
+        "Rearrange into standard form: $x^2 - x - 6 = 0$",
+        "Factorise the quadratic: $(x - 3)(x + 2) = 0$",
+        "Find the $x$ values: $x = 3$ or $x = -3$",
+        "Find corresponding $y$ values: When $x = 3$, $y = 4$. When $x = -2$, $y = -1$"
       ],
       "answer": "(3, 4) and (-2, -1)"
     },
     {
-      "problem": "Solve simultaneously: $2x + y = 5$ and $x^2 + y = 8$",
+      "problem": "Solve: $2x + y = 5$ and $x^2 + y^2 = 10$",
       "steps": [
-        "Make $y$ the subject of the linear equation: $y = 5 - 2x$.",
-        "Substitute into the quadratic equation: $x^2 + (5 - 2x) = 8$.",
-        "Simplify and rearrange: $x^2 - 2x - 3 = 0$.",
-        "Factorise: $(x - 3)(x + 1) = 0$.",
-        "Find $x$ values: $x = 3$ or $x = -1$.",
-        "Find $y$ values: if $x = 3$, $y = -1$; if $x = -1$, $y = 7$."
+        "Make $y$ the subject of the linear equation: $y = 5 - 2x$",
+        "Substitute into the quadratic equation: $x^2 + (5 - 2x)^2 = 10$",
+        "Expand the bracket: $x^2 + 25 - 20x + 4x^2 = 10$",
+        "Simplify to standard form: $5x^2 - 20x + 15 = 0$",
+        "Divide by 5 and factorise: $x^2 - 4x + 3 = 0$, giving $(x - 1)(x - 3) = 0$",
+        "Find $x$ and $y$ pairs: If $x = 1$, $y = 3$. If $x = 3$, $y = -1$"
       ],
-      "answer": "(3, -1) and (-1, 7)"
+      "answer": "(1, 3) and (3, -1)"
     }
   ]
 }

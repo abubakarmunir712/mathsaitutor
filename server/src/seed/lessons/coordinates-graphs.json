@@ -1,25 +1,24 @@
 {
   "title": "Coordinates and Simple Graphs",
-  "contentMarkdown": "Mastering coordinates helps you locate any spot on a map, just like finding a specific shop in a busy computer village in Lagos! ## Key ideas - An ordered pair $(x, y)$ gives horizontal and vertical positions. - The $x$-axis is horizontal, and the $y$-axis is vertical. - The origin $(0, 0)$ is where both axes cross. - A linear graph is a straight line made by plotting points that follow a rule. ## How to do it 1. Draw the $x$-axis and $y$-axis on squared paper, crossing at $(0, 0)$. 2. For any ordered pair $(x, y)$, start at the origin. 3. Move right for positive $x$ or left for negative $x$. 4. Move up for positive $y$ or down for negative $y$. 5. Mark the spot with a dot and label it. 6. To draw a graph, make a table of values, plot the points, and join them with a straight ruler line. ## Common mistakes - Swapping $x$ and $y$ so you plot $(3, 2)$ as if it were $(2, 3)$. - Forgetting that negative numbers go left on the $x$-axis and down on the $y$-axis. - Joining points with a freehand curve instead of a straight ruler line for linear equations. ## Quick check - What is the name of the point where the axes cross? [The origin] - When plotting $( -4, 5 )$, which direction do you move first? [4 units to the left]",
+  "contentMarkdown": "**Why this matters:** Imagine trying to find a specific seat in a crowded Lagos cinema or locating a friend's house in Abuja using only street names; coordinates give us an exact address on a map!\n\n## Key ideas\n\n- The Cartesian plane is formed by a horizontal $x$-axis and a vertical $y$-axis intersecting at the origin $(0, 0)$.\n- An ordered pair $(x, y)$ gives the horizontal distance first, then the vertical distance.\n- A table of values helps us find pairs of $x$ and $y$ coordinates to draw a straight line graph.\n\n## How to do it\n\n1. Draw the $x$-axis and $y$-axis with even spacing on graph paper.\n2. Locate the $x$-value by moving left or right from the origin.\n3. Move up or down to find the $y$-value and make a dot.\n4. Connect the plotted points with a straight ruler line to form the graph.\n\n## Common mistakes\n\n- **Writing the coordinates as $(y, x)$ instead of $(x, y)$.** — The $x$-coordinate always comes first in the alphabet and on the pair, just like you walk along the ground before you fly up.\n- **Moving down for a positive $y$-value.** — Positive numbers go up on the $y$-axis and right on the $x$-axis, while negative numbers go down and left.\n\n## Quick check\n\n1. What is the coordinate of the origin? *(Answer: (0, 0))*\n2. In the ordered pair $(3, 5)$, which number is the $y$-coordinate? *(Answer: 5)*",
   "workedExamples": [
     {
-      "problem": "Plot the point $A(3, 2)$ on the Cartesian plane.",
+      "problem": "Plot the point A(2, 4) on the Cartesian plane.",
       "steps": [
-        "Start at the origin $(0, 0)$.",
-        "Move $3$ units to the right along the $x$-axis.",
-        "Move $2$ units up parallel to the $y$-axis and mark the point."
+        "Start at the origin (0, 0).",
+        "Move 2 units to the right along the $x$-axis.",
+        "Move 4 units straight up and mark the point A(2, 4)."
       ],
-      "answer": "Point A is plotted at $(3, 2)$."
+      "answer": "Point A is plotted at x = 2 and y = 4."
     },
     {
-      "problem": "Complete the table of values for $y = x + 1$ using $x = -1, 0, 1$, and plot the graph.",
+      "problem": "Complete the table for $y = x + 1$ using $x = 0, 1, 2$ and draw the points.",
       "steps": [
-        "Substitute $x = -1$ into $y = x + 1$ to get $y = -1 + 1 = 0$.",
-        "Substitute $x = 0$ to get $y = 0 + 1 = 1$, and $x = 1$ to get $y = 1 + 1 = 2$.",
-        "The points are $(-1, 0)$, $(0, 1)$, and $(1, 2)$.",
-        "Plot these three points on the Cartesian plane and draw a straight line through them."
+        "Substitute $x = 0$ to get $y = 0 + 1 = 1$, giving point (0, 1).",
+        "Substitute $x = 1$ to get $y = 1 + 1 = 2$, giving point (1, 2).",
+        "Substitute $x = 2$ to get $y = 2 + 1 = 3$, giving point (2, 3)."
       ],
-      "answer": "A straight line passing through $(-1, 0)$, $(0, 1)$, and $(1, 2)$."
+      "answer": "Points are (0, 1), (1, 2), and (2, 3)."
     }
   ]
 }

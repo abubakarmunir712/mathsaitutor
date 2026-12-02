@@ -94,25 +94,51 @@ async function verifyQuestions(ai: AiService, topic: TopicBrief, questions: Gene
   });
 }
 
-const lessonSchema = z.object({
-  title: z.string().min(3),
-  contentMarkdown: z.string().min(200),
-  workedExamples: z
-    .array(z.object({ problem: z.string(), steps: z.array(z.string()).min(2), answer: z.string() }))
-    .min(2)
-    .max(4),
-});
-export type GeneratedLesson = z.infer<typeof lessonSchema>;
+const workedExample = z.object({ problem: z.string(), steps: z.array(z.string()).min(2), answer: z.string() });
 
-export function generateLesson(ai: AiService, topic: TopicBrief, prerequisites: string[]) {
-  return ai.json({
+/** Structured so the Markdown layout is assembled in code, never left to the model. */
+const lessonDraftSchema = z.object({
+  title: z.string().min(3),
+  hook: z.string().min(20),
+  keyIdeas: z.array(z.string()).min(2).max(7),
+  howTo: z.array(z.string()).min(2).max(8),
+  commonMistakes: z.array(z.object({ mistake: z.string(), why: z.string() })).min(2).max(4),
+  quickCheck: z.array(z.object({ question: z.string(), answer: z.string() })).min(2).max(3),
+  workedExamples: z.array(workedExample).min(2).max(3),
+});
+
+export interface GeneratedLesson {
+  title: string;
+  contentMarkdown: string;
+  workedExamples: z.infer<typeof workedExample>[];
+}
+
+export function lessonMarkdown(d: z.infer<typeof lessonDraftSchema>) {
+  return [
+    `**Why this matters:** ${d.hook}`,
+    '## Key ideas',
+    d.keyIdeas.map((k) => `- ${k}`).join('\n'),
+    '## How to do it',
+    d.howTo.map((h, i) => `${i + 1}. ${h}`).join('\n'),
+    '## Common mistakes',
+    d.commonMistakes.map((m) => `- **${m.mistake}** — ${m.why}`).join('\n'),
+    '## Quick check',
+    d.quickCheck.map((q, i) => `${i + 1}. ${q.question} *(Answer: ${q.answer})*`).join('\n'),
+  ].join('\n\n');
+}
+
+export async function generateLesson(ai: AiService, topic: TopicBrief, prerequisites: string[]): Promise<GeneratedLesson> {
+  const draft = await ai.json({
     feature: 'seed_lesson',
-    schema: lessonSchema,
+    schema: lessonDraftSchema,
     system: `You write short, friendly maths lessons for Nigerian secondary school students who are struggling with a topic.${CONTENT_RULES}
-- contentMarkdown: Markdown, 400-800 words. Structure: a one-line "Why this matters" hook with a Nigerian everyday example; "## Key ideas" (bullets, one idea each); "## How to do it" (numbered steps); "## Common mistakes" (2-4 bullets, explain why each is wrong); "## Quick check" (2 short questions with answers in brackets).
-- Never skip arithmetic. Keep sentences short. One idea per step.
-- workedExamples: 2-3 examples of increasing difficulty; each step is one short line (may contain LaTeX); answer is the final answer.
-- Do not include the worked examples inside contentMarkdown.`,
+- hook: 1-2 sentences on why this matters, with a Nigerian everyday example.
+- keyIdeas: one idea per bullet, short.
+- howTo: the method as numbered steps, one action per step. Never skip arithmetic.
+- commonMistakes: 2-4 typical student mistakes and why each is wrong.
+- quickCheck: 2 short questions with their answers.
+- workedExamples: 2-3 examples of increasing difficulty; each step is one short line (may contain LaTeX in $...$); answer is the final answer.
+- Plain text inside each field (inline Markdown like **bold** and $maths$ is fine; no headings or line breaks).`,
     contents: [
       {
         role: 'user',
@@ -126,4 +152,5 @@ export function generateLesson(ai: AiService, topic: TopicBrief, prerequisites: 
     maxOutputTokens: 8000,
     temperature: 0.5,
   });
+  return { title: draft.title, contentMarkdown: lessonMarkdown(draft), workedExamples: draft.workedExamples };
 }

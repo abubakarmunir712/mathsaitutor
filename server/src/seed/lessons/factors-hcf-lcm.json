@@ -1,37 +1,26 @@
 {
   "title": "Factors, Multiples, HCF and LCM",
-  "contentMarkdown": "Knowing how to find factors and multiples helps you share things equally among your friends at school or calculate when two different events will happen at the same time in the market! ## Key ideas - A factor is a whole number that divides another number completely without leaving any remainder. For example, the factors of $6$ are $1, 2, 3,$ and $6$. - A multiple is the result you get when you multiply a number by any whole number. For example, the multiples of $4$ are $4, 8, 12, 16, \\dots$ - A prime number has only two factors: $1$ and itself. Examples are $2, 3, 5, 7, 11$. - A composite number has more than two factors. Examples are $4, 6, 8, 9, 10$. - HCF means Highest Common Factor. It is the biggest factor that two or more numbers share. - LCM means Lowest Common Multiple. It is the smallest multiple that two or more numbers share. ## How to do it 1. To find factors, list all pairs of whole numbers that multiply to give the target number. 2. To find multiples, multiply the given number by $1, 2, 3, 4$, and so on. 3. To find prime factors, break down a composite number using continuous division by prime numbers only. 4. To find the HCF, list the common factors of the numbers and pick the highest one. 5. To find the LCM, list the first few multiples of each number and pick the lowest one they share. ## Common mistakes - Mistaking factors for multiples. Remember, factors are smaller than or equal to the number, while multiples are greater than or equal to the number. - Forgetting that $1$ is neither prime nor composite. - Stopping too early when finding prime factorisation and leaving a composite number instead of a prime number. ## Quick check - What is the HCF of $12$ and $18$? [Answer: $6$] - What is the LCM of $3$ and $4$? [Answer: $12$]",
+  "contentMarkdown": "**Why this matters:** Imagine you are sharing 12 meat pies and 18 bottles of malt with your friends at a birthday party in Lagos so that nobody gets any remainder. Knowing how to find factors and multiples helps you share things evenly without waste!\n\n## Key ideas\n\n- A factor is a whole number that divides another number exactly without leaving a remainder.\n- A multiple is the result of multiplying a number by any whole number like 1, 2, 3, and so on.\n- A prime number has only two factors: 1 and itself, while a composite number has more than two factors.\n- The Highest Common Factor (HCF) is the largest number that divides two or more numbers completely.\n- The Lowest Common Multiple (LCM) is the smallest positive number that is a multiple of two or more numbers.\n\n## How to do it\n\n1. List all factors of each given number by finding pairs of numbers that multiply to give it.\n2. List the first few multiples of a number by multiplying it by 1, 2, 3, 4, etc.\n3. Find prime factorisation by dividing the number repeatedly by the smallest possible prime numbers.\n4. To find HCF, list the common factors of the numbers and pick the biggest one.\n5. To find LCM, list the common multiples of the numbers and pick the smallest one.\n\n## Common mistakes\n\n- **Confusing factors with multiples, such as saying the multiples of 4 include 2.** — 2 is a factor of 4 because it divides 4, whereas multiples of 4 are 4, 8, 12, and so on.\n- **Treating the number 1 as a prime number.** — 1 is neither prime nor composite because it has only one factor, which is itself.\n\n## Quick check\n\n1. What are the factors of 12? *(Answer: 1, 2, 3, 4, 6, 12)*\n2. What is the first common multiple of 3 and 4? *(Answer: 12)*",
   "workedExamples": [
     {
-      "problem": "Find the factors of $12$.",
+      "problem": "Find the HCF of 12 and 18.",
       "steps": [
-        "Test numbers that divide $12$ without remainder.",
-        "$1 \\times 12 = 12$",
-        "$2 \\times 6 = 12$",
-        "$3 \\times 4 = 12$",
-        "List all the factors from smallest to largest."
+        "List the factors of 12: $1, 2, 3, 4, 6, 12$",
+        "List the factors of 18: $1, 2, 3, 6, 9, 18$",
+        "Identify the common factors: $1, 2, 3, 6$",
+        "Select the highest common factor: $6$"
       ],
-      "answer": "$1, 2, 3, 4, 6, 12$"
+      "answer": "6"
     },
     {
-      "problem": "Find the Highest Common Factor (HCF) of $12$ and $18$.",
+      "problem": "Find the LCM of 4 and 6.",
       "steps": [
-        "List the factors of $12$: $1, 2, 3, 4, 6, 12$.",
-        "List the factors of $18$: $1, 2, 3, 6, 9, 18$.",
-        "Identify the common factors: $1, 2, 3, 6$.",
-        "Pick the highest number from the common factors."
+        "List multiples of 4: $4, 8, 12, 16, 20, 24$",
+        "List multiples of 6: $6, 12, 18, 24$",
+        "Identify the common multiples: $12, 24$",
+        "Select the lowest common multiple: $12$"
       ],
-      "answer": "$6$"
-    },
-    {
-      "problem": "Find the Lowest Common Multiple (LCM) of $4$ and $6$.",
-      "steps": [
-        "List the first few multiples of $4$: $4, 8, 12, 16, 20, 24$.",
-        "List the first few multiples of $6$: $6, 12, 18, 24, 30$.",
-        "Identify the common multiples: $12, 24, \\dots$",
-        "Pick the smallest number from the common multiples."
-      ],
-      "answer": "$12$"
+      "answer": "12"
     }
   ]
 }

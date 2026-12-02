@@ -1,24 +1,25 @@
 {
   "title": "Averages and Data Presentation",
-  "contentMarkdown": "Knowing how to find the average and draw charts helps you understand your class test scores or how much change you spent in the market at Oshodi. ## Key ideas - A frequency table helps us count how many times a score or item appears using tally marks. - A bar chart uses rectangular bars to show data, where the height shows the frequency. - A pie chart uses a circle divided into slices to show parts of a whole. - The mean is the balance point or average of the numbers. - The median is the exact middle number when data is arranged in order. - The mode is the number that appears most frequently. ## How to do it - To make a frequency table, list your items, count them with tallies, and write the total as frequency $f$. - To find the mean, add all the numbers together and divide by the total count of numbers. - To find the median, arrange the numbers from smallest to biggest and find the middle one. - To find the mode, look for the number that occurs the most times. ## Common mistakes - Forgetting to arrange numbers in order before finding the median. - Dividing by the wrong number when calculating the mean. - Mixing up the mode (most frequent) with the median (middle). ## Quick check - What is the mode of $2, 3, 3, 5, 7$? [3] - If you have $4$ scores $2, 4, 6, 8$, what is their sum? [20]",
+  "contentMarkdown": "**Why this matters:** Imagine you sell cold bottled water in traffic around Oshodi and want to know which size or brand sells best. Organizing your sales data using averages and charts helps you make more money!\n\n## Key ideas\n\n- A frequency table uses tally marks to show how often each data value occurs.\n- The mean is the average found by adding all values and dividing by the total count.\n- The median is the exact middle value when data is arranged in order from smallest to largest.\n- The mode is the value that appears most frequently in the dataset.\n\n## How to do it\n\n1. To find the mean, add all the numbers together to get the total sum.\n2. Divide this total sum by the number of items in the dataset.\n3. To find the median, arrange all numbers in ascending order from smallest to biggest.\n4. Locate the exact middle number. If there are two middle numbers, add them and divide by 2.\n5. To find the mode, look for the number that appears the highest number of times.\n\n## Common mistakes\n\n- **Forgetting to arrange numbers in order before finding the median.** — The median must be the middle position in an ordered sequence, otherwise your answer will be completely wrong.\n- **Confusing the mean with the mode.** — The mean is a calculated average using addition and division, whereas the mode is simply the most frequent value.\n\n## Quick check\n\n1. Find the mode of the scores: 4, 7, 4, 2, 9, 4. *(Answer: 4)*\n2. Find the median of the numbers: 3, 1, 7, 5, 9. *(Answer: 5)*",
   "workedExamples": [
     {
-      "problem": "Find the mode and median of the scores: $5, 2, 5, 8, 3$.",
+      "problem": "Find the mean of the test scores: 10, 15, 20, 25, 30.",
       "steps": [
-        "Arrange numbers in order: $2, 3, 5, 5, 8$.",
-        "Find the middle number for the median: $5$.",
-        "Find the most frequent number for the mode: $5$."
+        "Add all the scores together: $10 + 15 + 20 + 25 + 30 = 100$.",
+        "Count the total number of scores, which is 5.",
+        "Divide the sum by the count: $100 / 5 = 20$."
       ],
-      "answer": "Median = 5, Mode = 5"
+      "answer": "20"
     },
     {
-      "problem": "Calculate the mean of the ages of four students in JSS3: $12, 14, 13, 13$.",
+      "problem": "Find the median of the ages of students in a JSS3 class: 14, 12, 15, 13, 14, 16, 12.",
       "steps": [
-        "Add all the ages together: $12 + 14 + 13 + 13 = 52$.",
-        "Count the total number of students: $4$.",
-        "Divide the sum by the count: $52 \\div 4 = 13$."
+        "Arrange the ages in ascending order: $12, 12, 13, 14, 14, 15, 16$.",
+        "Count the total number of items, which is 7 (odd number).",
+        "Find the middle position, which is the 4th term.",
+        "The 4th term in the ordered list is 14."
       ],
-      "answer": "13"
+      "answer": "14"
     }
   ]
 }

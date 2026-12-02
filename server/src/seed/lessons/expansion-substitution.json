@@ -1,36 +1,25 @@
 {
   "title": "Expanding Brackets and Substitution",
-  "contentMarkdown": "Ever tried sharing meat from a big pot of party jollof rice among your friends in school? You have to give every single person their own share. That is exactly how expanding brackets works in algebra! \n\n## Key ideas\n- To expand a bracket, multiply the term outside by every term inside.\n- When multiplying letters, add their powers like $x \\times x = x^2$.\n- Substitution means replacing letters with given numbers to find a final value.\n- Always use BODMAS when substituting and solving.\n\n## How to do it\n1. Identify the term outside the bracket.\n2. Multiply it by the first term inside the bracket.\n3. Multiply it by the second term inside the bracket.\n4. For two brackets, use FOIL (First, Outer, Inner, Last) to multiply every term.\n5. To substitute, replace the letter with the number and calculate carefully.\n\n## Common mistakes\n- Forgetting to multiply the outside term by the second term inside the bracket.\n- Making errors with negative signs during expansion.\n- Adding numbers instead of multiplying when substituting.\n\n## Quick check\n1. Expand $3(x + 4)$. [Answer: $3x + 12$]\n2. Find the value of $2x + 5$ if $x = 3$. [Answer: 11]",
+  "contentMarkdown": "**Why this matters:** Imagine you are buying $x$ packs of meat for a big family party in Lagos, and each pack costs $₦500$ plus a delivery fee of $₦200$. Knowing how to expand brackets and substitute numbers helps you calculate your exact budget without confusion!\n\n## Key ideas\n\n- To expand a bracket, multiply the term outside by every term inside.\n- When multiplying algebraic terms, multiply the numbers first, then add the powers of the same letters.\n- To expand two brackets, use the FOIL method: First, Outer, Inner, Last.\n- Substitution means replacing letters with given numbers to find the final value.\n\n## How to do it\n\n1. Identify the term outside the bracket and the terms inside.\n2. Multiply the outside term by the first inside term, including their signs.\n3. Multiply the outside term by the second inside term.\n4. For substitution, replace every letter with its given number and follow BODMAS to calculate the final answer.\n\n## Common mistakes\n\n- **Multiplying only the first term inside the bracket by the outside term.** — The outside term belongs to everything inside the bracket, so you must multiply it by all the terms.\n- **Adding numbers instead of multiplying when opening brackets like $2(x + 3) = 2 + x + 6$.** — A number right outside a bracket means multiplication, not addition.\n\n## Quick check\n\n1. Expand $3(x + 4)$. *(Answer: $3x + 12$)*\n2. Find the value of $2x + 5$ if $x = 3$. *(Answer: $11$)*",
   "workedExamples": [
     {
-      "problem": "Expand $4(2x - 3)$",
+      "problem": "Expand $4(2x - 3)$.",
       "steps": [
-        "Multiply 4 by the first term $2x$: $4 \\times 2x = 8x$",
-        "Multiply 4 by the second term $-3$: $4 \\times -3 = -12$",
-        "Combine the results: $8x - 12$"
+        "Multiply $4$ by $2x$ to get $8x$.",
+        "Multiply $4$ by $-3$ to get $-12$.",
+        "Combine them to get $8x - 12$."
       ],
       "answer": "$8x - 12$"
     },
     {
-      "problem": "Expand $(x + 2)(x + 3)$",
+      "problem": "Evaluate $3a^2 - 5$ when $a = 4$.",
       "steps": [
-        "Multiply First terms: $x \\times x = x^2$",
-        "Multiply Outer terms: $x \\times 3 = 3x$",
-        "Multiply Inner terms: $2 \\times x = 2x$",
-        "Multiply Last terms: $2 \\times 3 = 6$",
-        "Add them all up and collect like terms: $x^2 + 3x + 2x + 6 = x^2 + 5x + 6$"
+        "Substitute $4$ for $a$ to get $3(4)^2 - 5$.",
+        "Square the $4$ to get $16$, so we have $3(16) - 5$.",
+        "Multiply $3$ by $16$ to get $48$.",
+        "Subtract $5$ from $48$ to get $43$."
       ],
-      "answer": "$x^2 + 5x + 6$"
-    },
-    {
-      "problem": "Evaluate $3a^2 - 5$ if $a = 4$",
-      "steps": [
-        "Replace $a$ with 4: $3(4)^2 - 5$",
-        "Calculate the power first: $4^2 = 16$",
-        "Multiply by 3: $3 \\times 16 = 48$",
-        "Subtract 5: $48 - 5 = 43$"
-      ],
-      "answer": "43"
+      "answer": "$43$"
     }
   ]
 }

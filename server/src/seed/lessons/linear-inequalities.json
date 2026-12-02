@@ -1,26 +1,24 @@
 {
-  "title": "Linear Inequalities in SS1",
-  "contentMarkdown": "Why this matters: Imagine you are buying plantain and eggs at Oshodi market, and you have exactly ₦2,000; what you buy must be less than or equal to ₦2,000. That is an inequality in real life! ## Key ideas - An inequality compares two values that are not strictly equal. - We use symbols like $<$, $>$, $\\le$, and $\\ge$. - Solving an inequality is just like solving a normal linear equation. - The golden rule: whenever you multiply or divide both sides by a negative number, you must reverse the inequality sign. ## How to do it 1. Collect all terms with $x$ on one side and numbers on the other side, just like in linear equations. 2. Simplify both sides by adding or subtracting like terms. 3. Divide both sides by the coefficient of $x$ to find the final value. 4. If you divide or multiply by a negative number, turn the inequality sign around, for example, $<$ becomes $>$. 5. To show the answer on a number line, draw a circle at the number. Make it an open circle for $<$ or $>$, and a shaded solid circle for $\\le$ or $\\ge$. Draw an arrow pointing in the direction of the valid numbers. ## Common mistakes - Forgetting to flip the inequality sign when dividing by a negative number; this is the most common error in WAEC exams. - Using a shaded circle for strict inequalities like $<$ instead of an open circle. - Confusing the meaning of $<$' (less than) and $>$ (greater than). ## Quick check 1. Solve $2x + 3 < 11$. [x < 4] 2. Solve $5 - x \\ge 2$. [x \\le 3]",
+  "title": "Linear Inequalities",
+  "contentMarkdown": "**Why this matters:** Imagine you want to buy plantain chips in the market with your ₦500 note and you need change; knowing inequalities helps you figure out the maximum amount you can spend.\n\n## Key ideas\n\n- Inequality symbols show when quantities are not equal: $<$ (less than), $>$ (greater than), $\\leq$ (less than or equal to), and $\\geq$ (greater than or equal to).\n- Solving a linear inequality is just like solving a linear equation.\n- Whenever you multiply or divide both sides of an inequality by a negative number, you must reverse the inequality sign.\n\n## How to do it\n\n1. Treat the inequality sign like an equals sign and isolate the variable $x$.\n2. Perform the same addition or subtraction on both sides.\n3. Perform the same multiplication or division on both sides.\n4. If multiplying or dividing by a negative number, flip the inequality sign around.\n5. Draw a number line, put an open circle for $<$ or $>$, and a shaded circle for $\\leq$ or $\\geq$, then point the arrow in the correct direction.\n\n## Common mistakes\n\n- **Forgetting to flip the sign when dividing by a negative number.** — Multiplying or dividing by a negative flips the order of numbers on the number line, so the sign must reverse.\n- **Using a shaded circle for strict inequalities like $<$ or $>$.** — A shaded circle means the number itself is included ($\\leq$ or $\\geq$), whereas an open circle means it is not included.\n\n## Quick check\n\n1. Solve $x + 3 > 7$. *(Answer: $x > 4$)*\n2. Solve $-2x \\leq 6$. *(Answer: $x \\geq -3$)*",
   "workedExamples": [
     {
-      "problem": "Solve $3x - 5 > 10$",
+      "problem": "Solve $2x - 4 < 6$.",
       "steps": [
-        "Add $5$ to both sides: $3x > 10 + 5$",
-        "Simplify the right side: $3x > 15$",
-        "Divide both sides by $3$: $x > \\frac{15}{3}$",
-        "Final answer: $x > 5$"
+        "Add $4$ to both sides: $2x < 6 + 4$.",
+        "Simplify the right side: $2x < 10$.",
+        "Divide both sides by $2$: $x < 5$."
       ],
-      "answer": "x > 5"
+      "answer": "$x < 5$"
     },
     {
-      "problem": "Solve $7 - 2x \\ge 13$",
+      "problem": "Solve $5 - 3x \\geq 14$.",
       "steps": [
-        "Subtract $7$ from both sides: $-2x \\ge 13 - 7$",
-        "Simplify the right side: $-2x \\ge 6$",
-        "Divide both sides by $-2$ and flip the sign: $x \\le \\frac{6}{-2}$",
-        "Final answer: $x \\le -3$"
+        "Subtract $5$ from both sides: $-3x \\geq 14 - 5$.",
+        "Simplify the right side: $-3x \\geq 9$.",
+        "Divide both sides by $-3$ and reverse the sign: $x \\leq -3$."
       ],
-      "answer": "x \\le -3"
+      "answer": "$x \\leq -3$"
     }
   ]
 }

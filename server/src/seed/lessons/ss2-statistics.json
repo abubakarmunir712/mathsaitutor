@@ -1,24 +1,23 @@
 {
-  "title": "Mastering Statistics: Grouped Data and Dispersion",
-  "contentMarkdown": "Ever wondered how your school principal calculates the overall WAEC performance of all SS2 students in Lagos without listing every single score? That is where grouped data comes in! When we have too many numbers, we group them into class intervals to make sense of them.\n\n## Key ideas\n- Grouped data organises large sets of numbers into class intervals like $10-19$.\n- Class boundaries are the true limits (e.g., $9.5$ to $19.5$) used to remove gaps between intervals.\n- Cumulative frequency is the running total of frequencies, used to draw ogives and find medians and quartiles.\n- Measures of dispersion like range, variance, and standard deviation tell us how spread out the scores are.\n\n## How to do it\n1. Find the midpoint ($x$) of each class interval by adding the lower and upper limits and dividing by $2$.\n2. Multiply each frequency ($f$) by its midpoint ($x$) to get $fx$ for finding the mean.\n3. Use the formula $\\bar{x} = \\frac{\\sum fx}{\\sum f}$ to calculate the mean of grouped data.\n4. For the median, locate the median position $\\frac{\\sum f}{2}$ on the cumulative frequency table and use the median formula.\n5. For standard deviation, use $s = \\sqrt{\\frac{\\sum f(x - \\bar{x})^2}{\\sum f}}$ to measure how much student scores deviate from the class average.\n\n## Common mistakes\n- Using the class limits instead of the midpoints when calculating the mean.\n- Forgetting to find true class boundaries when drawing histograms, leading to disconnected bars.\n- Mixing up the lower quartile ($Q_1$) position as $\\frac{\\sum f}{2}$ instead of $\\frac{\\sum f}{4}$.\n\n## Quick check\n- If $\\sum f = 50$ and $\\sum fx = 1250$, what is the mean? [25]\n- What is the range of a grouped frequency table with class intervals $10-19$ and $80-89$ if we use class boundaries $9.5$ and $89.5$? [80]",
+  "title": "Statistics: Grouped Data and Dispersion",
+  "contentMarkdown": "**Why this matters:** Imagine trying to count the test scores of all SS2 students in Lagos State; you cannot list them one by one, so you group them to make sense of the data, just like sorting yams by size in the market!\n\n## Key ideas\n\n- Grouped data uses class intervals like $10-19$ to handle large sets of numbers.\n- Class boundaries remove gaps between intervals, calculated by subtracting $0.5$ from lower limits and adding $0.5$ to upper limits.\n- Cumulative frequency is the running total of frequencies used to draw ogives and find medians.\n- Measures of dispersion like variance and standard deviation tell us how spread out the scores are from the mean.\n\n## How to do it\n\n1. Identify the class intervals and find the midpoint $x$ for each class by adding the lower and upper limits and dividing by 2.\n2. Multiply each frequency $f$ by its midpoint $x$ to get $fx$, then sum them up to find $\\sum fx$.\n3. Calculate the mean using the formula $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.\n4. To find the median, locate the median position $\\frac{\\sum f}{2}$ in the cumulative frequency table and use the median formula.\n\n## Common mistakes\n\n- **Using the class midpoint incorrectly by adding the limits and forgetting to divide by 2.** — The midpoint must be the exact halfway point between the lower and upper class limits.\n- **Confusing class limits with class boundaries when drawing histograms.** — Histograms touch each other, so you must use true class boundaries, not the raw class limits with gaps.\n\n## Quick check\n\n1. What is the midpoint of the class interval $10-20$? *(Answer: 15)*\n2. If the sum of frequencies $\\sum f$ is 40, what is the position of the median? *(Answer: 20th position)*",
   "workedExamples": [
     {
-      "problem": "Find the midpoint of the class interval $20-24$.",
+      "problem": "Find the midpoint of the class interval $21-30$.",
       "steps": [
-        "Identify the lower limit which is $20$ and the upper limit which is $24$.",
-        "Add them together: $20 + 24 = 44$.",
-        "Divide by $2$: $\\frac{44}{2} = 22$."
+        "Add the lower limit and upper limit: $21 + 30 = 51$.",
+        "Divide the sum by 2: $51 \\div 2 = 25.5$."
       ],
-      "answer": "22"
+      "answer": "25.5"
     },
     {
-      "problem": "Calculate the mean of a small grouped data where $\\sum f = 10$ and $\\sum fx = 250$.",
+      "problem": "Given frequencies $2$ and $3$ for midpoints $10$ and $20$, find $\\sum fx$.",
       "steps": [
-        "State the formula for the mean of grouped data: $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.",
-        "Substitute the given values into the formula: $\\bar{x} = \\frac{250}{10}$.",
-        "Divide to get the final answer: $25$."
+        "Multiply first frequency by midpoint: $2 \\times 10 = 20$.",
+        "Multiply second frequency by midpoint: $3 \\times 20 = 60$.",
+        "Add both products together: $20 + 60 = 80$."
       ],
-      "answer": "25"
+      "answer": "80"
     }
   ]
 }

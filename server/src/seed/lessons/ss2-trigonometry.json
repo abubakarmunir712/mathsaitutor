@@ -1,28 +1,27 @@
 {
   "title": "Trigonometry: Sine Rule, Cosine Rule and Bearings",
-  "contentMarkdown": "Why this matters: When measuring distances across a big field in your school compound or navigating a journey from Lagos to Ibadan without a direct map, basic SOH-CAH-TOA is not enough because the triangles are not right-angled! ## Key ideas - Special angles give exact values like $\\sin(30^\\circ) = \\frac{1}{2}$, $\\cos(45^\\circ) = \\frac{\\sqrt{2}}{2}$, and $\\tan(60^\\circ) = \\sqrt{3}$. - The sine rule $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$ is used when you know a side and its opposite angle. - The cosine rule $a^2 = b^2 + c^2 - 2bc \\cos A$ is used for two sides and the included angle, or three sides. - The area of any triangle is $\\text{Area} = \\frac{1}{2}ab \\sin C$. - Bearings are measured clockwise from the North line, using three digits like $045^\\circ$. - Angles of elevation go up from the horizontal, and angles of depression go down. ## How to do it 1. Draw a clear sketch of the triangle or journey and label all given sides and angles. 2. Decide if the triangle has a right angle. If yes, use SOH-CAH-TOA. 3. If it is non-right-angled, check if you have a matching pair of a side and its opposite angle to use the Sine Rule. 4. If you have two sides and the included angle (SAS) or three sides (SSS), use the Cosine Rule. 5. For bearings, always draw a small North cross $(N)$ at every turning point. ## Common mistakes - Forgetting that your calculator must be in Degree mode, not Radian mode. - Mixing up the sine and cosine rules when choosing the formula for non-right triangles. - Measuring bearings counter-clockwise instead of always clockwise from North. ## Quick check 1. What is the exact value of $\\sin(30^\\circ)$? [$\\frac{1}{2}$] 2. Which rule do you use if you know all three sides of a triangle? [Cosine rule]",
+  "contentMarkdown": "**Why this matters:** Imagine you are navigating a boat across the Lagos lagoon or finding the shortest path to your friend's house in Abuja. Knowing how to calculate distances and angles using the sine and cosine rules makes you a master navigator!\n\n## Key ideas\n\n- Special angles give exact fraction values like $\\sin(30^\\circ) = \\frac{1}{2}$ without needing a calculator.\n- The sine rule states that $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$ and is used when we have opposite pairs of sides and angles.\n- The cosine rule states $a^2 = b^2 + c^2 - 2bc \\cos A$ and is used for two sides and an included angle or three sides.\n- The area of any triangle can be found using the formula $\\text{Area} = \\frac{1}{2}ab \\sin C$.\n- Bearings are measured clockwise from the North line, always using three digits like $045^\\circ$.\n\n## How to do it\n\n1. Identify what information you are given in the triangle or word problem.\n2. Choose the correct tool: SOH-CAH-TOA for right-angled triangles, or Sine/Cosine rules for non-right-angled triangles.\n3. Substitute your known values into the chosen formula.\n4. Evaluate the expression step by step, ensuring your calculator is in degree mode.\n5. Write your final answer with the correct units or degree symbol.\n\n## Common mistakes\n\n- **Using the sine rule when you only know two sides and the included angle.** — The sine rule requires at least one complete opposite pair of a side and an angle. Use the cosine rule instead.\n- **Forgetting to write bearings as three digits, such as writing $45^\\circ$ instead of $045^\\circ$.** — Standard navigational rules require three figures for all bearings.\n- **Mixing up angles of elevation and depression.** — Both are measured from the horizontal, but elevation goes up and depression goes down.\n\n## Quick check\n\n1. What is the exact value of $\\sin(30^\\circ)$? *(Answer: $\\frac{1}{2}$)*\n2. What is the bearing of East? *(Answer: $090^\\circ$)*",
   "workedExamples": [
     {
-      "problem": "Find side $a$ in triangle $ABC$ where $A = 30^\\circ$, $b = 10\\text{ cm}$, and $B = 45^\\circ$ using the sine rule.",
+      "problem": "Find side $a$ in a triangle where angle $A = 30^\\circ$, angle $B = 45^\\circ$, and side $b = 10\\text{ cm}$.",
       "steps": [
-        "Write the sine rule formula: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$",
-        "Substitute the given values: $\\frac{a}{\\sin 30^\\circ} = \\frac{10}{\\sin 45^\\circ}$",
-        "Substitute exact values for special angles: $\\frac{a}{0.5} = \\frac{10}{\\frac{\\sqrt{2}}{2}}$",
-        "Solve for $a$: $a = \\frac{10 \\times 0.5}{\\frac{\\sqrt{2}}{2}}$",
-        "Simplify the result: $a = \\frac{5}{0.7071} \\approx 7.07\\text{ cm}$"
+        "Write the sine rule formula: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$.",
+        "Substitute the values: $\\frac{a}{\\sin(30^\\circ)} = \\frac{10}{\\sin(45^\\circ)}$.",
+        "Substitute exact values: $\\frac{a}{0.5} = \\frac{10}{\\frac{\\sqrt{2}}{2}}$.",
+        "Solve for $a$: $a = \\frac{10 \\times 0.5}{\\frac{\\sqrt{2}}{2}} = \\frac{5}{\\frac{\\sqrt{2}}{2}} = \\frac{10}{\\sqrt{2}}$.",
+        "Rationalize the denominator to get $5\\sqrt{2}\\text{ cm}$."
       ],
-      "answer": "7.07 cm"
+      "answer": "$5\\sqrt{2}\\text{ cm}$"
     },
     {
-      "problem": "Find side $c$ given $a = 5\\text{ cm}$, $b = 7\\text{ cm}$, and angle $C = 60^\\circ$.",
+      "problem": "Find the area of a triangle where $a = 7\\text{ cm}$, $b = 8\\text{ cm}$, and angle $C = 30^\\circ$.",
       "steps": [
-        "Write the cosine rule formula: $c^2 = a^2 + b^2 - 2ab \\cos C$",
-        "Substitute the values: $c^2 = 5^2 + 7^2 - 2(5)(7)\\cos 60^\\circ$",
-        "Calculate squares and products: $c^2 = 25 + 49 - 70(0.5)$",
-        "Simplify: $c^2 = 74 - 35 = 39$",
-        "Take the square root: $c = \\sqrt{39} \\approx 6.24\\text{ cm}$"
+        "Write the area formula: $\\text{Area} = \\frac{1}{2}ab \\sin C$.",
+        "Substitute the values: $\\text{Area} = \\frac{1}{2} \\times 7 \\times 8 \\times \\sin(30^\\circ)$.",
+        "Simplify the numbers: $\\text{Area} = 28 \\times 0.5$.",
+        "Calculate the final value: $14\\text{ cm}^2$."
       ],
-      "answer": "6.24 cm"
+      "answer": "$14\\text{ cm}^2$"
     }
   ]
 }

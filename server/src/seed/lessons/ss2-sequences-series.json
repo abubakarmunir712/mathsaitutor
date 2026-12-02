@@ -1,28 +1,28 @@
 {
   "title": "Sequences and Series: AP and GP",
-  "contentMarkdown": "Knowing how numbers follow a pattern helps you calculate your transport fare savings over time or how your investment grows in a cooperative society. ## Key ideas - A sequence is an ordered list of numbers following a rule. - An Arithmetic Progression (AP) adds the same value each time. - A Geometric Progression (GP) multiplies by the same value each time. ## How to do it 1. Identify if the sequence is adding (AP) or multiplying (GP). 2. Find the first term ($a$) and the common difference ($d$) for AP, or common ratio ($r$) for GP. 3. Use the correct formula for the $n$th term or the sum. 4. Substitute your values carefully and evaluate. ## Common mistakes - Mixing up the common difference ($d = T_2 - T_1$) with the common ratio ($r = \\frac{T_2}{T_1}$). - Forgetting that $n$ in the $n$th term formula represents the position of the term. - Using the wrong sum formula when $r < 1$ in a GP. ## Quick check - What is the next term in the AP: 3, 7, 11, ...? [15] - What is the common ratio of the GP: 2, 6, 18, ...? [3]",
+  "contentMarkdown": "**Why this matters:** Imagine saving money daily for your WAEC fees or counting chairs in your school hall; that is a sequence in action! Knowing how to find terms and sums helps you plan finances and solve tricky exam questions easily.\n\n## Key ideas\n\n- A sequence is an ordered list of numbers following a specific rule, like prices at a Lagos market increasing by the same amount.\n- An Arithmetic Progression (AP) adds or subtracts a fixed number called the common difference ($d$).\n- A Geometric Progression (GP) multiplies or divides by a fixed number called the common ratio ($r$).\n- You can find any specific term (nth term) or add up a number of terms using standard formulas.\n\n## How to do it\n\n1. Identify whether the given sequence is an AP (constant difference) or a GP (constant ratio).\n2. Write down the first term ($a$) and either the common difference ($d = T_2 - T_1$) or common ratio ($r = T_2 / T_1$).\n3. Substitute your values into the appropriate formula for the nth term or sum.\n4. Evaluate carefully using basic arithmetic to get your final answer.\n\n## Common mistakes\n\n- **Mixing up the common difference and the common ratio.** — An AP uses addition ($d = T_2 - T_1$), while a GP uses multiplication/division ($r = T_2 / T_1$). Using the wrong one ruins the whole calculation.\n- **Wrongly applying the index laws when calculating the nth term of a GP.** — The formula is $T_n = a r^{n-1}$. Students often multiply $a$ and $r$ first before raising $r$ to the power of $n-1$, which violates the order of operations (BODMAS).\n\n## Quick check\n\n1. What is the common difference of the AP: 3, 7, 11, 15...? *(Answer: 4)*\n2. What is the common ratio of the GP: 2, 6, 18, 54...? *(Answer: 3)*",
   "workedExamples": [
     {
-      "problem": "Find the 10th term of the AP: 2, 5, 8, ...",
+      "problem": "Find the 5th term of the AP: 2, 5, 8, ...",
       "steps": [
         "Identify the first term $a = 2$.",
         "Find the common difference $d = 5 - 2 = 3$.",
-        "Recall the $n$th term formula: $T_n = a + (n-1)d$.",
-        "Substitute the values: $T_{10} = 2 + (10-1)3$.",
-        "Calculate: $T_{10} = 2 + (9)3 = 2 + 27 = 29$."
+        "Write the formula $T_n = a + (n - 1)d$.",
+        "Substitute $n = 5$, giving $T_5 = 2 + (5 - 1)3$.",
+        "Calculate $T_5 = 2 + (4)3 = 2 + 12 = 14$."
       ],
-      "answer": "29"
+      "answer": "14"
     },
     {
-      "problem": "Find the 5th term of the GP: 3, 6, 12, ...",
+      "problem": "Find the 4th term of the GP: 3, 6, 12, ...",
       "steps": [
         "Identify the first term $a = 3$.",
-        "Find the common ratio $r = \\frac{6}{3} = 2$.",
-        "Recall the $n$th term formula: $T_n = ar^{n-1}$.",
-        "Substitute the values: $T_5 = 3 \\times (2)^{5-1}$.",
-        "Calculate: $T_5 = 3 \\times 2^4 = 3 \\times 16 = 48$."
+        "Find the common ratio $r = 6 / 3 = 2$.",
+        "Write the formula $T_n = a r^{n-1}$.",
+        "Substitute $n = 4$, giving $T_4 = 3 \\times 2^{4-1}$.",
+        "Calculate $T_4 = 3 \\times 2^3 = 3 \\times 8 = 24$."
       ],
-      "answer": "48"
+      "answer": "24"
     }
   ]
 }

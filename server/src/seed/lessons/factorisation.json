@@ -1,34 +1,25 @@
 {
-  "title": "Factorisation for JSS3",
-  "contentMarkdown": "Factorisation is like sharing your jollof rice back into the original ingredients so everyone gets the right portion. Why this matters: When you go to Balogun market in Lagos to buy uniform materials in bulk, knowing how to factorise helps you share costs and quantities evenly among your friends. ## Key ideas - Factorisation is the opposite of expanding brackets. It means rewriting an expression as a product of its factors. - The Highest Common Factor (HCF) is the biggest number or letter that can divide all terms without a remainder. - Grouping helps when you have four terms with no single common factor for all of them. - Quadratics and the difference of two squares are special patterns that make big sums easy to break down. ## How to do it - Step 1: Look at all the terms in the expression. Find the Highest Common Factor (HCF) of the numbers and letters. - Step 2: Write the HCF outside a bracket. Divide each term by the HCF and put the answer inside the bracket. - Step 3: For four terms, group them in pairs of two, factorise each pair separately, then factor out the common bracket. - Step 4: For quadratics like $x^2 + 5x + 6$, find two numbers that multiply to give the last number ($6$) and add to give the middle number ($5$). ## Common mistakes - Forgetting to take out the highest possible factor, leaving some common parts inside the bracket. - Mixing up signs (plus and minus) when taking out a negative common factor. - Trying to use the quadratic method when the expression is not in the standard form. ## Quick check - What is the factorised form of $3x + 6$? [Answer: $3(x + 2)$] - Factorise $x^2 - 9$. [Answer: $(x - 3)(x + 3)$]",
+  "title": "Factorisation",
+  "contentMarkdown": "**Why this matters:** Imagine you are sharing ₦500 meat among five friends at a Lagos party; factorisation is simply bringing out the common share so everyone gets equal parts easily.\n\n## Key ideas\n\n- Factorisation is the reverse process of expanding brackets.\n- The Highest Common Factor (HCF) must be taken out when using the common factor method.\n- Grouping is used when an expression has four terms with a common binomial.\n- Quadratic expressions of the form $x^2 + bx + c$ are split into two brackets by finding factors of $c$ that add up to $b$.\n\n## How to do it\n\n1. Identify the HCF of all terms in the expression.\n2. Write the HCF outside a single bracket.\n3. Divide each term by the HCF to find what remains inside the bracket.\n4. For four terms, group them into pairs and factor out the common factor from each pair.\n5. For quadratics, find two numbers that multiply to give $c$ and add to give $b$.\n\n## Common mistakes\n\n- **Leaving out a factor inside the bracket such that expanding it does not give the original expression.** — Always check your work by expanding your final answer to see if you get back the question.\n- **Mixing up signs when factorising by grouping or factorising simple quadratics.** — Negative signs affect everything inside the bracket, so be extra careful when factoring out a minus sign.\n\n## Quick check\n\n1. Factorise completely: $2x + 4$ *(Answer: $2(x + 2)$)*\n2. Factorise the difference of two squares: $x^2 - 9$ *(Answer: $(x - 3)(x + 3)$)*",
   "workedExamples": [
     {
-      "problem": "Factorise $6x^2 + 9x$",
+      "problem": "Factorise $3x^2 + 6x$",
       "steps": [
-        "Find the HCF of $6x^2$ and $9x$, which is $3x$.",
-        "Divide $6x^2$ by $3x$ to get $2x$.",
-        "Divide $9x$ by $3x$ to get $3$.",
-        "Write the final answer with the HCF outside: $3x(2x + 3)$."
+        "Find the HCF of $3x^2$ and $6x$, which is $3x$.",
+        "Write $3x$ outside the bracket: $3x( \\dots )",
+        "Divide $3x^2$ by $3x$ to get $x$.",
+        "Divide $6x$ by $3x$ to get $2$.",
+        "Combine to get the final answer: $3x(x + 2)$"
       ],
-      "answer": "$3x(2x + 3)$"
+      "answer": "$3x(x + 2)$"
     },
     {
-      "problem": "Factorise $x^2 + 7x + 10$",
+      "problem": "Factorise $x^2 + 5x + 6$",
       "steps": [
-        "Identify two numbers that multiply to give $10$ and add to give $7$.",
-        "The numbers are $5$ and $2$ because $5 \\times 2 = 10$ and $5 + 2 = 7$.",
-        "Write them in the bracket form: $(x + 5)(x + 2)$."
+        "Identify two numbers that multiply to give $6$ and add to give $5$; these are $2$ and $3$.",
+        "Write the expression in two brackets using these numbers: $(x + 2)(x + 3)$."
       ],
-      "answer": "$(x + 5)(x + 2)$"
-    },
-    {
-      "problem": "Factorise $y^2 - 25$",
-      "steps": [
-        "Recognise this as the difference of two squares: $y^2$ and $5^2$.",
-        "Apply the rule $a^2 - b^2 = (a - b)(a + b)$.",
-        "Substitute $a = y$ and $b = 5$ to get $(y - 5)(y + 5)$."
-      ],
-      "answer": "$(y - 5)(y + 5)$"
+      "answer": "$(x + 2)(x + 3)$"
     }
   ]
 }

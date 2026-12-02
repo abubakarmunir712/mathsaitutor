@@ -27,20 +27,20 @@ export function PathCard({ item, step }: { item: PathItem; step?: number }) {
   const retest = useStartRetest()
   return (
     <Card className="space-y-3">
-      <div className="flex items-start gap-3">
+      <div className="flex items-center gap-2">
         {step !== undefined && (
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-700 font-bold text-white" aria-label={`Step ${step}`}>
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-700 text-sm font-bold text-white" aria-label={`Step ${step}`}>
             {step}
           </span>
         )}
-        <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold uppercase tracking-wide text-brand-700">{KIND_LABEL[item.kind]}</p>
-          <Link to={`/topics/${item.slug}`} className="text-lg font-bold text-slate-900 underline-offset-2 hover:underline">
-            {item.topic.title}
-          </Link>
-          {item.topic.classLevel && <p className="text-xs text-slate-500">{item.topic.classLevel}</p>}
-        </div>
+        <p className="min-w-0 flex-1 text-xs font-bold uppercase tracking-wide text-brand-700">{KIND_LABEL[item.kind]}</p>
         <StatusBadge status={item.status} />
+      </div>
+      <div>
+        <Link to={`/topics/${item.slug}`} className="text-lg font-bold leading-snug text-slate-900 underline-offset-2 hover:underline">
+          {item.topic.title}
+        </Link>
+        {item.topic.classLevel && <p className="text-xs text-slate-500">{item.topic.classLevel}</p>}
       </div>
       <p className="text-slate-700">{item.reason}</p>
       {retest.isError && <Alert kind="error">{errorMessage(retest.error)}</Alert>}

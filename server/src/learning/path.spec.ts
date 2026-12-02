@@ -21,6 +21,25 @@ describe('buildLearningPath', () => {
     expect(path[1].reason).toContain('common-factors (needed for factorisation) is also weak');
   });
 
+  it('keeps a prerequisite chain together and in curriculum order', () => {
+    const path = buildLearningPath(
+      [
+        topic('factors', 0, 'weak'),
+        topic('stats-basics', 1, 'strong'),
+        topic('factorisation', 2, 'weak', ['factors']),
+        topic('quadratics', 3, 'weak', ['factorisation']),
+        topic('statistics', 4, 'weak', ['stats-basics']),
+      ],
+      3,
+    );
+    expect(path.map((p) => [p.slug, p.kind])).toEqual([
+      ['factors', 'foundation'],
+      ['factorisation', 'foundation'],
+      ['quadratics', 'weak'],
+      ['statistics', 'weak'],
+    ]);
+  });
+
   it('puts the deepest weak prerequisite first', () => {
     const path = buildLearningPath(
       [topic('a', 0, 'weak'), topic('b', 1, 'weak', ['a']), topic('c', 2, 'weak', ['b'])],

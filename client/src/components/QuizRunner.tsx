@@ -15,8 +15,9 @@ interface Props {
 
 /** One question per screen with a progress bar — easy on small phones. */
 export function QuizRunner({ questions, initialAnswers = {}, onSaveAnswer, onSubmit, submitLabel = 'Finish and see results' }: Props) {
-  const firstUnanswered = Math.max(0, questions.findIndex((q) => !initialAnswers[q.id]))
-  const [index, setIndex] = useState(firstUnanswered)
+  // Resume at the first unanswered question (or the last one if all are answered).
+  const firstUnanswered = questions.findIndex((q) => !initialAnswers[q.id])
+  const [index, setIndex] = useState(firstUnanswered === -1 ? questions.length - 1 : firstUnanswered)
   const [answers, setAnswers] = useState<Record<string, string>>(initialAnswers)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -42,11 +43,11 @@ export function QuizRunner({ questions, initialAnswers = {}, onSaveAnswer, onSub
   return (
     <div className="space-y-4">
       <div>
-        <div className="mb-1 flex justify-between text-sm font-medium text-slate-600">
-          <span>
+        <div className="mb-1 flex justify-between gap-2 text-sm font-medium text-slate-600">
+          <span className="shrink-0">
             Question {index + 1} of {questions.length}
           </span>
-          {q.topic && <span className="truncate pl-2 text-right">{q.topic.title}</span>}
+          {q.topic && <span className="min-w-0 truncate text-right">{q.topic.title}</span>}
         </div>
         <div className="h-2.5 overflow-hidden rounded-full bg-slate-200" role="progressbar" aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={index + 1}>
           <div className="h-full rounded-full bg-brand-600 transition-all" style={{ width: `${((index + 1) / questions.length) * 100}%` }} />

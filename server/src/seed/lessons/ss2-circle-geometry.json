@@ -1,36 +1,22 @@
 {
   "title": "Mastering Circle Geometry",
-  "contentMarkdown": "Knowing circle geometry helps you calculate distances and angles accurately, just like an engineer designing a roundabout in Abuja. ## Key ideas - A chord is a line joining two points on a circumference, while an arc is a piece of the circumference. - The angle subtended by an arc at the centre is twice the angle it subtends at any point on the remaining circumference ($2\\theta$ and $\\theta$). - Angles in the same segment are equal. - The angle in a semicircle is always $90^\\circ$. - Opposite angles of a cyclic quadrilateral add up to $180^\\circ$. - A tangent is perpendicular to the radius at the point of contact ($90^\\circ$). ## How to do it - Step 1: Draw a clear sketch of the circle and label all given centres, radii, chords, and angles. - Step 2: Identify which circle theorem matches the given information and unknown values. - Step 3: Write down the geometric reason for every step in your working. - Step 4: Use basic algebra and angle properties (like angles in a triangle add to $180^\\circ$) to solve for the final answer. ## Common mistakes - Forgetting that the angle at the centre is twice the angle at the circumference, and writing them as equal instead. - Assuming a quadrilateral is cyclic when all four vertices do not touch the circle. - Forgetting that a radius meeting a tangent forms a right angle ($90^\\circ$). ## Quick check - If the angle at the circumference is $35^\\circ$, what is the angle at the centre? [70 degrees] - What is the sum of opposite angles in a cyclic quadrilateral? [180 degrees]",
+  "contentMarkdown": "**Why this matters:** Have you ever wondered how surveyors map out roundabouts in Lagos or how engineers design satellite dishes? Circle geometry gives us the exact rules to calculate angles and distances inside any circular shape!\n\n## Key ideas\n\n- A chord is a line segment joining any two points on a circle, and a radius perpendicular to a chord bisects it.\n- The angle subtended by an arc at the centre is twice the angle it subtends at the circumference.\n- Angles in the same segment are equal, and the angle in a semicircle is always $90^\\circ$.\n- Opposite angles of a cyclic quadrilateral add up to $180^\\circ$.\n- A tangent to a circle is perpendicular to the radius at the point of contact ($90^\\circ$).\n\n## How to do it\n\n1. Identify the given information in the circle diagram, such as radii, chords, or tangents.\n2. Look for standard circle theorems that connect the given angles to the required unknown angle.\n3. Apply angle sum rules, such as angles in a triangle summing to $180^\\circ$ or cyclic quadrilateral opposite angles summing to $180^\\circ$.\n4. Perform the arithmetic carefully to find the final value.\n\n## Common mistakes\n\n- **Assuming the angle at the circumference is twice the angle at the centre.** — It is always the reverse: the angle at the centre is twice the angle at the circumference.\n- **Saying opposite angles of any quadrilateral sum to $180^\\circ$.** — This rule only applies to cyclic quadrilaterals where all four vertices touch the circumference of the circle.\n\n## Quick check\n\n1. What is the angle subtended by a diameter at the circumference in a semicircle? *(Answer: $90^\\circ$)*\n2. If the angle at the circumference is $35^\\circ$, what is the angle subtended by the same arc at the centre? *(Answer: $70^\\circ$)*",
   "workedExamples": [
     {
       "problem": "Find the angle at the centre if the angle at the circumference is $40^\\circ$.",
       "steps": [
-        "Recall the theorem: angle at centre is twice the angle at the circumference.",
-        "Multiply the given angle by 2.",
-        "Calculation: $40^\\circ \\times 2 = 80^\\circ$."
+        "Recall the theorem that the angle at the centre is twice the angle at the circumference.",
+        "Multiply the given angle by 2: $40^\\circ \\times 2 = 80^\\circ$."
       ],
       "answer": "$80^\\circ$"
     },
     {
-      "problem": "In a cyclic quadrilateral $ABCD$, angle $A = 75^\\circ$. Find the opposite angle $C$.",
+      "problem": "In a cyclic quadrilateral, one interior angle is $75^\\circ$. Find the opposite interior angle.",
       "steps": [
-        "Recall the theorem: opposite angles of a cyclic quadrilateral sum to $180^\\circ$.",
-        "Set up the equation: $\\angle A + \\angle C = 180^\\circ$.",
-        "Substitute $\\angle A = 75^\\circ$: $75^\\circ + \\angle C = 180^\\circ$.",
-        "Subtract $75^\\circ$ from $180^\\circ$: $\\angle C = 180^\\circ - 75^\\circ$."
+        "Recall that opposite angles of a cyclic quadrilateral sum to $180^\\circ$.",
+        "Subtract the given angle from $180^\\circ$: $180^\\circ - 75^\\circ = 105^\\circ$."
       ],
       "answer": "$105^\\circ$"
-    },
-    {
-      "problem": "A chord of length $12\\text{ cm}$ is $8\\text{ cm}$ from the centre of a circle. Find the radius of the circle.",
-      "steps": [
-        "Draw a perpendicular from the centre to the chord, which bisects the chord.",
-        "Half of the chord is $12 \\div 2 = 6\\text{ cm}$.",
-        "Use Pythagoras theorem where the radius $r$ is the hypotenuse: $r^2 = 8^2 + 6^2$.",
-        "Calculate squares: $r^2 = 64 + 36 = 100$.",
-        "Take the square root: $r = \\sqrt{100}$."
-      ],
-      "answer": "$10\\text{ cm}$"
     }
   ]
 }

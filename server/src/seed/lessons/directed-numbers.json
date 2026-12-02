@@ -1,33 +1,32 @@
 {
-  "title": "Directed (Negative) Numbers",
-  "contentMarkdown": "Imagine you owe your friend ₦200 for pure water at the school gate; that is like having -₦200 in your pocket! ## Key ideas - Positive numbers are greater than zero, like money you have. - Negative numbers are less than zero, like debts or temperatures below freezing. - The number line helps us see direction: right is positive, left is negative. - Two same signs give a positive result in multiplication and division, while opposite signs give a negative result. ## How to do it 1. To add a positive number, move right on the number line. 2. To add a negative number (or subtract a positive), move left. 3. When subtracting a negative number, change the two minus signs to a plus, like $-(-3) = +3$. 4. Multiply or divide the numbers normally, then apply the sign rules: same signs give positive (+), different signs give negative (-). ## Common mistakes - Thinking $-5$ is bigger than $-2$ because $5$ is bigger than $2$. Remember, owing ₦500 is worse than owing ₦200! - Forgetting that subtracting a negative is the same as adding. - Getting confused when multiplying two negative numbers; remember $(-)\times(-) = (+)$. ## Quick check 1. What is $-3 + 5$? [Answer: $2$] 2. What is $-4 \times -2$? [Answer: $8$]",
+  "title": "Directed Numbers",
+  "contentMarkdown": "**Why this matters:** Have you ever owed your school canteen operator money for meat pie, or checked the temperature in a cold room? Directed numbers help us deal with values below zero, just like owing ₦200 which is written as $-200$.\n\n## Key ideas\n\n- Numbers greater than zero are positive, and numbers less than zero are negative.\n- On a number line, values get smaller to the left and larger to the right.\n- Like signs give a positive result when multiplying or dividing, while unlike signs give a negative result.\n\n## How to do it\n\n1. Locate the starting number on the number line.\n2. For addition, move to the right for positive numbers and to the left for negative numbers.\n3. For subtraction, change the sign of the number being subtracted and use addition rules.\n4. Multiply or divide the absolute values first, then apply the rule: same signs give $+$, different signs give $-$.\n\n## Common mistakes\n\n- **Believing that $-5$ is greater than $-2$ because $5$ is bigger than $2$.** — On the number line, $-2$ is to the right of $-5$, which means $-2$ is larger.\n- **Writing $-3 - (-4)$ as $-3 - 4$.** — Subtracting a negative is the same as adding, so it becomes $-3 + 4$.\n\n## Quick check\n\n1. Calculate $-5 + 8$. *(Answer: $3$)*\n2. Calculate $-4 \times -3$. *(Answer: $12$)*",
   "workedExamples": [
     {
-      "problem": "Simplify $-4 + 7$",
+      "problem": "Simplify $-7 + 3$",
       "steps": [
-        "Start at $-4$ on the number line.",
-        "Move $7$ steps to the right because we are adding a positive number.",
-        "You land on $3$."
+        "Start at $-7$ on the number line.",
+        "Move $3$ steps to the right because we are adding $3$.",
+        "You land on $-4$."
+      ],
+      "answer": "$-4$"
+    },
+    {
+      "problem": "Evaluate $-6 - (-2)$",
+      "steps": [
+        "Change the double negative into a positive: $-6 + 2$.",
+        "Find the difference between $6$ and $2$, which is $4$.",
+        "Keep the sign of the larger number, giving $-4$."
+      ],
+      "answer": "$-4$"
+    },
+    {
+      "problem": "Calculate $-12 ÷ (-4)$",
+      "steps": [
+        "Divide the numbers without signs: $12 ÷ 4 = 3$.",
+        "Since both numbers are negative (like signs), the result is positive."
       ],
       "answer": "$3$"
-    },
-    {
-      "problem": "Simplify $5 - (-3)$",
-      "steps": [
-        "Spot the double negative: $-(-)$ becomes $+$.",
-        "Rewrite the expression as $5 + 3$.",
-        "Add the numbers to get $8$."
-      ],
-      "answer": "$8$"
-    },
-    {
-      "problem": "Simplify $-6 \times -3$",
-      "steps": [
-        "Multiply the digits normally: $6 \times 3 = 18$.",
-        "Apply the sign rule: negative times negative gives positive.",
-        "The final answer is $+18$."
-      ],
-      "answer": "$18$"
     }
   ]
 }

@@ -1,35 +1,24 @@
 {
   "title": "Perimeter and Area of Plane Shapes",
-  "contentMarkdown": "Knowing how to find perimeter and area helps you buy the exact amount of fencing for your compound in Abuja or tiles for your room in Lagos. ## Key ideas - Perimeter is the total distance around the outside of a flat shape. - Area is the total flat space inside a shape, measured in square units like $\\text{cm}^2$ or $\\text{m}^2$. - Formulas are just shortcuts so you do not have to count every unit square. ## How to do it 1. Identify the shape and write down the formula you need. 2. Check that all measurements are in the same unit, like centimeters or meters. 3. Substitute your numbers into the formula carefully. 4. Calculate the final answer and add the correct unit. ## Common mistakes - Forgetting to add all four sides when calculating perimeter. - Mixing up perimeter and area formulas. - Forgetting to divide by 2 when finding the area of a triangle, parallelogram, or trapezium. ## Quick check 1. What is the perimeter of a rectangle with length $10\\text{ cm}$ and breadth $5\\text{ cm}$? ($30\\text{ cm}$) 2. What is the area of a triangle with base $6\\text{ cm}$ and height $4\\text{ cm}$? ($12\\text{ cm}^2$)",
+  "contentMarkdown": "**Why this matters:** Imagine you want to fence your school compound in Lagos or carpet your room in Abuja, you need to know perimeter and area to buy enough materials without wasting money!\n\n## Key ideas\n\n- Perimeter is the total distance all the way around the outside of a flat shape.\n- Area is the total amount of flat space covered inside a shape, measured in square units like $cm^2$ or $m^2$.\n- Different shapes like rectangles, triangles, parallelograms, trapeziums, and circles have their own specific formulas.\n- Compound shapes can be split into simpler shapes to find their total area or perimeter.\n\n## How to do it\n\n1. Identify the shape and write down the correct formula for perimeter or area.\n2. Substitute the given measurements into the formula carefully.\n3. Perform the arithmetic step by step, remembering to use $\\pi = \\frac{22}{7}$ or $3.142$ for circles.\n4. Write your final answer with the correct unit, such as $cm$ for perimeter and $cm^2$ for area.\n\n## Common mistakes\n\n- **Using the formula for area when the question asks for perimeter.** — Perimeter measures the outer boundary length, while area measures the internal surface space.\n- **Forgetting to square the units for area calculations.** — Area is two-dimensional, so units must always be square units like $m^2$.\n- **Confusing the diameter and radius of a circle.** — Radius is half of the diameter ($r = \\frac{d}{2}$), and using diameter instead of radius ruins circle calculations.\n\n## Quick check\n\n1. What is the perimeter of a rectangle with length $10\\text{ cm}$ and breadth $5\\text{ cm}$? *(Answer: $30\\text{ cm}$)*\n2. What is the area of a square with side $4\\text{ cm}$? *(Answer: $16\\text{ cm}^2$)*",
   "workedExamples": [
     {
-      "problem": "Find the perimeter and area of a rectangle with length $8\\text{ cm}$ and width $5\\text{ cm}$.",
+      "problem": "Find the area of a triangle with base $10\\text{ cm}$ and height $6\\text{ cm}$.",
       "steps": [
-        "Perimeter formula is $P = 2(l + w)$",
-        "Substitute the values: $P = 2(8 + 5)$",
-        "Calculate perimeter: $P = 2(13) = 26\\text{ cm}$",
-        "Area formula is $A = l \\times w$",
-        "Calculate area: $A = 8 \\times 5 = 40\\text{ cm}^2$"
+        "Write the formula: $\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}$",
+        "Substitute the values: $\\text{Area} = \\frac{1}{2} \\times 10 \\times 6$",
+        "Multiply: $\\text{Area} = 5 \\times 6$",
+        "Calculate final answer: $\\text{Area} = 30$"
       ],
-      "answer": "Perimeter = $26\\text{ cm}$, Area = $40\\text{ cm}^2$"
-    },
-    {
-      "problem": "Find the area of a trapezium with parallel sides $a = 6\\text{ cm}$, $b = 10\\text{ cm}$, and perpendicular height $h = 4\\text{ cm}$.",
-      "steps": [
-        "Write the formula for the area of a trapezium: $A = \\frac{1}{2}(a + b)h$",
-        "Substitute the given values: $A = \\frac{1}{2}(6 + 10) \\times 4$",
-        "Add the parallel sides: $6 + 10 = 16$",
-        "Multiply by height and divide by 2: $A = \\frac{1}{2} \\times 16 \\times 4 = 32$"
-      ],
-      "answer": "$32\\text{ cm}^2$"
+      "answer": "$30\\text{ cm}^2$"
     },
     {
       "problem": "Find the circumference of a circle with radius $7\\text{ cm}$ using $\\pi = \\frac{22}{7}$.",
       "steps": [
-        "Write the circumference formula: $C = 2\\pi r$",
-        "Substitute the values: $C = 2 \\times \\frac{22}{7} \\times 7$",
-        "Cancel out the 7s: $C = 2 \\times 22$",
-        "Calculate the final answer: $C = 44\\text{ cm}$"
+        "Write the formula: $\\text{Circumference} = 2\\pi r$",
+        "Substitute the values: $\\text{Circumference} = 2 \\times \\frac{22}{7} \\times 7$",
+        "Cancel out 7: $\\text{Circumference} = 2 \\times 22$",
+        "Calculate final answer: $\\text{Circumference} = 44$"
       ],
       "answer": "$44\\text{ cm}$"
     }

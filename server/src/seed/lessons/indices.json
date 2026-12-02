@@ -1,26 +1,33 @@
 {
-  "title": "Mastering Indices for SS1",
-  "contentMarkdown": "Ever tried to share ₦10,000 among friends in the market and wished there was a shorter way to write repeated multiplication? That is what indices do for us in mathematics! ## Key ideas - An index (plural: indices) is the power or exponent written above a number, like the $3$ in $2^3$. - The big number at the bottom is called the base, and the small number at the top is the index or power. - Indices make it easy to multiply and divide very large or very small numbers. ## How to do it - Step 1: Identify the base and the power in your expression. - Step 2: Apply the correct law of indices based on whether you are multiplying, dividing, or raising to another power. Remember that $a^m \\times a^n = a^{m+n}$ and $a^m \\div a^n = a^{m-n}$. - Step 3: Handle special cases like zero power (any number to power zero is $1$), negative powers (which flip the fraction), and fractional powers (which mean roots). - Step 4: Evaluate your final numbers carefully to get the answer. ## Common mistakes - Adding powers when multiplying terms with different bases, like $2^3 \\times 3^2$. The bases must be the same! - Forgetting that any non-zero number raised to the power of zero is $1$, not $0$. - Getting confused by negative indices and thinking $-2^3$ is the same as $2^{-3}$. ## Quick check - What is the value of $5^0$? [1] - Simplify $2^3 \\times 2^2$. [$32$]",
+  "title": "Indices",
+  "contentMarkdown": "**Why this matters:** Imagine you are sharing ₦100,000 among market traders in Balogun or calculating how bacteria grow in your yoghurt; indices help us write very big or very small numbers easily.\n\n## Key ideas\n\n- An index (plural: indices) is the power or exponent written above a number, showing how many times to multiply the base by itself.\n- The first law states that $a^m \\times a^n = a^{m+n}$ when multiplying numbers with the same base.\n- Any non-zero number raised to the power of zero is equal to 1, so $a^0 = 1$.\n- A negative index means the reciprocal, so $a^{-n} = \\frac{1}{a^n}.\n- A fractional index represents roots, such that $a^{\\frac{1}{n}} = \\sqrt[n]{a}$.\n\n## How to do it\n\n1. Identify the base and the power in the given expression.\n2. Apply the appropriate law of indices such as adding powers for multiplication or subtracting for division.\n3. Convert any negative indices to fractions by taking the reciprocal.\n4. Evaluate fractional indices by finding the root first and then applying the power.\n5. Simplify your final answer to its simplest form.\n\n## Common mistakes\n\n- **Multiplying the base and the index together, like $2^3 = 6$.** — The index tells you how many times to multiply the base by itself, so $2^3 = 2 \\times 2 \\times 2 = 8$, not $2 \\times 3$.\n- **Writing $a^0 = 0$.** — Any non-zero number to the power of zero is always $1$, not $0$.\n- **Ignoring the negative sign in a negative index, treating $2^{-3}$ as $8$.** — The negative sign means reciprocal, so $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}$.\n\n## Quick check\n\n1. Evaluate $5^0$. *(Answer: 1)*\n2. Simplify $2^3 \\times 2^4$. *(Answer: 2^7)*",
   "workedExamples": [
     {
-      "problem": "Simplify $3^2 \\times 3^4$",
+      "problem": "Simplify $3^2 \\times 3^4$.",
       "steps": [
-        "Identify that the bases are the same, which is $3$.",
-        "Use the multiplication law: add the powers $2 + 4$.",
-        "Write the new expression as $3^6$.",
-        "Evaluate $3 \\times 3 \\times 3 \\times 3 \\times 3 \\times 3$ to get $729$."
+        "Identify that the bases are the same and we are multiplying.",
+        "Add the indices according to the first law: $2 + 4 = 6$.",
+        "Write the final expression as $3^6$."
       ],
-      "answer": "729"
+      "answer": "3^6"
     },
     {
-      "problem": "Evaluate $8^{\\frac{2}{3}}$",
+      "problem": "Evaluate $16^{\\frac{1}{2}}$.",
       "steps": [
-        "Rewrite the fractional index as a root and a power: $(^3\\sqrt{8})^2$.",
-        "Find the cube root of $8$, which is $2$ because $2 \\times 2 \\times 2 = 8$.",
-        "Substitute the cube root back into the expression: $(2)^2$.",
-        "Evaluate $2^2$ to get $4$."
+        "Recognize that a fractional index of $\\frac{1}{2}$ means the square root.",
+        "Rewrite as $\\sqrt{16}$.",
+        "Calculate the square root to get $4$."
       ],
       "answer": "4"
+    },
+    {
+      "problem": "Evaluate $2^{-3}$.",
+      "steps": [
+        "Use the negative index law to write it as a reciprocal: $\\frac{1}{2^3}$.",
+        "Calculate the denominator: $2^3 = 8$.",
+        "Write the final fraction as $\\frac{1}{8}$."
+      ],
+      "answer": "\\frac{1}{8}"
     }
   ]
 }

@@ -1,26 +1,25 @@
 {
   "title": "Introduction to Logarithms",
-  "contentMarkdown": "Logarithms help us find the power we need to raise a number to, just like calculating how many times you need to fold paper to reach a certain thickness or figuring out compound interest at your local bank in Lagos. ## Key ideas - A logarithm is simply the inverse of an index (power). - If $a^x = y$, then $\\log_a(y) = x$. - The base $a$ must be greater than zero and not equal to $1$. - Common logarithms use base $10$, which is very useful for calculations. ## How to do it 1. Identify the base number, the power, and the result from your index form. 2. Rewrite the equation in logarithmic form: $\\text{power} = \\log_{\\text{base}}(\\text{result})$. 3. Apply the laws of logarithms when adding, subtracting, or multiplying logs. 4. Remember that $\\log_a(xy) = \\log_a(x) + \\log_a(y)$ and $\\log_a(x/y) = \\log_a(x) - \\log_a(y)$. ## Common mistakes - Forgetting that $\\log_a(1) = 0$ because any number to the power of zero is $1$. - Confusing the base and the result when switching between indices and logs. - Adding logs when you are actually multiplying the numbers inside. ## Quick check - Write $2^3 = 8$ in logarithmic form. [$\\log_2(8) = 3$] - Evaluate $\\log_{10}(100)$. [$2$]",
+  "contentMarkdown": "**Why this matters:** Imagine trying to calculate how long your money in a fixed deposit account will take to double, or measuring the loudness of sound at a Lagos concert. Logarithms help us find unknown powers easily, just like reversing indices when sharing out meat at a party!\n\n## Key ideas\n\n- A logarithm is simply the inverse of an index or power.\n- If $a^x = y$, then $\\log_a y = x$.\n- Logarithms make very large or very small numbers easy to handle in calculations.\n- The laws of logarithms help us add, subtract, and multiply powers quickly.\n\n## How to do it\n\n1. Write down the given equation in index form, such as $2^3 = 8$.\n2. Identify the base, which is the big number ($2$), the power or index ($3$), and the result ($8$).\n3. Rewrite the index form into logarithmic form as $\\log_{\\text{base}}(\\text{result}) = \\text{power}$, giving $\\log_2 8 = 3$.\n4. To solve complex problems, apply the appropriate logarithm laws like addition for multiplication and subtraction for division.\n\n## Common mistakes\n\n- **Writing $\\log_a b = c$ as $c^a = b$.** — You mixed up the base and the power. The base of the logarithm remains the base of the index, so $a^c = b$.\n- **Evaluating $\\log_{10}(100 + 100)$ as $\\log_{10} 100 + \\log_{10} 100$.** — The addition law of logarithms only applies to products inside a single log, i.e., $\\log(xy) = \\log x + \\log y$, not sums.\n\n## Quick check\n\n1. Rewrite $3^4 = 81$ in logarithmic form. *(Answer: \\log_3 81 = 4)*\n2. Evaluate $\\log_2 32$. *(Answer: 5)*",
   "workedExamples": [
     {
-      "problem": "Convert $3^4 = 81$ to logarithmic form.",
+      "problem": "Convert $5^3 = 125$ to logarithmic form.",
       "steps": [
-        "Identify the base, which is $3$.",
-        "Identify the index or power, which is $4$.",
-        "Identify the result, which is $81$.",
-        "Write as a logarithm: $\\log_3(81) = 4$."
+        "Identify the base as $5$, the power as $3$, and the result as $125$.",
+        "Recall that $a^x = y$ is equivalent to $\\log_a y = x$.",
+        "Substitute the values to get $\\log_5 125 = 3$."
       ],
-      "answer": "$\\log_3(81) = 4$"
+      "answer": "\\log_5 125 = 3"
     },
     {
-      "problem": "Evaluate $\\log_2(16) + \\log_2(4)$ using logarithm laws.",
+      "problem": "Evaluate $\\log_3 9 + \\log_3 3$.",
       "steps": [
-        "Use the addition law: $\\log_a(x) + \\log_a(y) = \\log_a(xy)$.",
-        "Multiply the numbers: $16 \\times 4 = 64$.",
-        "Rewrite the expression as $\\log_2(64)$.",
-        "Find the power of $2$ that gives $64$, which is $6$."
+        "Use the multiplication law of logarithms: $\\log_a x + \\log_a y = \\log_a(xy)$.",
+        "Combine the terms to get $\\log_3(9 \\times 3)$.",
+        "Simplify inside the bracket: $\\log_3 27$.",
+        "Evaluate $\\log_3 27$ by asking $3$ to what power gives $27$, which is $3$."
       ],
-      "answer": "$6$"
+      "answer": "3"
     }
   ]
 }

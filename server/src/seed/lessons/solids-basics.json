@@ -1,33 +1,24 @@
 {
   "title": "Surface Area and Volume Basics",
-  "contentMarkdown": "Imagine you are packing bags of rice or cartons of Indomie into a shop in Balogun market; knowing how to calculate space and covering is very important! ## Key ideas - Surface area is the total area of all the outside faces of a 3D shape. - Volume is the amount of space inside a 3D shape, measured in cubic units like $cm^3$ or $m^3$. - Capacity is how much liquid a container can hold, where $1000 cm^3 = 1$ litre. - A prism is a solid object with two identical ends and flat sides, like a triangular loaf of Agege bread. ## How to do it 1. To find the surface area of a cuboid, find the area of all 6 faces using $A = \\text{length} \\times \\text{breadth}$ and add them together. 2. To find the volume of a cube or cuboid, multiply length by breadth by height: $V = l \\times b \\times h$. 3. To find the volume of any prism, find the area of the cross-section (the uniform end shape) and multiply it by the length or height of the prism: $V = \\text{Area} \\times \\text{height}$. 4. Always make sure your units match before calculating, converting everything to metres or centimetres first. ## Common mistakes - Forgetting that a cuboid has 6 faces, not just 4, when calculating total surface area. - Mixing up units, like multiplying centimetres by metres directly without converting. - Confusing area (flat, square units) with volume (solid, cubic units). ## Quick check - What is the volume of a cube with side $3 cm$? [27 $cm^3$] - How many faces does a rectangular cuboid have? [6]",
+  "contentMarkdown": "**Why this matters:** Imagine buying a big carton of Gala or packing bags of rice into the boot of a car in Balogun market; knowing how to calculate surface area and volume helps you know space and wrapping materials needed.\n\n## Key ideas\n\n- Volume is the amount of space inside a 3D shape, measured in cubic units like $cm^3$ or $m^3$.\n- Surface area is the total area of all the outside faces of a 3D shape, measured in square units like $cm^2$ or $m^2$.\n- A prism is a solid object with identical ends and flat parallel sides, such as a cuboid or a triangular prism.\n- Capacity is the volume of fluid a container can hold, where $1000cm^3 = 1$ litre.\n\n## How to do it\n\n1. Identify the shape and write down the given dimensions like length, width, and height.\n2. For the volume of a cube or cuboid, multiply length by width by height: $V = l \\times w \\times h$.\n3. For the surface area of a cuboid, find the area of all 6 faces and add them together: $SA = 2(lw + lh + wh)$.\n4. For the volume of any prism, multiply the area of the cross-section by the length or height of the prism: $V = \\text{Area} \\times \\text{height}$.\n\n## Common mistakes\n\n- **Mixing up units by adding length, width, and height instead of multiplying them for volume.** — Volume measures three-dimensional space, so you must always multiply the three dimensions together.\n- **Forgetting to multiply by 2 when finding the surface area of a cuboid with opposite identical faces.** — A cuboid has 3 pairs of identical faces, so you must account for all 6 faces.\n\n## Quick check\n\n1. What is the volume of a cube with a side length of $3 cm$? *(Answer: $27 cm^3$)*\n2. How many faces does a cuboid have? *(Answer: 6 faces)*",
   "workedExamples": [
     {
-      "problem": "Find the volume of a cuboid with length $5 cm$, breadth $4 cm$, and height $3 cm$.",
+      "problem": "Find the volume of a cuboid with length $5 cm$, width $3 cm$, and height $2 cm$.",
       "steps": [
-        "Write the formula for volume: $V = l \\times b \\times h$.",
-        "Substitute the given values: $V = 5 \\times 4 \\times 3$.",
-        "Multiply the numbers: $5 \\times 4 = 20$, and $20 \\times 3 = 60$."
+        "Write the formula for the volume of a cuboid: $V = l \\times w \\times h$.",
+        "Substitute the given values into the formula: $V = 5 \\times 3 \\times 2$.",
+        "Multiply the numbers: $V = 30$."
       ],
-      "answer": "60 $cm^3$"
+      "answer": "$30 cm^3$"
     },
     {
-      "problem": "Calculate the total surface area of a cube with side length $4 cm$.",
+      "problem": "Find the total surface area of a cube with a side length of $4 cm$.",
       "steps": [
         "Recall that a cube has 6 identical square faces.",
         "Find the area of one face: $4 \\times 4 = 16 cm^2$.",
         "Multiply the area of one face by 6: $6 \\times 16 = 96$."
       ],
-      "answer": "96 $cm^2$"
-    },
-    {
-      "problem": "Find the volume of a prism whose cross-sectional area is $20 cm^2$ and length is $7 cm$.",
-      "steps": [
-        "Write the formula for the volume of a prism: $V = \\text{Area} \\times \\text{length}$.",
-        "Substitute the values: $V = 20 \\times 7$.",
-        "Multiply: $20 \\times 7 = 140$."
-      ],
-      "answer": "140 $cm^3$"
+      "answer": "$96 cm^2$"
     }
   ]
 }

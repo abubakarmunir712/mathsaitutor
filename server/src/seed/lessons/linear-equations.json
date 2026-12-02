@@ -1,39 +1,37 @@
 {
-  "title": "Mastering Linear Equations in JSS2",
-  "contentMarkdown": "Knowing how to solve linear equations helps you find unknown values quickly, just like calculating your exact change when you buy plantain and pure water at the roadside market. ## Key ideas - A linear equation has an unknown letter, like $x$, whose highest power is $1$. - Whatever you do to the left side of the equals sign, you must do to the right side to keep it balanced. - Brackets are removed by expanding using distributive multiplication. - Fractions are cleared by multiplying every term by the lowest common multiple (LCM). ## How to do it 1. Expand any brackets in the equation carefully. 2. Clear fractions by multiplying through by the LCM of the denominators. 3. Collect all terms with the unknown letter on one side and numbers on the other. 4. Simplify both sides by adding or subtracting. 5. Divide both sides by the coefficient of the unknown to find your final answer. 6. Substitute your answer back into the original equation to verify it is correct. ## Common mistakes - Forgetting to multiply every single term inside the bracket by the number outside. - Changing a positive sign to a negative sign incorrectly when moving a term across the equals sign. - Forgetting to multiply the whole equation by the LCM when clearing fractions. ## Quick check - Solve for $x$: $x + 5 = 12$ [$x = 7$] - Solve for $y$: $2y - 4 = 10$ [$y = 7$]",
+  "title": "Linear Equations",
+  "contentMarkdown": "**Why this matters:** Imagine you go to Bodija market in Ibadan to buy tubers of yam and want to find the unknown price of one yam using your total change. Solving linear equations helps us find missing numbers in everyday money and school problems!\n\n## Key ideas\n\n- A linear equation is a mathematical statement with an equal sign where the highest power of the unknown letter is 1.\n- The main goal is to isolate the unknown letter on one side of the equation.\n- Whatever you do to the left side of an equation, you must also do to the right side to keep it balanced.\n\n## How to do it\n\n1. Expand any brackets on both sides of the equation using distributive multiplication.\n2. Clear any fractions by multiplying every single term by the Lowest Common Multiple of the denominators.\n3. Collect all terms with the unknown letter on one side and numbers on the other side.\n4. Simplify both sides by adding or subtracting like terms.\n5. Divide both sides by the coefficient of the unknown to find its final value.\n6. Substitute your answer back into the original equation to verify it is correct.\n\n## Common mistakes\n\n- **Forgetting to change the sign of a number when moving it across the equals sign.** — When a positive term crosses the equals sign, it becomes negative, and vice versa.\n- **Multiplying only the first term inside a bracket when expanding.** — The number outside must multiply every single term inside the bracket.\n- **Multiplying only some terms by the LCM when clearing fractions.** — Every single term in the entire equation must be multiplied by the LCM to keep the equation balanced.\n\n## Quick check\n\n1. Solve for $x$: $x + 5 = 12$ *(Answer: x = 7)*\n2. Solve for $y$: $3y = 18$ *(Answer: y = 6)*",
   "workedExamples": [
     {
-      "problem": "Solve $3x - 5 = 10$",
+      "problem": "Solve $2x + 3 = 11$",
       "steps": [
-        "Add $5$ to both sides to isolate the $x$ term: $3x = 10 + 5$",
-        "Simplify the right side: $3x = 15$",
-        "Divide both sides by $3$: $x = 15 / 3$",
-        "Calculate the final answer: $x = 5$"
-      ],
-      "answer": "x = 5"
-    },
-    {
-      "problem": "Solve $2(x + 3) = 14$",
-      "steps": [
-        "Expand the bracket: $2x + 6 = 14$",
-        "Subtract $6$ from both sides: $2x = 14 - 6$",
-        "Simplify: $2x = 8$",
-        "Divide by $2$: $x = 8 / 2$",
-        "Calculate the final answer: $x = 4$"
+        "Subtract 3 from both sides: $2x = 11 - 3$",
+        "Simplify the right side: $2x = 8$",
+        "Divide both sides by 2: $x = \\frac{8}{2}$",
+        "Final division: $x = 4$"
       ],
       "answer": "x = 4"
     },
     {
-      "problem": "Solve the word problem: If you add $4$ to twice a certain number, the result is $16$. Find the number.",
+      "problem": "Solve $3(x - 2) = 9$",
       "steps": [
-        "Let the unknown number be $n$.",
-        "Form the equation: $2n + 4 = 16$",
-        "Subtract $4$ from both sides: $2n = 16 - 4$",
-        "Simplify: $2n = 12$",
-        "Divide by $2$: $n = 12 / 2$",
-        "Calculate the final answer: $n = 6$"
+        "Expand the bracket: $3x - 6 = 9$",
+        "Add 6 to both sides: $3x = 9 + 6$",
+        "Simplify: $3x = 15$",
+        "Divide by 3: $x = \\frac{15}{3}$",
+        "Final value: $x = 5$"
       ],
-      "answer": "n = 6"
+      "answer": "x = 5"
+    },
+    {
+      "problem": "Solve $\\frac{x}{2} + 3 = 7$",
+      "steps": [
+        "Subtract 3 from both sides: $\\frac{x}{2} = 7 - 3$",
+        "Simplify: $\\frac{x}{2} = 4$",
+        "Multiply both sides by 2: $x = 4 \\times 2$",
+        "Final value: $x = 8$"
+      ],
+      "answer": "x = 8"
     }
   ]
 }
