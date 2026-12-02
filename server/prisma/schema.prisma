@@ -1,0 +1,350 @@
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ClassLevel {
+  JSS1
+  JSS2
+  JSS3
+  SS1
+  SS2
+  SS3
+}
+
+enum Role {
+  student
+  admin
+}
+
+enum QuestionType {
+  mcq
+  short_answer
+}
+
+enum QuestionSource {
+  seed
+  ai
+}
+
+enum MasteryStatus {
+  untested
+  weak
+  developing
+  strong
+}
+
+enum AttemptStatus {
+  in_progress
+  submitted
+}
+
+enum AnswerContext {
+  diagnostic
+  retest
+}
+
+enum CreditTxType {
+  signup_bonus
+  purchase
+  spend_tutor
+  spend_checker
+  refund
+  admin_adjust
+}
+
+enum PaymentStatus {
+  pending
+  success
+  failed
+}
+
+model User {
+  id            String   @id @default(uuid()) @db.Uuid
+  name          String
+  email         String   @unique
+  passwordHash  String
+  role          Role     @default(student)
+  creditBalance Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  profile             StudentProfile?
+  diagnosticAttempts  DiagnosticAttempt[]
+  answers             AttemptAnswer[]
+  mastery             TopicMastery[]
+  lessonProgress      LessonProgress[]
+  retestAttempts      RetestAttempt[]
+  tutorConversations  TutorConversation[]
+  checkerSubmissions  CheckerSubmission[]
+  creditTransactions  CreditTransaction[]
+  payments            Payment[]
+  aiUsageLogs         AiUsageLog[]
+}
+
+model StudentProfile {
+  id         String     @id @default(uuid()) @db.Uuid
+  userId     String     @unique @db.Uuid
+  classLevel ClassLevel
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Topic {
+  id          String     @id @default(uuid()) @db.Uuid
+  slug        String     @unique
+  title       String
+  description String     @default("")
+  classLevel  ClassLevel
+  strand      String
+  subtopics   String[]
+  orderIndex  Int
+  // Included in the SS2 diagnostic test mix
+  diagnostic  Boolean    @default(false)
+
+  prerequisites TopicPrerequisite[] @relation("TopicPrereqs")
+  dependents    TopicPrerequisite[] @relation("PrereqOf")
+  lessons       Lesson[]
+  questions     Question[]
+  mastery       TopicMastery[]
+  answers       AttemptAnswer[]
+  retests       RetestAttempt[]
+}
+
+model TopicPrerequisite {
+  topicId        String @db.Uuid
+  prerequisiteId String @db.Uuid
+  topic          Topic  @relation("TopicPrereqs", fields: [topicId], references: [id], onDelete: Cascade)
+  prerequisite   Topic  @relation("PrereqOf", fields: [prerequisiteId], references: [id], onDelete: Cascade)
+
+  @@id([topicId, prerequisiteId])
+}
+
+model Lesson {
+  id              String   @id @default(uuid()) @db.Uuid
+  topicId         String   @db.Uuid
+  title           String
+  contentMarkdown String
+  workedExamples  Json
+  level           Int      @default(1)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  topic    Topic            @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  progress LessonProgress[]
+
+  @@unique([topicId, level])
+}
+
+model Question {
+  id            String         @id @default(uuid()) @db.Uuid
+  topicId       String         @db.Uuid
+  difficulty    Int
+  type          QuestionType
+  prompt        String
+  options       Json?
+  correctAnswer String
+  explanation   String
+  source        QuestionSource @default(seed)
+  createdAt     DateTime       @default(now())
+
+  topic   Topic           @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  answers AttemptAnswer[]
+
+  @@index([topicId])
+}
+
+model DiagnosticAttempt {
+  id          String        @id @default(uuid()) @db.Uuid
+  userId      String        @db.Uuid
+  status      AttemptStatus @default(in_progress)
+  questionIds String[]
+  results     Json?
+  startedAt   DateTime      @default(now())
+  submittedAt DateTime?
+
+  user    User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  answers AttemptAnswer[]
+
+  @@index([userId, status])
+}
+
+model AttemptAnswer {
+  id                  String        @id @default(uuid()) @db.Uuid
+  userId              String        @db.Uuid
+  questionId          String        @db.Uuid
+  topicId             String        @db.Uuid
+  context             AnswerContext
+  diagnosticAttemptId String?       @db.Uuid
+  retestAttemptId     String?       @db.Uuid
+  answer              String
+  isCorrect           Boolean
+  createdAt           DateTime      @default(now())
+
+  user              User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question          Question           @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  topic             Topic              @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  diagnosticAttempt DiagnosticAttempt? @relation(fields: [diagnosticAttemptId], references: [id], onDelete: Cascade)
+  retestAttempt     RetestAttempt?     @relation(fields: [retestAttemptId], references: [id], onDelete: Cascade)
+
+  @@unique([diagnosticAttemptId, questionId])
+  @@unique([retestAttemptId, questionId])
+  @@index([userId, topicId])
+}
+
+model TopicMastery {
+  id        String        @id @default(uuid()) @db.Uuid
+  userId    String        @db.Uuid
+  topicId   String        @db.Uuid
+  score     Float
+  status    MasteryStatus
+  attempts  Int           @default(0)
+  correct   Int           @default(0)
+  updatedAt DateTime      @updatedAt
+
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic Topic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, topicId])
+}
+
+model LessonProgress {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @db.Uuid
+  lessonId    String   @db.Uuid
+  completedAt DateTime @default(now())
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+}
+
+model RetestAttempt {
+  id          String        @id @default(uuid()) @db.Uuid
+  userId      String        @db.Uuid
+  topicId     String        @db.Uuid
+  status      AttemptStatus @default(in_progress)
+  questionIds String[]
+  scoreBefore Float?
+  scoreAfter  Float?
+  percent     Float?
+  passed      Boolean?
+  createdAt   DateTime      @default(now())
+  submittedAt DateTime?
+
+  user    User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic   Topic           @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  answers AttemptAnswer[]
+
+  @@index([userId, topicId])
+}
+
+model TutorConversation {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  topicSlug String?
+  title     String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user     User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages TutorMessage[]
+
+  @@index([userId, updatedAt])
+}
+
+model TutorMessage {
+  id             String   @id @default(uuid()) @db.Uuid
+  conversationId String   @db.Uuid
+  role           String // "user" | "model"
+  content        String
+  createdAt      DateTime @default(now())
+
+  conversation TutorConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+}
+
+model CheckerSubmission {
+  id                      String   @id @default(uuid()) @db.Uuid
+  userId                  String   @db.Uuid
+  questionText            String
+  topicSlug               String?
+  readable                Boolean
+  result                  Json
+  firstIncorrectStepIndex Int?
+  finalAnswerCorrect      Boolean?
+  likelyTopicSlug         String?
+  rootCauseTopicSlugs     String[]
+  creditsCharged          Int      @default(0)
+  createdAt               DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model CreditTransaction {
+  id           String       @id @default(uuid()) @db.Uuid
+  userId       String       @db.Uuid
+  type         CreditTxType
+  amount       Int
+  balanceAfter Int
+  reference    String?      @unique
+  note         String?
+  createdAt    DateTime     @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model CreditPackage {
+  id        String    @id @default(uuid()) @db.Uuid
+  code      String    @unique
+  name      String
+  credits   Int
+  priceKobo Int
+  active    Boolean   @default(true)
+  sortOrder Int       @default(0)
+  payments  Payment[]
+}
+
+model Payment {
+  id         String        @id @default(uuid()) @db.Uuid
+  userId     String        @db.Uuid
+  packageId  String        @db.Uuid
+  reference  String        @unique
+  credits    Int
+  amountKobo Int
+  status     PaymentStatus @default(pending)
+  paidAt     DateTime?
+  createdAt  DateTime      @default(now())
+
+  user    User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  package CreditPackage @relation(fields: [packageId], references: [id])
+
+  @@index([userId])
+}
+
+model AiUsageLog {
+  id           String   @id @default(uuid()) @db.Uuid
+  userId       String?  @db.Uuid
+  feature      String
+  model        String
+  inputTokens  Int      @default(0)
+  outputTokens Int      @default(0)
+  success      Boolean
+  latencyMs    Int
+  createdAt    DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([feature, createdAt])
+}
