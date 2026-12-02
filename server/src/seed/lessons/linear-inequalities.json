@@ -1,0 +1,26 @@
+{
+  "title": "Linear Inequalities in SS1",
+  "contentMarkdown": "Why this matters: Imagine you are buying plantain and eggs at Oshodi market, and you have exactly ₦2,000; what you buy must be less than or equal to ₦2,000. That is an inequality in real life! ## Key ideas - An inequality compares two values that are not strictly equal. - We use symbols like $<$, $>$, $\\le$, and $\\ge$. - Solving an inequality is just like solving a normal linear equation. - The golden rule: whenever you multiply or divide both sides by a negative number, you must reverse the inequality sign. ## How to do it 1. Collect all terms with $x$ on one side and numbers on the other side, just like in linear equations. 2. Simplify both sides by adding or subtracting like terms. 3. Divide both sides by the coefficient of $x$ to find the final value. 4. If you divide or multiply by a negative number, turn the inequality sign around, for example, $<$ becomes $>$. 5. To show the answer on a number line, draw a circle at the number. Make it an open circle for $<$ or $>$, and a shaded solid circle for $\\le$ or $\\ge$. Draw an arrow pointing in the direction of the valid numbers. ## Common mistakes - Forgetting to flip the inequality sign when dividing by a negative number; this is the most common error in WAEC exams. - Using a shaded circle for strict inequalities like $<$ instead of an open circle. - Confusing the meaning of $<$' (less than) and $>$ (greater than). ## Quick check 1. Solve $2x + 3 < 11$. [x < 4] 2. Solve $5 - x \\ge 2$. [x \\le 3]",
+  "workedExamples": [
+    {
+      "problem": "Solve $3x - 5 > 10$",
+      "steps": [
+        "Add $5$ to both sides: $3x > 10 + 5$",
+        "Simplify the right side: $3x > 15$",
+        "Divide both sides by $3$: $x > \\frac{15}{3}$",
+        "Final answer: $x > 5$"
+      ],
+      "answer": "x > 5"
+    },
+    {
+      "problem": "Solve $7 - 2x \\ge 13$",
+      "steps": [
+        "Subtract $7$ from both sides: $-2x \\ge 13 - 7$",
+        "Simplify the right side: $-2x \\ge 6$",
+        "Divide both sides by $-2$ and flip the sign: $x \\le \\frac{6}{-2}$",
+        "Final answer: $x \\le -3$"
+      ],
+      "answer": "x \\le -3"
+    }
+  ]
+}

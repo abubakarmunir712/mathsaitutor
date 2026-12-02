@@ -1,0 +1,26 @@
+{
+  "title": "Graphs of Quadratic Functions",
+  "contentMarkdown": "Knowing how to draw quadratic graphs helps you find profit peaks in a Lagos business or trace the path of a football kicked during a inter-house sports match. ## Key ideas - A quadratic graph is a smooth curve called a parabola. - The standard equation is $y = ax^2 + bx + c$. - If $a$ is positive, the curve smiles (minimum point). If $a$ is negative, the curve frowns (maximum point). - The roots of the equation are where the curve crosses the x-axis ($y = 0$). ## How to do it - Make a table of values for $x$ by choosing numbers like $-3$ to $3$, then calculate $y$ for each. - Plot your $(x, y)$ points carefully on squared paper using a neat scale. - Join the points with a smooth freehand curve, never use a ruler to draw the curve. - Read the turning point directly from the lowest or highest part of your graph. - Find the roots by looking at where the curve cuts the x-axis. ## Common mistakes - Using a ruler to join the points instead of drawing a smooth curve. - Making arithmetic errors when squaring negative numbers in your table of values. - Forgetting to label the axes with variables and chosen scales. ## Quick check - What shape is the graph of $y = -x^2 + 4$? (A frown / maximum parabola) - Where do you look on the graph to find the roots? (Where the curve crosses the x-axis)",
+  "workedExamples": [
+    {
+      "problem": "Complete the table and sketch $y = x^2 - 4$ for $x$ from $-2$ to $2$.",
+      "steps": [
+        "Substitute $x = -2$: $y = (-2)^2 - 4 = 4 - 4 = 0$.",
+        "Substitute $x = 0$: $y = (0)^2 - 4 = 0 - 4 = -4$.",
+        "Substitute $x = 2$: $y = (2)^2 - 4 = 4 - 4 = 0$.",
+        "Plot points $(-2,0), (-1,-3), (0,-4), (1,-3), (2,0)$ and join with a smooth curve."
+      ],
+      "answer": "Minimum turning point at $(0, -4)$ and roots at $x = -2$ and $x = 2$"
+    },
+    {
+      "problem": "Find the maximum value of $y = 5 + 4x - x^2$.",
+      "steps": [
+        "Rewrite in standard order: $y = -x^2 + 4x + 5$.",
+        "Note that $a = -1$, so the graph is a frown with a maximum value.",
+        "Complete the square or use the turning point formula $x = -b / (2a)$ which gives $x = -4 / (2(-1)) = 2$.",
+        "Substitute $x = 2$ into the equation: $y = 5 + 4(2) - (2)^2 = 5 + 8 - 4 = 9$."
+      ],
+      "answer": "Maximum value is 9 at $x = 2$"
+    }
+  ]
+}

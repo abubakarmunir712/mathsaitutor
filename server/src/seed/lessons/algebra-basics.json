@@ -1,0 +1,27 @@
+{
+  "title": "Algebra Basics: Using Letters for Numbers",
+  "contentMarkdown": "Have you ever gone to Bodija market in Ibadan to buy tubers of yam and fresh tomatoes, and the market woman writes $y$ for yam and $t$ for tomatoes on her paper? That is algebra! Algebra simply means using letters to stand for unknown numbers so we can solve daily problems easily.\n\n## Key ideas\n* **Use of letters:** We use letters like $x$, $y$, or $a$ to represent numbers we do not know yet.\n* **Coefficients and constants:** The number beside a letter is the coefficient (like the $3$ in $3x$), while a plain number without a letter is the constant (like $5$).\n* **Like and unlike terms:** Like terms have the exact same letters (e.g., $4x$ and $7x$). Unlike terms do not (e.g., $4x$ and $7y$).\n* **Collection of like terms:** We can only add or subtract terms that are alike.\n* **Simplification:** Collecting all like terms together to make an expression shorter and neat.\n\n## How to do it\n1. Identify the like terms in the given expression by checking their letters.\n2. Group the like terms together, making sure you carry the sign ($+$ or $-$) that is directly in front of each term.\n3. Add or subtract the coefficients of the like terms while keeping the letter unchanged.\n4. Write down your final simplified expression.\n\n## Common mistakes\n* Adding unlike terms together, like saying $3x + 2y$ is $5xy$. Remember, you cannot add yam and tomatoes together to get one thing!\n* Forgetting to include the sign in front of a number when moving it during collection.\n* Getting confused by the coefficient of a single letter like $x$, forgetting it is actually $1x$.\n\n## Quick check\n1. Simplify: $5x + 3x - 2x$. [Answer: $6x$]\n2. Simplify: $4a + 2b + 3a - b$. [Answer: $7a + b$]",
+  "workedExamples": [
+    {
+      "problem": "Simplify $7x + 3x$",
+      "steps": [
+        "Check if the terms are like terms. Both have the letter $x$.",
+        "Add their coefficients: $7 + 3 = 10$.",
+        "Attach the letter $x$ to the result."
+      ],
+      "answer": "$10x$"
+    },
+    {
+      "problem": "Simplify $5a + 2b + 3a - b$",
+      "steps": [
+        "Identify like terms for $a$: $5a$ and $+3a$.",
+        "Identify like terms for $b$: $+2b$ and $-b$ (which is $-1b$).",
+        "Group them together: $5a + 3a + 2b - 1b$.",
+        "Simplify the $a$ terms: $5a + 3a = 8a$.",
+        "Simplify the $b$ terms: $2b - 1b = 1b$ or just $b$.",
+        "Combine both results: $8a + b$."
+      ],
+      "answer": "$8a + b$"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Approximation and Errors",
+  "contentMarkdown": "Knowing how to measure things accurately is important, whether you are buying meat at Bodija market in Ibadan or building a gate in Abuja.\n\n## Key ideas\n- Every measurement has a limit to its accuracy, usually depending on the smallest unit on the measuring instrument.\n- The upper bound is the largest possible true value before rounding up, and the lower bound is the smallest possible true value before rounding down.\n- Absolute error is the difference between the measured value and the true value.\n- Relative error compares the absolute error to the measured or true value.\n- Percentage error is just the relative error expressed as a percentage.\n\n## How to do it\n1. Identify the degree of accuracy, say to the nearest whole number, decimal place, or significant figure, and call it $\\epsilon$.\n2. Find the maximum error by dividing $\\epsilon$ by $2$, so maximum error $= \\epsilon / 2$.\n3. Calculate the lower bound by subtracting the maximum error from the measured value: $Lower = Measured - Error$.\n4. Calculate the upper bound by adding the maximum error to the measured value: $Upper = Measured + Error$.\n5. For absolute error, use $|Measured - True|$. For relative error, divide absolute error by the true value. Multiply by $100\\%$ for percentage error.\n\n## Common mistakes\n- Forgetting to divide the unit of accuracy by $2$ when finding upper and lower bounds.\n- Using the measured value instead of the true value in the denominator for relative and percentage errors.\n- Confusing decimal places with significant figures when rounding.\n\n## Quick check\n- What is the upper bound of $12$ cm measured to the nearest cm? [12.5 cm]\n- If an absolute error is $0.2$ and the true value is $5$, what is the percentage error? [4%]",
+  "workedExamples": [
+    {
+      "problem": "Find the upper and lower bounds of a basket of tomatoes weighed as $15$ kg to the nearest kg.",
+      "steps": [
+        "Identify the unit of accuracy: nearest $1$ kg.",
+        "Find the maximum error: $1 \\div 2 = 0.5$ kg.",
+        "Calculate lower bound: $15 - 0.5 = 14.5$ kg.",
+        "Calculate upper bound: $15 + 0.5 = 15.5$ kg."
+      ],
+      "answer": "Lower bound = $14.5$ kg, Upper bound = $15.5$ kg"
+    },
+    {
+      "problem": "A student measures the length of a desk as $1.2$ m instead of the true length $1.25$ m. Find the absolute error and percentage error.",
+      "steps": [
+        "Find absolute error: $|1.2 - 1.25| = 0.05$ m.",
+        "Find relative error: $0.05 \\div 1.25 = 0.04$.",
+        "Convert to percentage error: $0.04 \\times 100\\% = 4\\%$."
+      ],
+      "answer": "Absolute error = $0.05$ m, Percentage error = $4\\%$"
+    }
+  ]
+}

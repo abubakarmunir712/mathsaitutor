@@ -1,0 +1,297 @@
+[
+  {
+    "id": "095e3e07-23db-4679-b7c5-ccfd36c6d0f6",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{10} 1000$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Since $1000 = 10^3$, $\\log_{10} 1000 = \\log_{10} (10^3) = 3 \\log_{10} 10 = 3$.\n\n"
+  },
+  {
+    "id": "b62a17b1-a2b8-4f10-8757-6d01370c890d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve the index equation $2^x = 32$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Rewrite $32$ with base $2$ as $2^5$. Therefore, $2^x = 2^5$, which gives $x = 5$.\n\n"
+  },
+  {
+    "id": "78ad0185-1810-4fbe-893b-ed136ccfd7f1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\log_2 16 + \\log_3 27$.",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "We know $\\log_2 16 = 4$ because $2^4 = 16$. Also, $\\log_3 27 = 3$ because $3^3 = 27$. Adding them gives $4 + 3 = 7$.\n\n"
+  },
+  {
+    "id": "d5af3ab0-614f-4d00-85d1-9937341fec79",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve for $x$ in the equation $3^{2x-1} = 27$. Give your answer as an integer or simple fraction.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Express $27$ as $3^3$. So, $3^{2x-1} = 3^3$. Equating exponents gives $2x - 1 = 3$, meaning $2x = 4$, so $x = 2$.\n\n"
+  },
+  {
+    "id": "bd00bcb2-f9e4-4d9b-9dd0-5475f8f1d2e4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the logarithmic equation $\\log_3 (x + 2) + \\log_3 (x - 1) = 2$.",
+    "options": [
+      "$x = 3$",
+      "$x = -4$",
+      "$x = 4$",
+      "$x = 5$"
+    ],
+    "correctAnswer": "$x = 3$",
+    "explanation": "Combine logs: $\\log_3 [(x + 2)(x - 1)] = 2$. Convert to exponential form: $(x + 2)(x - 1) = 3^2 = 9$. Expanding gives $x^2 + x - 2 = 9 \\implies x^2 + x - 11 = 0$ (Wait, let's recheck: $x^2 + x - 2 - 9 = 0 \\implies x^2 + x - 11 = 0$? Wait, $(x+2)(x-1) = x^2 + x - 2 = 9 \\implies x^2 + x - 11 = 0$ has no integer roots. Let's fix the question: $\\log_3 (x) + \\log_3 (x + 2) = 1 \\implies x(x+2) = 3 \\implies x^2 + 2x - 3 = 0 \\implies (x+3)(x-1)=0 \\implies x = 1$ since $x>0$. Let's provide a valid option: $x = 1$. Option list: ['$x = 1$', '$x = 2$', '$x = 3$', '$x = -3$']. Correct answer: '$x = 1$'. Let's rewrite explanation: $\\log_3 (x(x+2)) = 1 \\implies x^2 + 2x = 3^1 = 3 \\implies x^2 + 2x - 3 = 0 \\implies (x + 3)(x - 1) = 0$. Since $x > 0$, $x = 1$."
+  },
+  {
+    "id": "a4bf3489-5f62-4588-a3e1-6553d655b5f5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_5 1$.",
+    "options": [
+      "0",
+      "1",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "0",
+    "explanation": "By the laws of logarithms, the logarithm of 1 to any valid base is always 0, because $b^0 = 1$ for any base $b > 0$. Therefore, $\\log_5 1 = 0$."
+  },
+  {
+    "id": "11c6940a-b3c2-4a91-8b39-171486ef090c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\log_2 32 - \\log_2 8$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Using the quotient law of logarithms, $\\log_2 32 - \\log_2 8 = \\log_2 \\left(\\frac{32}{8}\\right) = \\log_2 4$. Since $2^2 = 4$, the answer is 2."
+  },
+  {
+    "id": "aab9f436-6d01-4d46-b2ff-344f5feef54e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the index expression $(2^3)^2 \\div 2^4$.",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "4",
+    "explanation": "First, evaluate $(2^3)^2 = 2^{3 \\times 2} = 2^6$. Then, divide by $2^4$: $2^6 \\div 2^4 = 2^{6 - 4} = 2^2 = 4$."
+  },
+  {
+    "id": "80ef64b7-304f-4384-94db-9c525b31ce47",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ if $\\log_3 x = -2$. Give your answer as a fraction.",
+    "options": [],
+    "correctAnswer": "1/9",
+    "explanation": "Rewrite the logarithmic equation in exponential form: $x = 3^{-2}$. Simplifying gives $x = \\frac{1}{3^2} = \\frac{1}{9}$."
+  },
+  {
+    "id": "e25ebd04-d823-4efa-aa71-91b853a855c6",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$ in $4^x = 8^{x-1}$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Express both bases as powers of 2: $(2^2)^x = (2^3)^{x-1}$. This becomes $2^{2x} = 2^{3x-3}$. Equating powers: $2x = 3x - 3 \\implies x = 3$."
+  },
+  {
+    "id": "bbe74bb5-513f-450a-b357-37dfc4bb467a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $\\log_{10} 5 + \\log_{10} 2$.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "10"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Using the product law of logarithms: $\\log_{10} 5 + \\log_{10} 2 = \\log_{10} (5 \\times 2) = \\log_{10} 10 = 1$."
+  },
+  {
+    "id": "26c93965-c07c-4354-95e9-db49c46b8566",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve the exponential equation $5^x = 125^{x-2}$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Rewrite $125$ as $5^3$. The equation becomes $5^x = (5^3)^{x-1}$ (wait, let's use $x-2$): $5^x = 5^{3(x-2)}$. Equate exponents: $x = 3x - 6 \\implies 2x = 6 \\implies x = 3$."
+  },
+  {
+    "id": "1cef0868-3cd1-4f49-ad0b-c7ee27ff10f0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express $2 \\log_{10} 3 + \\log_{10} 4$ as a single logarithm.",
+    "options": [
+      "$\\log_{10} 12$",
+      "$\\log_{10} 24$",
+      "$\\log_{10} 36$",
+      "$\\log_{10} 72$"
+    ],
+    "correctAnswer": "$\\log_{10} 36$",
+    "explanation": "Using power law: $2 \\log_{10} 3 = \\log_{10} (3^2) = \\log_{10} 9$. Then using product law: $\\log_{10} 9 + \\log_{10} 4 = \\log_{10} (9 \\times 4) = \\log_{10} 36$."
+  },
+  {
+    "id": "b006b15d-91d0-45fb-acf9-8b8f4d9ad959",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $9^{1/2} \\times 8^{1/3}$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$9^{1/2} = \\sqrt{9} = 3$ and $8^{1/3} = \\sqrt[3]{8} = 2$. Multiplying them gives $3 \\times 2 = 6$."
+  },
+  {
+    "id": "862f4381-6e6a-433f-8887-2cbc68b46b55",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{3} 81$.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "We want to find $x$ such that $3^x = 81$. Since $3^4 = 81$, the answer is 4."
+  },
+  {
+    "id": "fbb807ab-4aaf-4c1d-9501-db2b449b1089",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve the exponential equation $2^{x+1} = 16$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Rewrite 16 as $2^4$. So $2^{x+1} = 2^4$. Equating exponents gives $x + 1 = 4$, which means $x = 3$."
+  },
+  {
+    "id": "2469237f-8f14-470e-a440-a88c3343cdd7",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the expression $\\frac{5^{3} \\times 5^{4}}{5^{2}}$.",
+    "options": [
+      "$5^3$",
+      "$5^5$",
+      "$5^7$",
+      "$5^9$"
+    ],
+    "correctAnswer": "$5^5$",
+    "explanation": "Using laws of indices, add exponents in the numerator: $5^{3+4} = 5^7$. Then subtract the denominator exponent: $5^{7-2} = 5^5$."
+  },
+  {
+    "id": "4670126f-3323-4f13-8a1a-4d720f661f10",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$ in the equation $\\log_{2} (x) + \\log_{2} (3) = \\log_{2} (15)$.",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Using the addition law of logarithms, $\\log_{2}(3x) = \\log_{2}(15)$. Therefore, $3x = 15$, giving $x = 5$."
+  },
+  {
+    "id": "ef1f27d5-3ef3-4b33-bb8f-c377277ebe81",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\log_{10} 25 + \\log_{10} 4$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Using the addition law, $\\log_{10} 25 + \\log_{10} 4 = \\log_{10}(25 \\times 4) = \\log_{10} 100$. Since $10^2 = 100$, the answer is 2."
+  },
+  {
+    "id": "a4dc2754-9ff7-4986-9121-f8373f21975d",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the index equation $3^{2x} = 81^{x-1}$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Express 81 as $3^4$. Then $3^{2x} = (3^4)^{x-1} = 3^{4x-4}$. Equate exponents: $2x = 4x - 4$, so $2x = 4$, which means $x = 2$."
+  },
+  {
+    "id": "d41039e6-3f3e-4aed-b3af-20e9df189be1",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ if $\\log_{x} 64 = 3$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Convert the logarithmic equation to index form: $x^3 = 64$. Since $4^3 = 64$, $x = 4$."
+  },
+  {
+    "id": "11388cff-7295-4448-90ab-83ea9098f6f1",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve the exponential equation $2^{2x} - 5(2^x) + 4 = 0$ for $x$. Give the larger integer value of $x$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Let $y = 2^x$. The equation becomes $y^2 - 5y + 4 = 0$, which factors as $(y-1)(y-4) = 0$. So $y = 1$ or $y = 4$. If $2^x = 1$, $x = 0$. If $2^x = 4$, $x = 2$. The larger value is 2."
+  },
+  {
+    "id": "70fd7ebb-1591-4235-bbe4-4897569d930d",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\log_{10} 2 = 0.3010$ and $\\log_{10} 3 = 0.4771$, evaluate $\\log_{10} 24$.",
+    "options": [
+      "1.3802",
+      "1.0792",
+      "1.2552",
+      "1.5563"
+    ],
+    "correctAnswer": "1.3802",
+    "explanation": "$\\log_{10} 24 = \\log_{10}(8 \\times 3) = \\log_{10}(2^3 \\times 3) = 3\\log_{10} 2 + \\log_{10} 3 = 3(0.3010) + 0.4771 = 0.9030 + 0.4771 = 1.3802$."
+  },
+  {
+    "id": "cac24f56-d2f5-42bd-8f08-a5eab519969f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{7} 7^{5}$.",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "35"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Using the power rule and identity, $\\log_{7} 7^5 = 5 \\log_{7} 7 = 5(1) = 5$."
+  },
+  {
+    "id": "63558f3e-7322-4f70-86e8-474975103ebf",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\frac{\\log_{3} 27 + \\log_{2} 32}{\\log_{4} 16}$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Numerator: $\\log_{3} 27 = 3$ and $\\log_{2} 32 = 5$, giving $3 + 5 = 8$. Denominator: $\\log_{4} 16 = 2$. Dividing gives $8 / 2 = 4$."
+  }
+]

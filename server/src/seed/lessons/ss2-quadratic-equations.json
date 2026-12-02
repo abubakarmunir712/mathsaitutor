@@ -1,0 +1,37 @@
+{
+  "title": "Mastering Quadratic Equations",
+  "contentMarkdown": "Knowing how to solve quadratic equations helps you calculate profit margins when selling provisions at Balogun market or finding the best dimensions for a school football pitch. ## Key ideas - A quadratic equation is of the form $ax^2 + bx + c = 0$, where $a \\neq 0$. - Factorisation means finding two brackets that multiply to give the quadratic expression. - The quadratic formula is $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$. - The discriminant $D = b^2 - 4ac$ tells us the nature of the roots. ## How to do it - Step 1: Write your equation in the standard form $ax^2 + bx + c = 0$. - Step 2: Choose your method. Try factorisation first because it is fastest. - Step 3: If factorisation fails, use the quadratic formula. Just plug in your values of $a$, $b$, and $c$. - Step 4: For word problems or forming equations from roots, remember that if roots are $\\alpha$ and $\\beta$, the equation is $x^2 - (\\alpha + \\beta)x + \\alpha\\beta = 0$. ## Common mistakes - Forgetting to arrange the equation in standard form before identifying $a$, $b$, and $c$. - Making sign errors when squaring negative numbers or handling minus signs in the formula. - Stopping halfway when solving instead of finding both possible values for $x$. ## Quick check - Solve by factorisation: $x^2 - 5x + 6 = 0$. [x = 2 or x = 3] - What is the discriminant of $2x^2 + 5x + 2 = 0$? [9]",
+  "workedExamples": [
+    {
+      "problem": "Solve $x^2 + 7x + 12 = 0$ by factorisation.",
+      "steps": [
+        "Find two numbers that multiply to $12$ and add up to $7$.",
+        "The numbers are $3$ and $4$.",
+        "Write the factors: $(x + 3)(x + 4) = 0$.",
+        "Equate each factor to zero: $x + 3 = 0$ or $x + 4 = 0$."
+      ],
+      "answer": "x = -3 or x = -4"
+    },
+    {
+      "problem": "Solve $x^2 - 5x + 6 = 0$ using the quadratic formula.",
+      "steps": [
+        "Identify $a = 1$, $b = -5$, and $c = 6$.",
+        "Write the formula: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+        "Substitute the values: $x = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4(1)(6)}}{2(1)}$.",
+        "Simplify inside the square root: $x = \\frac{5 \\pm \\sqrt{25 - 24}}{2}$.",
+        "Calculate the two values: $x = \\frac{5 \\pm 1}{2}$."
+      ],
+      "answer": "x = 3 or x = 2"
+    },
+    {
+      "problem": "Find the discriminant of $3x^2 - 5x + 2 = 0$ and state the nature of the roots.",
+      "steps": [
+        "Identify $a = 3$, $b = -5$, and $c = 2$.",
+        "Write the discriminant formula: $D = b^2 - 4ac$.",
+        "Substitute the values: $D = (-5)^2 - 4(3)(2)$.",
+        "Calculate: $D = 25 - 24 = 1$."
+      ],
+      "answer": "D = 1, roots are real, distinct and rational"
+    }
+  ]
+}

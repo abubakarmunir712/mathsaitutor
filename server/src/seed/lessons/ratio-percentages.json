@@ -1,0 +1,32 @@
+{
+  "title": "Mastering Ratios, Proportions and Percentages",
+  "contentMarkdown": "Knowing how to share money or calculate profit correctly ensures nobody cheats you at the Balogun market in Lagos. ## Key ideas - A ratio compares two or more quantities of the same kind. - To simplify a ratio, divide all parts by their highest common factor. - Sharing a quantity means dividing a total amount based on ratio parts. - Direct proportion means as one quantity increases, the other increases at the same rate. - Percentages are fractions out of $100$. - Profit is extra money made when selling above cost price, while loss is money lost. ## How to do it 1. To simplify a ratio like $4:8$, find the highest common factor of $4$ and $8$, which is $4$. 2. Divide each number by $4$ to get $1:2$. 3. To share a quantity in a ratio $a:b$, first add the parts to find the total parts: $Total = a + b$. 4. Find each person's share by dividing their ratio part by the total parts and multiplying by the total quantity. 5. To find a percentage, convert the fraction or decimal by multiplying by $100\\%$. 6. For percentage increase, add the percentage of the original amount to the original amount. ## Common mistakes - Forgetting to add the ratio parts together to get the total denominator when sharing. - Confusing profit with selling price. - Dividing by the wrong number when finding percentages. ## Quick check - Simplify the ratio $12:18$. [Answer: $2:3$] - Find $20\\%$ of ₦500. [Answer: ₦100]",
+  "workedExamples": [
+    {
+      "problem": "Simplify the ratio $24:36$.",
+      "steps": [
+        "Find the highest common factor of $24$ and $36$, which is $12$.",
+        "Divide $24$ by $12$ to get $2$.",
+        "Divide $36$ by $12$ to get $3$."
+      ],
+      "answer": "$2:3$"
+    },
+    {
+      "problem": "Share ₦1,000 between Emeka and Ngozi in the ratio $2:3$.",
+      "steps": [
+        "Add the ratio parts together: $2 + 3 = 5$ total parts.",
+        "Calculate Emeka's share: $\\frac{2}{5} \\times ₦1,000 = ₦400$.",
+        "Calculate Ngozi's share: $\\frac{3}{5} \\times ₦1,000 = ₦600$."
+      ],
+      "answer": "₦400 and ₦600"
+    },
+    {
+      "problem": "A trader bought a bag of rice for ₦20,000 and sold it at a $10\\%$ profit. What is the selling price?",
+      "steps": [
+        "Find $10\\%$ of ₦20,000: $\\frac{10}{100} \\times 20,000 = ₦2,000$.",
+        "Add the profit to the original cost price: $₦20,000 + ₦2,000 = ₦22,000$."
+      ],
+      "answer": "₦22,000"
+    }
+  ]
+}

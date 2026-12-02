@@ -1,0 +1,25 @@
+{
+  "title": "Coordinates and Simple Graphs",
+  "contentMarkdown": "Mastering coordinates helps you locate any spot on a map, just like finding a specific shop in a busy computer village in Lagos! ## Key ideas - An ordered pair $(x, y)$ gives horizontal and vertical positions. - The $x$-axis is horizontal, and the $y$-axis is vertical. - The origin $(0, 0)$ is where both axes cross. - A linear graph is a straight line made by plotting points that follow a rule. ## How to do it 1. Draw the $x$-axis and $y$-axis on squared paper, crossing at $(0, 0)$. 2. For any ordered pair $(x, y)$, start at the origin. 3. Move right for positive $x$ or left for negative $x$. 4. Move up for positive $y$ or down for negative $y$. 5. Mark the spot with a dot and label it. 6. To draw a graph, make a table of values, plot the points, and join them with a straight ruler line. ## Common mistakes - Swapping $x$ and $y$ so you plot $(3, 2)$ as if it were $(2, 3)$. - Forgetting that negative numbers go left on the $x$-axis and down on the $y$-axis. - Joining points with a freehand curve instead of a straight ruler line for linear equations. ## Quick check - What is the name of the point where the axes cross? [The origin] - When plotting $( -4, 5 )$, which direction do you move first? [4 units to the left]",
+  "workedExamples": [
+    {
+      "problem": "Plot the point $A(3, 2)$ on the Cartesian plane.",
+      "steps": [
+        "Start at the origin $(0, 0)$.",
+        "Move $3$ units to the right along the $x$-axis.",
+        "Move $2$ units up parallel to the $y$-axis and mark the point."
+      ],
+      "answer": "Point A is plotted at $(3, 2)$."
+    },
+    {
+      "problem": "Complete the table of values for $y = x + 1$ using $x = -1, 0, 1$, and plot the graph.",
+      "steps": [
+        "Substitute $x = -1$ into $y = x + 1$ to get $y = -1 + 1 = 0$.",
+        "Substitute $x = 0$ to get $y = 0 + 1 = 1$, and $x = 1$ to get $y = 1 + 1 = 2$.",
+        "The points are $(-1, 0)$, $(0, 1)$, and $(1, 2)$.",
+        "Plot these three points on the Cartesian plane and draw a straight line through them."
+      ],
+      "answer": "A straight line passing through $(-1, 0)$, $(0, 1)$, and $(1, 2)$."
+    }
+  ]
+}

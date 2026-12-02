@@ -1,0 +1,316 @@
+[
+  {
+    "id": "ee40a09a-cade-4ad8-aa21-9afd144c521a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In the ordered pair $(3, -5)$, what is the y-coordinate?",
+    "options": [
+      "3",
+      "-5",
+      "0",
+      "8"
+    ],
+    "correctAnswer": "-5",
+    "explanation": "An ordered pair is written as $(x, y)$. Therefore, the x-coordinate is 3 and the y-coordinate is -5."
+  },
+  {
+    "id": "36bf5784-543b-4b6b-9bdc-8bd6440c7fc9",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following points lies on the y-axis?",
+    "options": [
+      "(4, 0)",
+      "(0, -7)",
+      "(2, 3)",
+      "(-1, 5)"
+    ],
+    "correctAnswer": "(0, -7)",
+    "explanation": "Any point that lies on the y-axis must have an x-coordinate of 0. Among the options, only $(0, -7)$ has $x = 0$."
+  },
+  {
+    "id": "6a30ae86-3bc5-41d7-8443-a97e2084d06e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the x-coordinate of the point (-4, 9)? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-4",
+    "explanation": "In the ordered pair $(-4, 9)$, the first number represents the x-coordinate, which is -4."
+  },
+  {
+    "id": "049df803-47bf-4ec0-888a-851e6411c27d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In which quadrant does the point $(-2, 6)$ lie?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ],
+    "correctAnswer": "Second quadrant",
+    "explanation": "In the second quadrant, the x-coordinate is negative and the y-coordinate is positive ($x < 0, y > 0$). Thus, $(-2, 6)$ lies in the second quadrant."
+  },
+  {
+    "id": "df6e0bb1-f3d7-40c5-99e1-cd94475ccc93",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If a point has coordinates $(x, y)$ such that $x > 0$ and $y < 0$, in which quadrant is the point located?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ],
+    "correctAnswer": "Fourth quadrant",
+    "explanation": "In the fourth quadrant, x is positive and y is negative ($x > 0, y < 0$)."
+  },
+  {
+    "id": "526b0bc5-d3f5-42dd-b1e7-58d65c8c474c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given the relation $y = 2x + 1$, find the value of y when $x = 3$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Substitute $x = 3$ into the equation: $y = 2(3) + 1 = 6 + 1 = 7$."
+  },
+  {
+    "id": "f71a0f8d-eac4-4570-83a0-44d0c6200403",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A table of values for $y = x - 2$ has an entry where $x = 4$. What is the corresponding value of $y$?",
+    "options": [
+      "2",
+      "6",
+      "-2",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Substitute $x = 4$ into $y = x - 2$: $y = 4 - 2 = 2$."
+  },
+  {
+    "id": "870614f6-fff0-4872-9d75-9f396b087a8f",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "For the linear equation $y = 3x - 4$, find the value of x when $y = 5$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Substitute $y = 5$: $5 = 3x - 4$. Add 4 to both sides: $9 = 3x$. Divide by 3: $x = 3$."
+  },
+  {
+    "id": "90947d60-0f63-4d71-9072-1124c1bec727",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following points satisfies the equation $y = 4x - 1$?",
+    "options": [
+      "(1, 3)",
+      "(2, 5)",
+      "(0, 1)",
+      "(3, 10)"
+    ],
+    "correctAnswer": "(1, 3)",
+    "explanation": "Test the point $(1, 3)$: when $x = 1$, $y = 4(1) - 1 = 3$. This matches the y-coordinate."
+  },
+  {
+    "id": "79a175da-efad-4470-af58-0deb06f3a221",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The points $(1, 2)$, $(2, 4)$, and $(3, y)$ lie on the same straight line. What is the value of $y$?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The pattern shows $y = 2x$. For $x = 3$, $y = 2(3) = 6$."
+  },
+  {
+    "id": "e220a2e9-e3fe-431c-b597-7adb612fc10e",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the y-intercept of the linear equation $y = -3x + 7$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "The y-intercept occurs where $x = 0$. Substituting $x = 0$ gives $y = -3(0) + 7 = 7$."
+  },
+  {
+    "id": "0acc87e8-9672-4b8d-8874-956ce65dc091",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A straight line passes through $(0, 4)$ and $(2, 10)$. What is the gradient (slope) of this line?",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Gradient $m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{10 - 4}{2 - 0} = \\frac{6}{2} = 3$."
+  },
+  {
+    "id": "90493b63-f641-4e8a-b9c6-b7fe976938de",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the origin on the Cartesian plane represented as?",
+    "options": [
+      "(1, 1)",
+      "(0, 0)",
+      "(0, 1)",
+      "(1, 0)"
+    ],
+    "correctAnswer": "(0, 0)",
+    "explanation": "The origin is the point where the x-axis and y-axis intersect, and its coordinates are always $(0, 0)$."
+  },
+  {
+    "id": "9aa86f2a-42ec-4943-9378-b50260901bc7",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If a line has a gradient of $2$ and passes through the point $(0, -5)$, what is its equation?",
+    "options": [
+      "$y = -5x + 2$",
+      "$y = 2x - 5$",
+      "$y = 2x + 5$",
+      "$y = -2x - 5$"
+    ],
+    "correctAnswer": "$y = 2x - 5$",
+    "explanation": "The slope-intercept form is $y = mx + c$. Here, gradient $m = 2$ and y-intercept $c = -5$, giving $y = 2x - 5$."
+  },
+  {
+    "id": "33356f64-3821-4fc4-ae26-a5a42b5c8e20",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the x-coordinate of the point $(7, -2)$?",
+    "options": [
+      "-2",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "In any ordered pair $(x, y)$, the first number represents the x-coordinate. Therefore, the x-coordinate of $(7, -2)$ is 7."
+  },
+  {
+    "id": "6f6d2a31-5b8e-4111-85cc-17fa2dde7c25",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "In the ordered pair $(-4, 11)$, what is the y-coordinate? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "An ordered pair is written as $(x, y)$. The second number is the y-coordinate, which is 11."
+  },
+  {
+    "id": "f1e3b8ad-8c32-43e9-9011-ec147bea5494",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following points lies on the x-axis?",
+    "options": [
+      "(0, 5)",
+      "(4, 0)",
+      "(3, 3)",
+      "(-2, -2)"
+    ],
+    "correctAnswer": "(4, 0)",
+    "explanation": "Any point that lies on the x-axis must have a y-coordinate of 0. Among the options, only $(4, 0)$ has $y = 0$."
+  },
+  {
+    "id": "ee682daa-8380-4446-bb59-3bd8688814b1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In which quadrant does the point $(-5, -8)$ lie?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ],
+    "correctAnswer": "Third quadrant",
+    "explanation": "In the third quadrant, both the x-coordinate and the y-coordinate are negative. Since both $-5$ and $-8$ are negative, the point lies in the third quadrant."
+  },
+  {
+    "id": "4d38f629-dc5e-463d-ab74-b606331503c3",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If a point is located in the fourth quadrant, its x-coordinate is positive and its y-coordinate is negative. If $x = 6$ and the point is in the fourth quadrant, which of the following could be its y-coordinate? Wait, give a possible negative integer for y, but for this short answer, what is the product of the coordinates if $y = -3$ and $x = 4$? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-12",
+    "explanation": "Multiply the x-coordinate and y-coordinate: $4 \\times (-3) = -12$."
+  },
+  {
+    "id": "11ed3868-86be-44ac-9003-8b2a6601efef",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What are the coordinates of the origin on the Cartesian plane?",
+    "options": [
+      "(1, 1)",
+      "(0, 1)",
+      "(1, 0)",
+      "(0, 0)"
+    ],
+    "correctAnswer": "(0, 0)",
+    "explanation": "The origin is the intersection of the x-axis and y-axis, and its coordinates are always $(0, 0)$."
+  },
+  {
+    "id": "63c836fe-f43f-41fb-8870-b7219762160a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given the linear equation $y = -4x + 3$, what is the value of $y$ when $x = -2$?",
+    "options": [
+      "11",
+      "5",
+      "-5",
+      "-11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Substitute $x = -2$ into the equation: $y = -4(-2) + 3 = 8 + 3 = 11$."
+  },
+  {
+    "id": "5603f3f7-c8ce-4aa1-92c3-554fb8f85f68",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Complete the table of values for $y = 5x - 2$. What is the value of $y$ when $x = 3$? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "Substitute $x = 3$ into the equation: $y = 5(3) - 2 = 15 - 2 = 13$."
+  },
+  {
+    "id": "0d70aa6e-df7f-4048-b5e5-1d6d13b9fa16",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A straight line is represented by the equation $2x + y = 8$. If $x = 3$, what is $y$?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "14"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Substitute $x = 3$ into $2(3) + y = 8$, which gives $6 + y = 8$. Subtracting 6 from both sides gives $y = 2$."
+  },
+  {
+    "id": "42e1f967-279f-4e52-bf3b-9655303fb583",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the x-intercept of the linear equation $3x - 6 = y$ (which means find the value of $x$ when $y = 0$). Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Set $y = 0$, so $3x - 6 = 0$. Then $3x = 6$, which gives $x = 2$."
+  },
+  {
+    "id": "f56b56c0-8f6a-43b2-a1d9-0fca9fed389f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which of the following points does NOT lie on the line $y = 3x + 1$?",
+    "options": [
+      "(0, 1)",
+      "(1, 4)",
+      "(2, 7)",
+      "(3, 9)"
+    ],
+    "correctAnswer": "(3, 9)",
+    "explanation": "Test each point: For $(3, 9)$, $y = 3(3) + 1 = 10$, but the given y is 9. Therefore, $(3, 9)$ does not lie on the line."
+  },
+  {
+    "id": "0bf3ca3c-3ef7-4357-9254-31279c90c89d",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A straight line passes through the points $(1, 3)$ and $(3, 7)$. What is the gradient of this line? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Gradient $m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{7 - 3}{3 - 1} = \\frac{4}{2} = 2$."
+  }
+]

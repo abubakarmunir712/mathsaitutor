@@ -1,0 +1,25 @@
+{
+  "title": "Basic Probability",
+  "contentMarkdown": "Imagine you are about to play a football match in your school field in Lagos and the referee tosses a coin to choose who starts. Knowing whether you will win the toss helps you prepare! ## Key ideas - Probability is the chance that something will happen. - An outcome is a possible result of an experiment like tossing a coin. - A certain event will definitely happen, with a probability of $1$. - An impossible event can never happen, with a probability of $0$. ## How to do it - Step 1: Count the total number of possible outcomes. For example, rolling a die gives $6$ possible outcomes: $1$, $2$, $3$, $4$, $5$, and $6$. - Step 2: Identify the number of required outcomes for your event, such as rolling an even number ($2$, $4$, $6$), which gives $3$ outcomes. - Step 3: Write the probability as a fraction: $\\text{Probability} = \\frac{\\text{Number of required outcomes}}{\\text{Total number of possible outcomes}}$. - Step 4: Simplify the fraction to its lowest terms if possible, just like $\\frac{3}{6}$ becomes $\\frac{1}{2}$. ## Common mistakes - Forgetting to put the total possible outcomes at the bottom of the fraction. - Thinking a probability can be bigger than $1$ or negative. - Mixing up certain events (probability $1$) with impossible events (probability $0$). ## Quick check - Question 1: What is the probability of getting a number greater than $6$ on a normal die? [Answer: $0$] - Question 2: A bag has $3$ red biros and $2$ blue biros. What is the total number of possible outcomes when you pick one biro? [Answer: $5$]",
+  "workedExamples": [
+    {
+      "problem": "Find the probability of tossing a coin and getting a Head.",
+      "steps": [
+        "Total possible outcomes = $2$ (Head and Tail)",
+        "Number of required outcomes = $1$ (Head)",
+        "Probability = $\\frac{1}{2}$"
+      ],
+      "answer": "$\\frac{1}{2}$"
+    },
+    {
+      "problem": "A basket contains $4$ red oranges and $6$ sweet green oranges. If you pick one orange blindly, what is the probability that it is red?",
+      "steps": [
+        "Total possible outcomes = $4 + 6 = 10$ oranges",
+        "Number of required outcomes = $4$ red oranges",
+        "Probability = $\\frac{4}{10}$",
+        "Simplify the fraction by dividing top and bottom by $2$ to get $\\frac{2}{5}$"
+      ],
+      "answer": "$\\frac{2}{5}$"
+    }
+  ]
+}

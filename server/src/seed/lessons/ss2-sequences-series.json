@@ -1,0 +1,28 @@
+{
+  "title": "Sequences and Series: AP and GP",
+  "contentMarkdown": "Knowing how numbers follow a pattern helps you calculate your transport fare savings over time or how your investment grows in a cooperative society. ## Key ideas - A sequence is an ordered list of numbers following a rule. - An Arithmetic Progression (AP) adds the same value each time. - A Geometric Progression (GP) multiplies by the same value each time. ## How to do it 1. Identify if the sequence is adding (AP) or multiplying (GP). 2. Find the first term ($a$) and the common difference ($d$) for AP, or common ratio ($r$) for GP. 3. Use the correct formula for the $n$th term or the sum. 4. Substitute your values carefully and evaluate. ## Common mistakes - Mixing up the common difference ($d = T_2 - T_1$) with the common ratio ($r = \\frac{T_2}{T_1}$). - Forgetting that $n$ in the $n$th term formula represents the position of the term. - Using the wrong sum formula when $r < 1$ in a GP. ## Quick check - What is the next term in the AP: 3, 7, 11, ...? [15] - What is the common ratio of the GP: 2, 6, 18, ...? [3]",
+  "workedExamples": [
+    {
+      "problem": "Find the 10th term of the AP: 2, 5, 8, ...",
+      "steps": [
+        "Identify the first term $a = 2$.",
+        "Find the common difference $d = 5 - 2 = 3$.",
+        "Recall the $n$th term formula: $T_n = a + (n-1)d$.",
+        "Substitute the values: $T_{10} = 2 + (10-1)3$.",
+        "Calculate: $T_{10} = 2 + (9)3 = 2 + 27 = 29$."
+      ],
+      "answer": "29"
+    },
+    {
+      "problem": "Find the 5th term of the GP: 3, 6, 12, ...",
+      "steps": [
+        "Identify the first term $a = 3$.",
+        "Find the common ratio $r = \\frac{6}{3} = 2$.",
+        "Recall the $n$th term formula: $T_n = ar^{n-1}$.",
+        "Substitute the values: $T_5 = 3 \\times (2)^{5-1}$.",
+        "Calculate: $T_5 = 3 \\times 2^4 = 3 \\times 16 = 48$."
+      ],
+      "answer": "48"
+    }
+  ]
+}

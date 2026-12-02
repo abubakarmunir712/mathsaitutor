@@ -1,0 +1,306 @@
+[
+  {
+    "id": "eefd06c2-576b-4a9d-966d-219b4592f461",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following numbers is a factor of $24$?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Factors of $24$ are numbers that divide $24$ without a remainder. Among the options, $8 \times 3 = 24$, so $8$ is a factor."
+  },
+  {
+    "id": "feb00add-833d-47f4-9350-0f76ba2cfd2f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following is a multiple of $7$?",
+    "options": [
+      "17",
+      "27",
+      "35",
+      "38"
+    ],
+    "correctAnswer": "35",
+    "explanation": "Multiples of $7$ are products of $7$ and integers. $7 \times 5 = 35$, so $35$ is a multiple of $7$."
+  },
+  {
+    "id": "d7a043bc-3452-4d22-b2f6-76e1f480850b",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the first common multiple of $4$ and $6$ (other than zero). Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Multiples of 4 are 4, 8, 12, 16... Multiples of 6 are 6, 12, 18... The smallest common multiple is 12."
+  },
+  {
+    "id": "f89d16c7-f748-42e2-87bb-af28f06fd1da",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following numbers is a prime number?",
+    "options": [
+      "9",
+      "15",
+      "17",
+      "21"
+    ],
+    "correctAnswer": "17",
+    "explanation": "A prime number has only two distinct factors: 1 and itself. 17 can only be divided by 1 and 17."
+  },
+  {
+    "id": "1e429eb5-4776-4fe2-959b-cf64c310f791",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the prime factorisation of $36$ in index form?",
+    "options": [
+      "$2^2 \\times 3^2$",
+      "$2^3 \\times 3$",
+      "$2 \\times 3^3$",
+      "$4 \\times 9$"
+    ],
+    "correctAnswer": "$2^2 \\times 3^2$",
+    "explanation": "Dividing $36$ by prime numbers: $36 \\div 2 = 18$, $18 \\div 2 = 9$, $9 \\div 3 = 3$, $3 \\div 3 = 1$. Thus, $2 \\times 2 \\times 3 \\times 3 = 2^2 \\times 3^2$."
+  },
+  {
+    "id": "8c118295-5928-41fe-afaf-43cc851e34e9",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the Highest Common Factor (HCF) of $24$ and $36$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. The highest common factor is 12."
+  },
+  {
+    "id": "853dfc8c-4f0b-4387-8cbc-dd44864770a7",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the Lowest Common Multiple (LCM) of $12$ and $15$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Multiples of 12: 12, 24, 36, 48, 60... Multiples of 15: 15, 30, 45, 60... The lowest common multiple is 60."
+  },
+  {
+    "id": "4f676a40-9dd4-4ada-9ceb-cfa0ed157752",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these pairs of numbers are co-prime (relatively prime)?",
+    "options": [
+      "4 and 6",
+      "9 and 15",
+      "8 and 15",
+      "10 and 25"
+    ],
+    "correctAnswer": "8 and 15",
+    "explanation": "Co-prime numbers have an HCF of 1. The factors of 8 are 1, 2, 4, 8 and factors of 15 are 1, 3, 5, 15. Their only common factor is 1."
+  },
+  {
+    "id": "1574909f-d628-47c3-a97c-6b4ae0e12aef",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Emeka blinks every $6$ seconds and Ada blinks every $8$ seconds. If they blink together now, after how many seconds will they blink together again? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "To find when they blink together again, we find the LCM of 6 and 8. Multiples of 6: 6, 12, 18, 24... Multiples of 8: 8, 16, 24... LCM is 24."
+  },
+  {
+    "id": "63f9073d-172f-4cb6-829f-0db78d90aaad",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A trader has $36$ tubers of yam and $48$ plantains. She wants to share them into identical bundles with no remainder, such that each bundle has the maximum possible number of items. How many bundles can she make?",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The maximum number of identical bundles is the HCF of 36 and 48. HCF(36, 48) = 12. Thus she can make 12 bundles."
+  },
+  {
+    "id": "ed261354-8c63-4a5b-9290-f49d4b2556bf",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the HCF of $48$, $72$ and $108$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Prime factorisation: $48 = 2^4 \\times 3$, $72 = 2^3 \\times 3^2$, $108 = 2^2 \\times 3^3$. The lowest power of common prime factors is $2^2 \\times 3 = 4 \\times 3 = 12$."
+  },
+  {
+    "id": "687a90c9-66ec-4e6d-86d0-45fd51312d21",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following is a composite number?",
+    "options": [
+      "11",
+      "13",
+      "19",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "explanation": "A composite number has more than two factors. 21 can be divided by 1, 3, 7, and 21."
+  },
+  {
+    "id": "d3800037-1170-45ea-9253-b69d625b573c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the LCM of $4$, $5$ and $6$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Multiples of 4, 5, and 6 meet at their LCM. Prime factors: $4=2^2$, $5=5$, $6=2\\times3$. LCM = $2^2 \\times 3 \\times 5 = 4 \\times 3 \\times 5 = 60$."
+  },
+  {
+    "id": "dd404024-e2f2-4607-8fe5-046cf210e0a3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the LCM of two numbers is $60$ and their HCF is $5$, and one of the numbers is $15$, what is the other number?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "45"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Product of two numbers = HCF $\\times$ LCM. $15 \\times \\text{other} = 5 \\times 60 = 300$. Other number = $300 \\div 15 = 20$."
+  },
+  {
+    "id": "7ba863f7-eb79-494a-9851-361e44a8912d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following numbers is a multiple of $13$?",
+    "options": [
+      "26",
+      "30",
+      "38",
+      "42"
+    ],
+    "correctAnswer": "26",
+    "explanation": "Multiples of 13 are obtained by multiplying 13 by 1, 2, 3, etc. 13 times 2 is 26, so 26 is a multiple of 13."
+  },
+  {
+    "id": "59c07c08-e45e-4ed4-bb78-14ee8dae5862",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following is a factor of $45$?",
+    "options": [
+      "4",
+      "9",
+      "14",
+      "20"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Factors of 45 divide 45 without a remainder. 45 divided by 9 is 5, so 9 is a factor of 45."
+  },
+  {
+    "id": "5c4ccdc9-b076-419f-b0c1-e07cf2e5b095",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the third multiple of $11$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "33",
+    "explanation": "The third multiple of 11 is found by multiplying 11 by 3. 11 times 3 equals 33."
+  },
+  {
+    "id": "d3ae1c87-271b-4175-b92c-74f9257f74a2",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following sets contains only prime numbers?",
+    "options": [
+      "{2, 3, 9}",
+      "{5, 11, 19}",
+      "{7, 15, 23}",
+      "{13, 21, 29}"
+    ],
+    "correctAnswer": "{5, 11, 19}",
+    "explanation": "A prime number has only two factors, 1 and itself. In the set {5, 11, 19}, all numbers are prime. The other sets contain composite numbers like 9, 15, or 21."
+  },
+  {
+    "id": "6ccd0d0c-c014-4719-a04e-1899ffaff623",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the prime factorisation of $50$?",
+    "options": [
+      "$2 \\times 5^2$",
+      "$2^2 \\times 5$",
+      "$10 \\times 5$",
+      "$2 \\times 25$"
+    ],
+    "correctAnswer": "$2 \\times 5^2$",
+    "explanation": "Breaking 50 down into prime factors: 50 = 2 times 25 = 2 times 5 times 5, which in index form is 2 times 5 squared."
+  },
+  {
+    "id": "20e52991-1700-4986-8283-7e29d841128b",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the HCF of $18$ and $30$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "Factors of 18 are 1, 2, 3, 6, 9, 18. Factors of 30 are 1, 2, 3, 5, 6, 10, 15, 30. The highest common factor is 6."
+  },
+  {
+    "id": "3f174aa5-c18a-4066-990f-9ff288ded530",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the LCM of $8$ and $10$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Multiples of 8: 8, 16, 24, 32, 40, ... Multiples of 10: 10, 20, 30, 40, ... The lowest common multiple is 40."
+  },
+  {
+    "id": "d29834b3-7024-41a9-83f1-634e27dad281",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two neon lights at a Lagos plaza flash every $12$ seconds and $18$ seconds respectively. If they flash together now, after how many seconds will they flash together again?",
+    "options": [
+      "24 seconds",
+      "36 seconds",
+      "72 seconds",
+      "108 seconds"
+    ],
+    "correctAnswer": "36 seconds",
+    "explanation": "To find when they flash together again, we find the LCM of 12 and 18. Multiples of 12: 12, 24, 36. Multiples of 18: 18, 36. The LCM is 36."
+  },
+  {
+    "id": "9403d749-2354-4b3b-b73c-a5ad8745ea3d",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Bisi has $45$ red beads and $60$ blue beads. She wants to make identical necklaces using all the beads such that each necklace has the greatest possible number of red beads and blue beads. How many necklaces can she make?",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "The maximum number of identical necklaces is the HCF of 45 and 60. Factors of 45 include 15; factors of 60 include 15. HCF is 15."
+  },
+  {
+    "id": "a3332f38-41e3-488c-ad6c-44e6766486b7",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $P = 2^3 \\times 3^2$ and $Q = 2^2 \\times 3^3$, what is the HCF of $P$ and $Q$?",
+    "options": [
+      "$2^2 \\times 3^2$",
+      "$2^3 \\times 3^3$",
+      "$2 \\times 3$",
+      "$2^2 \\times 3^3$"
+    ],
+    "correctAnswer": "$2^2 \\times 3^2$",
+    "explanation": "To find the HCF of numbers in prime factor form, take the lowest power of common prime bases. For 2, it is 2 squared; for 3, it is 3 squared. Thus, HCF = 2 squared times 3 squared."
+  },
+  {
+    "id": "8e4f78a8-c971-4f17-9ab6-72776ef1aad7",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the smallest prime number? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "A prime number is a whole number greater than 1 whose only divisors are 1 and itself. The number 2 is the smallest and the only even prime number."
+  },
+  {
+    "id": "93a457da-d363-493c-a3d2-14bbdd2909ad",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the LCM of $3$, $4$ and $5$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "To find the LCM of 3, 4, and 5, since they are mutually coprime, we multiply them together: 3 times 4 times 5 equals 60."
+  }
+]

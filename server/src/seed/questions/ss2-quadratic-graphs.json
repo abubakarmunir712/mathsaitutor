@@ -1,0 +1,288 @@
+[
+  {
+    "id": "383ef470-e95b-4333-9b3d-33b064ca1d37",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the shape of the graph of the quadratic function $y = ax^2 + bx + c$ when $a > 0$?",
+    "options": [
+      "A parabola opening upwards",
+      "A parabola opening downwards",
+      "A straight line sloping upwards",
+      "A circle"
+    ],
+    "correctAnswer": "A parabola opening upwards",
+    "explanation": "When the coefficient of $x^2$ is positive ($a > 0$), the parabola opens upwards, giving a minimum turning point."
+  },
+  {
+    "id": "4c3afb55-d93a-4649-976a-e7ee4b148089",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $y$ when $x = -2$ in the quadratic function $y = x^2 + 3x - 4$. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-6",
+    "explanation": "Substitute $x = -2$ into the equation: $y = (-2)^2 + 3(-2) - 4 = 4 - 6 - 4 = -6$."
+  },
+  {
+    "id": "97bf9c8b-525b-479c-9134-1cdfa3ebb2f9",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "For the quadratic function $y = -2x^2 + 4x + 1$, does it have a maximum or minimum value?",
+    "options": [
+      "Maximum value",
+      "Minimum value",
+      "Neither",
+      "Both"
+    ],
+    "correctAnswer": "Maximum value",
+    "explanation": "Since the coefficient of $x^2$ is negative ($a = -2 < 0$), the parabola opens downwards, meaning it has a maximum value at its turning point."
+  },
+  {
+    "id": "9a912743-dddc-44b1-9aa8-3b0c8b2b1ac8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What are the coordinates of the y-intercept of the quadratic graph $y = 3x^2 - 5x + 7$?",
+    "options": [
+      "(0, 7)",
+      "(7, 0)",
+      "(0, -7)",
+      "(0, 3)"
+    ],
+    "correctAnswer": "(0, 7)",
+    "explanation": "The y-intercept occurs where $x = 0$. Substituting $x = 0$ gives $y = 3(0)^2 - 5(0) + 7 = 7$. Thus, the coordinates are (0, 7)."
+  },
+  {
+    "id": "e0859d48-e1e1-4bf0-8ea9-632d5e292525",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the x-coordinate of the line of symmetry for the parabola given by $y = 2x^2 - 8x + 5$. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "The line of symmetry for a quadratic $y = ax^2 + bx + c$ is given by $x = -b / (2a)$. Here $a = 2$ and $b = -8$, so $x = -(-8) / (2(2)) = 8 / 4 = 2$."
+  },
+  {
+    "id": "d41c2d95-f09d-489d-a8a7-18bc645771e9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If a quadratic equation $ax^2 + bx + c = 0$ has its graph touching the x-axis at exactly one point, what is the discriminant ($b^2 - 4ac$)?",
+    "options": [
+      "Equal to zero",
+      "Greater than zero",
+      "Less than zero",
+      "Undefined"
+    ],
+    "correctAnswer": "Equal to zero",
+    "explanation": "When the graph touches the x-axis at one point, the quadratic has two equal real roots, which means the discriminant $b^2 - 4ac = 0$."
+  },
+  {
+    "id": "102f36b6-3841-4e35-bf58-9a0e5e9a9184",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Calculate the minimum value of the quadratic function $y = x^2 - 6x + 8$. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-1",
+    "explanation": "First find the x-coordinate of the turning point: $x = -(-6) / (2(1)) = 3$. Then substitute $x = 3$ into the equation: $y = (3)^2 - 6(3) + 8 = 9 - 18 + 8 = -1$."
+  },
+  {
+    "id": "4bf5c099-6fc0-4990-b03f-2b59caeb6386",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Chike is plotting the graph of $y = x^2 - 4x + 3$. Between which two consecutive integers does the negative root of the equation lie?",
+    "options": [
+      "There is no negative root",
+      "-1 and 0",
+      "0 and 1",
+      "1 and 3"
+    ],
+    "correctAnswer": "There is no negative root",
+    "explanation": "Solving $x^2 - 4x + 3 = 0$ gives $(x - 1)(x - 3) = 0$, so the roots are $x = 1$ and $x = 3$. Both roots are positive, so there is no negative root."
+  },
+  {
+    "id": "6853cba6-7214-41c2-a2d5-0db7a482aa51",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the maximum value of the function $y = -3x^2 + 6x - 2$. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "Find the x-coordinate of the turning point: $x = -6 / (2(-3)) = 1$. Substitute $x = 1$ into the function: $y = -3(1)^2 + 6(1) - 2 = -3 + 6 - 2 = 1$."
+  },
+  {
+    "id": "5236ad67-d6ac-4353-bd39-46b7e8337d02",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "In completing a table of values for $y = x^2 - 2$, what is the value of $y$ when $x = 3$? Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Substitute $x = 3$ into $y = x^2 - 2$. We get $y = 3^2 - 2 = 9 - 2 = 7$."
+  },
+  {
+    "id": "b5669e9d-4b34-44ae-b46b-f70f4af2274b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student solves a quadratic equation graphically by finding the points where the parabola $y = x^2 - x - 6$ intersects the x-axis. What are these x-values?",
+    "options": [
+      "x = -2 and x = 3",
+      "x = 2 and x = -3",
+      "x = -1 and x = 6",
+      "x = 1 and x = -6"
+    ],
+    "correctAnswer": "x = -2 and x = 3",
+    "explanation": "Set $y = 0$, so $x^2 - x - 6 = 0$. Factorizing gives $(x - 3)(x + 2) = 0$. Thus, $x = 3$ or $x = -2$."
+  },
+  {
+    "id": "f71d1b30-a334-4316-8595-dd09f1fad430",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "To solve the equation $x^2 - 3x - 5 = 0$ using a graphical method alongside the graph of $y = x^2 - 2x - 1$, what straight line must be drawn on the same axes?",
+    "options": [
+      "y = x + 4",
+      "y = 3x + 5",
+      "y = -x - 6",
+      "y = 5"
+    ],
+    "correctAnswer": "y = x + 4",
+    "explanation": "We want to solve $x^2 - 3x - 5 = 0$. Rewrite as $x^2 - 2x - 1 = x + 4$. Since the curve is $y = x^2 - 2x - 1$, the intersecting line is $y = x + 4$."
+  },
+  {
+    "id": "6c3d75d6-0cdd-44af-ba0c-bebd0071a97a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the graph of a quadratic function crosses the x-axis at two distinct points, how many real roots does the corresponding quadratic equation have?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "Infinite"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The x-intercepts of a graph represent the real roots of the equation. Crossing at two distinct points means there are 2 distinct real roots."
+  },
+  {
+    "id": "94e7ad08-2d4c-4c90-afc1-ceab3ae27931",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the sum of the roots of the quadratic equation represented by the graph $y = x^2 - 7x + 10$ where it crosses the x-axis. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "The roots are where $y = 0$, so $x^2 - 7x + 10 = 0$, giving $(x - 2)(x - 5) = 0$. The roots are 2 and 5. Their sum is $2 + 5 = 7$ (or directly from $-b/a = -(-7)/1 = 7$)."
+  },
+  {
+    "id": "526abcee-43d5-425b-aab8-7c1a77488b80",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Complete the table for $y = x^2 - 1$: what is the value of $y$ when $x = -3$?",
+    "options": [
+      "8",
+      "10",
+      "-10",
+      "-4"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Substitute $x = -3$ into the equation: $y = (-3)^2 - 1 = 9 - 1 = 8$."
+  },
+  {
+    "id": "c3c2229d-a6e6-4f8e-9ab3-fc1e28b9e8a1",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the y-intercept of the quadratic function $y = 2x^2 + 5x - 9$. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-9",
+    "explanation": "The y-intercept occurs where $x = 0$. Substituting $x = 0$ gives $y = 2(0)^2 + 5(0) - 9 = -9$."
+  },
+  {
+    "id": "d8f95082-915c-41e7-9b43-01d15419f80f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the x-coordinate of the turning point of the parabola given by $y = x^2 - 6x + 5$?",
+    "options": [
+      "3",
+      "-3",
+      "6",
+      "-6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The x-coordinate of the turning point of $y = ax^2 + bx + c$ is given by $x = -b / (2a)$. Here $a = 1$ and $b = -6$, so $x = -(-6) / (2(1)) = 3$."
+  },
+  {
+    "id": "58ca4085-e4f2-44c4-9912-b4d24dec33b8",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the minimum value of the function $y = x^2 - 4x + 7$. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "First find the x-coordinate of the vertex: $x = -(-4)/(2(1)) = 2$. Then substitute $x = 2$ into the equation: $y = (2)^2 - 4(2) + 7 = 4 - 8 + 7 = 3$."
+  },
+  {
+    "id": "fc8d9892-3803-47a2-81ef-a9e4a3bc51a5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For the quadratic curve $y = -x^2 + 4x - 3$, does it have a maximum or minimum, and what is its turning point?",
+    "options": [
+      "Maximum at (2, 1)",
+      "Minimum at (2, 1)",
+      "Maximum at (-2, -15)",
+      "Minimum at (-2, -15)"
+    ],
+    "correctAnswer": "Maximum at (2, 1)",
+    "explanation": "Since $a = -1 < 0$, the parabola has a maximum. The x-coordinate is $x = -4 / (2(-1)) = 2$. The y-coordinate is $y = -(2)^2 + 4(2) - 3 = -4 + 8 - 3 = 1$. Thus, the maximum is at $(2, 1)$."
+  },
+  {
+    "id": "554c6727-2dfb-415a-8161-91ce1bf22565",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A student plots $y = 2x^2 - 3x - 5$. Find the product of the x-intercepts (roots) of this equation. Enter your answer as a decimal or fraction.",
+    "options": [],
+    "correctAnswer": "-2.5",
+    "explanation": "For a quadratic equation $ax^2 + bx + c = 0$, the product of the roots is given by $c/a$. Here $c = -5$ and $a = 2$, so the product is $-5/2 = -2.5$."
+  },
+  {
+    "id": "94085c7e-dfee-49b4-92ac-9cbd93fb71dc",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "To solve the quadratic equation $x^2 + 2x - 8 = 0$ using the graph of $y = x^2 - 3x + 2$, a student draws a straight line. What is the equation of this straight line?",
+    "options": [
+      "y = 5x - 10",
+      "y = -5x + 10",
+      "y = 2x - 8",
+      "y = 3x - 10"
+    ],
+    "correctAnswer": "y = 5x - 10",
+    "explanation": "We want to solve $x^2 + 2x - 8 = 0$ using $y = x^2 - 3x + 2$. Rewrite $x^2 = 3x - 2$. Substitute into the target equation: $(3x - 2) + 2x - 8 = 0 \\implies 5x - 10 = 0 \\implies y = 5x - 10$."
+  },
+  {
+    "id": "2e8eaf03-b945-4d0b-bb40-4a7c8d57bd80",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $k$ for which the minimum value of the function $y = x^2 - 6x + k$ is equal to 4. Enter your answer as a single number.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "The x-coordinate of the vertex is $x = -(-6)/(2(1)) = 3$. Substitute $x = 3$ and $y = 4$ into the function: $4 = (3)^2 - 6(3) + k \\implies 4 = 9 - 18 + k \\implies 4 = -9 + k \\implies k = 13$."
+  },
+  {
+    "id": "94929248-77d1-452b-b1a5-492703724ad5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the discriminant of a quadratic equation is $b^2 - 4ac = 25$, how many distinct real roots does its graph have with the x-axis?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "Infinite"
+    ],
+    "correctAnswer": "2",
+    "explanation": "A positive discriminant ($>0$) means the parabola intersects the x-axis at two distinct points, giving 2 real roots."
+  },
+  {
+    "id": "7472324f-f7b6-4641-a5d4-ba629fca0a0d",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Chike uses a graphical method in Lagos to find the roots of $x^2 - 4x + 4 = 0$. What will he observe on the graph of $y = x^2 - 4x + 4$?",
+    "options": [
+      "The graph touches the x-axis at exactly one point (x = 2)",
+      "The graph does not cross the x-axis",
+      "The graph intersects the x-axis at two distinct points",
+      "The graph lies entirely below the x-axis"
+    ],
+    "correctAnswer": "The graph touches the x-axis at exactly one point (x = 2)",
+    "explanation": "Since $x^2 - 4x + 4 = (x - 2)^2 = 0$, there is a repeated root at $x = 2$, meaning the parabola is tangent to the x-axis at this single point."
+  }
+]

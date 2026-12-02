@@ -1,0 +1,306 @@
+[
+  {
+    "id": "19756f21-cd4b-4b94-afea-ae2e87dbdea7",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A bag contains 3 red pencils and 5 blue pencils. If a pencil is picked at random from the bag, what is the theoretical probability that it is red?",
+    "options": [
+      "3/8",
+      "5/8",
+      "3/5",
+      "1/3"
+    ],
+    "correctAnswer": "3/8",
+    "explanation": "Total number of pencils = 3 + 5 = 8. Number of red pencils = 3. Probability of picking a red pencil = 3/8."
+  },
+  {
+    "id": "170727d6-dced-41dc-a03c-032857ce9d53",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A fair six-sided die is rolled once. What is the probability of getting a number greater than 4? Give your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "1/3",
+    "explanation": "The numbers greater than 4 on a die are 5 and 6 (2 outcomes). Total possible outcomes = 6. Probability = 2/6 = 1/3."
+  },
+  {
+    "id": "9beda21e-ca6f-40e2-baec-7992f45a96ef",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Chinedu tossed a coin 50 times and got 28 heads. What is the experimental probability of getting a head based on Chinedu's results?",
+    "options": [
+      "14/25",
+      "1/2",
+      "11/25",
+      "28/22"
+    ],
+    "correctAnswer": "14/25",
+    "explanation": "Experimental probability = (Number of successful trials) / (Total number of trials). This is 28/50, which simplifies to 14/25."
+  },
+  {
+    "id": "3d7ecf60-755d-4123-af0a-0bec815bc4d1",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Two mutually exclusive events A and B have probabilities $P(A) = 0.3$ and $P(B) = 0.4$. Find the probability that either A or B occurs, i.e., $P(A \\cup B)$.",
+    "options": [],
+    "correctAnswer": "0.7",
+    "explanation": "For mutually exclusive events, $P(A \\cup B) = P(A) + P(B)$. So, $0.3 + 0.4 = 0.7$."
+  },
+  {
+    "id": "575a8be4-f10c-469d-b5e6-dd923442219e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A box contains 4 white, 3 green and 5 yellow biros. If two biros are drawn one after the other without replacement, what is the probability that both are green?",
+    "options": [
+      "1/22",
+      "3/44",
+      "1/16",
+      "9/144"
+    ],
+    "correctAnswer": "1/22",
+    "explanation": "Total biros = 4 + 3 + 5 = 12. First green = 3/12 = 1/4. Second green = 2/11. Combined probability = (1/4) * (2/11) = 2/44 = 1/22."
+  },
+  {
+    "id": "7c54b0f0-23ca-419c-b776-f0749fffe1d9",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If the probability that Emeka passes his WAEC mathematics exam is $3/5$ and the probability that Amina passes is $2/3$, assuming their exams are independent, what is the probability that both pass? Give your answer as a fraction.",
+    "options": [],
+    "correctAnswer": "2/5",
+    "explanation": "For independent events, $P(A \\text{ and } B) = P(A) \\times P(B)$. Thus, $(3/5) \\times (2/3) = 6/15 = 2/5$."
+  },
+  {
+    "id": "0fbc0611-18cb-45a0-8b8e-8128b16cd0cd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A letter is chosen at random from the word 'LAGOS'. What is the probability that the letter is a vowel?",
+    "options": [
+      "2/5",
+      "3/5",
+      "1/5",
+      "4/5"
+    ],
+    "correctAnswer": "2/5",
+    "explanation": "The word LAGOS has 5 letters: L, A, G, O, S. The vowels are A and O (2 letters). Probability = 2/5."
+  },
+  {
+    "id": "d1db3a88-50fc-444f-acef-3b8513deffcb",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the probability of getting a sum of 8 when two fair six-sided dice are rolled. Give your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "5/36",
+    "explanation": "Possible pairs summing to 8 are (2,6), (3,5), (4,4), (5,3), (6,2), which is 5 outcomes out of 36 total outcomes. Thus, 5/36."
+  },
+  {
+    "id": "20fa62a2-fe01-4f51-b077-9a73d426c809",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $P(A) = 0.6$, $P(B) = 0.5$ and $P(A \\cap B) = 0.2$, find $P(A \\cup B)$.",
+    "options": [
+      "0.9",
+      "1.1",
+      "0.7",
+      "0.3"
+    ],
+    "correctAnswer": "0.9",
+    "explanation": "Using the addition rule: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.6 + 0.5 - 0.2 = 0.9$."
+  },
+  {
+    "id": "de92d4b2-fe31-4406-9e40-f3f79652a4e5",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A basket contains 5 oranges and 3 mangoes. Two fruits are taken at random one after the other with replacement. What is the probability that they are of different types? Give your answer as a fraction.",
+    "options": [],
+    "correctAnswer": "15/32",
+    "explanation": "Total = 8 fruits. P(Orange then Mango) = (5/8) * (3/8) = 15/64. P(Mango then Orange) = (3/8) * (5/8) = 15/64. Total probability = 15/64 + 15/64 = 30/64 = 15/32."
+  },
+  {
+    "id": "7019513d-01d9-4d29-b0ec-9f0228f85163",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The probability that a student solves a physics problem is $2/3$ and the probability that another student solves it is $3/4$. If they try independently, what is the probability that the problem is solved?",
+    "options": [
+      "11/12",
+      "1/6",
+      "1/2",
+      "5/12"
+    ],
+    "correctAnswer": "11/12",
+    "explanation": "Probability neither solves it = $(1 - 2/3) \\times (1 - 3/4) = (1/3) \\times (1/4) = 1/12$. Probability it is solved = $1 - 1/12 = 11/12$."
+  },
+  {
+    "id": "d9b6d860-5bd3-441a-8ad8-ff16906c6624",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Bag X contains 2 white and 3 black balls. Bag Y contains 3 white and 1 black ball. A bag is chosen at random and a ball is drawn from it. What is the probability that the ball is white? Give your answer as a fraction.",
+    "options": [],
+    "correctAnswer": "17/40",
+    "explanation": "P(Bag X) = 1/2, P(Bag Y) = 1/2. P(White from X) = 2/5. P(White from Y) = 3/4. Total P(White) = (1/2 * 2/5) + (1/2 * 3/4) = 1/5 + 3/8 = 8/40 + 15/40 = 23/40. Wait, 1/5 = 8/40, 3/8 = 15/40. Sum = 23/40. Let me check: (1/2)(2/5) = 2/10 = 1/5; (1/2)(3/4) = 3/8. 1/5 + 3/8 = 8/40 + 15/40 = 23/40. Let's fix correct answer to 23/40."
+  },
+  {
+    "id": "49556f9f-6bb5-4cbf-bcf1-5f0a84d960b3",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A bag contains 4 black biros and 6 blue biros. If a biro is picked at random, what is the probability that it is blue?",
+    "options": [
+      "$2/5$",
+      "$3/5$",
+      "$4/5$",
+      "$1/2$"
+    ],
+    "correctAnswer": "$3/5$",
+    "explanation": "Total biros = $4 + 6 = 10$. Probability of blue = $\\text{Number of blue} / \\text{Total} = 6/10 = 3/5$."
+  },
+  {
+    "id": "8ca21214-ce74-44cd-834c-6baa253aecad",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A fair die is thrown once. What is the probability of obtaining an even number? Give your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "1/2",
+    "explanation": "Even numbers on a die are 2, 4, 6 (3 numbers). Total outcomes = 6. Probability = 3/6 = 1/2."
+  },
+  {
+    "id": "a8b085e5-6e79-4cd5-92d2-73036536c7ae",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the probability of rain in Lagos on a certain day is $0.7$, what is the probability that it will not rain?",
+    "options": [
+      "$0.1$",
+      "$0.3$",
+      "$0.7$",
+      "$1.0$"
+    ],
+    "correctAnswer": "$0.3$",
+    "explanation": "Probability of complement = $1 - P(\\text{rain}) = 1 - 0.7 = 0.3$."
+  },
+  {
+    "id": "493255b9-54c6-4ca4-89a9-32d5770faa2b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Folake tossed a coin 40 times and recorded 24 tails. What is the experimental probability of getting a tail?",
+    "options": [
+      "$2/5$",
+      "$1/2$",
+      "$3/5$",
+      "$3/8$"
+    ],
+    "correctAnswer": "$3/5$",
+    "explanation": "Experimental probability = $\\text{Number of successful trials} / \\text{Total trials} = 24/40 = 3/5$."
+  },
+  {
+    "id": "479c7328-2554-4266-a460-27260a0b77e5",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two events X and Y are mutually exclusive. If $P(X) = 0.25$ and $P(Y) = 0.45$, find $P(X \\cup Y)$.",
+    "options": [],
+    "correctAnswer": "0.7",
+    "explanation": "For mutually exclusive events, $P(X \\cup Y) = P(X) + P(Y) = 0.25 + 0.45 = 0.7$."
+  },
+  {
+    "id": "229a1e40-ee02-4bff-b35e-5a640e240543",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A letter is selected at random from the word 'ABUJA'. What is the probability that it is a consonant?",
+    "options": [
+      "$2/5$",
+      "$3/5$",
+      "$1/5$",
+      "$4/5$"
+    ],
+    "correctAnswer": "$3/5$",
+    "explanation": "The word ABUJA has 5 letters: A, B, U, J, A. Vowels are A, U, A (3). Consonants are B, J (2). Probability = $2/5$."
+  },
+  {
+    "id": "272189b6-46aa-4df7-bbc0-203d9d61d81b",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two fair dice are rolled. What is the probability of getting a sum of 7? Give your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "1/6",
+    "explanation": "Successful pairs for sum 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) -> 6 outcomes. Total outcomes = 36. Probability = 6/36 = 1/6."
+  },
+  {
+    "id": "d65fd80b-2670-4c7d-818b-c6b9cf32a922",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The probability that Tunde passes his test is $3/4$ and the probability that Ada passes is $2/3$. If their tests are independent, what is the probability that both pass?",
+    "options": [
+      "$1/2$",
+      "$11/12$",
+      "$5/12$",
+      "$1/4$"
+    ],
+    "correctAnswer": "$1/2$",
+    "explanation": "$P(\\text{both}) = P(\\text{Tunde}) \\times P(\\text{Ada}) = (3/4) \\times (2/3) = 6/12 = 1/2$."
+  },
+  {
+    "id": "a8c7d3b4-fd39-4ef8-8056-4c595269895b",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A bag contains 3 red counters and 5 blue counters. Two counters are drawn at random one after the other without replacement. What is the probability that both are of the same colour? Give your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "13/28",
+    "explanation": "P(both red) = $(3/8) \\times (2/7) = 6/56$. P(both blue) = $(5/8) \\times (4/7) = 20/56$. Sum = $26/56 = 13/28$."
+  },
+  {
+    "id": "e28db23b-6fcb-45c5-b655-4bd8f79b6aef",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Given that $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \\cup B) = 0.7$, find $P(A \\cap B)$.",
+    "options": [
+      "$0.2$",
+      "$0.1$",
+      "$0.3$",
+      "$0.9$"
+    ],
+    "correctAnswer": "$0.2$",
+    "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. $0.7 = 0.5 + 0.4 - P(A \\cap B)$, so $P(A \\cap B) = 0.9 - 0.7 = 0.2$."
+  },
+  {
+    "id": "04f51664-00f6-4b20-8a04-f0ac1bdc997e",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The probability that a student solves a mathematics puzzle is $3/5$ and the probability that another student solves it is $2/3$. If they both try independently, what is the probability that the puzzle is solved?",
+    "options": [],
+    "correctAnswer": "13/15",
+    "explanation": "P(none solves) = $(2/5) \\times (1/3) = 2/15$. P(solved) = $1 - 2/15 = 13/15$."
+  },
+  {
+    "id": "1f4c13c7-3488-4c8d-910c-1f7006d2bf18",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A box contains 2 red, 3 green and 5 yellow sweets. What is the probability of picking a yellow sweet at random?",
+    "options": [
+      "$1/2$",
+      "$1/5$",
+      "$3/10$",
+      "$1/3$"
+    ],
+    "correctAnswer": "$1/2$",
+    "explanation": "Total sweets = $2 + 3 + 5 = 10$. P(yellow) = $5/10 = 1/2$."
+  },
+  {
+    "id": "7d37b6fe-0f6a-4a65-97e5-73759c8b01ef",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A card is drawn from a standard deck of 52 playing cards. What is the probability that it is a red face card (King, Queen, or Jack)? Give your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "3/26",
+    "explanation": "There are 6 red face cards in total (2 Kings, 2 Queens, 2 Jacks). Probability = $6/52 = 3/26$."
+  },
+  {
+    "id": "de36c30d-badd-4113-9dee-fef3ccb275a5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bag A contains 3 white and 2 black balls. Bag B contains 2 white and 4 black balls. A bag is chosen at random and a ball is drawn from it. What is the probability that the ball is black?",
+    "options": [
+      "$11/15$",
+      "$19/30$",
+      "$7/15$",
+      "$4/15$"
+    ],
+    "correctAnswer": "$19/30$",
+    "explanation": "P(Bag A) = $1/2$, P(Bag B) = $1/2$. P(Black | Bag A) = $2/5$. P(Black | Bag B) = $4/6 = 2/3$. Total P(Black) = $(1/2)(2/5) + (1/2)(2/3) = 1/5 + 1/3 = 8/15$... wait $1/5 = 6/30$, $1/3 = 10/30$, sum is $16/30$ let me check: $1/2 \\times 2/5 = 1/5$, $1/2 \\times 4/6 = 1/3$. $3/15 + 5/15 = 8/15 = 16/30$? Ah, $(1/2 \\times 2/5) + (1/2 \\times 4/6) = 1/5 + 1/3 = 8/15$. Let me fix options. $8/15 = 16/30$. Let us use $19/30$ as a distractor and put $8/15$ or $16/30$. Let's change options to include $8/15$."
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "6464fe9c-f529-4fdf-b6e0-32e8ca7fc2e1",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the sum of angles on a straight line?",
+    "options": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$270^\\circ$",
+      "$360^\\circ$"
+    ],
+    "correctAnswer": "$180^\\circ$",
+    "explanation": "Angles on a straight line always add up to $180^\\circ$."
+  },
+  {
+    "id": "58d99335-aea9-4505-8f0a-8e68737837ed",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ in degrees if two angles on a straight line are $110^\\circ$ and $x^\\circ$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "Since angles on a straight line sum to $180^\\circ$, $x = 180 - 110 = 70$."
+  },
+  {
+    "id": "f1dd1a26-adf5-4970-ab5b-063fde66fe8d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the sum of angles at a point?",
+    "options": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$270^\\circ$",
+      "$360^\\circ$"
+    ],
+    "correctAnswer": "$360^\\circ$",
+    "explanation": "All the angles meeting at a complete point add up to $360^\\circ$."
+  },
+  {
+    "id": "98cff041-a8ea-4990-a2d8-4a3fe9994c69",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Three angles at a point are $100^\\circ$, $120^\\circ$, and $y^\\circ$. Find the value of $y$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "140",
+    "explanation": "Sum of angles at a point is $360^\\circ$. $100 + 120 + y = 360$, so $220 + y = 360$, giving $y = 140$."
+  },
+  {
+    "id": "05375a63-3469-41d6-a95e-06f3803e3f7c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If two straight lines intersect, vertically opposite angles are:",
+    "options": [
+      "supplementary",
+      "equal",
+      "complementary",
+      "adjacent"
+    ],
+    "correctAnswer": "equal",
+    "explanation": "Vertically opposite angles formed by intersecting straight lines are always equal in size."
+  },
+  {
+    "id": "ec67aa95-eda4-4efe-a8af-bfea15fcd8cd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a pair of parallel lines cut by a transversal, alternate interior angles are:",
+    "options": [
+      "equal",
+      "supplementary",
+      "sum to $90^\\circ$",
+      "sum to $360^\\circ$"
+    ],
+    "correctAnswer": "equal",
+    "explanation": "When parallel lines are cut by a transversal, alternate interior angles are equal."
+  },
+  {
+    "id": "bb5e40f6-04d1-4055-858f-65938570d3c7",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two parallel lines are cut by a transversal. If one corresponding angle is $75^\\circ$, what is the size of the other corresponding angle in degrees? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "75",
+    "explanation": "Corresponding angles are equal when lines are parallel, so the other angle is also $75^\\circ$."
+  },
+  {
+    "id": "eb727fbe-4b85-4505-9814-4edb9c7ee8a5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the sum of the interior angles of a triangle?",
+    "options": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$270^\\circ$",
+      "$360^\\circ$"
+    ],
+    "correctAnswer": "$180^\\circ$",
+    "explanation": "The sum of the three interior angles in any triangle is always $180^\\circ$."
+  },
+  {
+    "id": "a6269e9e-f0b9-48e8-b35f-55b2b397be19",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The angles of a triangle are $50^\\circ$, $60^\\circ$, and $z^\\circ$. Find $z$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "Sum of angles in a triangle is $180^\\circ$. $50 + 60 + z = 180$, so $110 + z = 180$, giving $z = 70$."
+  },
+  {
+    "id": "7f301578-65b1-471a-ba5f-5cba46c8af09",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is the sum of the interior angles of a pentagon?",
+    "options": [
+      "$360^\\circ$",
+      "$540^\\circ$",
+      "$720^\\circ$",
+      "$1080^\\circ$"
+    ],
+    "correctAnswer": "$540^\\circ$",
+    "explanation": "Use the formula $(n-2) \\times 180^\\circ$. For a pentagon, $n=5$, so $(5-2) \\times 180^\\circ = 3 \\times 180^\\circ = 540^\\circ$."
+  },
+  {
+    "id": "df8cd463-98a0-405f-acf0-45c59d2543d2",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the sum of the interior angles of a regular octagon in degrees. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "1080",
+    "explanation": "An octagon has 8 sides. Sum = $(8-2) \\times 180^\\circ = 6 \\times 180^\\circ = 1080^\\circ$."
+  },
+  {
+    "id": "38047665-1a28-4e4c-b54b-b57659274b40",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is the size of each interior angle of a regular hexagon?",
+    "options": [
+      "$108^\\circ$",
+      "$120^\\circ$",
+      "$135^\\circ$",
+      "$140^\\circ$"
+    ],
+    "correctAnswer": "$120^\\circ$",
+    "explanation": "Sum of interior angles of a hexagon is $(6-2) \\times 180^\\circ = 720^\\circ$. Each angle = $720^\\circ / 6 = 120^\\circ$."
+  },
+  {
+    "id": "d62e6c04-9bdb-49f9-baa2-aba06fdf487d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following quadrilaterals has all four sides equal and all angles as right angles?",
+    "options": [
+      "Trapezium",
+      "Parallelogram",
+      "Square",
+      "Kite"
+    ],
+    "correctAnswer": "Square",
+    "explanation": "A square is defined by having four equal sides and four $90^\\circ$ interior angles."
+  },
+  {
+    "id": "d7bc9ea6-f7bc-411b-8b20-079e7f60dec9",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The interior angles of a quadrilateral are $85^\\circ$, $95^\\circ$, $100^\\circ$, and $w^\\circ$. Find $w$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "80",
+    "explanation": "The sum of interior angles in a quadrilateral is $360^\\circ$. $85 + 95 + 100 + w = 360$, so $280 + w = 360$, giving $w = 80$."
+  },
+  {
+    "id": "4a61b76b-d02b-44f0-9bac-b6d22f98f504",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Two vertically opposite angles are given as $(3x)^\\circ$ and $120^\\circ$. Find the value of $x$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Vertically opposite angles are equal. So $3x = 120$. Dividing both sides by 3 gives $x = 40$."
+  },
+  {
+    "id": "9b4a2fa9-f565-4f8b-8387-fbc0207bb029",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a triangle, the exterior angle is $115^\\circ$ and one of the opposite interior angles is $55^\\circ$. Find the other opposite interior angle in degrees. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "An exterior angle of a triangle equals the sum of the two opposite interior angles. Let the missing angle be $y$. Then $55 + y = 115$, so $y = 60$."
+  },
+  {
+    "id": "11f6e990-24ee-4b34-9c2c-d1f08cf4dbb0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "When two parallel lines are cut by a transversal, consecutive interior angles are:",
+    "options": [
+      "Equal",
+      "Complementary",
+      "Supplementary",
+      "Right angles"
+    ],
+    "correctAnswer": "Supplementary",
+    "explanation": "Consecutive interior angles (or co-interior angles) between parallel lines add up to $180^\\circ$, which means they are supplementary."
+  },
+  {
+    "id": "09c4306d-957a-4cc6-961a-319a5731f46d",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two parallel lines are cut by a transversal. If one consecutive interior angle is $70^\\circ$, find the other consecutive interior angle in degrees. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "110",
+    "explanation": "Consecutive interior angles are supplementary ($180^\\circ$). Therefore, $180 - 70 = 110$."
+  },
+  {
+    "id": "5c9bdfe6-ff3b-40fe-b007-60817110c9f8",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An exterior angle of a regular polygon is $40^\\circ$. How many sides does the polygon have?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The sum of exterior angles of any convex polygon is $360^\\circ$. Number of sides = $360 / 40 = 9$."
+  },
+  {
+    "id": "15680c23-7bac-4ed8-83b4-2183dc06da3b",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the number of sides of a regular polygon whose interior angle is $135^\\circ$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "The exterior angle is $180 - 135 = 45^\\circ$. The number of sides is $360 / 45 = 8$."
+  },
+  {
+    "id": "45171ee4-6102-493e-a543-3196f6d95042",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following properties belongs strictly to a rhombus and not to a rectangle?",
+    "options": [
+      "All four sides are equal",
+      "Opposite sides are parallel",
+      "Diagonals bisect each other",
+      "Opposite angles are equal"
+    ],
+    "correctAnswer": "All four sides are equal",
+    "explanation": "A rhombus has all four sides equal in length, whereas a rectangle has only opposite sides equal."
+  },
+  {
+    "id": "5da965a4-afee-4779-a65f-80beba4b8f5d",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In an isosceles triangle, the vertex angle is $50^\\circ$. Find the size of one of the base angles in degrees. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "65",
+    "explanation": "The sum of angles in a triangle is $180^\\circ$. The two base angles are equal. Let a base angle be $b$. Then $50 + 2b = 180$, $2b = 130$, so $b = 65$."
+  },
+  {
+    "id": "53a1711e-9079-46ec-8d51-c41783ec4a28",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the sum of the interior angles of a hexagon in degrees. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "720",
+    "explanation": "The formula for the sum of interior angles is $(n - 2) \\times 180^\\circ$. For a hexagon ($n = 6$), $(6 - 2) \\times 180 = 4 \\times 180 = 720$."
+  }
+]

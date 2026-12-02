@@ -1,0 +1,26 @@
+{
+  "title": "Mastering Indices for SS1",
+  "contentMarkdown": "Ever tried to share ₦10,000 among friends in the market and wished there was a shorter way to write repeated multiplication? That is what indices do for us in mathematics! ## Key ideas - An index (plural: indices) is the power or exponent written above a number, like the $3$ in $2^3$. - The big number at the bottom is called the base, and the small number at the top is the index or power. - Indices make it easy to multiply and divide very large or very small numbers. ## How to do it - Step 1: Identify the base and the power in your expression. - Step 2: Apply the correct law of indices based on whether you are multiplying, dividing, or raising to another power. Remember that $a^m \\times a^n = a^{m+n}$ and $a^m \\div a^n = a^{m-n}$. - Step 3: Handle special cases like zero power (any number to power zero is $1$), negative powers (which flip the fraction), and fractional powers (which mean roots). - Step 4: Evaluate your final numbers carefully to get the answer. ## Common mistakes - Adding powers when multiplying terms with different bases, like $2^3 \\times 3^2$. The bases must be the same! - Forgetting that any non-zero number raised to the power of zero is $1$, not $0$. - Getting confused by negative indices and thinking $-2^3$ is the same as $2^{-3}$. ## Quick check - What is the value of $5^0$? [1] - Simplify $2^3 \\times 2^2$. [$32$]",
+  "workedExamples": [
+    {
+      "problem": "Simplify $3^2 \\times 3^4$",
+      "steps": [
+        "Identify that the bases are the same, which is $3$.",
+        "Use the multiplication law: add the powers $2 + 4$.",
+        "Write the new expression as $3^6$.",
+        "Evaluate $3 \\times 3 \\times 3 \\times 3 \\times 3 \\times 3$ to get $729$."
+      ],
+      "answer": "729"
+    },
+    {
+      "problem": "Evaluate $8^{\\frac{2}{3}}$",
+      "steps": [
+        "Rewrite the fractional index as a root and a power: $(^3\\sqrt{8})^2$.",
+        "Find the cube root of $8$, which is $2$ because $2 \\times 2 \\times 2 = 8$.",
+        "Substitute the cube root back into the expression: $(2)^2$.",
+        "Evaluate $2^2$ to get $4$."
+      ],
+      "answer": "4"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "ab75020b-4e1e-4754-a6cd-326af3d91677",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $3^0$.",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "9"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Any non-zero number raised to the power of zero is equal to 1. Therefore, $3^0 = 1$."
+  },
+  {
+    "id": "43164933-b5b2-42db-a5e1-26dd7382225f",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $5^{-2}$ as a fraction in its simplest form. Give your answer as a single fraction like 1/25.",
+    "options": [],
+    "correctAnswer": "1/25",
+    "explanation": "A negative index means the reciprocal of the base with a positive index. So, $5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$."
+  },
+  {
+    "id": "e8e71256-b4aa-48c8-8618-ce863cd45de5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $2^3 \\times 2^4$.",
+    "options": [
+      "$2^{12}$",
+      "$2^7$",
+      "$4^7$",
+      "$2^1$"
+    ],
+    "correctAnswer": "$2^7$",
+    "explanation": "When multiplying expressions with the same base, add the indices: $2^{3+4} = 2^7$."
+  },
+  {
+    "id": "8fff76dc-f073-422a-ab92-a5c81f880feb",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $16^{1/2}$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "A fractional index of $1/2$ means the square root. The square root of 16 is 4."
+  },
+  {
+    "id": "7e28453e-09e2-4f70-a8bf-bc4a5f87fc9e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the expression $\\frac{7^5}{7^2}$.",
+    "options": [
+      "$7^3$",
+      "$7^7$",
+      "$7^{2.5}$",
+      "$1^3$"
+    ],
+    "correctAnswer": "$7^3$",
+    "explanation": "When dividing terms with the same base, subtract the exponent of the denominator from the numerator: $7^{5-2} = 7^3$."
+  },
+  {
+    "id": "11b854bd-ca70-4532-abf1-9b5879f7cab8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $(2x^3)^3$.",
+    "options": [
+      "$6x^9$",
+      "$8x^6$",
+      "$8x^9$",
+      "$2x^9$"
+    ],
+    "correctAnswer": "$8x^9$",
+    "explanation": "Apply the power to both the coefficient and the variable: $2^3 \\times (x^3)^3 = 8x^{3 \\times 3} = 8x^9$."
+  },
+  {
+    "id": "1bf81f6d-91d0-4002-a626-f941644d3068",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $27^{2/3}$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "First find the cube root of 27, which is 3, then square the result. $3^2 = 9$."
+  },
+  {
+    "id": "6938e381-ddac-4684-a22c-ec2ad9cf4f81",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ if $2^x = 32$.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Express 32 as a power of 2: $32 = 2^5$. Therefore, by comparing indices, $x = 5$."
+  },
+  {
+    "id": "63b3281d-21c8-4fc5-8b93-1103cf569152",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Simplify $\\frac{3^{-2} \\times 3^5}{3^2}$ and give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Combine the numerator using laws of indices: $3^{-2+5} = 3^3$. Then divide by the denominator: $\\frac{3^3}{3^2} = 3^{3-2} = 3^1 = 3$."
+  },
+  {
+    "id": "7c7b7a7b-5eb0-453a-97e1-24f456345684",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $( \\frac{8}{27} )^{-1/3}$.",
+    "options": [
+      "\\frac{2}{3}",
+      "\\frac{3}{2}",
+      "-\\frac{2}{3}",
+      "-\\frac{3}{2}"
+    ],
+    "correctAnswer": "\\frac{3}{2}",
+    "explanation": "The negative sign inverts the fraction: $( \\frac{27}{8} )^{1/3}$. Then the cube root of 27 is 3 and of 8 is 2, giving $\\frac{3}{2}$."
+  },
+  {
+    "id": "44348105-b05b-4fd5-901b-6c0f99a4efa1",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve for $x$ in the equation $3^{2x-1} = 27$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Rewrite 27 as $3^3$. So $3^{2x-1} = 3^3$. Equate the powers: $2x - 1 = 3$. Then $2x = 4$, which means $x = 2$."
+  },
+  {
+    "id": "d9a181ca-a419-4c61-891f-f1152e0bcc86",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{2^{n+1} \\times 4^n}{8^n}$.",
+    "options": [
+      "$2^n$",
+      "2",
+      "$4^n$",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Express all bases as 2: $4^n = (2^2)^n = 2^{2n}$ and $8^n = (2^3)^n = 2^{3n}$. The expression becomes $\\frac{2^{n+1} \\times 2^{2n}}{2^{3n}} = \\frac{2^{3n+1}}{2^{3n}} = 2^{3n+1 - 3n} = 2^1 = 2$."
+  },
+  {
+    "id": "62b1c877-7101-4ff7-921e-e3b06f21d8c4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ that satisfies $4^x - 5(2^x) + 4 = 0$.",
+    "options": [
+      "0 or 1",
+      "1 or 2",
+      "0 or 2",
+      "-1 or 2"
+    ],
+    "correctAnswer": "0 or 2",
+    "explanation": "Let $p = 2^x$. Then $4^x = (2^x)^2 = p^2$. The equation becomes $p^2 - 5p + 4 = 0$. Factorizing gives $(p - 1)(p - 4) = 0$, so $p = 1$ or $p = 4$. If $2^x = 1$, $x = 0$. If $2^x = 4$, $x = 2$. Thus $x = 0$ or $2$."
+  },
+  {
+    "id": "247cfc33-4201-4049-b2c8-428b02453f93",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $10^0$?",
+    "options": [
+      "0",
+      "1",
+      "10",
+      "-1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Any non-zero number raised to the power of zero is equal to 1. Therefore, $10^0 = 1$."
+  },
+  {
+    "id": "c99f658b-8681-4648-961e-9370ee751e28",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $4^{-1}$ as a fraction in its simplest form. Give your answer as a single fraction like 1/4.",
+    "options": [],
+    "correctAnswer": "1/4",
+    "explanation": "Using the negative index law, $a^{-n} = \\frac{1}{a^n}$. Thus, $4^{-1} = \\frac{1}{4^1} = \\frac{1}{4}$."
+  },
+  {
+    "id": "8080b911-2b2f-45e4-bfe6-fe86a27307fd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $a^4 \\times a^3$.",
+    "options": [
+      "a^7",
+      "a^12",
+      "a",
+      "7a"
+    ],
+    "correctAnswer": "a^7",
+    "explanation": "When multiplying terms with the same base, add the indices: $a^m \\times a^n = a^{m+n}$. So, $a^4 \\times a^3 = a^{4+3} = a^7$."
+  },
+  {
+    "id": "de04ac1b-33ed-4224-9c96-174397b5c8a0",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $8^{1/3}$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "A fractional index represents a root: $8^{1/3} = \\sqrt[3]{8} = 2$ because $2 \\times 2 \\times 2 = 8$."
+  },
+  {
+    "id": "095e1745-6a27-4cbf-afbe-28ddb6a8e46a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify the expression $\\frac{9^4}{9^2}$.",
+    "options": [
+      "9^2",
+      "9^6",
+      "9^8",
+      "1^2"
+    ],
+    "correctAnswer": "9^2",
+    "explanation": "When dividing terms with the same base, subtract the denominator's index from the numerator's index: $9^{4-2} = 9^2$."
+  },
+  {
+    "id": "8bc61d1c-7a2b-4fec-92a8-3625a3da1b18",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $(3x^2)^3$.",
+    "options": [
+      "9x^6",
+      "27x^6",
+      "3x^6",
+      "27x^5"
+    ],
+    "correctAnswer": "27x^6",
+    "explanation": "Cube both the coefficient and the variable: $3^3 \\cdot (x^2)^3 = 27x^{2 \\times 3} = 27x^6$."
+  },
+  {
+    "id": "5f599e20-4422-4ba0-911b-f232908ea057",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $32^{3/5}$. Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "First find the fifth root of 32, then cube the result: $32^{1/5} = 2$, and $2^3 = 8$."
+  },
+  {
+    "id": "99f48864-48e7-4b0e-93a0-ceda364c08c5",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ if $3^x = 81$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Express 81 with a base of 3: $81 = 3^4$. Equating the exponents gives $x = 4$."
+  },
+  {
+    "id": "d445d4e7-f66a-4f88-8a88-1a0806b449ff",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{2^{-1} \\times 2^4}{2^2}$ and give your answer as a single integer.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Combine the numerator using the addition law: $2^{-1+4} = 2^3 = 8$. Then divide by the denominator: $\\frac{8}{2^2} = \\frac{8}{4} = 2$."
+  },
+  {
+    "id": "2eac083c-3c72-492e-becf-25599b812bc6",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate $( \\frac{27}{64} )^{-2/3}$. Give your answer as a single fraction in its lowest terms like 16/9.",
+    "options": [],
+    "correctAnswer": "16/9",
+    "explanation": "Invert the fraction to make the index positive: $( \\frac{64}{27} )^{2/3}$. Cube root both numerator and denominator: $(\\frac{4}{3})^2 = \\frac{16}{9}$."
+  },
+  {
+    "id": "d918b81d-e8d4-43e4-809f-7f53afe218f3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve for $x$ in the equation $2^{3x-2} = 32$.",
+    "options": [
+      "1",
+      "2",
+      "7/3",
+      "5"
+    ],
+    "correctAnswer": "7/3",
+    "explanation": "Rewrite 32 as $2^5$. So $3x - 2 = 5$, which gives $3x = 7$ and $x = \\frac{7}{3}$."
+  },
+  {
+    "id": "81cfb269-570e-4e1a-b3bb-7e78c75df986",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Simplify $\\frac{3^{n+2} \times 9^n}{27^n}$ and give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "Express all bases as powers of 3: $\\frac{3^{n+2} \\times (3^2)^n}{(3^3)^n} = \\frac{3^{n+2} \\times 3^{2n}}{3^{3n}} = \\frac{3^{3n+2}}{3^{3n}} = 3^2 = 9$."
+  }
+]

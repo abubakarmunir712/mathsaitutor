@@ -1,0 +1,37 @@
+{
+  "title": "Whole Numbers: The Four Operations",
+  "contentMarkdown": "Knowing how to add, subtract, multiply, and divide whole numbers is like knowing how to count your change after buying plantain and groundnut at the Oshodi market. ## Key ideas - Every digit in a whole number has a place value, from units to millions. - Addition and subtraction must always line up by place value, starting from the right. - Multiplication is repeated addition, and long multiplication helps us multiply big numbers step by step. - Division shares a total into equal parts, and long division breaks it down chunk by chunk. - BODMAS tells us which operation to do first when we have a mix of them: Brackets, Orders, Division, Multiplication, Addition, Subtraction. ## How to do it 1. To add or subtract, write the numbers vertically so that units are under units, tens under tens, and hundreds under hundreds. 2. Carry over when an addition column goes past 9, or borrow when a subtraction column is too small. 3. To multiply large numbers, multiply the top number by each digit of the bottom number from right to left, then add your partial products. 4. To divide using long division, see how many times the divisor fits into the first part of the dividend, write the result on top, subtract, and bring down the next digit. 5. When solving a mixed sum, always follow BODMAS to avoid mistakes. ## Common mistakes - Lining up numbers from the left instead of the right when adding or subtracting. - Forgetting to carry over or borrow properly, which spoils the final answer. - Doing addition before multiplication in a long sum that does not have brackets. ## Quick check 1. What is $450 + 235$? [685] 2. What is $12 - 3 \times 2$? [6]",
+  "workedExamples": [
+    {
+      "problem": "Add $3,421$ and $1,568$.",
+      "steps": [
+        "Write the numbers vertically aligning the place values.",
+        "Add the units: $1 + 8 = 9$.",
+        "Add the tens: $2 + 6 = 8$.",
+        "Add the hundreds: $4 + 5 = 9$.",
+        "Add the thousands: $3 + 1 = 4$."
+      ],
+      "answer": "$4,989$"
+    },
+    {
+      "problem": "Multiply $24$ by $13$.",
+      "steps": [
+        "Multiply $24$ by the units digit $3$: $24 \times 3 = 72$.",
+        "Multiply $24$ by the tens digit $1$ (which is $10$): $24 \times 10 = 240$.",
+        "Add the two results together: $72 + 240 = 312$."
+      ],
+      "answer": "$312$"
+    },
+    {
+      "problem": "Simplify $15 + 10 \times 2 - 5$ using BODMAS.",
+      "steps": [
+        "Identify the operations: addition, multiplication, subtraction.",
+        "Perform multiplication first according to BODMAS: $10 \times 2 = 20$.",
+        "Rewrite the expression: $15 + 20 - 5$.",
+        "Perform addition and subtraction from left to right: $15 + 20 = 35$.",
+        "Finally, subtract $5$: $35 - 5 = 30$."
+      ],
+      "answer": "$30$"
+    }
+  ]
+}

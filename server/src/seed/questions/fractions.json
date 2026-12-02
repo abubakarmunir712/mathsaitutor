@@ -1,0 +1,297 @@
+[
+  {
+    "id": "70209b15-4ead-4087-861d-1b5b53bfed04",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following is an improper fraction?",
+    "options": [
+      "$3/4$",
+      "$5/5$",
+      "$7/4$",
+      "$1/2$"
+    ],
+    "correctAnswer": "$7/4$",
+    "explanation": "An improper fraction has a numerator greater than or equal to its denominator. In $7/4$, 7 is greater than 4."
+  },
+  {
+    "id": "02112003-c769-4412-8406-b9d8b239b470",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Simplify the fraction $24/36$ to its lowest terms. Write the numerator only.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Find the highest common factor of 24 and 36, which is 12. Divide both by 12 to get $2/3$. The numerator is 2."
+  },
+  {
+    "id": "d3c59e6d-bce2-4c3c-b6db-a84f15fc5613",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the missing number in the equivalent fraction: $\\frac{3}{5} = \\frac{x}{20}$",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "25"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Multiply the numerator and denominator by 4 because $20 \\div 5 = 4$. So, $3 \\times 4 = 12$."
+  },
+  {
+    "id": "37fcfc3d-ec8d-4753-b3ca-c4a8ec1fc877",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{2}{3} + \\frac{1}{4}$",
+    "options": [
+      "$\\frac{3}{7}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{11}{12}$",
+      "$\\frac{3}{4}$"
+    ],
+    "correctAnswer": "$\\frac{11}{12}$",
+    "explanation": "The LCM of 3 and 4 is 12. $\\frac{2}{3} = \\frac{8}{12}$ and $\\frac{1}{4} = \\frac{3}{12}$. Adding them gives $\\frac{8+3}{12} = \\frac{11}{12}$."
+  },
+  {
+    "id": "87cae731-e408-44aa-9dc1-f32747f802ea",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Subtract $1 \\frac{1}{5}$ from $3 \\frac{3}{5}$. Write your answer as an improper fraction in its simplest form, e.g. 12/5.",
+    "options": [],
+    "correctAnswer": "12/5",
+    "explanation": "Convert to improper fractions: $18/5 - 6/5 = 12/5$."
+  },
+  {
+    "id": "669aa944-aa40-4e32-94b8-e54a7dc0fefa",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Multiply $\\frac{3}{4}$ by $\\frac{8}{9}$ and give your answer in the simplest form.",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{27}{32}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctAnswer": "$\\frac{2}{3}$",
+    "explanation": "Multiply numerators and denominators: $\\frac{3 \\times 8}{4 \\times 9} = \\frac{24}{36}$. Simplifying by 12 gives $\\frac{2}{3}$."
+  },
+  {
+    "id": "270fb9c0-eb9f-48d3-9fdd-d09d018d004e",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\frac{4}{5} \\div \\frac{8}{15}$. Write your answer as a mixed number or whole number if possible, or improper fraction like 3/2.",
+    "options": [],
+    "correctAnswer": "3/2",
+    "explanation": "Flip the second fraction and multiply: $\\frac{4}{5} \\times \\frac{15}{8} = \\frac{60}{40} = \\frac{3}{2}$."
+  },
+  {
+    "id": "b5a30b7d-360a-4697-bf86-ecc65574566e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Emeka ate $\\frac{1}{4}$ of a loaf of bread and his sister Ada ate $\\frac{1}{2}$ of it. What fraction of the loaf did they eat altogether?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctAnswer": "$\\frac{3}{4}$",
+    "explanation": "Add the fractions: $\\frac{1}{4} + \\frac{1}{2} = \\frac{1}{4} + \\frac{2}{4} = \\frac{3}{4}$."
+  },
+  {
+    "id": "6b2560e7-a58d-4be4-abdc-a267c7e3d3b9",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A trader in Balogun market had $\\24000$ Naira. She spent $\\frac{3}{8}$ of it on transport and food. How much money did she have left?",
+    "options": [
+      "$\\ 9000$",
+      "$\\ 15000$",
+      "$\\ 16000$",
+      "$\\ 6000$"
+    ],
+    "correctAnswer": "$\\ 15000$",
+    "explanation": "She spent $\\frac{3}{8}$ of $\\24000$ which is $\\9000$. The money left is $\\24000 - 9000 = \\15000$."
+  },
+  {
+    "id": "230cba08-ab03-4bb7-824d-6391427f3f93",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\left( \\frac{3}{4} + \\frac{1}{2} \\right) \\times \\frac{4}{5}$. Write the answer as a fraction like 1/1.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "First find the sum in brackets: $\\frac{3}{4} + \\frac{2}{4} = \\frac{5}{4}$. Then multiply: $\\frac{5}{4} \\times \\frac{4}{5} = 1$."
+  },
+  {
+    "id": "918948b4-00bc-48ba-a93c-af1161523962",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $2 \\frac{1}{3} \\div 1 \\frac{3}{4}$ as a simplified fraction.",
+    "options": [],
+    "correctAnswer": "4/3",
+    "explanation": "Convert to improper fractions: $\\frac{7}{3} \\div \\frac{7}{4}$. Multiply by reciprocal: $\\frac{7}{3} \\times \\frac{4}{7} = \\frac{4}{3}$."
+  },
+  {
+    "id": "9a441336-f99b-413d-a383-98e2c304ed13",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Mrs. Okoro used $\\frac{2}{5}$ of her plot of land to plant maize and $\\frac{1}{3}$ to plant cassava. What fraction of the land is still unused?",
+    "options": [
+      "$\\frac{4}{15}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{11}{15}$",
+      "$\\frac{1}{5}$"
+    ],
+    "correctAnswer": "$\\frac{4}{15}$",
+    "explanation": "Total used is $\\frac{2}{5} + \\frac{1}{3} = \\frac{6+5}{15} = \\frac{11}{15}$. Unused land is $1 - \\frac{11}{15} = \\frac{4}{15}$."
+  },
+  {
+    "id": "e5d7925b-a1fb-47c2-80b3-1a1e4efdb499",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write down the numerator of the fraction $\\frac{17}{23}$.",
+    "options": [],
+    "correctAnswer": "17",
+    "explanation": "The numerator is the top number of a fraction, which is 17."
+  },
+  {
+    "id": "a671e80e-5ed0-4b15-af88-0f73c8377125",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following fractions is a proper fraction?",
+    "options": [
+      "\\frac{7}{4}",
+      "\\frac{5}{5}",
+      "\\frac{3}{8}",
+      "\\frac{12}{9}"
+    ],
+    "correctAnswer": "\\frac{3}{8}",
+    "explanation": "A proper fraction is one where the numerator is less than the denominator. In \\frac{3}{8}, 3 is less than 8."
+  },
+  {
+    "id": "506a290a-09b5-489a-8f94-c0fdce2f3542",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Convert the mixed number $2 \\frac{3}{4}$ into an improper fraction. Write your answer in the form a/b.",
+    "options": [],
+    "correctAnswer": "11/4",
+    "explanation": "Multiply the whole number 2 by the denominator 4 to get 8, then add the numerator 3 to get 11. Put this over the denominator 4 to get 11/4."
+  },
+  {
+    "id": "6d2ef72a-ce58-4df4-9ffe-174643380949",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which fraction is equivalent to $\\frac{2}{3}$?",
+    "options": [
+      "\\frac{4}{9}",
+      "\\frac{6}{9}",
+      "\\frac{3}{4}",
+      "\\frac{5}{8}"
+    ],
+    "correctAnswer": "\\frac{6}{9}",
+    "explanation": "Multiply both the numerator and the denominator of \\frac{2}{3} by 3 to get \\frac{2\\times 3}{3\\times 3} = \\frac{6}{9}."
+  },
+  {
+    "id": "aea11a87-ec92-4662-9324-7e369b0f1507",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Express $\\frac{18}{24}$ in its lowest terms. Write the numerator only.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Divide both the numerator and the denominator by their highest common factor, which is 6. 18 \\div 6 = 3 and 24 \\div 6 = 4, giving \\frac{3}{4}. The numerator is 3."
+  },
+  {
+    "id": "026781e4-6675-4e95-8b7b-050c34a901f9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{5}{6} - \\frac{1}{3}$ and leave your answer in its simplest form.",
+    "options": [
+      "\\frac{1}{2}",
+      "\\frac{4}{3}",
+      "\\frac{2}{3}",
+      "\\frac{1}{6}"
+    ],
+    "correctAnswer": "\\frac{1}{2}",
+    "explanation": "Find the LCM of 6 and 3, which is 6. \\frac{5}{6} - \\frac{2}{6} = \\frac{3}{6}. Simplifying \\frac{3}{6} gives \\frac{1}{2}."
+  },
+  {
+    "id": "54aaf40c-a256-4360-b072-ad9ce956cc85",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $4 \\frac{1}{2} + 2 \\frac{3}{4}$ as a mixed number. Write your answer in the form a b/c using a space between the whole number and fraction, e.g., 7 1/4.",
+    "options": [],
+    "correctAnswer": "7 1/4",
+    "explanation": "Add the whole numbers: 4 + 2 = 6. Add the fractions: \\frac{1}{2} + \\frac{3}{4} = \\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4} = 1 \\frac{1}{4}. Combine them: 6 + 1 \\frac{1}{4} = 7 \\frac{1}{4}."
+  },
+  {
+    "id": "2dec721f-91d2-40bb-b4c5-1db0e4126b05",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the product of $1 \\frac{1}{3}$ and $\\frac{9}{10}$ in its simplest form.",
+    "options": [
+      "\\frac{6}{5}",
+      "\\frac{9}{10}",
+      "\\frac{3}{4}",
+      "\\frac{5}{6}"
+    ],
+    "correctAnswer": "\\frac{6}{5}",
+    "explanation": "Convert $1 \\frac{1}{3}$ to an improper fraction: $\\frac{4}{3}$. Then multiply by $\\frac{9}{10}$: $\\frac{4}{3} \\times \\frac{9}{10} = \\frac{36}{30} = \\frac{6}{5}$."
+  },
+  {
+    "id": "3194ebe3-b4cc-4b15-97d3-49556c8e9475",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\frac{7}{12} \\div \\frac{14}{15}$ as a simplified fraction in the form a/b.",
+    "options": [],
+    "correctAnswer": "5/8",
+    "explanation": "Invert the divisor and multiply: \\frac{7}{12} \\times \\frac{15}{14} = \\frac{7 \\times 15}{12 \\times 14} = \\frac{1 \\times 5}{4 \\times 2} = \\frac{5}{8}."
+  },
+  {
+    "id": "a5c5bd88-d2cb-4975-a27f-3dd43ef514e2",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bola had ₦6000. She spent $\\frac{1}{3}$ of it on a basket of tomatoes and $\\frac{1}{4}$ of the remainder on garri. How much money did she have left?",
+    "options": [
+      "₦3000",
+      "₦2500",
+      "₦4000",
+      "₦3500"
+    ],
+    "correctAnswer": "₦3000",
+    "explanation": "Tomatoes cost \\frac{1}{3} \\times 6000 = ₦2000. Remainder is 6000 - 2000 = ₦4000. Garri cost \\frac{1}{4} \\times 4000 = ₦1000. Money left is 4000 - 1000 = ₦3000."
+  },
+  {
+    "id": "3a24b0eb-cbb2-4fb8-8e68-451941da5081",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A basket contains oranges. $\\frac{2}{7}$ of them are bad, $\\frac{1}{2}$ of the remainder are ripe, and the rest are unripe. What fraction of the total oranges are unripe?",
+    "options": [
+      "\\frac{5}{14}",
+      "\\frac{3}{14}",
+      "\\frac{1}{7}",
+      "\\frac{9}{14}"
+    ],
+    "correctAnswer": "\\frac{5}{14}",
+    "explanation": "Bad oranges = \\frac{2}{7}, so remainder is 1 - \\frac{2}{7} = \\frac{5}{7}. Ripe oranges = \\frac{1}{2} \\times \\frac{5}{7} = \\frac{5}{14}. Unripe oranges = \\frac{5}{7} - \\frac{5}{14} = \\frac{10}{14} - \\frac{5}{14} = \\frac{5}{14}."
+  },
+  {
+    "id": "cf40529a-c3a7-49f0-ac31-b0f456b034ee",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the missing number: $\\frac{5}{7} = \\frac{25}{y}$. What is the value of y?",
+    "options": [],
+    "correctAnswer": "35",
+    "explanation": "The numerator 5 is multiplied by 5 to get 25. Therefore, multiply the denominator 7 by 5 to get y = 35."
+  },
+  {
+    "id": "75f99263-03fb-4ba7-90b8-bc9a286ea159",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a JSS1 class of 40 students, $\\frac{3}{5}$ are girls. How many boys are in the class?",
+    "options": [
+      "24",
+      "16",
+      "20",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Fraction of boys = 1 - \\frac{3}{5} = \\frac{2}{5}. Number of boys = \\frac{2}{5} \\times 40 = 2 \\times 8 = 16."
+  }
+]

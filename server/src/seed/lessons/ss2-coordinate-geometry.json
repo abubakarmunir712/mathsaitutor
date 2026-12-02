@@ -1,0 +1,40 @@
+{
+  "title": "Straight Lines and Coordinate Geometry",
+  "contentMarkdown": "Knowing how straight lines work on a graph helps you calculate distances and plan routes from Ikeja to Victoria Island like a pro surveyor! ## Key ideas - The gradient $m$ tells you how steep a line is, calculated as $\\frac{\\text{change in } y}{\\text{change in } x}$. - The y-intercept is where the line crosses the vertical y-axis, and the x-intercept is where it crosses the horizontal x-axis. - The equation of a straight line is written as $y = mx + c$, where $m$ is the gradient and $c$ is the y-intercept. - Parallel lines have the exact same gradient, while perpendicular lines have gradients that multiply to give $-1$. - The midpoint is the exact middle point between two coordinates. ## How to do it - Step 1: To find the gradient between two points $(x_1, y_1)$ and $(x_2, y_2)$, use the formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$. - Step 2: To find the equation of a line, substitute your gradient $m$ and a given point $(x, y)$ into $y = mx + c$ to find $c$. - Step 3: To find the distance between two points, use $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. - Step 4: To find the midpoint, add the x-coordinates and divide by 2, then do the same for the y-coordinates: $(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2})$. ## Common mistakes - Mixing up the $x$ and $y$ changes when finding the gradient, writing $\\frac{\\text{change in } x}{\\text{change in } y}$ instead. - Forgetting that perpendicular gradients are negative reciprocals, like using $2$ instead of $-\\frac{1}{2}$. - Forgetting the square root sign when calculating the distance between two points. ## Quick check - What is the gradient of the line passing through $(1, 2)$ and $(3, 6)$? [2] - What is the midpoint of the line segment joining $(0, 0)$ and $(4, 6)$? [(2, 3)]",
+  "workedExamples": [
+    {
+      "problem": "Find the gradient of the straight line passing through the points $(2, 3)$ and $(4, 7)$.",
+      "steps": [
+        "Identify the coordinates: $(x_1, y_1) = (2, 3)$ and $(x_2, y_2) = (4, 7)$.",
+        "Write the gradient formula: $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+        "Substitute the values into the formula: $m = \\frac{7 - 3}{4 - 2}$.",
+        "Simplify the numerator and denominator: $m = \\frac{4}{2}$.",
+        "Calculate the final answer: $m = 2$."
+      ],
+      "answer": "2"
+    },
+    {
+      "problem": "Find the midpoint of the line segment joining $(-1, 4)$ and $(5, 8)$.",
+      "steps": [
+        "Identify the coordinates: $(x_1, y_1) = (-1, 4)$ and $(x_2, y_2) = (5, 8)$.",
+        "Write the midpoint formula: $(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2})$.",
+        "Substitute the x-values and y-values: $(\\frac{-1 + 5}{2}, \\frac{4 + 8}{2})$.",
+        "Simplify both coordinates: $(\\frac{4}{2}, \\frac{12}{2})$.",
+        "Calculate the final coordinate: $(2, 6)$."
+      ],
+      "answer": "(2, 6)"
+    },
+    {
+      "problem": "Find the distance between the points $(1, 2)$ and $(4, 6)$.",
+      "steps": [
+        "Identify the coordinates: $(x_1, y_1) = (1, 2)$ and $(x_2, y_2) = (4, 6)$.",
+        "Write the distance formula: $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.",
+        "Substitute the values: $d = \\sqrt{(4 - 1)^2 + (6 - 2)^2}$.",
+        "Simplify inside the brackets: $d = \\sqrt{(3)^2 + (4)^2}$.",
+        "Square the numbers: $d = \\sqrt{9 + 16}$.",
+        "Add and take the square root: $d = \\sqrt{25} = 5$."
+      ],
+      "answer": "5"
+    }
+  ]
+}

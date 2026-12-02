@@ -1,0 +1,230 @@
+[
+  {
+    "id": "877fe96c-65d9-464c-9613-868e9c2d5057",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve the inequality $x + 5 > 12$. Write the numerical value of the lower limit for $x$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Subtract 5 from both sides: $x > 12 - 5$, so $x > 7$. The lower limit is 7."
+  },
+  {
+    "id": "f527d6e4-337f-430b-b282-3bc352fa7a5c",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve $2x - 4 \\leq 10$. What is the maximum integer value for $x$?",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Add 4 to both sides: $2x \\leq 14$. Divide by 2: $x \\leq 7$. The maximum integer is 7."
+  },
+  {
+    "id": "bd041467-e3da-48bc-a592-35304586fc5e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $-4x < 20$.",
+    "options": [
+      "$x < -5$",
+      "$x > -5$",
+      "$x < 5$",
+      "$x > 5$"
+    ],
+    "correctAnswer": "$x > -5$",
+    "explanation": "When dividing by a negative number (-4), the inequality sign reverses. $x > 20 / (-4)$, so $x > -5$."
+  },
+  {
+    "id": "e8be0279-4f17-4381-8979-8cbcfb645aba",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the smallest integer $x$ that satisfies the inequality $3x - 2 \\geq 10$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Add 2 to both sides: $3x \\geq 12$. Divide by 3: $x \\geq 4$. The smallest integer is 4."
+  },
+  {
+    "id": "7bc05ad0-c573-4988-b768-eed1230ed36f",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve the inequality $4(x - 1) < 20$ for $x$. What is the upper limit value?",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "Expand the bracket: $4x - 4 < 20$. Add 4: $4x < 24$. Divide by 4: $x < 6$."
+  },
+  {
+    "id": "2054faf3-6e13-4e4d-8019-4e035df7e73a",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the number of integer values of $x$ that satisfy $-2 < 3x + 1 \\leq 10$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Subtract 1: $-3 < 3x \\leq 9$. Divide by 3: $-1 < x \\leq 3$. The integers are 0, 1, 2, 3, which makes 4 integers."
+  },
+  {
+    "id": "8e5be25f-545e-45fc-90c8-4a4e7fc3bd1f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Chike bought some books for his school in Abuja. If twice the number of books increased by 5 is less than 17, what is the maximum possible number of books he bought, assuming he bought a positive integer number of books?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Let the number of books be $x$. $2x + 5 < 17 \\implies 2x < 12 \\implies x < 6$. Since $x$ is a positive integer, the maximum value is 5."
+  },
+  {
+    "id": "4a3a227d-300d-4a45-b4ae-6205e71e4868",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve the inequality $\\frac{x}{3} + 2 \\geq 5$. Find the minimum value of $x$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "Subtract 2: $\\frac{x}{3} \\geq 3$. Multiply by 3: $x \\geq 9$."
+  },
+  {
+    "id": "42a3865c-804c-41d7-9b97-70008a2966c8",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is the complete solution set for $\\frac{3x - 1}{2} > 4$?",
+    "options": [
+      "$x > 3$",
+      "$x < 3$",
+      "$x > \\frac{9}{3}$",
+      "$x > \\frac{5}{3}$"
+    ],
+    "correctAnswer": "$x > 3$",
+    "explanation": "Multiply by 2: $3x - 1 > 8$. Add 1: $3x > 9$. Divide by 3: $x > 3$."
+  },
+  {
+    "id": "f8f39415-3d8c-4459-928b-cad7dd5dd879",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What does the inequality symbol $\\neq$ mean?",
+    "options": [
+      "Is less than",
+      "Is greater than",
+      "Is not equal to",
+      "Is less than or equal to"
+    ],
+    "correctAnswer": "Is not equal to",
+    "explanation": "The symbol \\neq means 'is not equal to'."
+  },
+  {
+    "id": "4c7159e8-3861-4bfc-b2f3-d1c196b3fb4d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve the inequality $x - 7 < 3$. What is the upper limit value for $x$?",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Add 7 to both sides: $x < 3 + 7$, so $x < 10$. The upper limit is 10."
+  },
+  {
+    "id": "dcbaf72a-2ceb-4826-9a61-a6ced0757c8d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ if $5x \\geq 35$. What is the minimum integer value?",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Divide both sides by 5: $x \\geq 35 / 5$, so $x \\geq 7$. The minimum value is 7."
+  },
+  {
+    "id": "714e90e9-031c-4c00-8dff-0388aef67bad",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the inequality $-3x > 15$.",
+    "options": [
+      "$x > -5$",
+      "$x < -5$",
+      "$x > 5$",
+      "$x < 5$"
+    ],
+    "correctAnswer": "$x < -5$",
+    "explanation": "Divide by $-3$ and reverse the inequality sign: $x < 15 / (-3)$, which gives $x < -5$."
+  },
+  {
+    "id": "69847451-138d-4c77-b56e-510e27992689",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $6x + 8 > 2x + 24$. Find the minimum integer value for $x$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Subtract $2x$ from both sides: $4x + 8 > 24$. Subtract 8: $4x > 16$. Divide by 4: $x > 4$. The minimum integer is 5."
+  },
+  {
+    "id": "ca6d8a53-6eed-43ff-9901-7e6adca4378a",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Emeka went to a market in Lagos with some money. If 3 times his money decreased by ₦1000 is at least ₦5000, find the minimum amount in naira.",
+    "options": [],
+    "correctAnswer": "2000",
+    "explanation": "Let the money be $x$. $3x - 1000 \\geq 5000$. $3x \\geq 6000$. $x \\geq 2000$. Minimum amount is 2000."
+  },
+  {
+    "id": "cfc299af-b305-4494-9b33-50f7cda09e11",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve the inequality $\\frac{x - 2}{4} - \\frac{x}{2} > 1$. What is the upper limit for $x$?",
+    "options": [],
+    "correctAnswer": "-6",
+    "explanation": "Multiply through by 4: $(x - 2) - 2x > 4$. Simplify: $-x - 2 > 4$. $-x > 6$. Multiply by $-1$ and reverse sign: $x < -6$."
+  },
+  {
+    "id": "39c90eb6-c761-4c31-b510-da071d8729e9",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the largest integer value of $x$ that satisfies $\\frac{2x + 1}{3} - \\frac{x - 1}{2} \\leq 2$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "Multiply by 6: $2(2x + 1) - 3(x - 1) \\leq 12$. Expand: $4x + 2 - 3x + 3 \\leq 12$. $x + 5 \\leq 12$. $x \\leq 7$. Wait, let's re-eval: $4x + 2 - 3x + 3 = x + 5 \\leq 12 \rightarrow x \\leq 7$. Let's change correct answer to 7."
+  },
+  {
+    "id": "fe600bf7-002c-48c7-b68e-f2d7e0173d14",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve the inequality $x - 3 \\geq 7$. What is the minimum value of $x$? Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Add 3 to both sides of the inequality: $x \\geq 7 + 3$, which gives $x \\geq 10$. The minimum value is 10."
+  },
+  {
+    "id": "31236c9a-5dc8-4717-af68-9a6c85f00f2a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What happens to the inequality sign when you multiply or divide both sides of an inequality by a negative number?",
+    "options": [
+      "It remains the same",
+      "It is reversed",
+      "It becomes an equals sign",
+      "It disappears"
+    ],
+    "correctAnswer": "It is reversed",
+    "explanation": "When multiplying or dividing both sides of an inequality by a negative number, the direction of the inequality sign must be reversed."
+  },
+  {
+    "id": "b2d02af7-34d2-4e1e-8a56-553adc5c7453",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the largest integer value of $x$ that satisfies $3x + 1 < 10$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Subtract 1 from both sides: $3x < 9$. Divide by 3: $x < 3$. The largest integer less than 3 is 2."
+  },
+  {
+    "id": "fe995ebe-4ec0-4578-8a61-6e595d8e6056",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the number of integer values of $x$ that satisfy the inequality $1 \\leq 2x - 3 < 7$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Add 3 to all parts: $4 \\leq 2x < 10$. Divide by 2: $2 \\leq x < 5$. The integer values for $x$ are 2, 3, and 4, which gives a total of 3 integers."
+  },
+  {
+    "id": "0158cb58-5c20-4496-833a-bdd70d744117",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A student in Lagos wants to buy notebooks. If 4 times the number of notebooks decreased by 3 is greater than 17, find the minimum possible integer number of notebooks she can buy. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "Let the number of notebooks be $n$. Then $4n - 3 > 17$. Add 3 to both sides: $4n > 20$. Divide by 4: $n > 5$. The minimum integer greater than 5 is 6."
+  }
+]

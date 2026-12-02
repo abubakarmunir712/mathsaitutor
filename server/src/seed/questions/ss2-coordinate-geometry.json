@@ -1,0 +1,287 @@
+[
+  {
+    "id": "6365aa99-531b-4b59-acb0-0a5ede8adccd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the gradient of the straight line passing through the points P(2, 3) and Q(5, 12).",
+    "options": [
+      "3",
+      "1/3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Use the gradient formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Substituting the points: $m = \\frac{12 - 3}{5 - 2} = \\frac{9}{3} = 3$."
+  },
+  {
+    "id": "15d2e285-9ba7-4122-9670-d2b0b347dc76",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the y-intercept of the line given by the equation $y = 4x - 7$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-7",
+    "explanation": "Compare the equation with the slope-intercept form $y = mx + c$. The y-intercept $c$ is -7."
+  },
+  {
+    "id": "e0544db7-c2ce-477c-aaf1-a91cfc15e4cf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the midpoint of the line segment joining the points A(1, 4) and B(5, 8)?",
+    "options": [
+      "(3, 6)",
+      "(2, 3)",
+      "(4, 6)",
+      "(3, 4)"
+    ],
+    "correctAnswer": "(3, 6)",
+    "explanation": "Use the midpoint formula $\\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$. Midpoint = $\\left(\\frac{1 + 5}{2}, \\frac{4 + 8}{2}\\right) = (3, 6)$."
+  },
+  {
+    "id": "1cc76537-957e-42bb-9054-c4062ae920de",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate the distance between the points P(0, 0) and Q(3, 4). Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Use the distance formula $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. $d = \\sqrt{(3 - 0)^2 + (4 - 0)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+  },
+  {
+    "id": "5fca2323-25d0-4c07-8deb-3248ef275a2e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the equation of a straight line with gradient 2 that passes through the point (1, 5).",
+    "options": [
+      "$y = 2x + 3$",
+      "$y = 2x - 3$",
+      "$y = 2x + 5$",
+      "$y = 3x + 2$"
+    ],
+    "correctAnswer": "$y = 2x + 3$",
+    "explanation": "Use the point-slope form $y - y_1 = m(x - x_1)$. $y - 5 = 2(x - 1)$ which gives $y - 5 = 2x - 2$, so $y = 2x + 3$."
+  },
+  {
+    "id": "62f35be8-c8cd-4873-b0ac-df5d91c580ac",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the x-intercept of the line $3x - 4y = 12$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "The x-intercept occurs where $y = 0$. Substituting $y = 0$ gives $3x - 4(0) = 12$, so $3x = 12$ and $x = 4$."
+  },
+  {
+    "id": "afa95bab-a62b-42e7-ae1a-7637951f002e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A line passes through (-2, 5) and has a gradient of $-\\frac{1}{2}$. What is its equation in the form $ax + by + c = 0$?",
+    "options": [
+      "$x + 2y - 8 = 0$",
+      "$x - 2y + 12 = 0$",
+      "$x + 2y + 8 = 0$",
+      "$2x + y - 5 = 0$"
+    ],
+    "correctAnswer": "$x + 2y - 8 = 0$",
+    "explanation": "Using $y - y_1 = m(x - x_1)$, $y - 5 = -\\frac{1}{2}(x - (-2))$. Multiply by 2: $2y - 10 = -(x + 2)$, which simplifies to $x + 2y - 8 = 0$."
+  },
+  {
+    "id": "16bc468e-d793-4957-8ad3-c0a45d597c05",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the distance between the points A(-1, 2) and B(2, 6). Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Distance $d = \\sqrt{(2 - (-1))^2 + (6 - 2)^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+  },
+  {
+    "id": "76cea342-86d0-47dc-a2b8-8441d5d82f79",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the equation of the line passing through (2, 3) and parallel to the line $4x - 2y + 5 = 0$.",
+    "options": [
+      "$y = 2x - 1$",
+      "$y = 2x + 1$",
+      "$y = -2x + 7$",
+      "$y = \\frac{1}{2}x + 2$"
+    ],
+    "correctAnswer": "$y = 2x - 1$",
+    "explanation": "Rewrite $4x - 2y + 5 = 0$ as $2y = 4x + 5$ or $y = 2x + 2.5$, so gradient $m = 2$. Using point (2, 3): $y - 3 = 2(x - 2) \\implies y = 2x - 1$."
+  },
+  {
+    "id": "28695c6a-ecfb-49b7-829f-3fbc14a77b42",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The midpoint of the line segment joining (a, 4) and (3, b) is (5, 2). Find the value of $a$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Using the midpoint formula for the x-coordinate: $\\frac{a + 3}{2} = 5 \\implies a + 3 = 10 \\implies a = 7$."
+  },
+  {
+    "id": "f0a344c9-2a8c-4584-a778-5171e0c13856",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the equation of the perpendicular bisector of the line segment joining A(1, 2) and B(5, 4).",
+    "options": [
+      "$2x + y - 9 = 0$",
+      "$2x - y - 3 = 0$",
+      "$x + 2y - 10 = 0$",
+      "$x - 2y + 1 = 0$"
+    ],
+    "correctAnswer": "$2x + y - 9 = 0$",
+    "explanation": "Midpoint of AB is $(3, 3)$. Gradient of AB is $\\frac{4 - 2}{5 - 1} = \\frac{2}{4} = \\frac{1}{2}$. Perpendicular gradient is $-2$. Equation: $y - 3 = -2(x - 3) \\implies 2x + y - 9 = 0$."
+  },
+  {
+    "id": "802259b0-de7d-4d5f-b113-e061e4d5f711",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $k$ if the line passing through $(k, 2)$ and $(3, 6)$ has a gradient of $-2$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Gradient $m = \\frac{6 - 2}{3 - k} = -2 \\implies \\frac{4}{3 - k} = -2 \\implies 4 = -6 + 2k \\implies 2k = 10 \\implies k = 5$."
+  },
+  {
+    "id": "ece120cb-55ca-441b-b381-12fd06b48a4a",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the y-intercept of the line that is perpendicular to $y = 3x - 2$ and passes through the point (6, 5). Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Perpendicular gradient $m = -\\frac{1}{3}$. Equation through $(6, 5)$: $y - 5 = -\\frac{1}{3}(x - 6) \\implies y - 5 = -\\frac{1}{3}x + 2 \\implies y = -\\frac{1}{3}x + 7$. The y-intercept is 7."
+  },
+  {
+    "id": "593c94af-3893-4f2f-9d14-0c4b9033ff99",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the gradient of the straight line passing through the points $A(-1, 4)$ and $B(3, 12)$.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Use the gradient formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Substituting the points gives $m = \\frac{12 - 4}{3 - (-1)} = \\frac{8}{4} = 2$."
+  },
+  {
+    "id": "4b274edf-190c-40ca-8f35-e9eaae04038e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the y-intercept of the line given by the equation $2x + 5y = 15$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "To find the y-intercept, set $x = 0$ in the equation. $2(0) + 5y = 15 \\implies 5y = 15 \\implies y = 3$."
+  },
+  {
+    "id": "a522f83a-a9de-41f6-9d33-72bf89e12042",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the midpoint of the line segment joining the points $P(-3, 5)$ and $Q(7, -1)?$",
+    "options": [
+      "(2, 2)",
+      "(5, 3)",
+      "(2, 3)",
+      "(5, 2)"
+    ],
+    "correctAnswer": "(2, 2)",
+    "explanation": "Use the midpoint formula $\\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$. Substituting the values gives $\\left(\\frac{-3 + 7}{2}, \\frac{5 + (-1)}{2}\\right) = \\left(\\frac{4}{2}, \\frac{4}{2}\\right) = (2, 2)$."
+  },
+  {
+    "id": "1029ac2b-a815-4a2b-b82c-fbc05f2be4fa",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate the distance between the points $R(-2, 3)$ and $S(1, 7)$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Use the distance formula $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. $d = \\sqrt{(1 - (-2))^2 + (7 - 3)^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
+  },
+  {
+    "id": "a7121c72-1651-4bcc-856f-51e1d682ba8f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the equation of a straight line with gradient $-3$ that passes through the point $(2, 4)$ in the form $y = mx + c$.",
+    "options": [
+      "$y = -3x + 10$",
+      "$y = -3x - 2$",
+      "$y = -3x + 2$",
+      "$y = 3x - 2$"
+    ],
+    "correctAnswer": "$y = -3x + 10$",
+    "explanation": "Use point-slope form $y - y_1 = m(x - x_1)$. $y - 4 = -3(x - 2) \\implies y - 4 = -3x + 6 \\implies y = -3x + 10$."
+  },
+  {
+    "id": "c5d45986-0419-4e3a-b6ef-ba99a373ae1a",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the x-intercept of the line $4x + 3y = 24$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "To find the x-intercept, set $y = 0$. $4x + 3(0) = 24 \\implies 4x = 24 \\implies x = 6$."
+  },
+  {
+    "id": "4e33b6be-b3c2-46d3-8467-1e08217c2f79",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A line passes through $(1, -2)$ and has a gradient of $3$. What is its equation in the form $y = mx + c$?",
+    "options": [
+      "$y = 3x - 5$",
+      "$y = 3x + 5$",
+      "$y = 3x - 1$",
+      "$y = -3x - 5$"
+    ],
+    "correctAnswer": "$y = 3x - 5$",
+    "explanation": "Substitute $m = 3$ and the point $(1, -2)$ into $y = mx + c$: $-2 = 3(1) + c \\implies -2 = 3 + c \\implies c = -5$. Thus, $y = 3x - 5$."
+  },
+  {
+    "id": "893579f2-18bb-4011-aca6-7757b870f375",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $p$ if the distance between the points $(1, 2)$ and $(p, 6)$ is $5$. Assume $p > 0$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Use distance formula: $5 = \\sqrt{(p - 1)^2 + (6 - 2)^2} \\implies 25 = (p - 1)^2 + 16 \\implies 9 = (p - 1)^2 \\implies p - 1 = 3 \\implies p = 4$."
+  },
+  {
+    "id": "ad906a59-e949-4c6a-b26c-731a4ced133f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the equation of the line passing through $(-1, 4)$ and parallel to the line $2x - y + 7 = 0$.",
+    "options": [
+      "$y = 2x + 6$",
+      "$y = 2x + 2$",
+      "$y = -2x + 2$",
+      "$y = 2x - 6$"
+    ],
+    "correctAnswer": "$y = 2x + 6$",
+    "explanation": "The given line $2x - y + 7 = 0$ can be written as $y = 2x + 7$, so its gradient is $2$. A parallel line has the same gradient. Using $y - 4 = 2(x - (-1))$, we get $y - 4 = 2x + 2 \\implies y = 2x + 6$."
+  },
+  {
+    "id": "1b8393bb-13ca-4995-9e37-ffd6622bd244",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the y-intercept of the line that is perpendicular to $2x + y = 4$ and passes through the point $(4, 3)$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "The line $2x + y = 4$ has gradient $m_1 = -2$. The perpendicular gradient is $m_2 = -\\frac{1}{-2} = \\frac{1}{2}$. Using $(4, 3)$, $3 = \\frac{1}{2}(4) + c \\implies 3 = 2 + c \\implies c = 1$."
+  },
+  {
+    "id": "ef701f14-2f8b-4a9a-b371-974b9d4104e2",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the equation of the line passing through the point of intersection of $x + y = 4$ and $2x - y = 2$ with a gradient of $3$.",
+    "options": [
+      "$y = 3x - 4$",
+      "$y = 3x + 4$",
+      "$y = 3x - 6$",
+      "$y = 3x + 2$"
+    ],
+    "correctAnswer": "$y = 3x - 4$",
+    "explanation": "Solve simultaneously: adding the equations gives $3x = 6 \\implies x = 2$. Then $2 + y = 4 \\implies y = 2$. Point is $(2, 2)$. Using $y - 2 = 3(x - 2) \\implies y - 2 = 3x - 6 \\implies y = 3x - 4$."
+  },
+  {
+    "id": "b8691906-165d-4e9b-be2d-76eb5c57b964",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $k$ if the points $(1, 2), (3, 5)$ and $(5, k)$ are collinear (lie on the same straight line).",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Collinear points have equal gradients between pairs. Gradient between $(1, 2)$ and $(3, 5)$ is $\\frac{5 - 2}{3 - 1} = \\frac{3}{2}$. Equate to gradient between $(3, 5)$ and $(5, k)$: $\\frac{k - 5}{5 - 3} = \\frac{3}{2} \\implies \\frac{k - 5}{2} = \\frac{3}{2} \\implies k - 5 = 3 \\implies k = 8$."
+  }
+]

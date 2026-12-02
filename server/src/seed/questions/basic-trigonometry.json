@@ -1,0 +1,264 @@
+[
+  {
+    "id": "f1a904c0-6ec6-49d9-95cb-3d93080b5a52",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a right-angled triangle, what is the ratio of the opposite side to the hypotenuse known as?",
+    "options": [
+      "Sine",
+      "Cosine",
+      "Tangent",
+      "Pythagoras"
+    ],
+    "correctAnswer": "Sine",
+    "explanation": "By definition, SOH-CAH-TOA states that Sine is Opposite over Hypotenuse."
+  },
+  {
+    "id": "2546733b-d623-465f-9498-98be205b27c7",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the length of the hypotenuse of a right-angled triangle where the other two sides are 6 cm and 8 cm. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Using Pythagoras theorem: c^2 = a^2 + b^2. c^2 = 6^2 + 8^2 = 36 + 64 = 100. c = \\sqrt{100} = 10."
+  },
+  {
+    "id": "0cf92cd4-22fe-49a1-860d-93b945d943d6",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $\\cos \\theta = \\frac{4}{5}$ in a right-angled triangle, what is $\\tan \\theta$?",
+    "options": [
+      "\\frac{3}{4}",
+      "\\frac{3}{5}",
+      "\\frac{4}{3}",
+      "\\frac{5}{4}"
+    ],
+    "correctAnswer": "\\frac{3}{4}",
+    "explanation": "If $\\cos \\theta = 4/5$, the adjacent is 4 and hypotenuse is 5. By Pythagoras, the opposite is $\\sqrt{5^2 - 4^2} = 3$. Therefore, $\\tan \\theta = \\text{Opposite} / \\text{Adjacent} = 3/4."
+  },
+  {
+    "id": "0ffdaaed-59e3-4417-b21c-0db50c10d409",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An observer in Lagos looks up at an angle of $45^\\circ$ from a point 10 meters away from the base of a flagpole. Find the height of the flagpole in meters.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Using $\\tan(45^\\circ) = \\text{Opposite} / \\text{Adjacent}$. $\\tan(45^\\circ) = 1$, so Opposite = Adjacent = 10 meters."
+  },
+  {
+    "id": "22e46631-b457-4d4e-88ee-7fa2ab3f0259",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A ladder of length 10 m leans against a vertical wall in Abuja. If the base of the ladder is 6 m away from the wall, what height does the ladder reach on the wall?",
+    "options": [
+      "8 m",
+      "4 m",
+      "\\sqrt{136} m",
+      "12 m"
+    ],
+    "correctAnswer": "8 m",
+    "explanation": "Using Pythagoras theorem: $10^2 = 6^2 + h^2$. $100 = 36 + h^2$. $h^2 = 64$, so $h = 8$ m."
+  },
+  {
+    "id": "13bbcd47-7647-43d9-88cd-0961b5c2063e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following represents the acronym SOH in trigonometry?",
+    "options": [
+      "Sine = Opposite / Hypotenuse",
+      "Sine = Hypotenuse / Opposite",
+      "Cosine = Adjacent / Hypotenuse",
+      "Tangent = Opposite / Adjacent"
+    ],
+    "correctAnswer": "Sine = Opposite / Hypotenuse",
+    "explanation": "SOH stands for Sine equals Opposite over Hypotenuse."
+  },
+  {
+    "id": "84a6f51d-630a-4cc1-8823-06b1c3360198",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a right-angled triangle, the angle $\\theta$ has $\\sin \\theta = \\frac{5}{13}$ and the hypotenuse is 26 cm. Find the length of the opposite side.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$\\sin \\theta = \\text{Opposite} / \\text{Hypotenuse} = 5 / 13$. Therefore, $\\text{Opposite} = (5 / 13) \\times 26 = 10$ cm."
+  },
+  {
+    "id": "9511d50f-b2c6-4b6b-b3f8-be155df4890e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An aircraft flying over Ibadan observes an angle of depression of $30^\\circ$ to a landmark on the ground. If the horizontal distance is $100\\sqrt{3}$ meters, find the height of the aircraft.",
+    "options": [
+      "100 m",
+      "200 m",
+      "\\frac{100}{\\sqrt{3}} m",
+      "300 m"
+    ],
+    "correctAnswer": "100 m",
+    "explanation": "The height $h$ is given by $h = \\text{distance} \\times \\tan(30^\\circ)$. $h = 100\\sqrt{3} \\times \\frac{1}{\\sqrt{3}} = 100$ meters."
+  },
+  {
+    "id": "60050e2e-ee53-48df-baf8-85d10860962d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate the length of the diagonal of a square plot of land whose side is 5 meters. Give your answer to the nearest whole number if it were a decimal, but here $5\\sqrt{2}$ isn't simple. Let's use simpler numbers: find the hypotenuse when sides are 9 and 12.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "Using Pythagoras: $9^2 + 12^2 = 81 + 144 = 225$. $\\sqrt{225} = 15$."
+  },
+  {
+    "id": "5b0e57ad-2ff0-45a0-bca6-d3619876e892",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $\\tan \\theta = \\frac{12}{5}$, what is the value of $\\sin \\theta$?",
+    "options": [
+      "\\frac{12}{13}",
+      "\\frac{5}{13}",
+      "\\frac{13}{12}",
+      "\\frac{12}{5}"
+    ],
+    "correctAnswer": "\\frac{12}{13}",
+    "explanation": "Opposite = 12, Adjacent = 5. Hypotenuse = $\\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13$. Thus $\\sin \\theta = 12/13$."
+  },
+  {
+    "id": "688308ee-6c58-4a58-b487-4f698d8582b9",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A boy walks 3 km due East and then 4 km due North. Find the straight-line distance in kilometers from his starting point.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "The path forms a right-angled triangle. Distance = $\\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ km."
+  },
+  {
+    "id": "3b91a761-4d40-4bd5-bd0a-b253ef493be8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $\\tan(45^\\circ)$ in any standard right-angled isosceles triangle?",
+    "options": [
+      "1",
+      "0",
+      "\\frac{1}{2}",
+      "\\sqrt{2}"
+    ],
+    "correctAnswer": "1",
+    "explanation": "In an isosceles right-angled triangle, the opposite and adjacent sides are equal, so their ratio is 1."
+  },
+  {
+    "id": "8b785b47-36a8-412d-9875-16d4dae4df4c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A rope of length 13 meters is tied from the top of a pole to a peg on the ground. If the pole is 5 meters tall, what is the distance from the peg to the base of the pole?",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Using Pythagoras theorem: $13^2 = 5^2 + d^2$. $169 = 25 + d^2$. $d^2 = 144$, so $d = 12$ meters."
+  },
+  {
+    "id": "5dcdc450-4772-4cb3-84be-d5dd04d35cde",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a right-angled triangle, which trigonometric ratio is defined as the adjacent side divided by the hypotenuse?",
+    "options": [
+      "Sine",
+      "Cosine",
+      "Tangent",
+      "Cosecant"
+    ],
+    "correctAnswer": "Cosine",
+    "explanation": "By using the acronym SOH-CAH-TOA, CAH stands for Cosine equals Adjacent over Hypotenuse."
+  },
+  {
+    "id": "2653347f-244c-4814-8a6e-59724c2752ad",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If the opposite side of a right-angled triangle is 3 cm and the adjacent side is 4 cm, what is the value of $\\tan \\theta$? Give your answer as a fraction.",
+    "options": [],
+    "correctAnswer": "3/4",
+    "explanation": "Tangent is defined as opposite over adjacent. Therefore, $\\tan \\theta = \\frac{3}{4}."
+  },
+  {
+    "id": "0547d045-1f24-4d31-a2bd-c4e1e5fb6990",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student in a classroom in Enugu measures the shadow of a flag mast. If the angle of elevation of the sun is $30^\\circ$ and the shadow is $15\\sqrt{3}$ meters long, what is the height of the flag mast?",
+    "options": [
+      "$15$ m",
+      "$15\\sqrt{3}$ m",
+      "$30$ m",
+      "$45$ m"
+    ],
+    "correctAnswer": "$15$ m",
+    "explanation": "Using $\\tan(30^\\circ) = \\frac{\\text{height}}{15\\sqrt{3}}$, height = $15\\sqrt{3} \\times \\frac{1}{\\sqrt{3}} = 15$ meters."
+  },
+  {
+    "id": "35b14964-e935-4250-96d9-e29077c05d13",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a right-angled triangle, the hypotenuse is 10 cm and the angle $\\theta$ has $\\sin \\theta = 0.6$. Find the length of the opposite side in cm.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$\\sin \\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$, so opposite = $10 \\times 0.6 = 6$ cm."
+  },
+  {
+    "id": "79179f0f-e8b0-4369-9dd8-7679e77fec08",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following sets of numbers forms a valid Pythagorean triple?",
+    "options": [
+      "2, 3, 4",
+      "5, 12, 13",
+      "6, 7, 8",
+      "9, 10, 11"
+    ],
+    "correctAnswer": "5, 12, 13",
+    "explanation": "Check using Pythagoras theorem: $5^2 + 12^2 = 25 + 144 = 169 = 13^2."
+  },
+  {
+    "id": "16b6d6b3-6355-4ad7-8d71-a749f9bfa6f0",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An observer on top of a 20 m tower spots a car on the highway at an angle of depression of $45^\\circ$. Find the horizontal distance from the car to the base of the tower in meters.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "The angle of elevation from the car equals the angle of depression ($45^\\circ$). $\\tan(45^\\circ) = \\frac{20}{\\text{distance}}$, so distance = 20 meters."
+  },
+  {
+    "id": "b8ca6bb6-563e-4a29-9820-c44dd69498ac",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A ladder rests against a vertical wall. If the ladder reaches a height of 8 m and makes an angle of $60^\\circ$ with the ground, find the length of the ladder in meters (leave as a simple surd fraction or decimal if needed, but here let us use a simpler angle: let height be $5\\sqrt{3}$ and angle $60^\\circ$, find hypotenuse). Wait, let's keep answer clean: if opposite is $5\\sqrt{3}$ and angle is $60^\\circ$, what is the hypotenuse length?",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$\\sin(60^\\circ) = \\frac{5\\sqrt{3}}{\\text{hypotenuse}} = \\frac{\\sqrt{3}}{2}$. Thus hypotenuse = 10."
+  },
+  {
+    "id": "794499f9-42e5-4da5-ad97-e7f9c5c3d30a",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the length of the third side of a right-angled triangle if the hypotenuse is 17 cm and one of the other sides is 15 cm. Give your answer in cm.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Using Pythagoras theorem: $\\sqrt{17^2 - 15^2} = \\sqrt{289 - 225} = \\sqrt{64} = 8$."
+  },
+  {
+    "id": "c9928410-58e7-4611-ace1-bfdcbe1661c8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In right-angled triangle $ABC$ where angle $B = 90^\\circ$, which side is the hypotenuse?",
+    "options": [
+      "$AB$",
+      "$BC$",
+      "$AC$",
+      "None of the above"
+    ],
+    "correctAnswer": "$AC$",
+    "explanation": "The hypotenuse is always the longest side opposite to the right angle ($90^\\circ$). Here, angle $B$ is the right angle, so the opposite side is $AC$."
+  },
+  {
+    "id": "50331961-5600-4138-95fe-6a3c1f8b01b0",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A man walks 5 meters north and then 12 meters east. Find the direct distance from his starting point in meters.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "Using Pythagoras theorem: $\\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$."
+  }
+]

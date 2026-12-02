@@ -1,0 +1,33 @@
+{
+  "title": "Directed (Negative) Numbers",
+  "contentMarkdown": "Imagine you owe your friend ₦200 for pure water at the school gate; that is like having -₦200 in your pocket! ## Key ideas - Positive numbers are greater than zero, like money you have. - Negative numbers are less than zero, like debts or temperatures below freezing. - The number line helps us see direction: right is positive, left is negative. - Two same signs give a positive result in multiplication and division, while opposite signs give a negative result. ## How to do it 1. To add a positive number, move right on the number line. 2. To add a negative number (or subtract a positive), move left. 3. When subtracting a negative number, change the two minus signs to a plus, like $-(-3) = +3$. 4. Multiply or divide the numbers normally, then apply the sign rules: same signs give positive (+), different signs give negative (-). ## Common mistakes - Thinking $-5$ is bigger than $-2$ because $5$ is bigger than $2$. Remember, owing ₦500 is worse than owing ₦200! - Forgetting that subtracting a negative is the same as adding. - Getting confused when multiplying two negative numbers; remember $(-)\times(-) = (+)$. ## Quick check 1. What is $-3 + 5$? [Answer: $2$] 2. What is $-4 \times -2$? [Answer: $8$]",
+  "workedExamples": [
+    {
+      "problem": "Simplify $-4 + 7$",
+      "steps": [
+        "Start at $-4$ on the number line.",
+        "Move $7$ steps to the right because we are adding a positive number.",
+        "You land on $3$."
+      ],
+      "answer": "$3$"
+    },
+    {
+      "problem": "Simplify $5 - (-3)$",
+      "steps": [
+        "Spot the double negative: $-(-)$ becomes $+$.",
+        "Rewrite the expression as $5 + 3$.",
+        "Add the numbers to get $8$."
+      ],
+      "answer": "$8$"
+    },
+    {
+      "problem": "Simplify $-6 \times -3$",
+      "steps": [
+        "Multiply the digits normally: $6 \times 3 = 18$.",
+        "Apply the sign rule: negative times negative gives positive.",
+        "The final answer is $+18$."
+      ],
+      "answer": "$18$"
+    }
+  ]
+}

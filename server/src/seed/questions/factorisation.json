@@ -1,0 +1,283 @@
+[
+  {
+    "id": "bd0b9a27-1301-442f-868d-7cc42dfcb10c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise completely: $6x + 12y$",
+    "options": [
+      "$6(x + 2y)$",
+      "$2(3x + 6y)$",
+      "$6(x + 12y)$",
+      "$3(2x + 4y)$"
+    ],
+    "correctAnswer": "$6(x + 2y)$",
+    "explanation": "Find the highest common factor of 6 and 12, which is 6. Divide each term by 6 to get $6(x + 2y)$."
+  },
+  {
+    "id": "1fbc984f-8f1f-4352-a84f-f07f6196429d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the common factor of $5a^2b$ and $10ab^2$ and write the coefficient of a in the simplified term when factored out (e.g. if $5ab(a + 2b)$, answer is 5).",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "The HCF of $5a^2b$ and $10ab^2$ is $5ab$. Factoring this out gives $5ab(a + 2b)$, so the coefficient is 5."
+  },
+  {
+    "id": "94e5fae9-73e6-4f8e-a0ed-3444ab87628d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise the expression: $x^2 - 25$",
+    "options": [
+      "$(x - 5)(x - 5)$",
+      "$(x + 5)(x - 5)$",
+      "$(x + 25)(x - 1)$",
+      "$(x + 5)(x + 5)$"
+    ],
+    "correctAnswer": "$(x + 5)(x - 5)$",
+    "explanation": "This is a difference of two squares: $x^2 - 5^2 = (x + 5)(x - 5)$."
+  },
+  {
+    "id": "c205962e-6f87-409f-98f3-613009781eea",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Factorise $9x^2 - y^2$ in the form $(3x + ay)(3x - ay)$. What is the value of $a$?",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "$9x^2 - y^2 = (3x)^2 - (y)^2 = (3x + y)(3x - y)$. Comparing with $(3x + ay)(3x - ay)$, $a = 1$."
+  },
+  {
+    "id": "88d6fc71-e97f-4615-a2ae-def26816a71b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise by grouping: $ab + ac + 2b + 2c$",
+    "options": [
+      "$(a + 2)(b + c)$",
+      "$(a + b)(c + 2)$",
+      "$(a + c)(b + 2)$",
+      "$(2a + 1)(b + c)$"
+    ],
+    "correctAnswer": "$(a + 2)(b + c)$",
+    "explanation": "Group in pairs: $a(b + c) + 2(b + c)$. Factor out the common bracket $(b + c)$ to get $(a + 2)(b + c)$."
+  },
+  {
+    "id": "42ae7a25-03d6-4ea5-b2f6-e88a95e8d0b1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise the quadratic expression: $x^2 + 7x + 12$",
+    "options": [
+      "$(x + 3)(x + 4)$",
+      "$(x + 2)(x + 6)$",
+      "$(x - 3)(x - 4)$",
+      "$(x + 1)(x + 12)$"
+    ],
+    "correctAnswer": "$(x + 3)(x + 4)$",
+    "explanation": "Find two numbers that multiply to 12 and add up to 7. These numbers are 3 and 4. Thus, $(x + 3)(x + 4)$."
+  },
+  {
+    "id": "5f62dbea-d5b8-480a-8b76-ecd072c4469f",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Factorise $x^2 - 9x + 20$ in the form $(x - a)(x - b)$ where $a < b$. What is the value of $b$?",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "We need two numbers that multiply to 20 and add to -9. These are -4 and -5. So $(x - 4)(x - 5)$. Since $a < b$, $a=4$ and $b=5$."
+  },
+  {
+    "id": "7f5b6520-172a-4748-9b93-226ad5b8beab",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Factorise completely: $3x^2 - 12$. If the result is $3(x - a)(x + a)$, find $a$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Factor out 3: $3(x^2 - 4)$. Then use difference of two squares: $3(x - 2)(x + 2)$. Hence $a = 2$."
+  },
+  {
+    "id": "059b7baa-7049-4df4-ac23-88c24126065c",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $2x^2 + 7x + 3$",
+    "options": [
+      "$(2x + 1)(x + 3)$",
+      "$(2x + 3)(x + 1)$",
+      "$(2x - 1)(x - 3)$",
+      "$(x + 1)(2x + 3)$"
+    ],
+    "correctAnswer": "$(2x + 1)(x + 3)$",
+    "explanation": "Split the middle term: $2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3)$."
+  },
+  {
+    "id": "21decd50-1618-4268-a414-0c43fe4010ac",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $3ax - 6ay + 4bx - 8by$",
+    "options": [
+      "$(3a + 4b)(x - 2y)$",
+      "$(3a - 4b)(x + 2y)$",
+      "$(3a + 4b)(x + 2y)$",
+      "$(3x + 4)(a - 2b)$"
+    ],
+    "correctAnswer": "$(3a + 4b)(x - 2y)$",
+    "explanation": "Group terms: $3a(x - 2y) + 4b(x - 2y)$. Factor out $(x - 2y)$ to get $(3a + 4b)(x - 2y)$."
+  },
+  {
+    "id": "44ca2917-2ed8-4685-9953-c735c12a63e2",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise: $4x^2 - 16x$",
+    "options": [
+      "$4x(x - 4)$",
+      "$4(x^2 - 4x)$",
+      "$x(4x - 16)$",
+      "$4x(x + 4)$"
+    ],
+    "correctAnswer": "$4x(x - 4)$",
+    "explanation": "The HCF of $4x^2$ and $16x$ is $4x$. Factoring it out gives $4x(x - 4)$."
+  },
+  {
+    "id": "26f5f17c-0474-410e-9d4f-4ace49b64ef2",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate by factorisation (difference of two squares): $55^2 - 45^2$. What is the final value?",
+    "options": [],
+    "correctAnswer": "1000",
+    "explanation": "$55^2 - 45^2 = (55 + 45)(55 - 45) = (100)(10) = 1000$."
+  },
+  {
+    "id": "245977b7-679d-49e0-8375-a1d02284318d",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Factorise completely: $2x^3 - 8x$. If written as $2x(x - a)(x + a)$, find $a$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Factor out $2x$: $2x(x^2 - 4)$. Then factor the difference of two squares: $2x(x - 2)(x + 2)$. Thus $a = 2$."
+  },
+  {
+    "id": "bb3a80bc-6380-4abe-b08e-1f1fda86d4c2",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise completely: $8a^2b + 12ab^2$",
+    "options": [
+      "$4ab(2a + 3b)$",
+      "$2ab(4a + 6b)$",
+      "$4a(2ab + 3b^2)$",
+      "$ab(8a + 12b)$"
+    ],
+    "correctAnswer": "$4ab(2a + 3b)$",
+    "explanation": "Find the highest common factor of the coefficients and variables, which is $4ab$. Divide each term by $4ab$ to get $2a + 3b$. Thus, $4ab(2a + 3b)$."
+  },
+  {
+    "id": "4804060c-99ca-4b8c-af47-691ca5e65842",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise the difference of two squares: $x^2 - 49$",
+    "options": [
+      "$(x - 7)(x + 7)$",
+      "$(x - 7)^2$",
+      "$(x + 7)^2$",
+      "$(x - 49)(x + 1)$"
+    ],
+    "correctAnswer": "$(x - 7)(x + 7)$",
+    "explanation": "Use the formula $a^2 - b^2 = (a - b)(a + b)$. Here $a = x$ and $b = 7$, giving $(x - 7)(x + 7)$."
+  },
+  {
+    "id": "ab130779-1724-4b82-8e5e-be3f7f64b11f",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Factorise $x^2 + 9x + 20$ in the form $(x + a)(x + b)$ where $a < b$. What is the value of $b$? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Find two numbers that multiply to 20 and add to 9. These are 4 and 5. So the factors are $(x + 4)(x + 5)$. Since $a < b$, $a = 4$ and $b = 5$."
+  },
+  {
+    "id": "4b334bee-818c-4850-8db0-b15182dd4246",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $5x^2 - 20$",
+    "options": [
+      "$5(x - 2)(x + 2)$",
+      "$5(x^2 - 4)$",
+      "$(5x - 10)(x + 2)$",
+      "$5(x - 4)(x + 4)$"
+    ],
+    "correctAnswer": "$5(x - 2)(x + 2)$",
+    "explanation": "First factor out 5 to get $5(x^2 - 4)$. Then apply difference of two squares to $x^2 - 4$, resulting in $5(x - 2)(x + 2)$."
+  },
+  {
+    "id": "e0e36ee4-fdad-4f0d-a802-18e21ee82a88",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Factorise $x^2 - 11x + 24$ in the form $(x - a)(x - b)$ where $a < b$. What is the value of $a$? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Find two numbers that multiply to 24 and add to -11. These are -3 and -8. Thus, $(x - 3)(x - 8)$. Therefore $a = 3$."
+  },
+  {
+    "id": "0cd3b058-4278-4941-b052-ce7161b732d7",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $2x^2 + 5x + 2$",
+    "options": [
+      "$(2x + 1)(x + 2)$",
+      "$(2x + 2)(x + 1)$",
+      "$(x + 1)(2x + 3)$",
+      "$(2x - 1)(x - 2)$"
+    ],
+    "correctAnswer": "$(2x + 1)(x + 2)$",
+    "explanation": "Split the middle term: $2x^2 + 4x + x + 2$. Factor by grouping: $2x(x + 2) + 1(x + 2) = (2x + 1)(x + 2)$."
+  },
+  {
+    "id": "fde84d0b-2723-435f-91f5-21528f6e3fc8",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Factorise completely: $ax + ay - bx - by$ in the form $(a - b)(x + y)$. What is the coefficient of $y$ in the second bracket? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "Group terms: $a(x + y) - b(x + y) = (a - b)(x + y)$. The second bracket is $(x + y)$, so the coefficient of $y$ is 1."
+  },
+  {
+    "id": "dc708e3a-d020-4ec6-9b03-8fdc1bef0442",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $3x^3 - 27x$",
+    "options": [
+      "$3x(x - 3)(x + 3)$",
+      "$3x(x^2 - 9)$",
+      "$3(x^3 - 9x)$",
+      "$x(3x - 9)(x + 3)$"
+    ],
+    "correctAnswer": "$3x(x - 3)(x + 3)$",
+    "explanation": "Factor out the common term $3x$: $3x(x^2 - 9)$. Then factor the difference of two squares $x^2 - 9$ to get $3x(x - 3)(x + 3)$."
+  },
+  {
+    "id": "4a20e2ab-6773-4b3a-9eb5-cdf6c0d3e0fe",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate using difference of two squares: $105^2 - 95^2$. What is the final value?",
+    "options": [],
+    "correctAnswer": "2000",
+    "explanation": "Use $a^2 - b^2 = (a - b)(a + b)$. Here $(105 - 95)(105 + 95) = (10)(200) = 2000$."
+  },
+  {
+    "id": "f1e46a1e-6474-420e-b006-4ddaa790d6bd",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $6x^2 - 11x - 10$",
+    "options": [
+      "$(3x + 2)(2x - 5)$",
+      "$(3x - 2)(2x + 5)$",
+      "$(6x + 5)(x - 2)$",
+      "$(3x - 5)(2x + 2)$"
+    ],
+    "correctAnswer": "$(3x + 2)(2x - 5)$",
+    "explanation": "Find two numbers that multiply to $-60$ and add to $-11$. These are $-15$ and $4$. Split middle term: $6x^2 - 15x + 4x - 10 = 3x(2x - 5) + 2(2x - 5) = (3x + 2)(2x - 5)$."
+  },
+  {
+    "id": "cc55fbd1-0eaf-4ca8-9a37-b70f124662fd",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Factorise $2x^2 + 7x + 6$ as $(2x + a)(x + b)$. What is the value of $a + b$? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Split middle term: $2x^2 + 4x + 3x + 6 = 2x(x + 2) + 3(x + 2) = (2x + 3)(x + 2)$. Thus $a = 3$ and $b = 2$, so $a + b = 3 + 2 = 5$."
+  }
+]

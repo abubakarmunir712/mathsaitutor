@@ -1,0 +1,306 @@
+[
+  {
+    "id": "d83fbb62-ffd5-456c-ae7d-d1271e108c4a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the class width of the grouped data interval $10 - 14$.",
+    "options": [
+      "4",
+      "5",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Class width is calculated as upper class boundary minus lower class boundary. For $10 - 14$, using true limits $9.5$ to $14.5$, the width is $14.5 - 9.5 = 5$."
+  },
+  {
+    "id": "09a4043a-265f-4d18-b480-ba9912038e3c",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Given the set of scores: $12, 15, 22, 18, 30, 25$. Find the range of the scores. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "18",
+    "explanation": "Range is the difference between the highest and lowest values. Highest value = $30$, lowest value = $12$. Range = $30 - 12 = 18$."
+  },
+  {
+    "id": "9923492b-c27d-4caf-a426-fb635059de33",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the lower class boundary of the class interval $20 - 24$?",
+    "options": [
+      "19.5",
+      "20",
+      "20.5",
+      "22"
+    ],
+    "correctAnswer": "19.5",
+    "explanation": "The lower class boundary is found by subtracting $0.5$ from the lower class limit. $20 - 0.5 = 19.5$."
+  },
+  {
+    "id": "350ef204-f3dd-4171-9731-25afde75ee4b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a grouped frequency table, the mid-value of a class interval is $25$ and the class width is $6$. What is the lower class limit?",
+    "options": [
+      "20",
+      "22",
+      "23",
+      "28"
+    ],
+    "correctAnswer": "22",
+    "explanation": "Let the lower limit be $x$ and upper limit be $y$. Mid-value = $(x+y)/2 = 25$, so $x+y = 50$. Also, width = $y - x + 1 = 6$, so $y - x = 5$. Solving these gives $x = 22$ and $y = 27$. Thus, the lower limit is $22$."
+  },
+  {
+    "id": "55019125-e6bc-48f8-8520-e8a812a989de",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "For a distribution, the mean is $45$ and the sum of frequencies is $20$. Find the sum of the products of each mid-value and its corresponding frequency ($\\sum fx$). Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "900",
+    "explanation": "Mean $\\bar{x} = \\frac{\\sum fx}{\\sum f}$. Therefore, $\\sum fx = \\text{Mean} \\times \\sum f = 45 \\times 20 = 900$."
+  },
+  {
+    "id": "c8b3128e-609e-40b7-b2d7-88bb95820bed",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate the semi-interquartile range given that the upper quartile ($Q_3$) is $58$ and the lower quartile ($Q_1$) is $30$.",
+    "options": [
+      "14",
+      "28",
+      "44",
+      "88"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Semi-interquartile range is $\\frac{Q_3 - Q_1}{2} = \\frac{58 - 30}{2} = \\frac{28}{2} = 14$."
+  },
+  {
+    "id": "037d8ca5-5824-4733-98f5-d088feeef130",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Given $\\sum f(x - \\bar{x})^2 = 1200$ and $\\sum f = 50$, find the variance. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "Variance is given by $\\sigma^2 = \\frac{\\sum f(x - \\bar{x})^2}{\\sum f} = \\frac{1200}{50} = 24$."
+  },
+  {
+    "id": "56098a26-a2ce-441f-9f66-3239cb618bc6",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the standard deviation corresponding to a variance of $16$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Standard deviation is the square root of the variance. $\\sqrt{16} = 4$."
+  },
+  {
+    "id": "cd264d44-eff3-43d6-948f-95ec4a3f9091",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which graphical representation is used to estimate the median of a grouped data?",
+    "options": [
+      "Histogram",
+      "Cumulative frequency curve (Ogive)",
+      "Pie chart",
+      "Frequency polygon"
+    ],
+    "correctAnswer": "Cumulative frequency curve (Ogive)",
+    "explanation": "An ogive is specifically used to find the median, quartiles, deciles, and percentiles of grouped data."
+  },
+  {
+    "id": "c53ee7c2-dd97-46f7-aeb5-c0995d760eb8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In calculating the mode of a grouped frequency distribution, what does the symbol '$d_1$' represent in the mode formula?",
+    "options": [
+      "Frequency of the modal class minus the frequency of the preceding class",
+      "Frequency of the modal class minus the frequency of the succeeding class",
+      "Lower boundary of the modal class",
+      "Class width"
+    ],
+    "correctAnswer": "Frequency of the modal class minus the frequency of the preceding class",
+    "explanation": "$d_1$ is the difference between the frequency of the modal class and the frequency of the class immediately before it."
+  },
+  {
+    "id": "3081205e-b865-418b-aff8-ed1a0a9dad37",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The lower quartile $Q_1$ of a distribution is $25$ and the upper quartile $Q_3$ is $65$. Find the interquartile range. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Interquartile range = $Q_3 - Q_1 = 65 - 25 = 40$."
+  },
+  {
+    "id": "84a8117d-7f64-4c5e-a315-c2779b52adeb",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If all scores in a class test in Lagos are increased by $5$, what happens to the standard deviation?",
+    "options": [
+      "It increases by 5",
+      "It multiplies by 5",
+      "It remains unchanged",
+      "It decreases by 5"
+    ],
+    "correctAnswer": "It remains unchanged",
+    "explanation": "Adding a constant to all values shifts the distribution but does not change its dispersion (spread). Thus, the standard deviation remains unchanged."
+  },
+  {
+    "id": "ae149ad7-3fbd-419f-9a00-fe51a474dcd0",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "For a given grouped data, the modal class is $10 - 19$. The lower boundary of the modal class is $9.5$. If $d_1 = 8$, $d_2 = 5$, and class width $c = 10$, calculate the mode to the nearest whole number.",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "Mode $= L + \\left(\\frac{d_1}{d_1 + d_2}\\right)c = 9.5 + \\left(\\frac{8}{8 + 5}\\right)\\times 10 = 9.5 + \\frac{80}{13} \\approx 9.5 + 6.15 = 15.65$, which rounds to $16$."
+  },
+  {
+    "id": "bd352251-bee5-4e00-b35f-e586f899aef8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the upper class boundary for the class interval $30 - 34$ in a continuous grouped frequency distribution?",
+    "options": [
+      "34",
+      "34.5",
+      "35",
+      "29.5"
+    ],
+    "correctAnswer": "34.5",
+    "explanation": "The upper class boundary is found by adding $0.5$ to the upper class limit of $34$, giving $34.5$."
+  },
+  {
+    "id": "76589bf8-a8af-4475-95ff-12a2dc87c720",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the class width of the interval $15 - 19$ in a grouped frequency table. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Class width = Upper class limit - Lower class limit + 1 = 19 - 15 + 1 = 5."
+  },
+  {
+    "id": "9aea8dde-ea93-44ce-8e7c-78f64ab60c7e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following cumulative frequency graphs is used to determine the median and quartiles of a grouped data?",
+    "options": [
+      "Histogram",
+      "Frequency polygon",
+      "Ogive",
+      "Pie chart"
+    ],
+    "correctAnswer": "Ogive",
+    "explanation": "An ogive is a cumulative frequency curve which is specifically used to estimate the median, quartiles, and percentiles."
+  },
+  {
+    "id": "7d581620-28a1-45af-8427-0034a24eaf91",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If the sum of frequencies $\\sum f = 40$ and $\\sum fx = 1200$ for a grouped frequency distribution, find the mean $\\bar{x}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "Mean $\\bar{x} = \\frac{\\sum fx}{\\sum f} = \\frac{1200}{40} = 30$."
+  },
+  {
+    "id": "eeea634e-9354-4516-be92-85250f60d78c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a frequency distribution, the mid-value of a class interval is $45$ and the class width is $10$. What are the lower and upper class limits of this interval?",
+    "options": [
+      "40 and 50",
+      "40.5 and 49.5",
+      "41 and 49",
+      "39.5 and 50.5"
+    ],
+    "correctAnswer": "40 and 50",
+    "explanation": "Lower limit = Mid-value - (width/2) = 45 - 5 = 40. Upper limit = Mid-value + (width/2) = 45 + 5 = 50."
+  },
+  {
+    "id": "0c1f9289-f32c-4ee6-9f55-88ebc8a13db5",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given a grouped data where the lower quartile $Q_1 = 20$ and the upper quartile $Q_3 = 52$, find the interquartile range. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "32",
+    "explanation": "Interquartile range = $Q_3 - Q_1 = 52 - 20 = 32$."
+  },
+  {
+    "id": "cf485770-d5dc-4bad-87bf-870c2e3859e5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "When drawing a histogram for a grouped frequency distribution with unequal class widths, what is plotted on the vertical axis?",
+    "options": [
+      "Frequency",
+      "Cumulative frequency",
+      "Frequency density",
+      "Mid-value"
+    ],
+    "correctAnswer": "Frequency density",
+    "explanation": "For unequal class widths, frequency density is plotted on the vertical axis to ensure the area of each bar is proportional to the frequency."
+  },
+  {
+    "id": "34b72f59-9948-4b48-8c12-a0607603ed90",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If the variance of a set of test scores in Abuja is $25$, what is the standard deviation? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Standard deviation is the positive square root of the variance, $\\sqrt{25} = 5$."
+  },
+  {
+    "id": "affad3a6-d8c5-4c55-8e96-8640920afd69",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Students in a Lagos school recorded their transport fares. If every student's fare is multiplied by $2$, what happens to the variance of the fares?",
+    "options": [
+      "It is multiplied by 2",
+      "It is multiplied by 4",
+      "It remains unchanged",
+      "It is increased by 2"
+    ],
+    "correctAnswer": "It is multiplied by 4",
+    "explanation": "When each observation is multiplied by a constant $k$, the variance is multiplied by $k^2$. Here $2^2 = 4$."
+  },
+  {
+    "id": "907068dc-bb74-4da6-9371-dfa39e2b9f5f",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "For a grouped frequency distribution, given that $\\sum f(x - \\bar{x})^2 = 1800$ and $\\sum f = 72$, calculate the standard deviation to the nearest whole number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Variance $\\sigma^2 = \\frac{1800}{72} = 25$. Standard deviation $\\sigma = \\sqrt{25} = 5$."
+  },
+  {
+    "id": "d089e9cf-62ca-4dae-8d0e-cf34bcb0484e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In estimating the median from a cumulative frequency curve (ogive) for $80$ students, where do you locate the position on the cumulative frequency axis?",
+    "options": [
+      "At 80",
+      "At 40",
+      "At 20",
+      "At 50"
+    ],
+    "correctAnswer": "At 40",
+    "explanation": "The median corresponds to the position $\\frac{N}{2} = \\frac{80}{2} = 40$ on the cumulative frequency axis."
+  },
+  {
+    "id": "dd3bbfb9-85c1-4ca6-b617-0c5d2e5d1cd5",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Using the mode formula for grouped data, let the lower boundary of the modal class be $L = 19.5$, $d_1 = 6$, $d_2 = 4$, and class width $c = 5$. Calculate the mode to 1 decimal place.",
+    "options": [],
+    "correctAnswer": "22.5",
+    "explanation": "Mode = $L + \\left(\\frac{d_1}{d_1 + d_2}\\right)c = 19.5 + \\left(\\frac{6}{6+4}\\right)\\times 5 = 19.5 + (0.6 \\times 5) = 19.5 + 3.0 = 22.5$."
+  },
+  {
+    "id": "56e69809-15cd-41b8-8357-558726f13204",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A continuous grouped data has a modal class of $10 - 19$. What is the lower class boundary $L$ used in the grouped mode formula?",
+    "options": [
+      "10",
+      "9.5",
+      "10.5",
+      "9"
+    ],
+    "correctAnswer": "9.5",
+    "explanation": "The lower class boundary for the class starting at 10 in a continuous distribution is $10 - 0.5 = 9.5$."
+  }
+]

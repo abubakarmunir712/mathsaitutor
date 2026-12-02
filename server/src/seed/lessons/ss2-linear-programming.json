@@ -1,0 +1,30 @@
+{
+  "title": "Mastering Linear Programming in SS2",
+  "contentMarkdown": "Why this matters: Imagine you are selling plates of jollof rice and meat at a Lagos party, and you want to make the highest profit possible with limited bags of rice and pieces of meat. That is linear programming in action! ## Key ideas - Constraints are the rules or limits you must follow, like how much money or time you have. - The objective function is the profit or cost equation you want to maximise or minimise. - The feasible region is the shaded area on the graph where all your constraints are met. - Optimisation means finding the best point in the feasible region that gives the maximum or minimum value. ## How to do it - Step 1: Define your variables clearly, such as let $x$ be the number of rice plates and $y$ be the number of meat portions. - Step 2: Translate the word problem into mathematical inequalities. - Step 3: Draw the straight lines on a Cartesian plane for each inequality using intercepts. - Step 4: Shade the unwanted regions so that the clean, unshaded part remains as your feasible region. - Step 5: Test the coordinates of the corner points of the feasible region in your objective function to find the maximum or minimum value. ## Common mistakes - Shading the wrong side of the line, which ruins the whole feasible region. Always test a point like $(0,0)$ to check. - Forgetting the non-negativity constraints like $x \\ge 0$ and $y \\ge 0$, since you cannot sell a negative amount of food. - Plugging corner points into the constraint equations instead of the objective function. ## Quick check - Question: If your objective function is $P = 3x + 4y$ and a corner point is $(2, 5)$, what is the value of $P$? [Answer: 26] - Question: What do we call the region that satisfies all the given constraints simultaneously? [Answer: Feasible region]",
+  "workedExamples": [
+    {
+      "problem": "Find the maximum value of $P = 2x + 3y$ subject to the constraints $x + y \\le 5$, $x \\ge 0$, and $y \\ge 0$.",
+      "steps": [
+        "Identify the corner points of the feasible region from the inequalities: $(0,0)$, $(5,0)$, and $(0,5)$.",
+        "Substitute the first corner point $(0,0)$ into $P = 2(0) + 3(0)$, giving $0$.",
+        "Substitute the second corner point $(5,0)$ into $P = 2(5) + 3(0)$, giving $10$.",
+        "Substitute the third corner point $(0,5)$ into $P = 2(0) + 3(5)$, giving $15$.",
+        "Compare the values $0$, $10$, and $15$ to find the maximum."
+      ],
+      "answer": "15"
+    },
+    {
+      "problem": "A farmer in Ibadan rears goats ($x$) and sheep ($y$). His pen holds at most 10 animals, so $x + y \\le 10$. He must have at least 2 goats ($x \\ge 2$) and at least 3 sheep ($y \\ge 3$). If each goat gives ₦5,000 profit and each sheep gives ₦8,000 profit, find the maximum profit.",
+      "steps": [
+        "Write the objective function for profit: $P = 5000x + 8000y$.",
+        "Identify the constraints: $x + y \\le 10$, $x \\ge 2$, $y \\ge 3$.",
+        "Find the valid corner points by intersection: $(2,3)$, $(2,8)$, and $(7,3)$.",
+        "Test $(2,3)$: $P = 5000(2) + 8000(3) = 10,000 + 24,000 = 34,000$.",
+        "Test $(2,8)$: $P = 5000(2) + 8000(8) = 10,000 + 64,000 = 74,000$.",
+        "Test $(7,3)$: $P = 5000(7) + 8000(3) = 35,000 + 24,000 = 59,000$.",
+        "Select the highest profit value."
+      ],
+      "answer": "₦74,000"
+    }
+  ]
+}

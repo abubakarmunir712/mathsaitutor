@@ -1,0 +1,39 @@
+{
+  "title": "Mastering Linear Equations in JSS2",
+  "contentMarkdown": "Knowing how to solve linear equations helps you find unknown values quickly, just like calculating your exact change when you buy plantain and pure water at the roadside market. ## Key ideas - A linear equation has an unknown letter, like $x$, whose highest power is $1$. - Whatever you do to the left side of the equals sign, you must do to the right side to keep it balanced. - Brackets are removed by expanding using distributive multiplication. - Fractions are cleared by multiplying every term by the lowest common multiple (LCM). ## How to do it 1. Expand any brackets in the equation carefully. 2. Clear fractions by multiplying through by the LCM of the denominators. 3. Collect all terms with the unknown letter on one side and numbers on the other. 4. Simplify both sides by adding or subtracting. 5. Divide both sides by the coefficient of the unknown to find your final answer. 6. Substitute your answer back into the original equation to verify it is correct. ## Common mistakes - Forgetting to multiply every single term inside the bracket by the number outside. - Changing a positive sign to a negative sign incorrectly when moving a term across the equals sign. - Forgetting to multiply the whole equation by the LCM when clearing fractions. ## Quick check - Solve for $x$: $x + 5 = 12$ [$x = 7$] - Solve for $y$: $2y - 4 = 10$ [$y = 7$]",
+  "workedExamples": [
+    {
+      "problem": "Solve $3x - 5 = 10$",
+      "steps": [
+        "Add $5$ to both sides to isolate the $x$ term: $3x = 10 + 5$",
+        "Simplify the right side: $3x = 15$",
+        "Divide both sides by $3$: $x = 15 / 3$",
+        "Calculate the final answer: $x = 5$"
+      ],
+      "answer": "x = 5"
+    },
+    {
+      "problem": "Solve $2(x + 3) = 14$",
+      "steps": [
+        "Expand the bracket: $2x + 6 = 14$",
+        "Subtract $6$ from both sides: $2x = 14 - 6$",
+        "Simplify: $2x = 8$",
+        "Divide by $2$: $x = 8 / 2$",
+        "Calculate the final answer: $x = 4$"
+      ],
+      "answer": "x = 4"
+    },
+    {
+      "problem": "Solve the word problem: If you add $4$ to twice a certain number, the result is $16$. Find the number.",
+      "steps": [
+        "Let the unknown number be $n$.",
+        "Form the equation: $2n + 4 = 16$",
+        "Subtract $4$ from both sides: $2n = 16 - 4$",
+        "Simplify: $2n = 12$",
+        "Divide by $2$: $n = 12 / 2$",
+        "Calculate the final answer: $n = 6$"
+      ],
+      "answer": "n = 6"
+    }
+  ]
+}

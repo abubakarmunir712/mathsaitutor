@@ -1,0 +1,287 @@
+[
+  {
+    "id": "ad6462b8-0f0e-4cb0-bfc9-bfc9f6c77e32",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the ratio $24 : 36$ to its lowest terms.",
+    "options": [
+      "$2 : 3$",
+      "$3 : 4$",
+      "$4 : 6$",
+      "$6 : 9$"
+    ],
+    "correctAnswer": "$2 : 3$",
+    "explanation": "Find the highest common factor of 24 and 36, which is 12. Divide both numbers by 12: $24 \\div 12 = 2$ and $36 \\div 12 = 3$. The simplified ratio is $2 : 3$."
+  },
+  {
+    "id": "277524a3-2a85-4ff9-9e9e-95d680c2ec9e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Express $\\frac{3}{4}$ as a percentage. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "75",
+    "explanation": "Multiply the fraction by 100%. $\\frac{3}{4} \\times 100\\% = 3 \\times 25\\% = 75\\%$."
+  },
+  {
+    "id": "8566db03-b4a7-4202-9f3f-f8d9fd88f42e",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Share ₦7,200 between Emeka and Ngozi in the ratio $5 : 4$. How much does Emeka receive? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "4000",
+    "explanation": "Total parts = $5 + 4 = 9$. Emeka's share is $\\frac{5}{9}$ of ₦7,200. $\\frac{5}{9} \\times 7200 = 5 \\times 800 = 4000$."
+  },
+  {
+    "id": "a9c8f26e-f9ae-4bf7-82ea-936305652782",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If 5 identical notebooks cost ₦1,500, how much will 12 such notebooks cost?",
+    "options": [
+      "₦3,000",
+      "₦3,600",
+      "₦4,200",
+      "₦4,800"
+    ],
+    "correctAnswer": "₦3,600",
+    "explanation": "Find the cost of one notebook: $1500 \\div 5 = ₦300$. Multiply by 12: $300 \\times 12 = ₦3,600$."
+  },
+  {
+    "id": "6ac9a25c-a93d-429e-9ed8-e491569681ed",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Simplify the ratio $1 \\frac{1}{2} : 2 \\frac{1}{4}$ to its lowest terms in the form $a : b$ where $a$ and $b$ are integers. What is the value of $a$?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Convert mixed fractions to improper fractions: $\\frac{3}{2} : \\frac{9}{4}$. Multiply both sides by 4 to clear denominators: $6 : 9$. Divide by 3 to simplify: $2 : 3$. Thus $a = 2$."
+  },
+  {
+    "id": "029f0c3e-cb1c-4d46-9505-566c93e12067",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A school kit was bought for ₦8,000 and sold at a loss of $15\\%$. What was the selling price?",
+    "options": [
+      "₦6,200",
+      "₦6,500",
+      "₦6,800",
+      "₦7,100"
+    ],
+    "correctAnswer": "₦6,800",
+    "explanation": "Loss = $15\\%$ of ₦8,000 = $\\frac{15}{100} \\times 8000 = ₦1,200$. Selling Price = Cost Price - Loss = $8000 - 1200 = ₦6,800$."
+  },
+  {
+    "id": "05394e3f-b46e-4021-8b10-aa87f5ed8781",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Decrease ₦4,500 by $20\\%$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "3600",
+    "explanation": "Find $20\\%$ of 4500: $\\frac{20}{100} \\times 4500 = 900$. Subtract from original: $4500 - 900 = 3600$."
+  },
+  {
+    "id": "45feb8f5-ab1f-44bd-a3f3-5e7404030305",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If 8 men can dig a trench in 6 days, how many days will 12 men take, assuming they work at the same rate? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "This is inverse proportion, but using man-days: Total man-days = $8 \\times 6 = 48$. For 12 men, days = $48 \\div 12 = 4$."
+  },
+  {
+    "id": "0acbfd07-f5d4-456e-be1b-7f8bdcff6f62",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The ratio of boys to girls in a JSS2 class is $3 : 4$. If there are 28 girls, how many students are in the class altogether?",
+    "options": [
+      "42",
+      "49",
+      "56",
+      "63"
+    ],
+    "correctAnswer": "49",
+    "explanation": "4 parts = 28 students, so 1 part = $28 \\div 4 = 7$ students. Total parts = $3 + 4 = 7$ parts. Total students = $7 \\times 7 = 49$."
+  },
+  {
+    "id": "ce69aa36-4f8d-4116-9267-b698656334d9",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A shirt is sold for ₦5,400 after a $10\\%$ discount is given on the marked price. What was the original marked price? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "6000",
+    "explanation": "Let marked price be $x$. Selling price is $90\\%$ of $x$. $0.9x = 5400$. $x = 5400 \\div 0.9 = 6000$."
+  },
+  {
+    "id": "1172982a-e541-4ecb-89cd-29fa7eda5774",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Chidi invests a sum of money, and it increases by $12\\%$ to become ₦56,000. What was the original sum?",
+    "options": [
+      "₦48,000",
+      "₦50,000",
+      "₦52,000",
+      "₦54,000"
+    ],
+    "correctAnswer": "₦50,000",
+    "explanation": "Let original sum be $P$. $1.12P = 56000$. $P = 56000 / 1.12 = ₦50,000$."
+  },
+  {
+    "id": "630581e8-f88b-4f1b-8304-127e9b9a5d0c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the ratio $45 : 60$ to its lowest terms.",
+    "options": [
+      "3 : 4",
+      "4 : 3",
+      "9 : 12",
+      "5 : 6"
+    ],
+    "correctAnswer": "3 : 4",
+    "explanation": "Find the highest common factor (HCF) of 45 and 60, which is 15. Divide both numbers by 15: $45 \\div 15 = 3$ and $60 \\div 15 = 4$. Thus, the ratio is $3 : 4$."
+  },
+  {
+    "id": "f42a37b3-6045-42f5-b678-321d8c50ebda",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Express $\\frac{7}{8}$ as a percentage. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "87.5",
+    "explanation": "Multiply the fraction by 100 to convert to a percentage: $(\\frac{7}{8}) \\times 100 = \\frac{700}{8} = 87.5$."
+  },
+  {
+    "id": "da90723b-9fb7-42cd-8352-4306ab08dc2f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Share ₦12,000 between Tunde and Ada in the ratio $3 : 5$. How much does Ada receive?",
+    "options": [
+      "₦4,500",
+      "₦7,500",
+      "₦4,000",
+      "₦8,000"
+    ],
+    "correctAnswer": "₦7,500",
+    "explanation": "Total parts = $3 + 5 = 8$. Ada's share is the 5 parts. Ada gets $\\frac{5}{8} \\times 12000 = 5 \\times 1500 = ₦7,500$."
+  },
+  {
+    "id": "55beeb4a-de19-46f6-bb54-b528bcbcaf62",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If 4 tubers of yam cost ₦1,200, how much will 7 such tubers cost at the same rate? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "2100",
+    "explanation": "Cost of 1 tuber = $1200 \\div 4 = ₦300$. Cost of 7 tubers = $7 \\times 300 = 2100$."
+  },
+  {
+    "id": "97a70107-c335-4658-955e-7e5e10705049",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader bought a bag of rice for ₦20,000 and sold it for ₦23,000. What is the percentage profit?",
+    "options": [
+      "12%",
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "correctAnswer": "15%",
+    "explanation": "Profit = Selling Price - Cost Price = $23000 - 20000 = ₦3,000$. Percentage profit = $(\\text{Profit} / \\text{Cost Price}) \\times 100 = (3000 / 20000) \\times 100 = 15 \\%S$."
+  },
+  {
+    "id": "3b3afae2-e4a0-4590-ae47-adf58a378d98",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Increase ₦8,500 by $16\\%$. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "9860",
+    "explanation": "Find $16\\%$ of 8500: $(16 / 100) \\times 8500 = 1360$. Add this to the original amount: $8500 + 1360 = 9860$."
+  },
+  {
+    "id": "2719b988-c314-4ea7-89ce-f7ff1dc73652",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If 6 typists can type a set of documents in 4 days, how many days will 8 typists take, assuming they work at the same rate?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "This is an inverse proportion. Total man-days = $6 \\times 4 = 24$. Time for 8 typists = $24 \\div 8 = 3$ days."
+  },
+  {
+    "id": "8b4f7bf7-032e-4cd3-9b70-cfacaa9efa32",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Convert $0.35$ to a percentage. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "35",
+    "explanation": "Multiply the decimal by 100: $0.35 \\times 100 = 35$."
+  },
+  {
+    "id": "5dc43c7d-5a35-4a00-bde5-a2427c46b465",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The ratio of goats to sheep on a farm in Ibadan is $5 : 3$. If there are 40 more goats than sheep, how many sheep are on the farm?",
+    "options": [
+      "60",
+      "100",
+      "40",
+      "24"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Difference in ratio parts = $5 - 3 = 2$ parts. 2 parts = 40 animals, so 1 part = 20 animals. Sheep = 3 parts = $3 \\times 20 = 60$."
+  },
+  {
+    "id": "06b44c30-f695-435b-b569-f290d2fa7737",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A pair of shoes marked at ₦12,000 was sold at a $15\\%$ discount. What was the selling price? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "10200",
+    "explanation": "Discount amount = $15\\% \\text{ of } 12000 = 0.15 \\times 12000 = ₦1,800$. Selling price = $12000 - 1800 = 10200$."
+  },
+  {
+    "id": "069bfcc8-0b47-4e5c-a4c4-e5a4b5437d7c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express the ratio $35cm$ to $1m$ in its simplest form. (Note: $1m = 100cm$)",
+    "options": [
+      "7 : 20",
+      "35 : 1",
+      "7 : 2",
+      "5 : 12"
+    ],
+    "correctAnswer": "7 : 20",
+    "explanation": "Convert $1m$ to $100cm$. The ratio is $35 : 100$. Divide both by 5 to get $7 : 20$."
+  },
+  {
+    "id": "5fc91bec-60d8-4cae-aaa1-81618e856fed",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An article was sold for ₦11,400 at a profit of $20\\%$. What was the cost price of the article? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "9500",
+    "explanation": "Selling price represents $120\\%$ of the cost price. Let CP be $x$. $1.20x = 11400$. Therefore, $x = 11400 \\div 1.20 = 9500$."
+  },
+  {
+    "id": "5f3bac40-58b0-4123-8463-4921034889cc",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $y$ is directly proportional to $x$, and $y = 12$ when $x = 4$, find the value of $y$ when $x = 9$.",
+    "options": [
+      "27",
+      "36",
+      "18",
+      "24"
+    ],
+    "correctAnswer": "27",
+    "explanation": "Since $y = kx$, find constant $k = 12 / 4 = 3$. When $x = 9$, $y = 3 \\times 9 = 27$."
+  },
+  {
+    "id": "04da452e-0774-49c4-819b-2e4e533503a8",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The population of a town decreased from 25,000 to 22,000 over two years. What was the percentage decrease? Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Decrease = $25000 - 22000 = 3000$. Percentage decrease = $(3000 / 25000) \\times 100 = 0.12 \\times 100 = 12$."
+  }
+]

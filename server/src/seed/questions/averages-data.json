@@ -1,0 +1,287 @@
+[
+  {
+    "id": "22ec619d-c1a9-4567-8295-140615a61edd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the mode of the following scores obtained by JSS3 students in a mathematics test: 5, 7, 5, 3, 5, 8, 9, 5.",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The mode is the number that appears most frequently. The score 5 appears 4 times, which is more than any other number."
+  },
+  {
+    "id": "8cd46f29-b877-4128-ad27-472ee0d8df34",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate the mean of the first five prime numbers. Give your answer as a decimal if necessary.",
+    "options": [],
+    "correctAnswer": "5.6",
+    "explanation": "The first five prime numbers are 2, 3, 5, 7, and 11. Their sum is 28. The mean is 28 divided by 5, which equals 5.6."
+  },
+  {
+    "id": "5fa174a4-f0f3-4d02-a0cf-cd70d39bdf0f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the median of the following set of numbers: 14, 12, 23, 8, 19, 11, 7.",
+    "options": [
+      "11",
+      "12",
+      "14",
+      "19"
+    ],
+    "correctAnswer": "12",
+    "explanation": "First, arrange the numbers in ascending order: 7, 8, 11, 12, 14, 19, 23. Since there are 7 numbers, the median is the middle (4th) number, which is 12."
+  },
+  {
+    "id": "5c150e97-22c4-4407-9316-3efd33ebc0e8",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the mode of the ages of 6 students in Lagos: 13, 14, 13, 15, 13, 14.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "The age 13 appears 3 times, which is more than any other age. Thus, the mode is 13."
+  },
+  {
+    "id": "110b43f5-1a75-4e75-8599-e74344ba94f8",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a pie chart, a sector representing 45 students has an angle of $90^\\circ$. What is the total number of students represented in the pie chart?",
+    "options": [],
+    "correctAnswer": "180",
+    "explanation": "An angle of 90 degrees represents 45 students. Since the total angle in a circle is 360 degrees, the total number of students = 45 * (360 / 90) = 45 * 4 = 180."
+  },
+  {
+    "id": "0c09ffd8-fccf-4c37-99fb-0800db864cc8",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The mean mass of 5 bags of rice is 50 kg. When a 6th bag is added, the mean mass becomes 52 kg. Find the mass of the 6th bag.",
+    "options": [
+      "52 kg",
+      "60 kg",
+      "62 kg",
+      "64 kg"
+    ],
+    "correctAnswer": "62 kg",
+    "explanation": "Total mass of 5 bags = 5 * 50 = 250 kg. Total mass of 6 bags = 6 * 52 = 312 kg. Mass of the 6th bag = 312 - 250 = 62 kg."
+  },
+  {
+    "id": "28fafab5-ef29-4e87-8ae1-be41706ab14a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the range of the following set of scores: 12, 25, 8, 30, 19?",
+    "options": [
+      "18",
+      "22",
+      "30",
+      "38"
+    ],
+    "correctAnswer": "22",
+    "explanation": "The range is the difference between the highest and lowest values. Highest value = 30, lowest value = 8. Range = 30 - 8 = 22."
+  },
+  {
+    "id": "27f4fe5b-b75b-4975-8796-49c906d6505e",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A frequency table shows that 4 students scored 2 marks, 5 students scored 3 marks, and 3 students scored 4 marks. What is the total sum of all the marks obtained?",
+    "options": [],
+    "correctAnswer": "35",
+    "explanation": "Sum = (4 * 2) + (5 * 3) + (3 * 4) = 8 + 15 + 12 = 35."
+  },
+  {
+    "id": "060a6f3e-2d19-4a6a-bd71-7020c7ddec45",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The mean of six numbers is 10. If two of the numbers are removed, their sum is 8. What is the mean of the remaining four numbers?",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Total sum of 6 numbers = 6 * 10 = 60. Sum of remaining 4 numbers = 60 - 8 = 52. Mean of remaining 4 numbers = 52 / 4 = 13."
+  },
+  {
+    "id": "1058351e-13ba-42c7-92ec-7afc7d5e6cdf",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the median of the following set of even numbers: 2, 4, 6, 8, 10, 12.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "The numbers are already ordered. Since there are 6 numbers (even count), the median is the average of the two middle numbers, 6 and 8. (6 + 8) / 2 = 7."
+  },
+  {
+    "id": "20323889-0f4b-42da-86b6-4c4ad65214bf",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The mean of $x$, $x+2$, $x+4$, and $x+6$ is 10. Find the value of $x$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Sum = $x + (x+2) + (x+4) + (x+6) = 4x + 12$. Mean = $(4x + 12) / 4 = x + 3$. Given mean is 10, so $x + 3 = 10$, which means $x = 7$."
+  },
+  {
+    "id": "2438b152-1959-4b7d-a810-fa3b7cf0da39",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A basket contains orange, mango, and banana fruits. The probabilities of picking them are represented in a pie chart. If the angle for oranges is $120^\\circ$ and for mangoes is $150^\\circ$, what percentage of the fruits are bananas?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "Total angle in a circle is $360^\\circ$. Angle for bananas = $360 - (120 + 150) = 360 - 270 = 90^\\circ$. Percentage = $(90 / 360) * 100 = 25\\%$."
+  },
+  {
+    "id": "185f5b73-05c2-4239-8ea6-ba97b0305759",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the median of the following numbers representing yam tuber sizes sold in a market in Ibadan: 4, 9, 2, 5, 7.",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "First, arrange the numbers in ascending order: 2, 4, 5, 7, 9. The middle number is 5."
+  },
+  {
+    "id": "a5419f19-6746-4019-ad00-84c0db7c0bf0",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the total frequency of a data set is 50 and the angle for a sector in a pie chart is $72^\theta$, how many items does this sector represent?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The number of items is $(72 / 360) \\times 50 = (1 / 5) \\times 50 = 10$."
+  },
+  {
+    "id": "9b1cd018-a262-42b4-8542-8f2e916be397",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the mean of the scores: 10, 15, 20, 25, 30. Give your answer as a whole number.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "Sum the scores: 10 + 15 + 20 + 25 + 30 = 100. Divide by the number of scores (5): 100 / 5 = 20."
+  },
+  {
+    "id": "088bdd08-f2e8-4fa8-8e70-77eddd19b537",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the mode of the following shoe sizes worn by students in Abuja: 6, 7, 8, 6, 9, 6, 5.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "Count the frequency of each number. 6 appears 3 times, which is more than any other number. Thus, the mode is 6."
+  },
+  {
+    "id": "35d8724e-5d06-430b-b224-aa515cbc2be5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a frequency table, the score 3 has a frequency of 4, the score 4 has a frequency of 5, and the score 5 has a frequency of 6. What is the total frequency?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "correctAnswer": "15",
+    "explanation": "Total frequency is the sum of all frequencies: 4 + 5 + 6 = 15."
+  },
+  {
+    "id": "315c74d0-1ccc-43e3-b011-3a22dcd3a559",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The mean of four numbers is 12. Three of the numbers are 8, 14, and 15. Find the fourth number.",
+    "options": [
+      "9",
+      "11",
+      "13",
+      "17"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Total sum = 4 \\times 12 = 48. Sum of three numbers = 8 + 14 + 15 = 37. Fourth number = 48 - 37 = 11."
+  },
+  {
+    "id": "d4f6f502-f44e-469a-82fe-736750b287c6",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the median of the following set of marks obtained in a test: 15, 22, 9, 31, 18, 27. Give your answer as a decimal if necessary.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "Arrange in ascending order: 9, 15, 18, 22, 27, 31. The two middle numbers are 18 and 22. Their average is (18 + 22) / 2 = 20."
+  },
+  {
+    "id": "81c43105-ef69-4af2-8a2d-4c824758799b",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A bar chart shows the favorite local dishes of JSS3 students: Jollof rice 20, Eba 15, Amala 25, Beans 10. How many students were surveyed in total?",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "Add the values for each category: 20 + 15 + 25 + 10 = 70."
+  },
+  {
+    "id": "84b2a0ad-8151-4ff0-acb4-9dfad0e59a32",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The mean weight of 10 boys is 45 kg, and the mean weight of 5 girls is 39 kg. What is the mean weight of all 15 students?",
+    "options": [
+      "41 kg",
+      "42 kg",
+      "43 kg",
+      "44 kg"
+    ],
+    "correctAnswer": "43 kg",
+    "explanation": "Total weight of boys = 10 \\times 45 = 450. Total weight of girls = 5 \\times 39 = 195. Total weight = 645. Mean = 645 / 15 = 43."
+  },
+  {
+    "id": "c8753d32-16a3-476f-bd53-f7037008398b",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The mean of five numbers is 18. When one number is removed, the mean of the remaining four numbers becomes 16. Find the value of the removed number.",
+    "options": [],
+    "correctAnswer": "26",
+    "explanation": "Sum of 5 numbers = 5 \\times 18 = 90. Sum of remaining 4 numbers = 4 \\times 16 = 64. Removed number = 90 - 64 = 26."
+  },
+  {
+    "id": "2bca804d-4b2d-4b9d-89bf-c94748c168c8",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a class, the mean score of 8 boys is 65 and the mean score of 12 girls is 70. Find the overall mean score of the class.",
+    "options": [],
+    "correctAnswer": "68",
+    "explanation": "Total score of boys = 8 \\times 65 = 520. Total score of girls = 12 \\times 70 = 840. Total score = 1360. Overall mean = 1360 / 20 = 68."
+  },
+  {
+    "id": "bd40c730-7353-46b5-8765-dd26b01a1f49",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A data set contains the numbers $x, x+3, x+5, x+8, x+9$. If the median is 14, what is the value of $x$?",
+    "options": [
+      "6",
+      "9",
+      "11",
+      "14"
+    ],
+    "correctAnswer": "9",
+    "explanation": "The numbers are already in order. The median is the middle term, which is $x+5$. Therefore, $x+5 = 14 \\implies x = 9$."
+  },
+  {
+    "id": "cc410406-a3aa-43f3-b582-977bdb3006a6",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the range of a set of data where the highest value is 84 and the mode is 42, given that the sum of the lowest and highest values is 100.",
+    "options": [],
+    "correctAnswer": "68",
+    "explanation": "Highest value = 84. Since sum of lowest and highest is 100, lowest = 100 - 84 = 16. Range = highest - lowest = 84 - 16 = 68."
+  }
+]

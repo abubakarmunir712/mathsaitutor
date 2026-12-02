@@ -1,0 +1,28 @@
+{
+  "title": "Basic Trigonometry (SOH-CAH-TOA)",
+  "contentMarkdown": "Imagine you are standing on Allen Avenue in Ikeja looking up at a high-rise building, or calculating the slope of a roof in your school compound. Trigonometry helps us find unknown heights and distances without actually measuring them with a long tape! ## Key ideas - Pythagoras' theorem helps us find the third side of a right-angled triangle when we know two sides: $a^2 + b^2 = c^2$. - The longest side, opposite the right angle, is always the hypotenuse. - SOH-CAH-TOA connects the angles of a right-angled triangle to the ratios of its sides. - Sine is Opposite over Hypotenuse ($\\sin \\theta = \\text{Opp} / \\text{Hyp}$). - Cosine is Adjacent over Hypotenuse ($\\cos \\theta = \\text{Adj} / \\text{Hyp}$). - Tangent is Opposite over Adjacent ($\\tan \\theta = \\text{Opp} / \\text{Adj}$). - Angles of elevation go up from the horizontal, and angles of depression go down. ## How to do it 1. Sketch the right-angled triangle and label the sides: Hypotenuse, Opposite, and Adjacent relative to your angle. 2. Choose the correct rule (SOH, CAH, or TOA) based on the sides you know and the one you want. 3. Set up your equation, such as $\\sin(\\theta) = \\text{Opp} / \\text{Hyp}$. 4. Solve the linear equation using multiplication or division. 5. If finding an angle, use the inverse function like $\\sin^{-1}$. ## Common mistakes - Forgetting that the hypotenuse is always the longest side facing the right angle. - Mixing up Opposite and Adjacent sides; remember the adjacent is next to the angle, not opposite it. - Pressing the wrong buttons on your calculator instead of using $\\sin$, $\\cos$, $\\tan$, or their inverses. ## Quick check 1. In a right-angled triangle, if the opposite is $3\\text{ cm}$ and the adjacent is $4\\text{ cm}$, what is the hypotenuse using Pythagoras? [5 cm] 2. Which ratio uses the Opposite and the Hypotenuse sides? [Sine or SOH]",
+  "workedExamples": [
+    {
+      "problem": "Find the hypotenuse of a right-angled triangle where the other two sides are $6\\text{ cm}$ and $8\\text{ cm}$.",
+      "steps": [
+        "Use Pythagoras' theorem: $a^2 + b^2 = c^2$",
+        "Substitute the values: $6^2 + 8^2 = c^2$",
+        "Calculate squares: $36 + 64 = c^2$",
+        "Add them up: $100 = c^2$",
+        "Take the square root: $c = 10\\text{ cm}$"
+      ],
+      "answer": "10 cm"
+    },
+    {
+      "problem": "Find the length of the opposite side when the hypotenuse is $10\\text{ cm}$ and the angle is $30^\\circ$.",
+      "steps": [
+        "Identify the correct ratio: $\\sin(\\theta) = \\text{Opp} / \\text{Hyp}$ (SOH)",
+        "Substitute the knowns: $\\sin(30^\\circ) = \\text{Opp} / 10$",
+        "Recall that $\\sin(30^\\circ) = 0.5$",
+        "Multiply both sides by $10$: $\\text{Opp} = 0.5 \\times 10$",
+        "Get the final answer: $\\text{Opp} = 5\\text{ cm}$"
+      ],
+      "answer": "5 cm"
+    }
+  ]
+}

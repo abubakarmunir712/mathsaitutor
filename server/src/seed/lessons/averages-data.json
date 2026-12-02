@@ -1,0 +1,24 @@
+{
+  "title": "Averages and Data Presentation",
+  "contentMarkdown": "Knowing how to find the average and draw charts helps you understand your class test scores or how much change you spent in the market at Oshodi. ## Key ideas - A frequency table helps us count how many times a score or item appears using tally marks. - A bar chart uses rectangular bars to show data, where the height shows the frequency. - A pie chart uses a circle divided into slices to show parts of a whole. - The mean is the balance point or average of the numbers. - The median is the exact middle number when data is arranged in order. - The mode is the number that appears most frequently. ## How to do it - To make a frequency table, list your items, count them with tallies, and write the total as frequency $f$. - To find the mean, add all the numbers together and divide by the total count of numbers. - To find the median, arrange the numbers from smallest to biggest and find the middle one. - To find the mode, look for the number that occurs the most times. ## Common mistakes - Forgetting to arrange numbers in order before finding the median. - Dividing by the wrong number when calculating the mean. - Mixing up the mode (most frequent) with the median (middle). ## Quick check - What is the mode of $2, 3, 3, 5, 7$? [3] - If you have $4$ scores $2, 4, 6, 8$, what is their sum? [20]",
+  "workedExamples": [
+    {
+      "problem": "Find the mode and median of the scores: $5, 2, 5, 8, 3$.",
+      "steps": [
+        "Arrange numbers in order: $2, 3, 5, 5, 8$.",
+        "Find the middle number for the median: $5$.",
+        "Find the most frequent number for the mode: $5$."
+      ],
+      "answer": "Median = 5, Mode = 5"
+    },
+    {
+      "problem": "Calculate the mean of the ages of four students in JSS3: $12, 14, 13, 13$.",
+      "steps": [
+        "Add all the ages together: $12 + 14 + 13 + 13 = 52$.",
+        "Count the total number of students: $4$.",
+        "Divide the sum by the count: $52 \\div 4 = 13$."
+      ],
+      "answer": "13"
+    }
+  ]
+}

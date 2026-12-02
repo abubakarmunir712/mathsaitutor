@@ -1,0 +1,28 @@
+{
+  "title": "Trigonometry: Sine Rule, Cosine Rule and Bearings",
+  "contentMarkdown": "Why this matters: When measuring distances across a big field in your school compound or navigating a journey from Lagos to Ibadan without a direct map, basic SOH-CAH-TOA is not enough because the triangles are not right-angled! ## Key ideas - Special angles give exact values like $\\sin(30^\\circ) = \\frac{1}{2}$, $\\cos(45^\\circ) = \\frac{\\sqrt{2}}{2}$, and $\\tan(60^\\circ) = \\sqrt{3}$. - The sine rule $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$ is used when you know a side and its opposite angle. - The cosine rule $a^2 = b^2 + c^2 - 2bc \\cos A$ is used for two sides and the included angle, or three sides. - The area of any triangle is $\\text{Area} = \\frac{1}{2}ab \\sin C$. - Bearings are measured clockwise from the North line, using three digits like $045^\\circ$. - Angles of elevation go up from the horizontal, and angles of depression go down. ## How to do it 1. Draw a clear sketch of the triangle or journey and label all given sides and angles. 2. Decide if the triangle has a right angle. If yes, use SOH-CAH-TOA. 3. If it is non-right-angled, check if you have a matching pair of a side and its opposite angle to use the Sine Rule. 4. If you have two sides and the included angle (SAS) or three sides (SSS), use the Cosine Rule. 5. For bearings, always draw a small North cross $(N)$ at every turning point. ## Common mistakes - Forgetting that your calculator must be in Degree mode, not Radian mode. - Mixing up the sine and cosine rules when choosing the formula for non-right triangles. - Measuring bearings counter-clockwise instead of always clockwise from North. ## Quick check 1. What is the exact value of $\\sin(30^\\circ)$? [$\\frac{1}{2}$] 2. Which rule do you use if you know all three sides of a triangle? [Cosine rule]",
+  "workedExamples": [
+    {
+      "problem": "Find side $a$ in triangle $ABC$ where $A = 30^\\circ$, $b = 10\\text{ cm}$, and $B = 45^\\circ$ using the sine rule.",
+      "steps": [
+        "Write the sine rule formula: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$",
+        "Substitute the given values: $\\frac{a}{\\sin 30^\\circ} = \\frac{10}{\\sin 45^\\circ}$",
+        "Substitute exact values for special angles: $\\frac{a}{0.5} = \\frac{10}{\\frac{\\sqrt{2}}{2}}$",
+        "Solve for $a$: $a = \\frac{10 \\times 0.5}{\\frac{\\sqrt{2}}{2}}$",
+        "Simplify the result: $a = \\frac{5}{0.7071} \\approx 7.07\\text{ cm}$"
+      ],
+      "answer": "7.07 cm"
+    },
+    {
+      "problem": "Find side $c$ given $a = 5\\text{ cm}$, $b = 7\\text{ cm}$, and angle $C = 60^\\circ$.",
+      "steps": [
+        "Write the cosine rule formula: $c^2 = a^2 + b^2 - 2ab \\cos C$",
+        "Substitute the values: $c^2 = 5^2 + 7^2 - 2(5)(7)\\cos 60^\\circ$",
+        "Calculate squares and products: $c^2 = 25 + 49 - 70(0.5)$",
+        "Simplify: $c^2 = 74 - 35 = 39$",
+        "Take the square root: $c = \\sqrt{39} \\approx 6.24\\text{ cm}$"
+      ],
+      "answer": "6.24 cm"
+    }
+  ]
+}

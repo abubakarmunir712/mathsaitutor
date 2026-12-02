@@ -1,0 +1,24 @@
+{
+  "title": "Mastering Statistics: Grouped Data and Dispersion",
+  "contentMarkdown": "Ever wondered how your school principal calculates the overall WAEC performance of all SS2 students in Lagos without listing every single score? That is where grouped data comes in! When we have too many numbers, we group them into class intervals to make sense of them.\n\n## Key ideas\n- Grouped data organises large sets of numbers into class intervals like $10-19$.\n- Class boundaries are the true limits (e.g., $9.5$ to $19.5$) used to remove gaps between intervals.\n- Cumulative frequency is the running total of frequencies, used to draw ogives and find medians and quartiles.\n- Measures of dispersion like range, variance, and standard deviation tell us how spread out the scores are.\n\n## How to do it\n1. Find the midpoint ($x$) of each class interval by adding the lower and upper limits and dividing by $2$.\n2. Multiply each frequency ($f$) by its midpoint ($x$) to get $fx$ for finding the mean.\n3. Use the formula $\\bar{x} = \\frac{\\sum fx}{\\sum f}$ to calculate the mean of grouped data.\n4. For the median, locate the median position $\\frac{\\sum f}{2}$ on the cumulative frequency table and use the median formula.\n5. For standard deviation, use $s = \\sqrt{\\frac{\\sum f(x - \\bar{x})^2}{\\sum f}}$ to measure how much student scores deviate from the class average.\n\n## Common mistakes\n- Using the class limits instead of the midpoints when calculating the mean.\n- Forgetting to find true class boundaries when drawing histograms, leading to disconnected bars.\n- Mixing up the lower quartile ($Q_1$) position as $\\frac{\\sum f}{2}$ instead of $\\frac{\\sum f}{4}$.\n\n## Quick check\n- If $\\sum f = 50$ and $\\sum fx = 1250$, what is the mean? [25]\n- What is the range of a grouped frequency table with class intervals $10-19$ and $80-89$ if we use class boundaries $9.5$ and $89.5$? [80]",
+  "workedExamples": [
+    {
+      "problem": "Find the midpoint of the class interval $20-24$.",
+      "steps": [
+        "Identify the lower limit which is $20$ and the upper limit which is $24$.",
+        "Add them together: $20 + 24 = 44$.",
+        "Divide by $2$: $\\frac{44}{2} = 22$."
+      ],
+      "answer": "22"
+    },
+    {
+      "problem": "Calculate the mean of a small grouped data where $\\sum f = 10$ and $\\sum fx = 250$.",
+      "steps": [
+        "State the formula for the mean of grouped data: $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.",
+        "Substitute the given values into the formula: $\\bar{x} = \\frac{250}{10}$.",
+        "Divide to get the final answer: $25$."
+      ],
+      "answer": "25"
+    }
+  ]
+}

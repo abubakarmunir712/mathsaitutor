@@ -1,0 +1,297 @@
+[
+  {
+    "id": "7889304b-7f23-4914-b76c-a5ae91f6f02c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the roots of the quadratic equation $x^2 - 5x + 6 = 0$ by factorisation.",
+    "options": [
+      "$x = 2, 3$",
+      "$x = -2, -3$",
+      "$x = 1, 6$",
+      "$x = -1, -6$"
+    ],
+    "correctAnswer": "$x = 2, 3$",
+    "explanation": "Factorise the quadratic expression into $(x - 2)(x - 3) = 0$. Setting each factor to zero gives $x = 2$ and $x = 3$."
+  },
+  {
+    "id": "a64ab9e1-10be-4183-8357-ac0c2df97e84",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the discriminant of the quadratic equation $2x^2 + 5x - 3 = 0$?",
+    "options": [
+      "49",
+      "1",
+      "25",
+      "41"
+    ],
+    "correctAnswer": "49",
+    "explanation": "The discriminant is given by $\\Delta = b^2 - 4ac$. Here $a = 2$, $b = 5$, and $c = -3$. $\\Delta = 5^2 - 4(2)(-3) = 25 + 24 = 49$."
+  },
+  {
+    "id": "5cec14b2-f0b5-4e31-a52e-ccafc59ea4d7",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the sum of the roots of the quadratic equation $3x^2 - 12x + 7 = 0$. Write your answer as a single number or fraction.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "For a quadratic equation $ax^2 + bx + c = 0$, the sum of the roots is given by $-b/a$. Here $a = 3$ and $b = -12$, so the sum is $-(-12)/3 = 4$."
+  },
+  {
+    "id": "ea6c6bf9-40aa-4aa7-9b3e-4910b64b69b0",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the discriminant of a quadratic equation is $-16$, what can be said about its roots?",
+    "options": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots (complex roots)",
+      "One real root"
+    ],
+    "correctAnswer": "No real roots (complex roots)",
+    "explanation": "When the discriminant $\\Delta < 0$, the quadratic equation has no real roots and yields two complex conjugate roots."
+  },
+  {
+    "id": "afc7402e-104a-4483-b95b-1ec2ac4792bf",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the product of the roots of the quadratic equation $4x^2 - 8x + 5 = 0$. Write your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "5/4",
+    "explanation": "The product of the roots is given by $c/a$. For $4x^2 - 8x + 5 = 0$, $a = 4$ and $c = 5$, so the product is $5/4$."
+  },
+  {
+    "id": "ecce9776-516e-48f9-a8b0-4b9605ae39ce",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $k$ for which the equation $kx^2 - 6x + 9 = 0$ has equal roots.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "For equal roots, the discriminant must be zero ($b^2 - 4ac = 0$). Here $a=k, b=-6, c=9$. $(-6)^2 - 4(k)(9) = 0 \\implies 36 - 36k = 0 \\implies k = 1$."
+  },
+  {
+    "id": "60fe4890-2ac0-4e0b-bda7-e35adc8e3084",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Express $x^2 + 6x + 5$ in the completed square form $(x + p)^2 + q$. What is the value of $q$?",
+    "options": [],
+    "correctAnswer": "-4",
+    "explanation": "Halving the coefficient of $x$ gives $(x + 3)^2$. Expanding this gives $x^2 + 6x + 9$, so to get $x^2 + 6x + 5$ we must subtract 4. Thus $q = -4$."
+  },
+  {
+    "id": "b9c3efdd-6271-4701-b746-fd8e81c206df",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the quadratic equation whose roots are $3 + \\sqrt{2}$ and $3 - \\sqrt{2}$ with integer coefficients.",
+    "options": [
+      "$x^2 - 6x + 7 = 0$",
+      "$x^2 + 6x + 7 = 0$",
+      "$x^2 - 7x + 6 = 0$",
+      "$x^2 - 6x - 7 = 0$"
+    ],
+    "correctAnswer": "$x^2 - 6x + 7 = 0$",
+    "explanation": "Sum of roots $= (3 + \\sqrt{2}) + (3 - \\sqrt{2}) = 6$. Product of roots $= (3 + \\sqrt{2})(3 - \\sqrt{2}) = 9 - 2 = 7$. The equation is $x^2 - (\\text{sum})x + \\text{product} = 0$, which is $x^2 - 6x + 7 = 0$."
+  },
+  {
+    "id": "ce033379-6ecb-4ba0-824e-476df9efddb9",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - 5x + 3 = 0$, find the value of $\\alpha^2 + \\beta^2$.",
+    "options": [],
+    "correctAnswer": "19",
+    "explanation": "We know $\\alpha + \\beta = 5$ and $\\alpha\\beta = 3$. Using the identity $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$, we get $5^2 - 2(3) = 25 - 6 = 19$."
+  },
+  {
+    "id": "966a9d94-8662-4c77-ab56-68e38a8c66b5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If one root of the equation $x^2 - kx + 12 = 0$ is 4, what is the value of $k$?",
+    "options": [
+      "7",
+      "-7",
+      "3",
+      "-3"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Substitute $x = 4$ into the equation: $4^2 - k(4) + 12 = 0 \\implies 16 - 4k + 12 = 0 \\implies 28 = 4k \\implies k = 7$."
+  },
+  {
+    "id": "5f645b83-1c74-493e-9430-7280f6eb39ad",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve for the positive value of $x$ in the equation $x^2 - 25 = 0$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Rearranging gives $x^2 = 25$. Taking the square root gives $x = \\pm 5$. The positive value is 5."
+  },
+  {
+    "id": "f1de2913-d0f2-4119-b501-fb7da0f55199",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following quadratic equations has roots $-\\frac{1}{2}$ and $4$?",
+    "options": [
+      "$2x^2 - 7x - 4 = 0$",
+      "$2x^2 + 7x - 4 = 0$",
+      "$2x^2 - 7x + 4 = 0$",
+      "$2x^2 + 7x + 4 = 0$"
+    ],
+    "correctAnswer": "$2x^2 - 7x - 4 = 0$",
+    "explanation": "The factors are $(x - 4)(x + \\frac{1}{2}) = 0$. Expanding gives $(x - 4)(2x + 1) = 0 \\implies 2x^2 + x - 8x - 4 = 0 \\implies 2x^2 - 7x - 4 = 0$."
+  },
+  {
+    "id": "f0834db2-87d8-4f1d-9e2f-288d30316124",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the quadratic equation $x^2 - 7x + 10 = 0$ by factorisation.",
+    "options": [
+      "$x = 2, 5$",
+      "$x = -2, -5$",
+      "$x = 1, 10$",
+      "$x = -1, -10$"
+    ],
+    "correctAnswer": "$x = 2, 5$",
+    "explanation": "Factor the quadratic into two brackets: $(x - 2)(x - 5) = 0$. Setting each bracket to zero gives $x = 2$ or $x = 5$."
+  },
+  {
+    "id": "c68bd2b4-7ae9-4f44-8318-4672a10f9fa9",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the discriminant of the quadratic equation $x^2 + 4x + 4 = 0$. Write your answer as a single number.",
+    "options": [],
+    "correctAnswer": "0",
+    "explanation": "The discriminant is given by $\\Delta = b^2 - 4ac$. Here $a = 1, b = 4, c = 4$. Thus $\\Delta = 4^2 - 4(1)(4) = 16 - 16 = 0$."
+  },
+  {
+    "id": "1af4dd3c-39de-4d22-9ab9-13cc9f154e39",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the roots of the equation $2x^2 + 5x - 3 = 0$ using the quadratic formula.",
+    "options": [
+      "$x = \\frac{1}{2}, -3$",
+      "$x = -\\frac{1}{2}, 3$",
+      "$x = 1, -\\frac{3}{2}$",
+      "$x = -1, \\frac{3}{2}$"
+    ],
+    "correctAnswer": "$x = \\frac{1}{2}, -3$",
+    "explanation": "Using $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ with $a=2, b=5, c=-3$: $x = \\frac{-5 \\pm \\sqrt{25 - 4(2)(-3)}}{4} = \\frac{-5 \\pm \\sqrt{49}}{4} = \\frac{-5 \\pm 7}{4}$. This yields $x = \\frac{2}{4} = \\frac{1}{2}$ and $x = \\frac{-12}{4} = -3$."
+  },
+  {
+    "id": "12829e85-ffb5-4011-bc3e-86baf9cb2f72",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the sum of the roots of the quadratic equation $2x^2 - 8x + 3 = 0$. Write your answer as a single number or fraction.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "For a quadratic equation $ax^2 + bx + c = 0$, the sum of the roots is given by $-b/a$. Here $a = 2$ and $b = -8$, so the sum is $-(-8)/2 = 4$."
+  },
+  {
+    "id": "2881df9e-c635-4988-9b67-f2b001cc1cf9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express the quadratic expression $x^2 - 6x + 11$ in the completed square form $(x - p)^2 + q$. What is the value of $q$?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "11"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Take half of the coefficient of $x$, which is $-3$, and square it to get $9$. Rewrite $x^2 - 6x + 11$ as $(x^2 - 6x + 9) - 9 + 11 = (x - 3)^2 + 2$. Thus $q = 2$."
+  },
+  {
+    "id": "6e9e2327-3a00-412a-94de-ae83498ab659",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the quadratic equation $x^2 - kx + 9 = 0$ has equal roots, find the positive value of $k$.",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "explanation": "For equal roots, the discriminant must be zero: $\\Delta = b^2 - 4ac = 0$. Here $a=1, b=-k, c=9$. So $(-k)^2 - 4(1)(9) = 0 \\implies k^2 = 36$. Since $k$ is positive, $k = 6$."
+  },
+  {
+    "id": "3e07745b-edfd-42b2-a398-250b531647f9",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $\\alpha$ and $\\beta$ are the roots of the equation $x^2 - 4x + 1 = 0$, find the value of $\\alpha^2 + \\beta^2$.",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "From the equation, $\\alpha + \\beta = 4$ and $\\alpha\\beta = 1$. We know that $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$. Substituting the values gives $4^2 - 2(1) = 16 - 2 = 14$."
+  },
+  {
+    "id": "9e509c9c-76b6-4eca-b995-fbe59ee36116",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the quadratic equation with integer coefficients whose roots are $\\frac{2}{3}$ and $-3$.",
+    "options": [
+      "$3x^2 + 7x - 6 = 0$",
+      "$3x^2 - 7x - 6 = 0$",
+      "$3x^2 + 5x - 6 = 0$",
+      "$3x^2 - 5x + 6 = 0$"
+    ],
+    "correctAnswer": "$3x^2 + 7x - 6 = 0$",
+    "explanation": "The roots are $x = \\frac{2}{3}$ (giving $3x - 2 = 0$) and $x = -3$ (giving $x + 3 = 0$). Multiply the factors: $(3x - 2)(x + 3) = 3x^2 + 9x - 2x - 6 = 3x^2 + 7x - 6 = 0$."
+  },
+  {
+    "id": "5f70bd41-7631-4b75-b7a5-eaf1cd159ae1",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the product of the roots of the equation $5x^2 - 10x + 7 = 0$. Write your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "7/5",
+    "explanation": "The product of the roots of a quadratic equation $ax^2 + bx + c = 0$ is given by $c/a$. Here $c = 7$ and $a = 5$, so the product is $7/5$."
+  },
+  {
+    "id": "97071d4f-d002-4c0c-a478-e6caafdb60e7",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the nature of the roots of the quadratic equation $3x^2 - 5x + 4 = 0$?",
+    "options": [
+      "Complex or non-real roots",
+      "Real and distinct roots",
+      "Real and equal roots",
+      "Rational and equal roots"
+    ],
+    "correctAnswer": "Complex or non-real roots",
+    "explanation": "Calculate the discriminant $\\Delta = b^2 - 4ac = (-5)^2 - 4(3)(4) = 25 - 48 = -23$. Since the discriminant is negative ($\\Delta < 0$), the roots are complex or non-real."
+  },
+  {
+    "id": "4991a6f5-e618-47bb-ba43-737c61a168be",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If one root of the equation $2x^2 - 5x + p = 0$ is 3, find the value of $p$.",
+    "options": [],
+    "correctAnswer": "-3",
+    "explanation": "Substitute $x = 3$ into the equation since it is a root: $2(3)^2 - 5(3) + p = 0$. This simplifies to $2(9) - 15 + p = 0 \\implies 18 - 15 + p = 0 \\implies 3 + p = 0 \\implies p = -3$."
+  },
+  {
+    "id": "261d3581-3cf4-48a7-b5e3-44862dca9832",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the quadratic equation by factorisation: $x^2 + 9x + 18 = 0$.",
+    "options": [
+      "$x = -3, -6$",
+      "$x = 3, 6$",
+      "$x = -2, -9$",
+      "$x = 2, 9$"
+    ],
+    "correctAnswer": "$x = -3, -6$",
+    "explanation": "Find two numbers that multiply to $18$ and add to $9$. These are $3$ and $6$. Factor as $(x + 3)(x + 6) = 0$, giving $x = -3$ or $x = -6$."
+  },
+  {
+    "id": "db7372cc-ca41-4561-a7cf-74b253a21da7",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $\\alpha$ and $\\beta$ are the roots of $x^2 + 3x - 5 = 0$, find the value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$. Write your answer as a fraction in its simplest form.",
+    "options": [],
+    "correctAnswer": "3/5",
+    "explanation": "Note that $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta}$. From the equation, sum of roots $\\alpha + \\beta = -3$ and product of roots $\\alpha\\beta = -5$. Thus, the expression equals $\\frac{-3}{-5} = \\frac{3}{5}$."
+  }
+]

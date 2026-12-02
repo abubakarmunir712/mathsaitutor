@@ -1,0 +1,25 @@
+{
+  "title": "Mastering Logarithms and Indices",
+  "contentMarkdown": "Why this matters: Whether you are calculating compound interest on a loan from a Lagos bank or measuring the loudness of sound at a party in Abuja, indices and logarithms make big numbers small and easy to handle. ## Key ideas - Indices and logarithms are opposites; if $10^x = y$, then $\\log_{10}(y) = x$. - The power law of indices says $(a^m)^n = a^{m \\times n}$. - The laws of logarithms allow us to turn multiplication into addition, such as $\\log(xy) = \\log(x) + \\log(y)$. - To solve an exponential equation where the unknown is in the power, we often take the logarithm of both sides. - To solve a logarithmic equation, we rewrite it in its index (exponential) form. ## How to do it - Step 1: Identify if your problem uses indices or logarithms. - Step 2: Apply the appropriate laws, such as $\\log(a) + \\log(b) = \\log(ab)$ for combining logs. - Step 3: For exponential equations like $2^x = 8$, express both sides with the same base or take logs. - Step 4: For logarithmic equations like $\\log_2(x) = 3$, rewrite as $2^3 = x$. - Step 5: Check your final answer by substituting it back into the original equation. ## Common mistakes - Forgetting that $\\log(x + y)$ is NOT equal to $\\log(x) + \\log(y)$. - Mixing up base and power when converting $\\log_a(b) = c$ to $a^c = b$. - Dropping the negative sign when dealing with negative indices like $a^{-1} = \\frac{1}{a}$. ## Quick check - Question 1: Solve for $x$ in $3^x = 27$. (Answer: $3$) - Question 2: Evaluate $\\log_{10}(1000)$. (Answer: $3$)",
+  "workedExamples": [
+    {
+      "problem": "Solve the exponential equation $2^{x+1} = 16$.",
+      "steps": [
+        "Write 16 with a base of 2, which is $2^4$.",
+        "Equate the indices since the bases are the same: $x + 1 = 4$.",
+        "Subtract 1 from both sides to find $x$: $x = 4 - 1$."
+      ],
+      "answer": "x = 3"
+    },
+    {
+      "problem": "Solve the logarithmic equation $\\log_3(x) + \\log_3(2) = 4$.",
+      "steps": [
+        "Use the addition law of logarithms to combine the left side: $\\log_3(2x) = 4$.",
+        "Convert the logarithmic equation to its index form: $2x = 3^4$.",
+        "Calculate $3^4$, which is $81$, so $2x = 81$.",
+        "Divide both sides by 2 to get $x = 40.5$."
+      ],
+      "answer": "x = 40.5"
+    }
+  ]
+}

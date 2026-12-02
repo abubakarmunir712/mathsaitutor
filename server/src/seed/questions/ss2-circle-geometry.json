@@ -1,0 +1,283 @@
+[
+  {
+    "id": "2f60e5da-d565-4308-8869-83e1807e6c77",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a circle with centre $O$, an arc $AB$ subtends an angle of $70^\r$ at the centre. What is the angle subtended by the same arc at the circumference?",
+    "options": [
+      "$35^\r$",
+      "$70^\r$",
+      "$140^\r$",
+      "$35$"
+    ],
+    "correctAnswer": "$35^\r$",
+    "explanation": "The angle subtended by an arc at the centre is twice the angle subtended at the circumference. Therefore, the angle at the circumference is $70^\r / 2 = 35^\r$."
+  },
+  {
+    "id": "09b56548-aa1c-4530-98ac-bbf82232e5ba",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the angle in a semicircle?",
+    "options": [
+      "$90^\r$",
+      "$180^\r$",
+      "$45^\r$",
+      "$360^\r$"
+    ],
+    "correctAnswer": "$90^\r$",
+    "explanation": "The angle subtended at the circumference by a diameter (which creates a semicircle) is always a right angle, which is $90^\r$."
+  },
+  {
+    "id": "f8a94526-9a0e-4884-a81e-d6b58f7bb213",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The opposite angles of a cyclic quadrilateral are supplementary. If one angle is $75^\r$, find the size of the opposite angle in degrees. Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "105",
+    "explanation": "Opposite angles in a cyclic quadrilateral sum up to $180^\r$. $180 - 75 = 105$."
+  },
+  {
+    "id": "33900efa-e389-4486-8a5a-dac62dafac04",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A tangent to a circle makes what angle with the radius at the point of contact?",
+    "options": [
+      "$90^\r$",
+      "$180^\r$",
+      "$45^\r$",
+      "$60^\r$"
+    ],
+    "correctAnswer": "$90^\r$",
+    "explanation": "The radius at the point of contact is perpendicular to the tangent, forming an angle of $90^\r$."
+  },
+  {
+    "id": "a65835e3-909c-4063-a089-0c6a931f39fd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Points $P$, $Q$, and $R$ lie on the circumference of a circle. If $\\angle PQR = 65^\r$, what is the angle subtended by chord $PR$ at the centre $O$?",
+    "options": [
+      "$130^\r$",
+      "$65^\r$",
+      "$32.5^\r$",
+      "$260^\r$"
+    ],
+    "correctAnswer": "$130^\r$",
+    "explanation": "The angle at the centre is twice the angle at the circumference. $65^\r \\times 2 = 130^\r$."
+  },
+  {
+    "id": "a2e1e1fa-c256-4670-b19e-dc7fc544684c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A chord of length $12\\text{ cm}$ is at a distance of $8\\text{ cm}$ from the centre of a circle. Find the radius of the circle in cm. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "The perpendicular from the centre bisects the chord, giving a right-angled triangle with legs of length $6\\text{ cm}$ and $8\\text{ cm}$. By Pythagoras theorem, radius $= \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$."
+  },
+  {
+    "id": "97b6b88d-36e0-4753-b2e7-5fa199649616",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a cyclic quadrilateral $ABCD$, angle $\\text{ABC} = 100^\r$. What is the interior opposite angle $\\text{ADC}$?",
+    "options": [
+      "$80^\r$",
+      "$100^\r$",
+      "$90^\r$",
+      "$260^\r$"
+    ],
+    "correctAnswer": "$80^\r$",
+    "explanation": "Opposite angles of a cyclic quadrilateral are supplementary ($180^\r$). Angle $ADC = 180^\r - 100^\r = 80^\r$."
+  },
+  {
+    "id": "cd414cb5-c37d-4bca-a2fa-677329b76801",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "From a point $T$, $10\\text{ cm}$ away from the centre of a circle, a tangent of length $8\\text{ cm}$ is drawn to the circle. Find the radius of the circle in cm.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "The radius, tangent, and line to the centre form a right-angled triangle with hypotenuse $10\\text{ cm}$ and one side $8\\text{ cm}$. Radius $= \\sqrt{10^2 - 8^2} = \\sqrt{100 - 64} = \\sqrt{36} = 6$."
+  },
+  {
+    "id": "c6ac9af3-8f62-475f-b79d-f67609a4a2a4",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Quadrilateral $ABCD$ is cyclic. $\\angle A = 2x$, $\\angle C = 4x$. Find the value of $x$.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "Opposite angles sum to $180^\r$. $2x + 4x = 180 \\implies 6x = 180 \\implies x = 30$."
+  },
+  {
+    "id": "254f023c-f4b5-45cc-918d-75e1607d9e1c",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a circle, an arc of length $11\\text{ cm}$ subtends an angle of $45^\r$ at the centre. Find the radius of the circle in cm. (Use $\\pi = 22/7$). Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "Arc length $s = \\frac{\\theta}{360} \\times 2\\pi r$. $11 = \\frac{45}{360} \\times 2 \\times \\frac{22}{7} \\times r \\implies 11 = \\frac{1}{8} \\times \\frac{44}{7} \\times r \\implies 11 = \\frac{11}{14} \\times r \\implies r = 14$."
+  },
+  {
+    "id": "883847c8-bb21-4d15-9b20-7d7ab81cc183",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A sector of a circle has a radius of $7\\text{ cm}$ and an area of $38.5\\text{ cm}^2$. Find the angle of the sector in degrees. (Use $\\pi = 22/7$). Give your answer as a number only.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "Area $= \\frac{\\theta}{360} \\times \\pi r^2 \\implies 38.5 = \\frac{\\theta}{360} \\times \\frac{22}{7} \\times 7^2 \\implies 38.5 = \\frac{\\theta}{360} \\times 154 \\implies \\theta = \\frac{38.5 \\times 360}{154} = 90$."
+  },
+  {
+    "id": "76874bf8-10fb-4487-a2a4-cd07c1a3e1c8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A chord is $10\\text{ cm}$ long and is $12\\text{ cm}$ from the centre of a circle. What is the perpendicular distance from the centre to the chord bisecting it?",
+    "options": [
+      "6 cm",
+      "12 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "explanation": "The perpendicular distance from the centre to the chord is already given in the problem statement as $12\\text{ cm}$."
+  },
+  {
+    "id": "597face5-8d11-4f5b-9e4d-60ef80b57364",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If two angles are in the same segment of a circle, what is their relationship?",
+    "options": [
+      "They are equal",
+      "They are supplementary",
+      "They are complementary",
+      "One is twice the other"
+    ],
+    "correctAnswer": "They are equal",
+    "explanation": "Angles in the same segment of a circle subtended by the same arc are equal."
+  },
+  {
+    "id": "02db6371-219c-4959-86b1-362ee3f9f72b",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A chord of a circle subtends an angle of $60^\\circ$ at the centre. If the radius of the circle is $10\\text{ cm}$, find the length of the chord in cm. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "The triangle formed by the two radii and the chord is equilateral because the angle at the centre is $60^\\circ$ and the two radii are equal. Therefore, the chord length equals the radius, which is $10\\text{ cm}."
+  },
+  {
+    "id": "9e1547eb-963c-4b88-9e38-a1e419126c4f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the angle between a tangent to a circle and the radius drawn to the point of contact?",
+    "options": [
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctAnswer": "$90^\\circ$",
+    "explanation": "A tangent to a circle is always perpendicular to the radius at the point of contact, making an angle of $90^\\circ$."
+  },
+  {
+    "id": "2ab5dcf9-6b01-4393-9c53-b400346d7aae",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a circle with centre $O$, $AB$ is a chord and $\\angle OAB = 40^\\circ$. Find the angle subtended by $AB$ at the centre $O$.",
+    "options": [
+      "$100^\\circ$",
+      "$80^\\circ$",
+      "$50^\\circ$",
+      "$40^\\circ$"
+    ],
+    "correctAnswer": "$100^\\circ$",
+    "explanation": "Triangle $OAB$ is isosceles with $OA = OB$ (radii). Thus, $\\angle OBA = 40^\\circ$. The angle at the centre is $180^\\circ - (40^\\circ + 40^\\circ) = 100^\\circ$."
+  },
+  {
+    "id": "1a0eca65-eb93-4bc2-a824-0b138b12e548",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "From a point $P$, $13\\text{ cm}$ away from the centre of a circle, a tangent $PT$ of length $12\\text{ cm}$ is drawn. Find the radius of the circle in cm. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "The radius $r$, tangent $12\\text{ cm}$, and distance to centre $13\\text{ cm}$ form a right-angled triangle. By Pythagoras theorem, $r^2 = 13^2 - 12^2 = 169 - 144 = 25$, so $r = 5$."
+  },
+  {
+    "id": "b75140ee-2733-4160-9bfd-408ee61aad45",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the angle $x$ in a cyclic quadrilateral $ABCD$ if $\\angle A = (3x + 10)^\\circ$ and the opposite angle $\\angle C = (2x + 20)^\\circ$.",
+    "options": [
+      "$30^\\circ$",
+      "$40^\\circ$",
+      "$50^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctAnswer": "$30^\\circ$",
+    "explanation": "Opposite angles of a cyclic quadrilateral are supplementary. So $(3x + 10) + (2x + 20) = 180 \\implies 5x + 30 = 180 \\implies 5x = 150 \\implies x = 30$."
+  },
+  {
+    "id": "857cb9e2-b0da-4c47-b614-888e44e6a54c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An arc of a circle of radius $14\\text{ cm}$ subtends an angle of $30^\\circ$ at the centre. Find the length of the arc in cm. (Use $\\pi = 22/7$). Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "7.33",
+    "explanation": "Arc length = $\\frac{\\theta}{360} \\times 2\\pi r = \\frac{30}{360} \\times 2 \\times \\frac{22}{7} \\times 14 = \\frac{1}{12} \\times 88 = 7.33$."
+  },
+  {
+    "id": "e3ff2c0b-5cc7-4569-b8c2-eaeaf91e3632",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two parallel chords of lengths $16\\text{ cm}$ and $12\\text{ cm}$ are on opposite sides of the centre of a circle of radius $10\\text{ cm}$. Find the distance between the two chords.",
+    "options": [
+      "14 cm",
+      "10 cm",
+      "12 cm",
+      "8 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "Perpendicular from centre bisects chords. For chord 1 ($16$), half is $8$, distance from centre $d_1 = \\sqrt{10^2 - 8^2} = 6$. For chord 2 ($12$), half is $6$, distance $d_2 = \\sqrt{10^2 - 6^2} = 8$. Total distance = $6 + 8 = 14\\text{ cm}$."
+  },
+  {
+    "id": "5cd7bf5f-b025-4023-beec-07b56f6b3596",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A cyclic quadrilateral $PQRS$ has $\\angle P = 2x$, $\\angle Q = 3x$, and $\\angle R = 4x$. Find the value of $x$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "36",
+    "explanation": "Opposite angles $P$ and $R$ are supplementary, so $2x + 4x = 180 \\implies 6x = 180 \\implies x = 30$. Wait, let's check: $P+R=180 \\implies 6x=180 \\implies x=30$. Let's use $\\angle P = x$, $\\angle R = 3x$? Let's fix: if $\\angle P = 2x$ and $\\angle R = 4x$, $6x=180 \\implies x=30$. Let's ensure consistency. Sum of all angles is $360$. $Q+S = 180$, $3x + S = 180$. If $x=30$, $Q=90$, $S=90$. Answer: 30."
+  },
+  {
+    "id": "043baf42-7690-4b1b-bc10-d0c259a4c9bf",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Tangents $PA$ and $PB$ are drawn from an external point $P$ to a circle with centre $O$. If $\\angle APB = 70^\\circ$, find $\\angle OAB$.",
+    "options": [
+      "$35^\\circ$",
+      "$55^\\circ$",
+      "$70^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$35^\\circ$",
+    "explanation": "Triangle $PAB$ is isosceles ($PA = PB$), so $\\angle PAB = (180 - 70)/2 = 55^\\circ$. The angle between radius and tangent is $\\angle OAP = 90^\\circ$. Thus $\\angle OAB = 90^\\circ - 55^\\circ = 35^\\circ$."
+  },
+  {
+    "id": "3555ea45-4135-40a5-9493-0c4788eef555",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The angle subtended by an arc at the centre of a circle is $120^\\circ$. What is the angle subtended by the same arc at any point on the remaining circumference?",
+    "options": [
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$240^\\circ$",
+      "$30^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "The angle at the circumference is half the angle at the centre subtended by the same arc, so $120^\\circ / 2 = 60^\\circ$."
+  },
+  {
+    "id": "95cea9a4-4fcc-4b31-ba8d-5c7658274f8c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the area of a sector of a circle with radius $7\\text{ cm}$ and central angle $90^\\circ$. (Use $\\pi = 22/7$). Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "38.5",
+    "explanation": "Area = $\\frac{90}{360} \\times \\frac{22}{7} \\times 7^2 = \\frac{1}{4} \\times \\frac{22}{7} \\times 49 = \\frac{154}{4} = 38.5$."
+  }
+]

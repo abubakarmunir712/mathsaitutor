@@ -1,0 +1,301 @@
+[
+  {
+    "id": "f6a5bf7f-d89c-4d49-b6e0-adfd3c358b0a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following temperatures is the lowest?",
+    "options": [
+      "$-2\\,^{\\circ}\\text{C}$",
+      "$5\\,^{\\circ}\\text{C}$",
+      "$-7\\,^{\\circ}\\text{C}$",
+      "$0\\,^{\\circ}\\text{C}$"
+    ],
+    "correctAnswer": "$-7\\,^{\\circ}\\text{C}$",
+    "explanation": "On the number line, numbers to the left are smaller. $-7$ is to the left of $-2$, $0$, and $5$, so it is the lowest temperature."
+  },
+  {
+    "id": "74a93bbd-0d8c-4665-aedf-54e0a834ca99",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $-8 + 12$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Start at $-8$ on the number line and move $12$ units to the right, which lands on $4$. Alternatively, $12 - 8 = 4$."
+  },
+  {
+    "id": "f8d7eb8b-8435-47a8-8832-af87e4837ba9",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Calculate $-5 - 3$.",
+    "options": [
+      "$-8$",
+      "$8$",
+      "$-2$",
+      "$2$"
+    ],
+    "correctAnswer": "$-8$",
+    "explanation": "Subtracting a positive from a negative moves further left on the number line. $-5 - 3 = -8$."
+  },
+  {
+    "id": "a1abac41-65b9-4f6c-9b5c-8cf44614c9ae",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $(-6) \\times (-4)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "When multiplying two negative numbers, the result is positive. $6 \\times 4 = 24$."
+  },
+  {
+    "id": "dffca348-bcfc-4637-a510-7a139322996f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify: $15 - (-7) + (-4)$",
+    "options": [
+      "$18$",
+      "$26$",
+      "$8$",
+      "$14$"
+    ],
+    "correctAnswer": "$18$",
+    "explanation": "First, change the double negative: $15 + 7 - 4$. Then calculate: $22 - 4 = 18$."
+  },
+  {
+    "id": "b807acef-d73d-4885-8507-b2f403d5a872",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $-45 \\div (-9)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Dividing a negative number by another negative number gives a positive result. $45 \\div 9 = 5$."
+  },
+  {
+    "id": "85cd420f-cd68-4ff5-9da6-56b2c2c8c838",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader in the Lagos market owed a supplier $\\text{\\x024}5000$ (represented as $-5000$). She made a profit and paid off $\\text{\\x024}3000$, but then bought on credit another $\\text{\\x024}2000$ worth of goods. What is her current financial balance in naira?",
+    "options": [
+      "$-4000$",
+      "$0$",
+      "$-6000$",
+      "$-1000$"
+    ],
+    "correctAnswer": "$-4000$",
+    "explanation": "Start at $-5000$. Paying off $3000$ means adding $3000$ ($-5000 + 3000 = -2000$). Buying on credit another $2000$ means subtracting $2000$ ($-2000 - 2000 = -4000$)."
+  },
+  {
+    "id": "d45c3dcf-87f3-447f-9a2b-747c26015dc6",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $-12 + (-8) - (-15)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-5",
+    "explanation": "Simplify the expression step by step: $-12 - 8 + 15$. This becomes $-20 + 15 = -5$."
+  },
+  {
+    "id": "441cf983-2dd1-41e2-adc1-3fac445b20b2",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Evaluate the expression: $(-3)^2 - (-2)^3 + (-5)$",
+    "options": [
+      "$-2$",
+      "$12$",
+      "$2$",
+      "\\text{None}"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "$(-3)^2 = 9$. $(-2)^3 = -8$. So, $9 - (-8) + (-5) = 9 + 8 - 5 = 17 - 5 = 12$."
+  },
+  {
+    "id": "e6a948c0-7ed1-48da-b16d-029fd5410aef",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $\\frac{-24 + 6 \\times (-2)}{-3 - (-5)}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-18",
+    "explanation": "Numerator: $-24 + (-12) = -36$. Denominator: $-3 + 5 = 2$. Division: $-36 \\div 2 = -18$."
+  },
+  {
+    "id": "cb9731cc-1256-4786-8948-b74058537a94",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which integer is greater than $-3$?",
+    "options": [
+      "$-5$",
+      "$-4$",
+      "$-2$",
+      "$-6$"
+    ],
+    "correctAnswer": "$-2$",
+    "explanation": "On the number line, numbers increase in value as you move to the right. $-2$ is to the right of $-3$."
+  },
+  {
+    "id": "82c88d07-9c74-4515-842f-76de3bf0749b",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Calculate $(-2) \\times (-3) \\times (-4)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-24",
+    "explanation": "First, $(-2) \\times (-3) = 6$. Then, $6 \\times (-4) = -24$. An odd number of negative factors gives a negative product."
+  },
+  {
+    "id": "fd9c3840-53af-4fad-a72c-768e0ec2f57f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The temperature at 6:00 am in an area was $-4\\,^{\\circ}\\text{C}$. By 1:00 pm, the temperature had risen by $9\\,^{\\circ}\\text{C}$, and by midnight it dropped by $7\\,^{\\circ}\\text{C}$. What was the temperature at midnight?",
+    "options": [
+      "$-2\\,^{\\circ}\\text{C}$",
+      "$2\\,^{\\circ}\\text{C}$",
+      "$-5\\,^{\\circ}\\text{C}$",
+      "$5\\,^{\\circ}\\text{C}$"
+    ],
+    "correctAnswer": "$-2\\,^{\\circ}\\text{C}$",
+    "explanation": "Start at $-4$. Risen by $9$ means $-4 + 9 = 5$. Dropped by $7$ means $5 - 7 = -2\\,^{\\circ}\\text{C}$."
+  },
+  {
+    "id": "fe9ed415-cee6-457b-8852-2e8c8b68aa9f",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\frac{-50 \\div 5 + (-3) \\times 4}{-2}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "Numerator: $-10 + (-12) = -22$. Then divide by $-2$: $\\frac{-22}{-2} = 11$."
+  },
+  {
+    "id": "4cb37f6c-75df-455a-81c3-f45510a8948d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "On a number line, which of the following numbers is furthest to the left?",
+    "options": [
+      "-7",
+      "2",
+      "-1",
+      "0"
+    ],
+    "correctAnswer": "-7",
+    "explanation": "On a number line, numbers decrease in value as you move to the left. Among the options, -7 is the smallest number, so it lies furthest to the left."
+  },
+  {
+    "id": "043ac76d-38cb-45b2-a8a7-4e5593df8ed8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the result when you add $-9$ to $4$?",
+    "options": [
+      "-13",
+      "-5",
+      "5",
+      "13"
+    ],
+    "correctAnswer": "-5",
+    "explanation": "To evaluate $-9 + 4$, start at -9 on the number line and move 4 units to the right, which brings you to -5."
+  },
+  {
+    "id": "7bf36281-2629-4f4e-8f08-391fcc535219",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $7 - 15$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-8",
+    "explanation": "Subtracting 15 from 7 gives $7 - 15 = -8$."
+  },
+  {
+    "id": "f3a7f4d3-7789-4faf-8c0a-15ecdc8629d3",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate $(-8) \times 6$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-48",
+    "explanation": "Multiplying a negative number by a positive number results in a negative number. Thus, $-8 \times 6 = -48$."
+  },
+  {
+    "id": "f5f5a2d9-f1af-4524-9803-fa760414ed0f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify the expression: $-14 - (-6)$",
+    "options": [
+      "-20",
+      "-8",
+      "8",
+      "20"
+    ],
+    "correctAnswer": "-8",
+    "explanation": "Subtracting a negative is the same as adding its positive counterpart: $-14 - (-6) = -14 + 6 = -8$."
+  },
+  {
+    "id": "72438086-c1f7-4b0c-918d-1bb0c1a80f31",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate the division: $-72 \notdiv (-8)$",
+    "options": [
+      "-9",
+      "9",
+      "-8",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Dividing a negative number by another negative number yields a positive result. Therefore, $-72 \notdiv (-8) = 9$."
+  },
+  {
+    "id": "2a04fba5-fb47-4bb2-a7b8-49ea465d56ca",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $-18 + (-12) - (-25)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-5",
+    "explanation": "First combine the additions: $-18 + (-12) = -30$. Then subtract $-25$, which is adding 25: $-30 + 25 = -5$."
+  },
+  {
+    "id": "ce0fb964-38ac-4ff7-9e7c-df51f447fdf9",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $(-5) \times (-3) \times (-2)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-30",
+    "explanation": "Multiply the first two numbers: $(-5) \times (-3) = 15$. Then multiply by the last number: $15 \times (-2) = -30$."
+  },
+  {
+    "id": "1a4de55a-f887-4911-bb94-cda6b0b533b3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A poultry farmer in Ibadan recorded a drop in temperature from $3^{\\circ}\\text{C}$ to $-5^{\\circ}\\text{C}$. What is the difference between the final temperature and the initial temperature?",
+    "options": [
+      "-8",
+      "8",
+      "-2",
+      "2"
+    ],
+    "correctAnswer": "-8",
+    "explanation": "The difference is calculated as final temperature minus initial temperature: $-5 - 3 = -8$."
+  },
+  {
+    "id": "bee75176-4496-49c0-9a55-ef2ca41bf10f",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate the expression: $\\frac{(-6) \\times 4 - (-8)}{2 + (-4)}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Numerator: $(-6) \\times 4 - (-8) = -24 + 8 = -16$. Denominator: $2 + (-4) = -2$. Divide numerator by denominator: $-16 \\notdiv (-2) = 8$."
+  },
+  {
+    "id": "aad93f8f-970f-4401-b4b7-21f1f297737f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Chidi started a game with a score of $-15$ points. In the next round, he lost 20 points, and in the final round, he gained 35 points. What is his final score?",
+    "options": [
+      "-30",
+      "0",
+      "30",
+      "-70"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Start at $-15$, lose 20 to get $-35$, then gain 35 to get $-35 + 35 = 0$."
+  },
+  {
+    "id": "3030b32e-0737-4dd8-85f9-595c6bf57be4",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Calculate $(-3)^3 - (-4)^2$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "-43",
+    "explanation": "Evaluate powers first: $(-3)^3 = -27$ and $(-4)^2 = 16$. Then substitute: $-27 - 16 = -43$."
+  }
+]

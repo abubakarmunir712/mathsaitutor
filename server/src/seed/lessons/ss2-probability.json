@@ -1,0 +1,27 @@
+{
+  "title": "Mastering Probability in SS2",
+  "contentMarkdown": "Knowing your chances of winning a game of ludo or predicting if it will rain before you leave your house in Lagos helps you make smart choices. ## Key ideas - Experimental probability is based on actual trials and experiments. - Theoretical probability is what should happen in theory using $P(E) = \\frac{\\text{number of required outcomes}}{\\text{total number of possible outcomes}}$. - A sample space is the set of all possible outcomes. - Mutually exclusive events cannot happen at the same time. - Independent events do not affect each other. ## How to do it 1. Identify the total sample space for the event. 2. Count the number of successful outcomes for your specific question. 3. Apply the correct probability formula. 4. For independent events, multiply their individual probabilities. 5. Simplify your final fraction. ## Common mistakes - Adding probabilities of mutually exclusive events when you should find them separately. - Forgetting that probabilities must always lie between $0$ and $1$. - Confusing independent events with dependent events. ## Quick check - What is the probability of tossing a fair coin and getting a head? [1/2] - If two events cannot happen together, they are called what? [Mutually exclusive]oods",
+  "workedExamples": [
+    {
+      "problem": "Find the theoretical probability of rolling an even number on a standard 6-sided die.",
+      "steps": [
+        "Write the sample space: $\\text{Sample space} = \\{1, 2, 3, 4, 5, 6\\}$.",
+        "Count total possible outcomes: $6$.",
+        "Identify even numbers: $\\{2, 4, 6\\}$, which is $3$ outcomes.",
+        "Calculate probability: $\\frac{3}{6} = \\frac{1}{2}$."
+      ],
+      "answer": "1/2"
+    },
+    {
+      "problem": "A bag contains 3 red pens and 2 blue pens. What is the probability of picking a red pen, replacing it, and picking another red pen?",
+      "steps": [
+        "Total pens initially = $3 + 2 = 5$.",
+        "Probability of first red pen = $\\frac{3}{5}$.",
+        "Since it is replaced, total pens remain $5$.",
+        "Probability of second red pen = $\\frac{3}{5}$.",
+        "Multiply independent probabilities: $\\frac{3}{5} \\times \\frac{3}{5} = \\frac{9}{25}$."
+      ],
+      "answer": "9/25"
+    }
+  ]
+}

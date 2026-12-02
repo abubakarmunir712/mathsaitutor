@@ -1,0 +1,311 @@
+[
+  {
+    "id": "8f666497-d57e-496e-9e9b-615298e64461",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If a basket contains $y$ oranges, what does $3y$ represent?",
+    "options": [
+      "Three oranges added to a basket",
+      "Three baskets containing $y$ oranges each",
+      "A basket containing $y + 3$ oranges",
+      "Three oranges less than $y$"
+    ],
+    "correctAnswer": "Three baskets containing $y$ oranges each",
+    "explanation": "In algebra, $3y$ means $3 \\times y$. If one basket has $y$ oranges, then $3y$ means 3 groups of $y$ oranges."
+  },
+  {
+    "id": "c4a2e642-4bdf-4ed0-a609-a62a33039402",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Identify the coefficient of $x$ in the algebraic expression $7x - 5$.",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$7$",
+      "$7x$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "The coefficient is the number attached to the variable. In $7x$, the coefficient of $x$ is $7$."
+  },
+  {
+    "id": "94a3ef52-361a-4447-a8ba-4a751bdb325e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Simplify the expression by collecting like terms: $4x + 3x + 2x$. Enter only the numerical coefficient of $x$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "To simplify, add the coefficients of the like terms: $4 + 3 + 2 = 9$. Thus, the answer is $9x$, and the coefficient is 9."
+  },
+  {
+    "id": "aa94ce4b-d9ca-4191-9691-a5655e67a235",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following terms is like $5ab$?",
+    "options": [
+      "$5a$",
+      "$2b$",
+      "$-3ab$",
+      "$a^2b$"
+    ],
+    "correctAnswer": "$-3ab$",
+    "explanation": "Like terms must have the exact same variables with the same powers. Both $5ab$ and $-3ab$ contain the variables $ab$."
+  },
+  {
+    "id": "0d09062e-b438-4eb6-ae5e-878b66b577e3",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Chike bought $5$ books at $m$ naira each and $2$ pens at $n$ naira each. What is the total cost in naira?",
+    "options": [
+      "$7mn$",
+      "$5m + 2n$",
+      "$5n + 2m$",
+      "$10mn$"
+    ],
+    "correctAnswer": "$5m + 2n$",
+    "explanation": "The cost of 5 books is $5 \\times m = 5m$. The cost of 2 pens is $2 \\times n = 2n$. Total cost is $5m + 2n$."
+  },
+  {
+    "id": "716f1f06-3ad0-49f8-bc32-0d7708f615a7",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Simplify the expression: $8a + 3b - 2a + 4b$. Enter the coefficient of $a$ in the simplified form.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "Group like terms: $(8a - 2a) + (3b + 4b) = 6a + 7b$. The coefficient of $a$ is 6."
+  },
+  {
+    "id": "67fa201a-aeca-4cbe-869f-a2ad09085ab3",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the constant term in the algebraic expression $4x^2 - 3x + 9$?",
+    "options": [
+      "$4$",
+      "$-3$",
+      "$9$",
+      "$x$"
+    ],
+    "correctAnswer": "$9$",
+    "explanation": "A constant term is a number on its own without any variable attached to it. In $4x^2 - 3x + 9$, the constant is $9$."
+  },
+  {
+    "id": "04b0fb28-d2a6-46ca-833f-c4a44d9b4129",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Simplify completely: $12y - 4y + 5 - 2$. Enter the constant term in the simplified expression.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Combine like terms: $(12y - 4y) + (5 - 2) = 8y + 3$. The constant term is 3."
+  },
+  {
+    "id": "89b28b31-b7f1-44fd-8c4a-3ed03bddf87b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $p = 4$ and $q = 3$, find the value of $5p - 2q$.",
+    "options": [
+      "$14$",
+      "$26$",
+      "$10$",
+      "$6$"
+    ],
+    "correctAnswer": "$14$",
+    "explanation": "Substitute the values into the expression: $5(4) - 2(3) = 20 - 6 = 14$."
+  },
+  {
+    "id": "0ec21f38-dbda-470b-8d2f-166353b402a7",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Simplify the expression: $7x + 4y - 3x - 2y + 5x$. Enter the coefficient of $x$ in the final simplified expression.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "Collect like terms for $x$: $7x - 3x + 5x = 9x$. For $y$: $4y - 2y = 2y$. The expression is $9x + 2y$, so the coefficient of $x$ is 9."
+  },
+  {
+    "id": "f179b793-b349-4843-b546-1bd05572789b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A trader sold $x$ bags of rice and $y$ bags of beans. Rice bags cost $\\u20a62000$ each and bean bags cost $\\u20a61500$ each. Which expression represents the total sales?",
+    "options": [
+      "$3500(x + y)$",
+      "$2000x + 1500y$",
+      "$1500x + 2000y$",
+      "$3500xy$"
+    ],
+    "correctAnswer": "$2000x + 1500y$",
+    "explanation": "Total sales for rice is $2000 \\times x = 2000x$. Total sales for beans is $1500 \\times y = 1500y$. Combined sales: $2000x + 1500y$."
+  },
+  {
+    "id": "3b71252e-18f9-4d26-a600-a526698287bc",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of the expression $3a^2 - 2a + 5$ when $a = 3$.",
+    "options": [],
+    "correctAnswer": "26",
+    "explanation": "Substitute $a = 3$: $3(3^2) - 2(3) + 5 = 3(9) - 6 + 5 = 27 - 6 + 5 = 26$."
+  },
+  {
+    "id": "f934fb49-054f-45e9-a3b7-39adff981d77",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify: $-(3x - 5) + 2(x + 4)$",
+    "options": [
+      "$-x + 13$",
+      "$-5x + 3$",
+      "$-x + 3$",
+      "$5x + 13$"
+    ],
+    "correctAnswer": "$-x + 13$",
+    "explanation": "Expand the brackets: $-3x + 5 + 2x + 8$. Collect like terms: $(-3x + 2x) + (5 + 8) = -x + 13$."
+  },
+  {
+    "id": "b351c2d9-c249-40e6-ab5e-f6ad9a7ffc50",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "State the number of terms in the algebraic expression $5x^2 + 3x - 7$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Terms are separated by plus or minus signs. The terms are $5x^2$, $3x$, and $-7$, making a total of 3 terms."
+  },
+  {
+    "id": "cbe6c2be-6633-4ac7-b41d-b26aadbb34fb",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following represents 'three more than twice a number $n$'?",
+    "options": [
+      "$3n + 2$",
+      "$2n + 3$",
+      "$3(n + 2)$",
+      "$2(n + 3)$"
+    ],
+    "correctAnswer": "$2n + 3$",
+    "explanation": "Twice a number $n$ is written as $2n$. Three more than this means adding $3$ to it, giving $2n + 3$."
+  },
+  {
+    "id": "419a1bcc-cd36-4026-ba14-05cd4d67d94b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the constant term in the algebraic expression $6x - 7y + 12$?",
+    "options": [
+      "$6$",
+      "$-7$",
+      "$12$",
+      "$x$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "A constant term is a number that does not have any letter attached to it. In $6x - 7y + 12$, the constant term is $12$."
+  },
+  {
+    "id": "e983e67a-1ce5-4078-bbc4-9d40b9323a81",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "State the number of terms in the algebraic expression $4a^2 - 5ab + 2b - 9$. Enter only the number.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Terms are separated by plus or minus signs. The expression has four terms: $4a^2$, $-5ab$, $2b$, and $-9$."
+  },
+  {
+    "id": "fbf01b1e-1aeb-4898-b60d-986af5dc99dd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following terms is a like term to $-4xy^2$?",
+    "options": [
+      "$4x^2y$",
+      "$7xy^2$",
+      "$-4x^2y^2$",
+      "$7xy$"
+    ],
+    "correctAnswer": "$7xy^2$",
+    "explanation": "Like terms must have the exact same variables raised to the exact same powers. Only $7xy^2$ has $x$ to the power of $1$ and $y$ to the power of $2$."
+  },
+  {
+    "id": "4c15204a-ef24-4a91-90d6-4a7a384bfe12",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify the expression by collecting like terms: $9p - 3q + 4p + 5q$.",
+    "options": [
+      "$13p + 2q$",
+      "$13p - 8q$",
+      "$5p + 8q$",
+      "$13p + 8q$"
+    ],
+    "correctAnswer": "$13p + 2q$",
+    "explanation": "Group like terms: $(9p + 4p) + (-3q + 5q) = 13p + 2q$."
+  },
+  {
+    "id": "e79cd0dd-d6aa-4c3f-8220-ccfb9ed58c53",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Simplify the expression: $15m - 4n - 6m + 7n$. Enter the coefficient of $m$ in the simplified form.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "Collect like terms for $m$: $15m - 6m = 9m$. For $n$: $-4n + 7n = 3n$. The simplified expression is $9m + 3n$, so the coefficient of $m$ is $9$."
+  },
+  {
+    "id": "682eaf12-6448-4ddf-b92a-c88b9d2845c5",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $x = 5$ and $y = 2$, find the value of the expression $3x^2 - 4y$. Enter the final numerical answer.",
+    "options": [],
+    "correctAnswer": "67",
+    "explanation": "Substitute $x = 5$ and $y = 2$: $3(5^2) - 4(2) = 3(25) - 8 = 75 - 8 = 67$."
+  },
+  {
+    "id": "515b344b-9dec-4a93-944b-7506674b5e6b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify the algebraic expression: $5(2x - 3) - 3(x - 4)$.",
+    "options": [
+      "$7x - 27$",
+      "$7x - 3$",
+      "$13x - 27$",
+      "$7x + 9$"
+    ],
+    "correctAnswer": "$7x - 3$",
+    "explanation": "Expand the brackets: $10x - 15 - 3x + 12$. Collect like terms: $(10x - 3x) + (-15 + 12) = 7x - 3$."
+  },
+  {
+    "id": "fb3f29dc-fb1b-4f53-a82d-f71f1165ce42",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Emeka went to a market in Lagos and bought $x$ tubers of yam at $‑400$ each and $y$ crates of eggs at $‑1500$ each. If he gave the seller $‑10000$, which expression represents his change in naira?",
+    "options": [
+      "$10000 - 400x - 1500y$",
+      "$10000 + 400x + 1500y$",
+      "$400x + 1500y - 10000$",
+      "$10000 - (400y + 1500x)$"
+    ],
+    "correctAnswer": "$10000 - 400x - 1500y$",
+    "explanation": "Total cost of yam is $400x$ and eggs is $1500y$. Change is total money given minus total cost: $10000 - 400x - 1500y$."
+  },
+  {
+    "id": "c0179746-9ab6-4b17-9e1a-3a1819462f2b",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Simplify completely: $4(a + 2b) - 2(3a - b)$. Enter the coefficient of $a$ in the final simplified expression.",
+    "options": [],
+    "correctAnswer": "-2",
+    "explanation": "Expand brackets: $4a + 8b - 6a + 2b$. Collect like terms: $(4a - 6a) + (8b + 2b) = -2a + 10b$. The coefficient of $a$ is $-2$."
+  },
+  {
+    "id": "8cc55fc1-4c52-42aa-9fc8-08d52c445993",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the coefficient of $ab$ in the term $-15ab$?",
+    "options": [
+      "$15$",
+      "$-15$",
+      "$ab$",
+      "$-15ab$"
+    ],
+    "correctAnswer": "$-15$",
+    "explanation": "The coefficient is the numerical factor multiplying the variables. For $-15ab$, the numerical factor is $-15$."
+  },
+  {
+    "id": "5071daea-c1f9-4814-b1be-e364d54f5c5c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $k$ if the expression $kx + 7$ equals $27$ when $x = 4$. Enter only the number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Substitute $x = 4$: $4k + 7 = 27$. Subtract $7$: $4k = 20$. Divide by $4$: $k = 5$."
+  }
+]

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "8aa724fa-40f7-4bec-a3af-6fb4fe7ce708",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the place value of the digit 7 in the number $43,782$?",
+    "options": [
+      "Tens",
+      "Hundreds",
+      "Thousands",
+      "Ten thousands"
+    ],
+    "correctAnswer": "Hundreds",
+    "explanation": "In the number 43,782, the digit 7 is in the third position from the right, which represents the hundreds place."
+  },
+  {
+    "id": "4df1a8ef-5b7a-4982-8de5-8855cd6305f1",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the sum of $4,523$ and $3,214$.",
+    "options": [
+      "7,737",
+      "7,637",
+      "7,747",
+      "8,737"
+    ],
+    "correctAnswer": "7,737",
+    "explanation": "Add the digits column by column: 3+4=7, 2+1=3, 5+2=7, and 4+3=7. The result is 7,737."
+  },
+  {
+    "id": "30228a2d-3f3e-43e0-8011-1876d506113f",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Subtract $1,456$ from $5,892$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "4436",
+    "explanation": "Line up the numbers and subtract: 5,892 - 1,456 = 4,436."
+  },
+  {
+    "id": "c6ef0d5b-4b04-4564-b054-840a579f097e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Multiply $324$ by $3$.",
+    "options": [
+      "962",
+      "972",
+      "982",
+      "1,072"
+    ],
+    "correctAnswer": "972",
+    "explanation": "Multiply each digit: 4 x 3 = 12 (write 2, carry 1), 2 x 3 = 6 plus 1 is 7, 3 x 3 = 9. Total is 972."
+  },
+  {
+    "id": "6d54386f-4069-4b8d-8aad-b07db74e831a",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Divide $1,296$ by $12$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "108",
+    "explanation": "Perform long division: 1,296 divided by 12 equals 108."
+  },
+  {
+    "id": "e812d066-920c-4704-a67d-9e2deea8e3e4",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $15 + 4 \\times 5 - 10$ using BODMAS.",
+    "options": [
+      "25",
+      "15",
+      "35",
+      "95"
+    ],
+    "correctAnswer": "25",
+    "explanation": "First multiply: 4 x 5 = 20. Then add and subtract from left to right: 15 + 20 - 10 = 35 - 10 = 25."
+  },
+  {
+    "id": "122ef0a2-8515-4a1c-8a74-06b762f297a3",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader in Bodija market sold $45$ bags of rice at $$\\text{₦}25,000$$ per bag. How much did she make in total?",
+    "options": [
+      "$\\text{₦}1,125,000$",
+      "$\\text{₦}1,025,000$",
+      "$\\text{₦}1,225,000$",
+      "$\\text{₦}1,12500$"
+    ],
+    "correctAnswer": "$\\text{₦}1,125,000$",
+    "explanation": "Multiply the number of bags by the price per bag: 45 x 25,000 = 1,125,000."
+  },
+  {
+    "id": "b8866341-e137-40d8-b0ea-3b0849abbd33",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $50 - (6 + 4) \\times 3$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "First solve inside brackets: 6 + 4 = 10. Next multiply: 10 x 3 = 30. Finally subtract: 50 - 30 = 20."
+  },
+  {
+    "id": "3ff72778-1908-4df5-982e-2e30de8a3ec5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the value of the digit $5$ in $7,543,210$?",
+    "options": [
+      "50,000",
+      "500,000",
+      "5,000,000",
+      "5,000"
+    ],
+    "correctAnswer": "500,000",
+    "explanation": "The digit 5 is in the hundred-thousands place, so its value is 500,000."
+  },
+  {
+    "id": "dbb3fce2-e14b-46ee-a197-b1b3cf1a5093",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A school in Lagos bought $1,440$ exercise books. They were packed equally into cartons containing $48$ books each. How many cartons were used?",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Divide the total number of books by the number of books per carton: 1,440 / 48 = 30 cartons."
+  },
+  {
+    "id": "84c6b364-b836-4c88-ab6c-09a8ad3c0b06",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate $72 \\div (8 - 2) + 5 \\times 4$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "32",
+    "explanation": "Brackets first: 8 - 2 = 6. Then division: 72 / 6 = 12. Then multiplication: 5 x 4 = 20. Finally add: 12 + 20 = 32."
+  },
+  {
+    "id": "605394f7-cff6-4ece-a677-90e618a8ea74",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Chinedu had $$\\text{₦}50,000$$. He spent $$\\text{₦}14,500$$ on shoes and $$\\text{₦}18,200$$ on books. How much money does he have left?",
+    "options": [
+      "$\\text{₦}17,300$",
+      "$\\text{₦}18,300$",
+      "$\\text{₦}32,700$",
+      "$\\text{₦}16,300$"
+    ],
+    "correctAnswer": "$\\text{₦}17,300$",
+    "explanation": "Total spent = 14,500 + 18,200 = 32,700. Money left = 50,000 - 32,700 = 17,300."
+  },
+  {
+    "id": "c4a8c778-0c7d-413c-8873-9c5fa25393b3",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the missing digit in the addition: $4\\Box3 + 285 = 718$. What is the digit represented by $\\Box$?",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Let the missing digit be x. 4x3 + 285 = 718. Looking at the tens column: x + 8 + (carry from 3+5=8, which is 0) -> x + 8 ends in 1, so x + 8 = 11, giving x = 3. Check: 433 + 285 = 718."
+  },
+  {
+    "id": "739ab3a8-2036-4bbb-817a-af4aac76fe6b",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is $846 \\times 100$? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "84600",
+    "explanation": "Multiplying a whole number by 100 adds two zeros to the end of the number: 846 x 100 = 84,600."
+  },
+  {
+    "id": "bf02570e-1991-487b-86af-5d9a81061e97",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Add the numbers $12,450$ and $5,321$.",
+    "options": [
+      "17,771",
+      "17,671",
+      "18,771",
+      "16,771"
+    ],
+    "correctAnswer": "17,771",
+    "explanation": "Align the digits by place value and add: 0+1=1, 5+2=7, 4+3=7, 2+5=7, 1+0=1. The result is 17,771."
+  },
+  {
+    "id": "e2ebc8a8-a5f0-4eec-8cf1-53abe1e34009",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the product of $125$ and $8$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "1000",
+    "explanation": "Multiply 125 by 8: 125 x 4 = 500, and 500 x 2 = 1000."
+  },
+  {
+    "id": "d0bd5694-6c69-4b1f-a094-0d9014e21d01",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $45 + 15 \times 2$ using the correct order of operations.",
+    "options": [
+      "75",
+      "120",
+      "65",
+      "90"
+    ],
+    "correctAnswer": "75",
+    "explanation": "Using BODMAS, multiplication comes before addition. First, calculate $15 \times 2 = 30$. Then, add $45 + 30 = 75$."
+  },
+  {
+    "id": "4201bac8-b6ad-44be-926d-a2b89005fe7c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A poultry farmer in Ibadan collected $3,210$ eggs and packed them into crates of $30$ eggs each. How many crates did he use?",
+    "options": [
+      "107",
+      "117",
+      "105",
+      "120"
+    ],
+    "correctAnswer": "107",
+    "explanation": "Divide the total number of eggs by the number of eggs per crate: $3,210 \times 30$ becomes $321 \times 3$. $321 \times 3 = 107$."
+  },
+  {
+    "id": "2ff9d175-d5a7-40ab-8803-d73166cdaca9",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $60 - 24 \times 2 + 18 \times 3$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "66",
+    "explanation": "First perform multiplications: $24 \times 2 = 48$ and $18 \times 3 = 54$. The expression becomes $60 - 48 + 54$. Working from left to right: $60 - 48 = 12$, then $12 + 54 = 66$."
+  },
+  {
+    "id": "f6e767b1-9d87-4056-adf5-826fa58da2bc",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Emeka had $$\text{₦}84,000$$. He paid $$\text{₦}35,500$$ for school fees and $$\text{₦}12,800$$ for textbooks. How much does he have left?",
+    "options": [
+      "₦35,700",
+      "₦48,500",
+      "₦36,700",
+      "₦35,500"
+    ],
+    "correctAnswer": "₦35,700",
+    "explanation": "First, find the total spent: $35,500 + 12,800 = 48,300$. Then, subtract from the initial amount: $84,000 - 48,300 = 35,700$."
+  },
+  {
+    "id": "cf998b99-2437-47c4-aaf5-8ba20759a4bd",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $564 \times 45$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "25380",
+    "explanation": "Multiply $564 \times 5 = 2820$ and $564 \times 40 = 22560$. Adding them together: $2820 + 22560 = 25380$."
+  },
+  {
+    "id": "4ee4d967-a825-45bf-a64b-32b89099670d",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Evaluate $100 - [20 + (6 \times 5) \times 2] \times 0 + 15$.",
+    "options": [
+      "115",
+      "100",
+      "15",
+      "130"
+    ],
+    "correctAnswer": "115",
+    "explanation": "Inside the brackets: $6 \times 5 = 30$, then $30 \times 2 = 60$. Then the bracket becomes $20 + 60 = 80$. Next, multiply by zero: $80 \times 0 = 0$. The expression simplifies to $100 - 0 + 15 = 115$."
+  },
+  {
+    "id": "bb5cc69f-7bcf-4f17-9cbc-d7cfeb86eda6",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A community in Kano dug a borehole. They need $12,500$ litres of water daily. If a tanker brings $450$ litres per trip, how many full trips must it make to meet or exceed the daily requirement?",
+    "options": [],
+    "correctAnswer": "28",
+    "explanation": "Divide $12,500$ by $450$. $12,500 \times 450 = 27$ with a remainder of $250$. Since a partial trip cannot be made to get the full water, the tanker must make $28$ trips."
+  },
+  {
+    "id": "64516976-484f-4c81-9b95-d79714e871e5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the missing digit in the subtraction: $9,4\blacksquare5 - 3,218 = 6,247$. What is the digit represented by $\blacksquare$?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Set up the equation: $5 - 8$ requires borrowing, making it $15 - 8 = 7$. For the tens column, after borrowing 1 from $\blacksquare$, we need $(\blacksquare - 1) - 1 = 4$, so $\blacksquare - 2 = 4$, meaning $\blacksquare = 6$. Checking: $6 - 1 - 1$ (borrowed) $= 4$, correct."
+  },
+  {
+    "id": "270d1d9a-aaf6-4a6f-a649-e8698b7e6d2f",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Evaluate $(96 \times 15) \times (48 \times 30)$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2073600",
+    "explanation": "Calculate each part: $96 \times 15 = 1440$ and $48 \times 30 = 1440$. Then multiply $1440 \times 1440 = 2,073,600$."
+  }
+]

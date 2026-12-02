@@ -1,0 +1,28 @@
+{
+  "title": "Mensuration of Solids",
+  "contentMarkdown": "Welcome, my people! Finding the space inside a big Ghana-must-go bag or the amount of paint needed for a cylindrical water tank in your compound requires solid mensuration. ## Key ideas - A cylinder has two circular bases and a curved surface area of $2 \\pi r h$. - A cone tapers to a point, with curved surface area $\\pi r l$ where $l$ is the slant height. - A sphere is a round ball with surface area $4 \\pi r^2$ and volume $\\frac{4}{3} \\pi r^3$. - A hemisphere is half a sphere, so its volume is $\\frac{2}{3} \\pi r^3$. - Compound solids are just added or subtracted shapes put together. ## How to do it 1. Identify all the simple shapes making up the solid. 2. Write down the correct formula for each part. Remember that $\\pi$ is usually $\\frac{22}{7}$ or $3.142$. 3. Find missing values like the slant height $l$ using Pythagoras theorem $l^2 = r^2 + h^2$. 4. Calculate the values for each part and add or subtract them carefully. ## Common mistakes - Forgetting that a solid cylinder has two circular ends, not just one. - Using the vertical height $h$ instead of the slant height $l$ in cone formulas. - Confusing surface area formulas with volume formulas. ## Quick check - What is the volume of a cylinder with radius $7$ cm and height $10$ cm? [1540 $cm^3$] - What is the curved surface area of a cone with radius $3$ cm and slant height $5$ cm using $\\pi = \\frac{22}{7}$? [$\\frac{330}{7} cm^2$]",
+  "workedExamples": [
+    {
+      "problem": "Find the volume of a cylinder with radius 7 cm and height 10 cm.",
+      "steps": [
+        "Write the volume formula for a cylinder: $V = \\pi r^2 h$.",
+        "Substitute the values: $V = \\frac{22}{7} \\times 7^2 \\times 10$.",
+        "Simplify the powers: $V = \\frac{22}{7} \\times 49 \\times 10$.",
+        "Cancel out: $V = 22 \\times 7 \\times 10$.",
+        "Calculate final answer: $V = 1540$"
+      ],
+      "answer": "1540 cm^3"
+    },
+    {
+      "problem": "Find the total surface area of a solid hemisphere of radius 7 cm.",
+      "steps": [
+        "Write the formula for total surface area of a solid hemisphere: $TSA = 3 \\pi r^2$.",
+        "Substitute the values: $TSA = 3 \\times \\frac{22}{7} \\times 7^2$.",
+        "Simplify the square: $TSA = 3 \\times \\frac{22}{7} \\times 49$.",
+        "Cancel out: $TSA = 3 \\times 22 \\times 7$.",
+        "Calculate final answer: $TSA = 462$"
+      ],
+      "answer": "462 cm^2"
+    }
+  ]
+}

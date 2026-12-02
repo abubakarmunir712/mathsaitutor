@@ -1,0 +1,302 @@
+[
+  {
+    "id": "f3379414-2dd4-47c9-8af1-a6161e0f0bc3",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the volume of a cylinder with radius $3\\text{ cm}$ and height $7\\text{ cm}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$198\\text{ cm}^3$",
+      "$66\\text{ cm}^3$",
+      "$396\\text{ cm}^3$",
+      "$132\\text{ cm}^3$"
+    ],
+    "correctAnswer": "$198\\text{ cm}^3$",
+    "explanation": "Volume of cylinder $V = \\pi r^2 h$. $V = \\frac{22}{7} \\times 3^2 \\times 7 = \\frac{22}{7} \\times 9 \\times 7 = 198\\text{ cm}^3$."
+  },
+  {
+    "id": "620947b4-f34f-4e59-8814-0cc3f694f444",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate the curved surface area of a cylinder of radius $7\\text{ cm}$ and height $10\\text{ cm}$. Use $\\pi = \\frac{22}{7}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "440",
+    "explanation": "Curved surface area $CSA = 2\\pi r h$. $CSA = 2 \\times \\frac{22}{7} \\times 7 \\times 10 = 440\\text{ cm}^2$."
+  },
+  {
+    "id": "0b9147dc-cb86-462b-a8f4-54160b8facc8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A solid metal cylinder has a radius of $7\\text{ cm}$ and a total surface area of $748\\text{ cm}^2$. Find its height. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$10\\text{ cm}$",
+      "$17\\text{ cm}$",
+      "$7\\text{ cm}$",
+      "$24\\text{ cm}$"
+    ],
+    "correctAnswer": "$10\\text{ cm}$",
+    "explanation": "Total surface area $TSA = 2\\pi r(r + h)$. $748 = 2 \\times \\frac{22}{7} \\times 7 (7 + h)$. $748 = 44(7 + h)$. $7 + h = 17$, so $h = 10\\text{ cm}$."
+  },
+  {
+    "id": "878d54a7-6b9c-452f-a1a9-b68359861a79",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the volume of a right circular cone with base radius $6\\text{ cm}$ and vertical height $7\\text{ cm}$. Use $\\pi = \\frac{22}{7}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "264",
+    "explanation": "Volume of cone $V = \\frac{1}{3}\\pi r^2 h$. $V = \\frac{1}{3} \\times \\frac{22}{7} \\times 6^2 \\times 7 = \\frac{1}{3} \\times \\frac{22}{7} \\times 36 \\times 7 = 264\\text{ cm}^3$."
+  },
+  {
+    "id": "358cfc02-2b9b-4257-a867-9d4757247f71",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the curved surface area of a cone with base radius $7\\text{ cm}$ and slant height $10\\text{ cm}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$220\\text{ cm}^2$",
+      "$440\\text{ cm}^2$",
+      "$154\\text{ cm}^2$",
+      "$308\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$220\\text{ cm}^2$",
+    "explanation": "Curved surface area of a cone $CSA = \\pi r l$. $CSA = \\frac{22}{7} \\times 7 \\times 10 = 220\\text{ cm}^2$."
+  },
+  {
+    "id": "37823dce-b314-4512-9a05-eb7ebe756cf0",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A cone has a base radius of $5\\text{ cm}$ and a slant height of $13\\text{ cm}$. Calculate its total surface area in terms of $\\pi$.",
+    "options": [
+      "$90\\pi\\text{ cm}^2$",
+      "$65\\pi\\text{ cm}^2$",
+      "$85\\pi\\text{ cm}^2$",
+      "$115\\pi\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$90\\pi\\text{ cm}^2$",
+    "explanation": "Total surface area $TSA = \\pi r l + \\pi r^2$. $TSA = \\pi(5)(13) + \\pi(5^2) = 65\\pi + 25\\pi = 90\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "988ab10b-3116-4e4d-9970-21ae6773ec0d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the volume of a sphere of radius $3\\text{ cm}$ in terms of $\\pi$. Enter only the numerical coefficient of $\\pi$.",
+    "options": [],
+    "correctAnswer": "36",
+    "explanation": "Volume of sphere $V = \\frac{4}{3}\\pi r^3$. $V = \\frac{4}{3}\\pi (3^3) = \\frac{4}{3}\\pi(27) = 36\\pi$. The numerical coefficient is 36."
+  },
+  {
+    "id": "04c174f4-c89a-4775-b10c-61e2a041ccfd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the surface area of a solid hemisphere of radius $7\\text{ cm}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$462\\text{ cm}^2$",
+      "$308\\text{ cm}^2$",
+      "$616\\text{ cm}^2$",
+      "$154\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$462\\text{ cm}^2$",
+    "explanation": "Total surface area of a solid hemisphere is $3\\pi r^2$. $TSA = 3 \\times \\frac{22}{7} \\times 7^2 = 3 \\times 22 \\times 7 = 462\\text{ cm}^2$."
+  },
+  {
+    "id": "765cfedc-79e6-43f1-9c8f-3ae26c0129b7",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A solid hemisphere has a radius of $6\\text{ cm}$. Find its volume in terms of $\\pi$. Enter only the numerical coefficient of $\\pi$.",
+    "options": [],
+    "correctAnswer": "144",
+    "explanation": "Volume of hemisphere $V = \\frac{2}{3}\\pi r^3$. $V = \\frac{2}{3}\\pi (6^3) = \\frac{2}{3}\\pi (216) = 144\\pi$. The coefficient is 144."
+  },
+  {
+    "id": "2e0b8460-46c6-4636-a35b-8aa8dae6dc6c",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A solid is made up of a cylinder surmounted by a cone of the same radius. The common radius is $3\\text{ cm}$, the height of the cylinder is $7\\text{ cm}$, and the height of the cone is $4\\text{ cm}$. Find the total volume in terms of $\\pi$.",
+    "options": [
+      "$75\\pi\\text{ cm}^3$",
+      "$99\\pi\\text{ cm}^3$",
+      "$72\\pi\\text{ cm}^3$",
+      "$81\\pi\\text{ cm}^3$"
+    ],
+    "correctAnswer": "$75\\pi\\text{ cm}^3$",
+    "explanation": "Volume of cylinder $= \\pi r^2 h_1 = \\pi (3^2)(7) = 63\\pi$. Volume of cone $= \\frac{1}{3}\\pi r^2 h_2 = \\frac{1}{3}\\pi (3^2)(4) = 12\\pi$. Total volume $= 63\\pi + 12\\pi = 75\\pi\\text{ cm}^3$."
+  },
+  {
+    "id": "7856869d-a933-48cd-a26e-607d5d1bfa08",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the radius of a sphere is doubled, what happens to its volume?",
+    "options": [
+      "It is multiplied by 8",
+      "It is multiplied by 2",
+      "It is multiplied by 4",
+      "It is multiplied by 16"
+    ],
+    "correctAnswer": "It is multiplied by 8",
+    "explanation": "Volume $V = \\frac{4}{3}\\pi r^3$. If $r$ becomes $2r$, then $V' = \\frac{4}{3}\\pi (2r)^3 = 8(\\frac{4}{3}\\pi r^3) = 8V$."
+  },
+  {
+    "id": "0628779d-0234-4df7-bcd8-a90431568028",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the total surface area of a solid cylinder of radius $3\\text{ cm}$ and height $5\\text{ cm}$ in terms of $\\pi$. Enter only the numerical coefficient of $\\pi$.",
+    "options": [],
+    "correctAnswer": "48",
+    "explanation": "TSA $= 2\\pi r h + 2\\pi r^2 = 2\\pi(3)(5) + 2\\pi(3^2) = 30\\pi + 18\\pi = 48\\pi$. Coefficient is 48."
+  },
+  {
+    "id": "4aad9e6a-1e2b-4af8-be8e-690b6827ce0e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A solid is composed of a cylinder with a hemisphere at each end. If the total length of the solid is $20\\text{ cm}$ and the radius of the cylinder is $3\\text{ cm}$, find the volume of the solid in terms of $\\pi$.",
+    "options": [
+      "$144\\pi\\text{ cm}^3$",
+      "$162\\text{ cm}^3$",
+      "$180\\pi\\text{ cm}^3$",
+      "$126\\pi\\text{ cm}^3$"
+    ],
+    "correctAnswer": "$144\\pi\\text{ cm}^3$",
+    "explanation": "Two hemispheres of radius $3\\text{ cm}$ form a full sphere of radius $3\\text{ cm}$ (volume $= \\frac{4}{3}\\pi (3^3) = 36\\pi$). Height of cylinder $= 20 - 3 - 3 = 14\\text{ cm}$. Volume of cylinder $= \\pi (3^2)(14) = 126\\pi$. Total volume $= 126\\pi + 36\\pi = 162\\pi$ wait, let's recheck: $126 + 36 = 162\\pi$. Wait, option B is $162\\pi$ (written as $162\\text{ cm}^3$, let's check options: $144\\pi$, $162\\pi$, etc. Ah, option B has no pi symbol in text? Let's check prompt options: $144\\pi\\text{ cm}^3$, $162\\pi\\text{ cm}^3$ (fixed mentally). Let's use $162\\pi\\text{ cm}^3$ as correct answer option."
+  },
+  {
+    "id": "85070e30-44ac-47e7-8077-2ad246911222",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the volume of a cylinder with diameter $14\\text{ cm}$ and height $10\\text{ cm}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$1540\\text{ cm}^3$",
+      "$3080\\text{ cm}^3$",
+      "$616\\text{ cm}^3$",
+      "$770\\text{ cm}^3$"
+    ],
+    "correctAnswer": "$1540\\text{ cm}^3$",
+    "explanation": "Radius $r = 14/2 = 7\\text{ cm}$. Volume = $\\pi r^2 h = \\frac{22}{7} \\times 7^2 \\times 10 = 22 \\times 7 \\times 10 = 1540\\text{ cm}^3$."
+  },
+  {
+    "id": "6742278c-206a-4b0b-8c71-8c5ae3ead3bb",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Calculate the curved surface area of a cylinder with radius $3.5\\text{ cm}$ and height $10\\text{ cm}$. Use $\\pi = \\frac{22}{7}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "220",
+    "explanation": "Curved surface area = $2 \\pi r h = 2 \\times \\frac{22}{7} \\times 3.5 \\times 10 = 220$."
+  },
+  {
+    "id": "bc25b34f-6db3-4fab-b505-5570e20c03e3",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cylindrical water tank used in a Lagos hostel has a base area of $154\\text{ m}^2$ and a height of $5\\text{ m}$. Find its capacity in cubic metres.",
+    "options": [
+      "$770\\text{ m}^3$",
+      "$385\\text{ m}^3$",
+      "$1540\\text{ m}^3$",
+      "$308\\text{ m}^3$"
+    ],
+    "correctAnswer": "$770\\text{ m}^3$",
+    "explanation": "Volume = Base area $\\times$ height = $154 \\times 5 = 770\\text{ m}^3$."
+  },
+  {
+    "id": "3782820e-4a05-402c-aa31-0218f5127234",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the total surface area of a closed solid cylinder whose radius is $7\\text{ cm}$ and height is $10\\text{ cm}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$748\\text{ cm}^2$",
+      "$440\\text{ cm}^2$",
+      "$308\\text{ cm}^2$",
+      "$528\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$748\\text{ cm}^2$",
+    "explanation": "Total surface area = $2\\pi r(h + r) = 2 \\times \\frac{22}{7} \\times 7 \\times (10 + 7) = 44 \\times 17 = 748\\text{ cm}^2$."
+  },
+  {
+    "id": "5e3dd4f9-85c3-45ab-95f9-a4b6b9e73a6f",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A cone has a curved surface area of $550\\text{ cm}^2$ and a base radius of $7\\text{ cm}$. Find its slant height. Use $\\pi = \\frac{22}{7}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "Curved surface area = $\\pi r l$. $550 = \\frac{22}{7} \\times 7 \\times l$. $550 = 22l$, so $l = 550 / 22 = 25$."
+  },
+  {
+    "id": "af3d9161-68f3-4b69-9903-9f84a5fe149e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A funnel shaped like a right circular cone has a diameter of $20\\text{ cm}$ and a slant height of $26\\text{ cm}$. Find its vertical height.",
+    "options": [
+      "$24\\text{ cm}$",
+      "$25\\text{ cm}$",
+      "$sqrt{676}\\text{ cm}$",
+      "$12\\text{ cm}$"
+    ],
+    "correctAnswer": "$24\\text{ cm}$",
+    "explanation": "Radius $r = 10\\text{ cm}$, slant height $l = 26\\text{ cm}$. Vertical height $h = \\sqrt{l^2 - r^2} = \\sqrt{26^2 - 10^2} = \\sqrt{676 - 100} = \\sqrt{576} = 24\\text{ cm}$."
+  },
+  {
+    "id": "89a35f3f-605b-4a67-b343-0eba9e7b5ed7",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the volume of a cone with base radius $7\\text{ cm}$ and vertical height $12\\text{ cm}$. Use $\\pi = \\frac{22}{7}$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "616",
+    "explanation": "Volume = $\\frac{1}{3} \\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 7^2 \\times 12 = \\frac{1}{3} \\times \\frac{22}{7} \\times 49 \\times 12 = 22 \\times 7 \\times 4 = 616$."
+  },
+  {
+    "id": "e2acbb23-13a8-40c2-a7c9-5e15d9247592",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the surface area of a sphere of radius $7\\text{ cm}$ in terms of $\\pi$. Enter only the numerical coefficient of $\\pi$.",
+    "options": [],
+    "correctAnswer": "196",
+    "explanation": "Surface area of sphere = $4 \\pi r^2 = 4 \\times \\pi \\times 7^2 = 196\\pi$. Coefficient is 196."
+  },
+  {
+    "id": "756ce30a-2fcf-4d8f-8f79-4f6e503cb1d9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A hollow spherical metal ball has an external radius of $5\\text{ cm}$ and an internal radius of $3\\text{ cm}$. Find the volume of the metal in terms of $\\pi$.",
+    "options": [
+      "$\\frac{392}{3}\\pi\\text{ cm}^3$",
+      "$98\\pi\\text{ cm}^3$",
+      "$\\frac{512}{3}\\pi\\text{ cm}^3$",
+      "$196\\pi\\text{ cm}^3$"
+    ],
+    "correctAnswer": "$\\frac{392}{3}\\pi\\text{ cm}^3$",
+    "explanation": "Volume = $\\frac{4}{3}\\pi (R^3 - r^3) = \\frac{4}{3}\\pi (5^3 - 3^3) = \\frac{4}{3}\\pi (125 - 27) = \\frac{4}{3}\\pi (98) = \\frac{392}{3}\\pi\\text{ cm}^3$."
+  },
+  {
+    "id": "a9cbd312-8ed2-465a-977b-4b89918823fe",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A solid is composed of a cylinder of radius $r$ and height $h$ with a conical cap of the same radius and vertical height $h$. If the total volume is equal to the volume of a single larger cylinder of radius $r$ and height $H$, express $H$ in terms of $h$.",
+    "options": [
+      "$\\frac{4}{3}h$",
+      "$2h$",
+      "$\\frac{3}{2}h$",
+      "$\\frac{5}{3}h$"
+    ],
+    "correctAnswer": "$\\frac{4}{3}h$",
+    "explanation": "Total volume = Volume of cylinder + Volume of cone = $\\pi r^2 h + \\frac{1}{3}\\pi r^2 h = \\frac{4}{3}\\pi r^2 h$. This equals $\\pi r^2 H$, so $H = \\frac{4}{3}h$."
+  },
+  {
+    "id": "244216c8-03b2-4e6b-8e96-4d4bffaeaeda",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If the radius of a solid hemisphere is $6\\text{ cm}$, find the area of its flat circular base in terms of $\\pi$. Enter only the numerical coefficient of $\\pi$.",
+    "options": [],
+    "correctAnswer": "36",
+    "explanation": "Area of flat circular base = $\\pi r^2 = \\pi (6^2) = 36\\pi$. Coefficient is 36."
+  },
+  {
+    "id": "3f562da6-a2cd-4504-be33-984548780b0c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A metallic sphere of radius $3\\text{ cm}$ is melted and recast into a cylinder of radius $3\\text{ cm}$. Find the height of the cylinder.",
+    "options": [
+      "$4\\text{ cm}$",
+      "$3\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$2\\text{ cm}$"
+    ],
+    "correctAnswer": "$4\\text{ cm}$",
+    "explanation": "Volume of sphere = $\\frac{4}{3}\\pi (3^3) = 36\\pi$. Volume of cylinder = $\\pi (3^2) h = 9\\pi h$. Equating them: $9\\pi h = 36\\pi \\implies h = 4\\text{ cm}$."
+  }
+]

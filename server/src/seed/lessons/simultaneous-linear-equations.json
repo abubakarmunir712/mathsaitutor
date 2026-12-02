@@ -1,0 +1,28 @@
+{
+  "title": "Simultaneous Linear Equations",
+  "contentMarkdown": "# Why this matters\nImagine you go to a Lagos market to buy 2 tubers of yam and 3 paints of garri for ₦2,500, and another day you buy 4 tubers of yam and 3 paints of garri for ₦4,100; simultaneous equations help you find the exact price of one yam and one garri!\n\n## Key ideas\n- A simultaneous equation means solving two different equations with two unknowns (like $x$ and $y$) at the same time.\n- The elimination method involves adding or subtracting equations to remove one variable.\n- The substitution method involves making one letter the subject and plugging it into the other equation.\n- The graphical method finds the point where two straight lines cross on a graph.\n\n## How to do it\n1. Choose your preferred method (elimination is usually the fastest for Nigerian WAEC/NECO questions).\n2. For elimination, make the coefficients of one letter the same in both equations.\n3. Add or subtract the equations to eliminate that letter.\n4. Solve the remaining simple equation to find the first letter.\n5. Substitute this value back into any of the original equations to find the second letter.\n\n## Common mistakes\n- Forgetting to change signs when subtracting the whole second equation.\n- Substituting the final answer into only one equation without checking if it works for both.\n- Mixing up $x$ and $y$ coordinates at the end.\n\n## Quick check\n1. Solve by elimination: $x + y = 10$ and $x - y = 2$. [x = 6, y = 4]\n2. What does the intersection point of two lines represent on a graph? [The solution to the simultaneous equations]",
+  "workedExamples": [
+    {
+      "problem": "Solve $x + y = 7$ and $x - y = 3$ using elimination.",
+      "steps": [
+        "Add the two equations together: $(x + x) + (y - y) = 7 + 3$.",
+        "This gives $2x = 10$.",
+        "Divide both sides by 2 to get $x = 5$.",
+        "Substitute $x = 5$ into the first equation: $5 + y = 7$.",
+        "Subtract 5 from 7 to get $y = 2$."
+      ],
+      "answer": "x = 5, y = 2"
+    },
+    {
+      "problem": "Solve $2x + y = 8$ and $x + y = 5$ using substitution.",
+      "steps": [
+        "From the second equation, make $y$ the subject: $y = 5 - x$.",
+        "Substitute this into the first equation: $2x + (5 - x) = 8$.",
+        "Simplify the left side: $x + 5 = 8$.",
+        "Subtract 5 from both sides to get $x = 3$.",
+        "Find $y$ by substituting $x = 3$ into $y = 5 - x$, which gives $y = 2$."
+      ],
+      "answer": "x = 3, y = 2"
+    }
+  ]
+}
