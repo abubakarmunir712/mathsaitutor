@@ -82,6 +82,7 @@ model User {
   mastery             TopicMastery[]
   lessonProgress      LessonProgress[]
   retestAttempts      RetestAttempt[]
+  mockExams           MockExam[]
   tutorConversations  TutorConversation[]
   checkerSubmissions  CheckerSubmission[]
   creditTransactions  CreditTransaction[]
@@ -188,6 +189,7 @@ model AttemptAnswer {
   context             AnswerContext
   diagnosticAttemptId String?       @db.Uuid
   retestAttemptId     String?       @db.Uuid
+  mockExamId          String?       @db.Uuid
   answer              String
   isCorrect           Boolean
   createdAt           DateTime      @default(now())
@@ -197,10 +199,33 @@ model AttemptAnswer {
   topic             Topic              @relation(fields: [topicId], references: [id], onDelete: Cascade)
   diagnosticAttempt DiagnosticAttempt? @relation(fields: [diagnosticAttemptId], references: [id], onDelete: Cascade)
   retestAttempt     RetestAttempt?     @relation(fields: [retestAttemptId], references: [id], onDelete: Cascade)
+  mockExam          MockExam?          @relation(fields: [mockExamId], references: [id], onDelete: Cascade)
 
   @@unique([diagnosticAttemptId, questionId])
   @@unique([retestAttemptId, questionId])
+  @@unique([mockExamId, questionId])
   @@index([userId, topicId])
+}
+
+/// A timed mock exam (e.g. JAMB UTME Mathematics), marked deterministically.
+model MockExam {
+  id          String        @id @default(uuid()) @db.Uuid
+  userId      String        @db.Uuid
+  exam        String
+  status      AttemptStatus @default(in_progress)
+  questionIds String[]
+  // Answers saved while the exam is running, so it can be resumed after a reload
+  draft       Json          @default("{}")
+  startedAt   DateTime      @default(now())
+  endsAt      DateTime
+  submittedAt DateTime?
+  correct     Int?
+  results     Json?
+
+  user    User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  answers AttemptAnswer[]
+
+  @@index([userId, exam, status])
 }
 
 model TopicMastery {

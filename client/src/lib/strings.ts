@@ -2,7 +2,7 @@
 export const t = {
   appName: 'Maths AI Bridge',
   tagline: 'Solve maths the way you normally do — on paper. Take a picture. We help you understand every step, spot your mistakes and make sure you can solve the next one yourself.',
-  nav: { home: 'Home', learn: 'Learn', tutor: 'Tutor', check: 'Check Work', progress: 'Progress' },
+  nav: { home: 'Home', learn: 'Learn', exams: 'Exams', tutor: 'Tutor', check: 'Check Work', progress: 'Progress' },
   credits: (n: number) => `${n} credit${n === 1 ? '' : 's'}`,
   auth: {
     loginTitle: 'Welcome back',

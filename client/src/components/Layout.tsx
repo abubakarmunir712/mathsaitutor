@@ -8,8 +8,8 @@ import { PageSkeleton } from './ui'
 const TABS = [
   { to: '/home', label: t.nav.home, icon: 'home' },
   { to: '/learn', label: t.nav.learn, icon: 'learn' },
+  { to: '/exams', label: t.nav.exams, icon: 'trophy' },
   { to: '/tutor', label: t.nav.tutor, icon: 'tutor' },
-  { to: '/check', label: t.nav.check, icon: 'camera' },
   { to: '/progress', label: t.nav.progress, icon: 'chart' },
 ]
 
@@ -18,7 +18,7 @@ export function Layout() {
   const { pathname } = useLocation()
   return (
     <div className="mx-auto flex min-h-dvh max-w-2xl flex-col">
-      <header className="sticky top-0 z-20 flex items-center justify-between gap-3 border-b border-slate-200 bg-white/95 px-4 py-2 backdrop-blur">
+      <header className="sticky top-0 z-20 flex h-16 items-center justify-between gap-3 border-b border-slate-200 bg-white/95 px-4 py-2 backdrop-blur">
         <Link to="/home" className="flex min-h-11 items-center gap-2 font-bold text-brand-800">
           <img src="/favicon.svg" alt="" className="h-8 w-8" />
           <span className="text-lg">Maths AI Bridge</span>

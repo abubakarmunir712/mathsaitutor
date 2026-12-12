@@ -16,6 +16,10 @@ const RetestRun = lazy(() => import('./pages/Retest').then((m) => ({ default: m.
 const RetestResult = lazy(() => import('./pages/Retest').then((m) => ({ default: m.RetestResultPage })))
 const Tutor = lazy(() => import('./pages/Tutor'))
 const Practice = lazy(() => import('./pages/Practice'))
+const ExamsIndex = lazy(() => import('./pages/Exams').then((m) => ({ default: m.ExamsIndex })))
+const ExamHub = lazy(() => import('./pages/Exams').then((m) => ({ default: m.ExamHub })))
+const MockRun = lazy(() => import('./pages/Exams').then((m) => ({ default: m.MockRun })))
+const MockResult = lazy(() => import('./pages/Exams').then((m) => ({ default: m.MockResultPage })))
 const Checker = lazy(() => import('./pages/Checker'))
 const CheckerResult = lazy(() => import('./pages/Checker').then((m) => ({ default: m.CheckerResultPage })))
 const Progress = lazy(() => import('./pages/Progress'))
@@ -60,6 +64,10 @@ export default function App() {
             <Route path="/learn" element={<Learn />} />
             <Route path="/topics/:slug" element={<Topic />} />
             <Route path="/lessons/:id" element={<Lesson />} />
+            <Route path="/exams" element={<ExamsIndex />} />
+            <Route path="/exams/:exam" element={<ExamHub />} />
+            <Route path="/mocks/:id" element={<MockRun />} />
+            <Route path="/mocks/:id/result" element={<MockResult />} />
             <Route path="/practice" element={<Practice />} />
             <Route path="/practice/:slug" element={<Practice />} />
             <Route path="/retest/:id" element={<RetestRun />} />
