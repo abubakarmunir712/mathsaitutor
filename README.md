@@ -1,10 +1,10 @@
 # Maths AI Bridge
 
-A mobile-first web app that helps Nigerian SS2 students understand maths, find *why* they struggle, and fix the root cause.
+A mobile-first web app that helps Nigerian secondary school students understand maths, find *why* they struggle, fix the root cause, and prepare for JAMB.
 
 > Solve mathematics the way you normally do — on paper. Take a picture. Maths AI Bridge helps you understand every step, identify your mistakes and make sure you can solve the next problem yourself.
 
-**Features:** registration with free credits · diagnostic test with per-topic strengths/weaknesses · AI maths tutor (Gemini) · handwritten-solution checker that finds the first incorrect step · rule-based learning path that fixes weak foundations first · lessons with worked examples · retests with unseen questions · progress dashboard · Paystack credit top-ups.
+**Features:** registration with free credits · diagnostic test with per-topic strengths/weaknesses · AI maths tutor that *teaches* (concept → similar example → your turn → checks your attempt), with typed or photographed questions · handwritten-solution checker that finds the first incorrect step · rule-based learning path that fixes weak foundations first · lessons with worked examples · adaptive practice that gets harder as you improve, with photo checking of your working · retests with unseen questions · **JAMB UTME prep**: timed 40-question mocks, readiness by syllabus topic, personalised practice on weak topics · progress dashboard · Paystack credit top-ups.
 
 ## Stack
 
@@ -29,7 +29,8 @@ maths-ai-bridge/
         ├── auth/ users/ credits/ payments/
         ├── topics/ diagnostics/ learning/ retests/ mastery/ progress/
         ├── tutor/ checker/ ai/ questions/
-        └── seed/                    # topics.json, lessons/*.json, questions/*.json, seed + admin scripts
+        ├── practice/ exams/         # adaptive practice, JAMB mock exams
+        └── seed/                    # topics.json, lessons/, questions/, exam-questions/jamb/, seed + admin scripts
 ```
 
 ## Local development
@@ -56,9 +57,10 @@ Tests: `cd server && npm test` (marking, mastery scoring, learning path, checker
 
 ## Content: topics, lessons, question bank
 
-- **Topics** — `server/src/seed/topics.json`, authored from `docs/cirriculum.pdf`: the 13 SS2 core topics plus the 21 JSS1–SS1 foundations they depend on, with the prerequisite graph (e.g. Quadratic equations → Factorisation → Factors/HCF → Whole-number operations). `diagnostic: true` marks topics included in the diagnostic test.
+- **Topics** — `server/src/seed/topics.json`, authored from `docs/cirriculum.pdf`: the 13 SS2 core topics, the 21 JSS1–SS1 foundations they depend on, and 10 extra topics from the JAMB UTME syllabus (number bases, surds, sets, variation, polynomials, binary operations, matrices, differentiation, integration, permutations), with the prerequisite graph (e.g. Quadratic equations → Factorisation → Factors/HCF → Whole-number operations). `diagnostic: true` marks topics in the diagnostic test; `exams: ["jamb"]` marks topics on the JAMB syllabus.
 - **Lessons** — one static lesson per topic in `seed/lessons/<slug>.json` (Markdown + LaTeX + worked examples). Generated once with Gemini, human-reviewable, then imported. They are **not** generated per request.
-- **Question bank** — `seed/questions/<slug>.json`, 22–26 per topic (845 total), mixed MCQ / numeric short-answer, difficulty 1–3. Every generated question is independently re-solved by the model and kept only if both answers agree. Marking is deterministic (no AI at runtime).
+- **Question bank** — `seed/questions/<slug>.json`, 20–26 per topic, mixed MCQ / numeric short-answer, difficulty 1–3. Every generated question is independently re-solved by the model and kept only if both answers agree. Marking is deterministic (no AI at runtime).
+- **JAMB bank** — `seed/exam-questions/jamb/<slug>.json`: original four-option questions in UTME style, written to match the syllabus, style and difficulty of past papers but never copied from them (past papers belong to the exam body). Same verification as above; each has a worked solution. Tagged `exams = {jamb}` in the DB.
 
 To review or edit content, change the JSON files and run `npm run seed` (idempotent; question IDs are stable).
 
@@ -68,7 +70,10 @@ To (re)generate content:
 npm run seed:lessons                         # only topics without a lesson file
 npm run seed:lessons -- --force --only=fractions
 npm run seed:questions -- --target=24        # top every topic up to 24 questions
+npm run seed:questions -- --exam=jamb --target=16   # JAMB-style bank for every JAMB syllabus topic
 ```
+
+Adding WAEC/NECO later is the same pipeline: add the exam to `EXAMS`/`EXAM_INFO` in `server/src/common/exams.ts`, tag the topics in `topics.json`, write its style rules next to `JAMB_STYLE` in `questions/generate.ts`, and run `seed:questions -- --exam=waec`. Mocks, practice, readiness and the UI work off those tags.
 
 The seed scripts pace calls (4.5 s apart) and wait out rate limits, because a **free-tier Gemini key allows only ~15 requests/minute**. On a paid key set `AI_SEED_INTERVAL_MS=0`.
 
@@ -90,9 +95,19 @@ Password reset is admin-only in the MVP (no email sending yet).
 - **Credits** — `CreditTransaction` is the ledger; `User.creditBalance` is updated in the same DB transaction with a conditional decrement, so a balance can never go negative or be double-spent. Tutor = `CREDIT_COST_TUTOR`, checker = `CREDIT_COST_CHECKER`; charged **only after a successful AI response** (unreadable photos are free). Diagnostic, lessons, retests and the dashboard are free.
 - **Mastery** — per topic, `score = Σ(weight × correct) / Σ(weight)` over diagnostic answers, retest answers and checker results (checker root-cause topics count as evidence against); weights halve every 30 days. `weak < WEAK_BELOW (0.5) ≤ developing < STRONG_FROM (0.75) ≤ strong`.
 - **Learning path** (`server/src/learning/path.ts`) — weak topics in curriculum order with weak prerequisites first (deepest first); a weak topic that another weak topic needs is labelled "Fix this first" with a plain-language reason; untested prerequisites of weak topics are suggested as quick checks; developing topics last. Results based on fewer than `MIN_ATTEMPTS` answers say so.
-- **Retests** — `RETEST_QUESTIONS` unseen questions, easiest first; pass mark `RETEST_PASS_MARK`; stores before/after topic scores.
+- **Retests** — `RETEST_QUESTIONS` unseen questions, easiest first, with the difficulty mix chosen from the student's current level; pass mark `RETEST_PASS_MARK`; stores before/after topic scores.
+- **Adaptive practice** (`server/src/practice/difficulty.ts`) — three levels (Warm-up, Standard, Challenge). The start level comes from topic mastery; two right in a row moves up a level, a wrong answer moves down one. Unseen questions first. Answers are marked instantly (free) with the worked solution; students can instead upload a photo of their working, which goes to the checker *with the question's verified answer key*.
+- **Tutor teaching flow** — for a new problem the tutor explains the idea, solves a *similar* example, gives only the first step of the student's problem and asks them to try. It checks typed or photographed attempts step by step and gives hints at the first mistake; it shows the full solution only when asked ("Show me the full solution") or after the student has tried. Quick-reply buttons send "Give me a hint" / "Show me the next step" / "Show me the full solution".
+- **JAMB mocks** (`server/src/exams/`) — 40 MCQs covering every syllabus section (round-robin over topics, unseen JAMB-style questions first), grouped by section like the real paper, 30 minutes. Timing is server-side (`endsAt`); answers autosave; the paper is auto-submitted when time runs out (answers after the deadline + 30 s grace are ignored). Results: score, section and topic breakdown, strengths, weak topics → personalised practice, and a review with worked solutions and an "ask the tutor" link. Mock answers feed topic mastery, so the learning path and readiness update too.
 - **Checker** — image checked by magic bytes, kept **in memory only** (never written to disk/DB), sent to Gemini with a strict JSON schema, validated with zod (one retry), then normalised (first incorrect step is recomputed from the step flags; unknown topic slugs dropped).
-- **AI cost controls** — Flash-Lite only; static lessons/questions; capped output tokens; last 6 messages of tutor context; 6-hour cache for identical first questions; per-user rate limit (`AI_RATE_LIMIT_PER_MIN`) and daily cap (`AI_DAILY_CAP`); every call logged to `AiUsageLog` with token counts. Useful query:
+- **AI cost controls** — what keeps photos and AI help affordable:
+  - Flash-Lite only. Lessons, questions, worked solutions and JAMB content are generated once in batches and stored, so practice, retests, mocks, diagnostics and explanations of wrong answers make **no AI calls**; marking is deterministic.
+  - Photos are shrunk on the phone before upload (≤1280 px JPEG, typically 100–200 KB — this also saves the student's data) and sent to Gemini at `AI_IMAGE_RESOLUTION=medium`, which reads handwriting well for far fewer image tokens than "high". In local testing a photo question used ~1.3–1.9k input tokens in total, only a few hundred more than a typed one.
+  - A tutor photo is read **once**: the transcription is stored and later turns send text only. Photos are never stored.
+  - Unclear photos are rejected with a request for a clearer one (no guessing), and **are not charged**.
+  - Checking practice work passes the verified answer key, so the checker runs with low thinking.
+  - Last 6 messages of tutor context; capped output tokens; 6-hour cache for identical first questions; one quick retry on Gemini overload; per-user rate limit (`AI_RATE_LIMIT_PER_MIN`) and daily cap (`AI_DAILY_CAP`).
+  - Every call is logged to `AiUsageLog` with token counts. Useful query:
 
   ```sql
   SELECT date_trunc('day', "createdAt") AS day, feature, count(*), sum("inputTokens") AS input, sum("outputTokens") AS output
@@ -140,5 +155,5 @@ Students are minors, so the app stores only name, email/username, class, hashed 
 
 - Gemini key is on the free tier (15 requests/min): enable billing before launch or students will see "busy" messages at peak times.
 - Password reset by email (currently admin CLI).
-- Only SS2 is enabled; the data model supports JSS1–SS3 (`ClassLevel`).
+- Only SS2 can register for now (the diagnostic test is SS2-based); the data model supports JSS1–SS3 (`ClassLevel`). JAMB prep is open to every student. WAEC and NECO show as "coming soon".
 - PWA/offline mode, analytics, Sentry — not yet added.
