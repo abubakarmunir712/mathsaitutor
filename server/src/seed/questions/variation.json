@@ -127,5 +127,101 @@
     "options": [],
     "correctAnswer": "81",
     "explanation": "Equation: $a = kb^3$. Substitute $24 = k(2^3) = 8k$, so $k = 3$. When $b = 3$, $a = 3(3^3) = 3 \\times 27 = 81$."
+  },
+  {
+    "id": "603762f9-af70-4ea6-a4f4-62d0d1fba1c6",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $p$ varies directly as $q$ and $p = 20$ when $q = 5$, find the value of the constant of variation $k$. Give your answer as a number.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Since $p = kq$, substitute the given values: $20 = k(5)$. Solving for $k$ gives $k = 20 / 5 = 4$."
+  },
+  {
+    "id": "fa4b2b5d-2c23-4bfe-9d10-2610c81cd6e6",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $y$ varies inversely as $x$, and $y = 4$ when $x = 3$, find $y$ when $x = 6$.",
+    "options": [
+      "1",
+      "2",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The relation is $y = \\frac{k}{x}$. Find $k$ by substituting $y = 4, x = 3$: $k = 4 \\times 3 = 12$. Now find $y$ when $x = 6$: $y = \\frac{12}{6} = 2$."
+  },
+  {
+    "id": "4da1035d-adac-4044-81bc-3a300dca0e8c",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The total cost $T$ of a school party in Lagos is partly constant and partly varies directly as the number of students $s$. If $T = 10000$ when $s = 50$, and $T = 16000$ when $s = 100$, find the value of the constant part. Give your answer as a number.",
+    "options": [],
+    "correctAnswer": "4000",
+    "explanation": "Let $T = c + ks$. Substitute the two conditions: $10000 = c + 50k$ and $16000 = c + 100k$. Subtract the first equation from the second: $6000 = 50k$, so $k = 120$. Substitute $k = 120$ into the first equation: $10000 = c + 50(120)$, which gives $c = 10000 - 6000 = 4000$."
+  },
+  {
+    "id": "b2219e97-b0b7-4e08-a4d0-aa50caebcf6b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $u$ varies jointly as $v$ and $w$, and $u = 48$ when $v = 3$ and $w = 4$, find $u$ when $v = 5$ and $w = 2$.",
+    "options": [
+      "20",
+      "40",
+      "60",
+      "80"
+    ],
+    "correctAnswer": "40",
+    "explanation": "The relation is $u = kvw$. Substitute initial values: $48 = k(3)(4) \\implies 48 = 12k \\implies k = 4$. Then, find $u$ for $v = 5, w = 2$: $u = 4(5)(2) = 40$."
+  },
+  {
+    "id": "52e3a676-79fc-455d-9fe3-ce386ca66714",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $y$ varies inversely as the square root of $x$, and $y = 3$ when $x = 16$, find $y$ when $x = 4$. Give your answer as a number.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "The relation is $y = \\frac{k}{\\sqrt{x}}$. Substitute $y = 3$ and $x = 16$: $3 = \\frac{k}{\\sqrt{16}} = \\frac{k}{4}$, so $k = 12$. Now find $y$ when $x = 4$: $y = \\frac{12}{\\sqrt{4}} = \\frac{12}{2} = 6$."
+  },
+  {
+    "id": "afbdc3d7-48db-4cdc-b9c0-3073c8af4775",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $y$ varies directly as the square of $x$, and $x$ is increased by 50%, find the percentage increase in $y$. Give your answer as a number representing the percentage.",
+    "options": [],
+    "correctAnswer": "125",
+    "explanation": "Let $y = kx^2$. If $x$ is increased by 50%, the new value of $x$ is $1.5x$. The new value of $y$ is $k(1.5x)^2 = 2.25kx^2$. The percentage increase is $\\frac{2.25kx^2 - kx^2}{kx^2} \\times 100 = 1.25 \\times 100 = 125$."
+  },
+  {
+    "id": "9f47d4c5-a613-4670-8e48-160639d54c98",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $A$ varies directly as $B$, which graph best describes this relationship when plotted on Cartesian coordinates?",
+    "options": [
+      "A straight line passing through the origin",
+      "A parabola opening upwards",
+      "A rectangular hyperbola",
+      "A horizontal straight line"
+    ],
+    "correctAnswer": "A straight line passing through the origin",
+    "explanation": "Direct variation of the form $A = kB$ represents a linear equation with a y-intercept of zero, which is a straight line passing through the origin."
+  },
+  {
+    "id": "74b29e0e-d288-4b06-a49f-2f1e2a264b54",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given that $y$ is inversely proportional to $x + 1$, and $y = 2$ when $x = 2$, find the value of $y$ when $x = 5$. Give your answer as a number.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "The relation is $y = \\frac{k}{x + 1}$. Substitute $y = 2$ and $x = 2$: $2 = \\frac{k}{2 + 1} \\implies 2 = \\frac{k}{3} \\implies k = 6$. Now find $y$ when $x = 5$: $y = \\frac{6}{5 + 1} = \\frac{6}{6} = 1$."
+  },
+  {
+    "id": "0944f4c6-ad54-4601-881b-82cd3ed1ce72",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $y$ varies inversely as $x$ and $xy = 24$, find the value of the constant of variation $k$. Give your answer as a number.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "Inverse variation is expressed as $xy = k$ or $y = \\frac{k}{x}$. Since the problem directly states $xy = 24$, the constant of variation $k$ is 24."
   }
 ]

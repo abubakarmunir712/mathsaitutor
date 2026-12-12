@@ -1,0 +1,265 @@
+[
+  {
+    "id": "985ea13d-b585-40a5-8e52-081b85787c0c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If a binary operation $*$ is defined on the set of real numbers by $a * b = a + b - 3$, find the value of $5 * 2$.",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Substitute $a = 5$ and $b = 2$ into the definition. $5 * 2 = 5 + 2 - 3 = 7 - 3 = 4$."
+  },
+  {
+    "id": "af480bcc-219d-4034-9742-63e2bb534c7e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Given the operation $x \text{ \textyen } y = 2x + 3y$, find the value of $4 \text{ \textyen } 1$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "Substitute $x = 4$ and $y = 1$ into $2x + 3y$. This gives $2(4) + 3(1) = 8 + 3 = 11$."
+  },
+  {
+    "id": "0ac06222-5e72-4040-bbb3-632f61b01055",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A binary operation $*$ is defined on the set of integers by $m * n = mn + m + n$. Find the identity element $e$ of the operation.",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The identity element $e$ satisfies $a * e = a$. So, $ae + a + e = a → ae + e = 0 → e(a + 1) = 0$. Since this holds for all $a$, $e = 0$."
+  },
+  {
+    "id": "25ac7b01-5460-453b-9017-cf7c42da5fbf",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The operation $⊕$ is defined on real numbers as $a ⊕ b = a + b - ab$. Find the inverse of $3$ under this operation, given that the identity element is $0$. Give your answer as a fraction in its lowest terms if necessary.",
+    "options": [],
+    "correctAnswer": "3/2",
+    "explanation": "Let the inverse of 3 be $3^{-1}$. By definition, $3 ⊕ 3^{-1} = 0$ (identity). So $3 + 3^{-1} - 3(3^{-1}) = 0 → 3 - 2(3^{-1}) = 0 → 2(3^{-1}) = 3 → 3^{-1} = 3/2$."
+  },
+  {
+    "id": "e140583f-6121-4a5b-acb9-13e458493673",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Determine if the binary operation $x * y = x^2 + y$ is commutative on the set of real numbers.",
+    "options": [
+      "Commutative",
+      "Not commutative",
+      "Associative only",
+      "Distributive"
+    ],
+    "correctAnswer": "Not commutative",
+    "explanation": "Check if $x * y = y * x$. $x * y = x^2 + y$ while $y * x = y^2 + x$. Since $x^2 + y \neq y^2 + x$ in general, the operation is not commutative."
+  },
+  {
+    "id": "3017e8e7-4643-475c-a14b-9155d5ad9214",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A binary operation $⊗$ on the set of real numbers is defined by $x ⊗ y = xy / 4$. Find $(2 ⊗ 4) ⊗ 2$.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "1",
+    "explanation": "First find $2 ⊗ 4 = (2 \times 4) / 4 = 2$. Then evaluate $2 ⊗ 2 = (2 \times 2) / 4 = 1$."
+  },
+  {
+    "id": "66300b31-8100-450b-b0af-37cc76dc6fa7",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The operation $*$ is defined by $a * b = a + b + ab$. Find the inverse of element $2$ under this operation. Write your answer as a fraction.",
+    "options": [],
+    "correctAnswer": "-2/3",
+    "explanation": "First, find the identity element $e$: $a + e + ae = a → e(1 + a) = 0 → e = 0$. Now find the inverse $x$ of 2: $2 * x = 0 → 2 + x + 2x = 0 → 3x = -2 → x = -2/3$."
+  },
+  {
+    "id": "4575995b-f2bb-4fd9-9f20-d38f866c83ec",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $a \triangle b = a ‐ 2b$, evaluate $(3 \triangle 1) \triangle 2$.",
+    "options": [
+      "-3",
+      "-1",
+      "1",
+      "5"
+    ],
+    "correctAnswer": "-3",
+    "explanation": "Evaluate $3 \triangle 1 = 3 - 2(1) = 1$. Then evaluate $1 \triangle 2 = 1 - 2(2) = 1 - 4 = -3$."
+  },
+  {
+    "id": "3096e35e-7b18-47d1-ae36-23d4e738bcd8",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A binary operation $\\odot$ is defined on the set of integers by $x \\odot y = x + y - xy$. Which of the following is the identity element for the operation?",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "Undefined"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The identity element $e$ satisfies $x \\odot e = x$. Thus, $x + e - xe = x \\implies e - xe = 0 \\implies e(1 - x) = 0$. For this to hold for all $x$, $e = 0$."
+  },
+  {
+    "id": "3392858f-a325-4811-8297-e3f2c5de8528",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given that $p * q = p^2 + q^2 - pq$, find the value of $3 * 4$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "Substitute $p = 3$ and $q = 4$. $3 * 4 = 3^2 + 4^2 - (3)(4) = 9 + 16 - 12 = 13$."
+  },
+  {
+    "id": "46068d80-ca64-4a41-8314-ae0965581242",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the binary operation $*$ is defined by $x * y = xy + x + y$, find the value of $x$ for which $x * 3 = 19$.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Apply the definition: $x * 3 = x(3) + x + 3 = 19$. Simplify: $3x + x + 3 = 19 → 4x + 3 = 19 → 4x = 16 → x = 4$."
+  },
+  {
+    "id": "02ea53f3-592b-40ab-b815-535f42515059",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The binary operation $\\oplus$ is defined as $a \\oplus b = \\frac{a+b}{2}$. Find $6 \\oplus 10$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Substitute $a = 6$ and $b = 10$. $(6 + 10) / 2 = 16 / 2 = 8$."
+  },
+  {
+    "id": "742c6296-d3b1-4b22-ad44-877adc6408ed",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following binary operations on the set of real numbers is associative?",
+    "options": [
+      "$a * b = a + b - ab$",
+      "$a * b = a + b + 2ab$",
+      "$a * b = a + b + ab$",
+      "$a * b = a + b - 3$"
+    ],
+    "correctAnswer": "$a * b = a + b - 3$",
+    "explanation": "Addition and subtraction of constants are associative. Let's test $a * (b * c) = a * (b + c - 3) = a + (b + c - 3) - 3 = a + b + c - 6$. $(a * b) * c = (a + b - 3) * c = a + b - 3 + c - 3 = a + b + c - 6$. Thus, it is associative."
+  },
+  {
+    "id": "467cb097-8513-4863-8980-de7d25e152cc",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Using a modulo 5 arithmetic table where the operation is multiplication modulo 5, find the inverse of $3$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "The inverse of 3 modulo 5 is the number $x$ such that $3 \times x \neq 1 \bmod 5$. Trying values: $3 \times 1 = 3$, $3 \times 2 = 6 \neq 1 \bmod 5$. Wait, $6 \bmod 5 = 1$. So $3 \times 2 = 1 \bmod 5$. Thus the inverse is 2."
+  },
+  {
+    "id": "f85db70d-650c-48d6-8ba4-3ba584ab322b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the binary operation $\\Delta$ is defined on the set of real numbers by $x \\Delta y = 3x - 2y + xy$, find the value of $2 \\Delta 5$.",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Substitute $x = 2$ and $y = 5$ into the operation: $2 \\Delta 5 = 3(2) - 2(5) + (2)(5) = 6 - 10 + 10 = 6$."
+  },
+  {
+    "id": "e5c2f1fc-3506-42fc-8126-3b8152eefc7a",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A binary operation $\\odot$ is defined by $a \\odot b = \\frac{a+b}{3}$. Find the value of $7 \\odot 8$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Substitute $a = 7$ and $b = 8$: $(7 + 8) / 3 = 15 / 3 = 5$."
+  },
+  {
+    "id": "9acc6005-1472-49b7-b007-442070f9c2e4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Determine if the binary operation $a * b = a^2 - b$ is commutative on the set of real numbers.",
+    "options": [
+      "Commutative",
+      "Not commutative",
+      "Associative only",
+      "Distributive"
+    ],
+    "correctAnswer": "Not commutative",
+    "explanation": "Check if $a * b = b * a$. Since $a^2 - b \\neq b^2 - a$ in general (e.g., let $a=2, b=1$, then $2*1=3$ but $1*2=-1$), the operation is not commutative."
+  },
+  {
+    "id": "648487fb-ca7f-4cec-a8f8-4a1e7e8d2d43",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A binary operation $*$ is defined on the set of integers by $m * n = m + n - mn$. Find the identity element $e$ for the operation.",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "0",
+    "explanation": "The identity element $e$ satisfies $m * e = m$. So $m + e - me = m \\implies e(1 - m) = 0$. Since this must hold for all $m$, $e = 0$."
+  },
+  {
+    "id": "5b6c71d0-6c3b-40b8-a61b-07a25ba94b53",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If a binary operation $*$ is defined by $x * y = x + y + 2xy$, find the inverse of $3$ under this operation, given that the identity element is $0$. Give your answer as a fraction in its lowest terms (e.g., -3/7).",
+    "options": [],
+    "correctAnswer": "-3/7",
+    "explanation": "Let the inverse of 3 be $y$. Then $3 * y = 0$. So $3 + y + 2(3)y = 0 \\implies 3 + 7y = 0 \\implies 7y = -3 \\implies y = -3/7$."
+  },
+  {
+    "id": "d61978a0-4300-4a0c-aa21-c325578aab31",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The binary operation $\\otimes$ is defined on the set of real numbers as $x \\otimes y = x y - x - y + 2$. Find the value of $3 \\otimes 4$.",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Substitute $x = 3$ and $y = 4$: $(3)(4) - 3 - 4 + 2 = 12 - 7 + 2 = 7 + 2 = 5$."
+  },
+  {
+    "id": "fb7872b7-61fa-4e6c-9e6f-0867410c547b",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given the binary operation $a \\oplus b = a^2 + b^2$, find the value of $(2 \\oplus 3) \\oplus 1$. Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "170",
+    "explanation": "First find $2 \\oplus 3 = 2^2 + 3^2 = 4 + 9 = 13$. Then evaluate $13 \\oplus 1 = 13^2 + 1^2 = 169 + 1 = 170$."
+  },
+  {
+    "id": "09d69f82-1a4a-4c77-b1f6-4ac5d26766d6",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the operation $*$ is defined by $x * y = \\frac{x+y}{1+xy}$, find the value of $2 * 3$.",
+    "options": [
+      "1",
+      "5/7",
+      "6/7",
+      "7/5"
+    ],
+    "correctAnswer": "5/7",
+    "explanation": "Substitute $x = 2$ and $y = 3$: $\\frac{2+3}{1+(2)(3)} = \\frac{5}{1+6} = \\frac{5}{7}$."
+  }
+]

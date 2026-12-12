@@ -1,0 +1,283 @@
+[
+  {
+    "id": "fde559a7-7fd5-44bb-951c-a77bb3a3737d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $5!$.",
+    "options": [
+      "120",
+      "24",
+      "60",
+      "720"
+    ],
+    "correctAnswer": "120",
+    "explanation": "Factorial of 5 is $5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$."
+  },
+  {
+    "id": "cfb26e71-5004-42da-8e81-8ace0079c59a",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $^5P_2$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "Using the permutation formula, $^5P_2 = \\frac{5!}{(5-2)!} = \\frac{120}{6} = 20$."
+  },
+  {
+    "id": "e1e25f1f-5714-4fd2-bed6-1a6b3e368779",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If a student in Lagos has 3 different school bags and 4 different pairs of sandals, how many ways can the student choose one bag and one pair of sandals?",
+    "options": [
+      "7",
+      "12",
+      "64",
+      "81"
+    ],
+    "correctAnswer": "12",
+    "explanation": "By the fundamental counting principle, multiply the choices: $3 \\times 4 = 12$."
+  },
+  {
+    "id": "8dd4e06f-dc09-4efc-b732-430a74a25869",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In how many different ways can the letters of the word 'LAGOS' be arranged?",
+    "options": [
+      "60",
+      "120",
+      "24",
+      "720"
+    ],
+    "correctAnswer": "120",
+    "explanation": "There are 5 distinct letters in 'LAGOS'. The number of arrangements is $5! = 120$."
+  },
+  {
+    "id": "4870bbe1-34c6-4b09-8a59-232be5ba7102",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the number of ways to select a committee of 3 students from a group of 7 students. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "35",
+    "explanation": "Use the combination formula $^7C_3 = \\frac{7!}{3!(7-3)!} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$."
+  },
+  {
+    "id": "19cf2988-6842-4bc0-ac8c-00eedf869970",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the number of distinguishable arrangements of the letters of the word 'JOS'.",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "27"
+    ],
+    "correctAnswer": "6",
+    "explanation": "The word 'JOS' has 3 distinct letters. The arrangements are $3! = 6$."
+  },
+  {
+    "id": "50b655a2-8e71-45fe-b154-fd28fcf5b9a1",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $^6C_4$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "$^6C_4 = \\frac{6!}{4!(6-4)!} = \\frac{6 \\times 5}{2 \\times 1} = 15$."
+  },
+  {
+    "id": "c63e040a-8e78-4d08-a6c3-ac8ccec79ffa",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In how many ways can the letters of the word 'NIGERIA' be arranged?",
+    "options": [
+      "2520",
+      "5040",
+      "1260",
+      "720"
+    ],
+    "correctAnswer": "2520",
+    "explanation": "The word 'NIGERIA' has 7 letters with the letter 'I' repeating 2 times. The number of arrangements is $\\frac{7!}{2!} = \\frac{5040}{2} = 2520$."
+  },
+  {
+    "id": "778a90e4-6e8c-4647-930d-09eb4c4734e6",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A basket contains 4 red oranges and 3 sweet mangoes. If 2 fruits are chosen at random, find the number of ways to select exactly 1 red orange and 1 sweet mango. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Choose 1 orange out of 4 in $^4C_1$ ways and 1 mango out of 3 in $^3C_1$ ways. Total ways = $4 \\times 3 = 12$."
+  },
+  {
+    "id": "0f8bcb4f-1863-4e73-a069-3ab55832a90f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A security code consists of 4 digits chosen from the digits 0 to 9 without repetition. How many such codes can be formed?",
+    "options": [
+      "5040",
+      "10000",
+      "3024",
+      "1512"
+    ],
+    "correctAnswer": "5040",
+    "explanation": "This is a permutation of 10 items taken 4 at a time: $^{10}P_4 = 10 \\times 9 \\times 8 \\times 7 = 5040$."
+  },
+  {
+    "id": "0beec969-2c6d-49b0-98af-0d91a5ef730c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{8!}{6!}$.",
+    "options": [
+      "56",
+      "72",
+      "8",
+      "48"
+    ],
+    "correctAnswer": "56",
+    "explanation": "$\\frac{8!}{6!} = \\frac{8 \\times 7 \\times 6!}{6!} = 8 \\times 7 = 56$."
+  },
+  {
+    "id": "ea29c4f5-b4c6-43b2-b645-ee1a15dbb854",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find $n$ if $^nC_2 = 10$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$\\frac{n(n-1)}{2} = 10 \\implies n(n-1) = 20$. Since $5 \\times 4 = 20$, $n = 5$."
+  },
+  {
+    "id": "faefbdeb-317c-4ade-aff1-e22e0ba759b8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $^nP_1 = 7$, what is the value of $n$?",
+    "options": [
+      "1",
+      "7",
+      "14",
+      "49"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The number of ways to arrange 1 item from $n$ items is $n$ itself. Thus $^nP_1 = n = 7$."
+  },
+  {
+    "id": "13a2d897-8609-4f41-85ae-06df686a136b",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In how many ways can 5 people sit around a circular table?",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "The number of circular permutations for $n$ objects is $(n-1)!$. For 5 people, it is $(5-1)! = 4! = 24$."
+  },
+  {
+    "id": "24c035b9-12e9-47cb-a61c-987cafc6aaa7",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $4! + 3!$.",
+    "options": [
+      "24",
+      "30",
+      "72",
+      "50"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Calculate $4! = 24$ and $3! = 6$. Add them together: $24 + 6 = 30$."
+  },
+  {
+    "id": "d0d58508-fc8a-4392-b50a-09343328e90e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\frac{7!}{5!}$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "42",
+    "explanation": "Expand the factorial: $\\frac{7 \\times 6 \\times 5!}{5!} = 7 \\times 6 = 42$."
+  },
+  {
+    "id": "7e50878c-481b-49b1-96d5-6f6ab3e6c3aa",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student going to a market in Abuja has 4 routes to take from home to the market and 3 routes from the market to the school. How many round trips can the student make from home to school through the market?",
+    "options": [
+      "7",
+      "12",
+      "24",
+      "14"
+    ],
+    "correctAnswer": "12",
+    "explanation": "By the fundamental counting principle, ways from home to market = 4, and from market to school = 3. Total ways = $4 \\times 3 = 12$."
+  },
+  {
+    "id": "2b5ed87d-70b1-4a7e-99a4-7a8004f0d715",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the number of ways to arrange the letters of the word 'ABUJA'. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "The word 'ABUJA' has 5 letters with no letter repeating. The number of arrangements is $5! = 120$."
+  },
+  {
+    "id": "cc9a686f-b5b6-4e34-b282-6169ab5df3c3",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In how many ways can a president, a secretary, and a treasurer be chosen from a club of 8 members?",
+    "options": [
+      "56",
+      "336",
+      "512",
+      "24"
+    ],
+    "correctAnswer": "336",
+    "explanation": "This is a permutation problem since the positions are distinct: $^8P_3 = \\frac{8!}{(8-3)!} = 8 \\times 7 \\times 6 = 336$."
+  },
+  {
+    "id": "a36d3fef-e564-4064-9814-9ce9d65fec5f",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the number of distinguishable arrangements of the letters of the word 'MATHEMATICS'. Wait, let us use 'KANO': Find the number of ways to arrange the letters of the word 'BANANA'. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "The word 'BANANA' has 6 letters where A repeats 3 times and N repeats 2 times. Number of arrangements = $\\frac{6!}{3!2!} = \\frac{720}{6 \\times 2} = 60$."
+  },
+  {
+    "id": "9d891318-58cc-4fc5-8dd9-1adc1493958b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A committee of 4 is to be chosen from 5 men and 4 women. In how many ways can the committee be formed if it must contain exactly 2 men and 2 women?",
+    "options": [
+      "20",
+      "60",
+      "72",
+      "126"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Select 2 men out of 5 in $^5C_2 = 10$ ways. Select 2 women out of 4 in $^4C_2 = 6$ ways. Total ways = $10 \\times 6 = 60$."
+  },
+  {
+    "id": "1f1bbd03-7a77-4e86-9fec-e6063ccc91d8",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find $n$ if $^n P_2 = 56$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "$^nP_2 = n(n-1) = 56$. Solving $n^2 - n - 56 = 0$ gives $(n-8)(n+7) = 0$. Since $n$ must be positive, $n = 8$."
+  },
+  {
+    "id": "3a132d0a-46f9-41de-bf30-91cd9a29c229",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In how many ways can 6 people be seated around a circular table if two particular people insist on sitting next to each other?",
+    "options": [
+      "48",
+      "24",
+      "120",
+      "96"
+    ],
+    "correctAnswer": "48",
+    "explanation": "Treat the two people as a single unit. We now have 5 units to arrange around a circle, which can be done in $(5-1)! = 4! = 24$ ways. The two people can swap seats among themselves in $2! = 2$ ways. Total ways = $24 \\times 2 = 48$."
+  },
+  {
+    "id": "acd53c25-3f30-4bf5-9070-f7ab390dba8d",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A box contains 5 red biros and 3 blue biros. If one biro is drawn at random, find the number of ways of getting a red biro. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "The number of ways to choose 1 red biro from 5 red biros is $^5C_1 = 5$."
+  }
+]

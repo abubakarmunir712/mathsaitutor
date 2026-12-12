@@ -1,0 +1,251 @@
+[
+  {
+    "id": "017e6104-61a7-4af2-8bb6-6ed51f372ca8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the derivative of $y = 5x^3$ with respect to $x$.",
+    "options": [
+      "$5x^2$",
+      "$15x^2$",
+      "$15x^3$",
+      "$3x^2$"
+    ],
+    "correctAnswer": "$15x^2$",
+    "explanation": "Use the power rule: multiply by the power and reduce the power by 1. $\\frac{dy}{dx} = 5 \\times 3x^{3-1} = 15x^2$."
+  },
+  {
+    "id": "2887e0ca-84c3-48ad-a7ba-506550678d25",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $y = 4x^2 - 6x + 7$, find $\\frac{dy}{dx}$.",
+    "options": [
+      "$8x - 6$",
+      "$4x - 6$",
+      "$8x^2 - 6$",
+      "$8x + 6$"
+    ],
+    "correctAnswer": "$8x - 6$",
+    "explanation": "Differentiate term by term: $\\frac{d}{dx}(4x^2) = 8x$, $\\frac{d}{dx}(-6x) = -6$, and the derivative of a constant is 0. Thus, $8x - 6$."
+  },
+  {
+    "id": "1d2b6f0a-8db4-4541-bf49-714871d53a75",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the gradient of the curve $y = 3x^2 - 5x + 2$ at the point where $x = 2$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "First find the derivative: $\\frac{dy}{dx} = 6x - 5$. Substitute $x = 2$: $6(2) - 5 = 12 - 5 = 7$."
+  },
+  {
+    "id": "3532af0e-0fd0-4b9d-80da-44d43e3fb2f9",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $\\frac{dy}{dx}$ when $y = x^3 - 4x$ at $x = 3$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "23",
+    "explanation": "Differentiate to get $\\frac{dy}{dx} = 3x^2 - 4$. Substitute $x = 3$: $3(3)^2 - 4 = 3(9) - 4 = 27 - 4 = 23$."
+  },
+  {
+    "id": "b5df7250-eb27-46de-8f9e-21e39f03bf4c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader in Balogun market finds that the total cost of producing $q$ items of clothes is given by $C(q) = 2q^2 + 50q + 1000$. Find the marginal cost when $q = 10$.",
+    "options": [
+      "$90$",
+      "$140$",
+      "$1000$",
+      "$1300$"
+    ],
+    "correctAnswer": "$90$",
+    "explanation": "Marginal cost is the derivative of cost with respect to quantity: $C'(q) = 4q + 50$. Substitute $q = 10$: $4(10) + 50 = 40 + 50 = 90$."
+  },
+  {
+    "id": "0c769442-2487-45fa-abc3-6d9bd2e575e9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the coordinates of the turning point of the curve $y = x^2 - 6x + 8$.",
+    "options": [
+      "$(3, -1)$",
+      "$(-3, 1)$",
+      "$(3, 1)$",
+      "$(-3, -1)$"
+    ],
+    "correctAnswer": "$(3, -1)$",
+    "explanation": "Find $\\frac{dy}{dx} = 2x - 6$. Set to 0 for turning points: $2x - 6 = 0 \\implies x = 3$. Substitute $x = 3$ into $y$: $y = 3^2 - 6(3) + 8 = 9 - 18 + 8 = -1$. Point is $(3, -1)$."
+  },
+  {
+    "id": "506742a7-317c-4119-988a-e611c30454ac",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the x-coordinate of the stationary point of the curve $y = 2x^3 - 9x^2 + 12x$. Give your answer as a positive integer.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "Find the derivative and set it to zero: $\\frac{dy}{dx} = 6x^2 - 18x + 12 = 0$. Divide by 6: $x^2 - 3x + 2 = 0$. Factorize: $(x-1)(x-2) = 0$. The stationary points are at $x = 1$ and $x = 2$."
+  },
+  {
+    "id": "8e347dd2-7e9e-42f3-9979-d81261f09d00",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The displacement of an okada moving along a Lagos street is given by $s = t^3 - 3t^2 + 5$. Find its velocity when $t = 2$ seconds. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "0",
+    "explanation": "Velocity is the derivative of displacement with respect to time: $v = \\frac{ds}{dt} = 3t^2 - 6t$. Substitute $t = 2$: $v = 3(2)^2 - 6(2) = 12 - 12 = 0$."
+  },
+  {
+    "id": "ecaea651-c553-432a-a1c6-16f942ec710e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the minimum value of the function $f(x) = x^3 - 12x + 1$.",
+    "options": [
+      "$-15$",
+      "$17$",
+      "$-23$",
+      "$1$"
+    ],
+    "correctAnswer": "$-15$",
+    "explanation": "Find $f'(x) = 3x^2 - 12$. Set to 0: $3x^2 - 12 = 0 \\implies x^2 = 4 \\implies x = 2$ or $x = -2$. The second derivative is $f''(x) = 6x$. For $x = 2$, $f''(2) = 12 > 0$ (local minimum). Substituting $x = 2$ into $f(x)$ gives $f(2) = (2)^3 - 12(2) + 1 = 8 - 24 + 1 = -15$."
+  },
+  {
+    "id": "c3e2d986-0eb6-47e7-8326-a07a52bceb45",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A container manufacturer makes boxes with a square base of side $x$ cm and height $h$ cm. If the total surface area is fixed at $600\\text{ cm}^2$, find the maximum possible volume of the box in $\\text{cm}^3$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "1000",
+    "explanation": "Surface area $S = 2x^2 + 4xh = 600 \\implies 4xh = 600 - 2x^2 \\implies h = \\frac{300 - x^2}{2x}$. Volume $V = x^2h = x^2\\left(\\frac{300 - x^2}{2x}\\right) = \\frac{300x - x^3}{2}$. Differentiate with respect to $x$: $\\frac{dV}{dx} = \\frac{300 - 3x^2}{2}$. Set to 0: $300 - 3x^2 = 0 \\implies x^2 = 100 \\implies x = 10$. Substitute $x = 10$ into $V$: $V = \\frac{300(10) - (10)^3}{2} = \\frac{3000 - 1000}{2} = 1000$."
+  },
+  {
+    "id": "d03b165a-7fa6-4ac9-8ec3-c337bf47ea0e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The radius of a circular ripple in a pool of water is increasing at a rate of $2\\text{ cm/s}$. At what rate is the area of the circle increasing when the radius is $5\\text{ cm}$? (Use $\\pi$ in your answer)",
+    "options": [
+      "$10\\pi$",
+      "$20\\pi$",
+      "$25\\pi$",
+      "$50\\pi$"
+    ],
+    "correctAnswer": "$20\\pi$",
+    "explanation": "Area $A = \\pi r^2$. Rate of change of area $\\frac{dA}{dt} = \\frac{dA}{dr} \\times \\frac{dr}{dt} = 2\\pi r \\times \\frac{dr}{dt}$. Given $\\frac{dr}{dt} = 2$ and $r = 5$, $\\frac{dA}{dt} = 2\\pi(5)(2) = 20\\pi$."
+  },
+  {
+    "id": "7f3f955d-f588-410a-8aa6-4da1e6aec9d8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the derivative of $f(x) = 7$ with respect to $x$.",
+    "options": [
+      "$7$",
+      "$1$",
+      "$0$",
+      "$7x$"
+    ],
+    "correctAnswer": "$0$",
+    "explanation": "The derivative of any constant number is always zero."
+  },
+  {
+    "id": "70c8c278-bc29-43a6-b34b-c5332d0cbce0",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the derivative of $f(x) = 6x^4 - 2x^3 + 9$ with respect to $x$.",
+    "options": [
+      "$24x^3 - 6x^2$",
+      "$24x^3 - 6x^2 + 9$",
+      "$6x^3 - 2x^2$",
+      "$24x^4 - 6x^3$"
+    ],
+    "correctAnswer": "$24x^3 - 6x^2$",
+    "explanation": "Use the power rule term by term. The derivative of $6x^4$ is $24x^3$, the derivative of $-2x^3$ is $-6x^2$, and the derivative of the constant $9$ is $0$. Thus, the result is $24x^3 - 6x^2$."
+  },
+  {
+    "id": "ce0aec31-cfe8-4177-b8c0-edd1239f5044",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\frac{dy}{dx}$ when $y = \\frac{1}{x^2}$ at $x = 1$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "-2",
+    "explanation": "Rewrite $y = x^{-2}$. Differentiating gives $\\frac{dy}{dx} = -2x^{-3} = \\frac{-2}{x^3}$. Substituting $x = 1$ gives $-2/(1)^3 = -2$."
+  },
+  {
+    "id": "2c7f7848-0065-4153-ae8c-adc5214b47c7",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the gradient of the curve $y = 8x - 3x^2$ at the origin $(0, 0)$?",
+    "options": [
+      "0",
+      "8",
+      "-3",
+      "5"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Find the derivative $\\frac{dy}{dx} = 8 - 6x$. At the origin, $x = 0$, so $\\frac{dy}{dx} = 8 - 6(0) = 8$."
+  },
+  {
+    "id": "d201761d-df75-448f-b130-b830b13ae40f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the equation of the tangent to the curve $y = x^2 + 3x$ at the point where $x = 1$.",
+    "options": [
+      "$y = 5x - 1$",
+      "$y = 5x + 1$",
+      "$y = 2x + 3$",
+      "$y = 3x + 2$"
+    ],
+    "correctAnswer": "$y = 5x - 1$",
+    "explanation": "First, find the y-coordinate when $x = 1$: $y = 1^2 + 3(1) = 4$. Next, find the gradient by differentiating: $\\frac{dy}{dx} = 2x + 3$. At $x = 1$, the gradient $m = 2(1) + 3 = 5$. Using the equation of a line $y - y_1 = m(x - x_1)$, we get $y - 4 = 5(x - 1)$, which simplifies to $y = 5x - 1$."
+  },
+  {
+    "id": "894dae7f-0792-4ddd-bc54-a29be3c44a74",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A student drops a stone, and its distance fallen in meters is given by $s(t) = 4t^2 + t$. Find the instantaneous velocity of the stone when $t = 3$ seconds. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "Velocity is the derivative of displacement with respect to time: $v(t) = s'(t) = 8t + 1$. Substituting $t = 3$, we get $v(3) = 8(3) + 1 = 24 + 1 = 25$."
+  },
+  {
+    "id": "5277319f-6415-42dd-b52e-38cb8fa23a99",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "At what value of $x$ does the curve $y = x^3 - 12x$ have a minimum point?",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$2\\sqrt{3}$",
+      "$-2\\sqrt{3}$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "Find the first derivative $\\frac{dy}{dx} = 3x^2 - 12$. Set it to zero for stationary points: $3x^2 - 12 = 0 \\implies x^2 = 4 \\implies x = 2$ or $x = -2$. Find the second derivative $\\frac{d^2y}{dx^2} = 6x$. At $x = 2$, $\\frac{d^2y}{dx^2} = 12$ (positive, hence a minimum). At $x = -2$, $\\frac{d^2y}{dx^2} = -12$ (maximum)."
+  },
+  {
+    "id": "e7338f53-5dcc-4b19-ac33-452d1cc4ddca",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A rectangular plot of land in Abuja is to be fenced with a wire of length $100$ meters. What is the maximum possible area of the plot in square meters? Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "625",
+    "explanation": "Let the length be $x$ and breadth be $y$. Perimeter $2(x + y) = 100 \\implies x + y = 50 \\implies y = 50 - x$. Area $A = x(50 - x) = 50x - x^2$. To find maximum area, differentiate with respect to $x$: $\\frac{dA}{dx} = 50 - 2x$. Set to zero: $50 - 2x = 0 \\implies x = 25$. Then $y = 25$. The maximum area is $25 \\times 25 = 625$."
+  },
+  {
+    "id": "484bf8d6-8456-45fc-9e4d-715035817e2b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the derivative of $y = (2x - 1)(x + 3)$ by first expanding the expression.",
+    "options": [
+      "$4x + 5$",
+      "$2x + 5$",
+      "$4x - 1$",
+      "$2x - 1$"
+    ],
+    "correctAnswer": "$4x + 5$",
+    "explanation": "Expand the expression: $y = 2x^2 + 6x - x - 3 = 2x^2 + 5x - 3$. Differentiate with respect to $x$: $\\frac{dy}{dx} = 4x + 5$."
+  },
+  {
+    "id": "7e6b9d51-af44-49c8-b4f2-bb9282d5381d",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the slope of the normal to the curve $y = x^3 - 2x$ at the point where $x = 1$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "-1",
+    "explanation": "Find the derivative $\\frac{dy}{dx} = 3x^2 - 2$. At $x = 1$, the gradient of the tangent is $m_1 = 3(1)^2 - 2 = 1$. The slope of the normal $m_2$ is the negative reciprocal of $m_1$, so $m_2 = -1 / 1 = -1$."
+  }
+]
