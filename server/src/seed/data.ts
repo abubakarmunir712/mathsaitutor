@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { ClassLevel, PrismaClient } from '../generated/prisma/client.js';
 import type { GeneratedLesson, GeneratedQuestion, TopicBrief } from '../questions/generate.js';
@@ -7,12 +7,17 @@ import type { GeneratedLesson, GeneratedQuestion, TopicBrief } from '../question
 export const SEED_DIR = import.meta.dirname;
 export const LESSONS_DIR = join(SEED_DIR, 'lessons');
 export const QUESTIONS_DIR = join(SEED_DIR, 'questions');
+/** Exam-style questions live in seed/exam-questions/<exam>/<slug>.json. */
+export const EXAM_QUESTIONS_DIR = join(SEED_DIR, 'exam-questions');
+export const EXAMS = ['jamb'] as const;
+export type Exam = (typeof EXAMS)[number];
 
 export interface TopicSeed extends TopicBrief {
   strand: string;
   prerequisites: string[];
   diagnostic: boolean;
   orderIndex: number;
+  exams: Exam[];
 }
 
 export type StoredQuestion = GeneratedQuestion & { id: string };
@@ -38,6 +43,7 @@ export async function seedTopics(prisma: PrismaClient) {
       subtopics: t.subtopics,
       orderIndex: t.orderIndex,
       diagnostic: t.diagnostic,
+      exams: t.exams ?? [],
     };
     await prisma.topic.upsert({ where: { slug: t.slug }, create: { slug: t.slug, ...data }, update: data });
   }
@@ -58,19 +64,20 @@ export async function seedPackages(prisma: PrismaClient) {
 export function lessonFile(slug: string) {
   return join(LESSONS_DIR, `${slug}.json`);
 }
-export function questionFile(slug: string) {
-  return join(QUESTIONS_DIR, `${slug}.json`);
+export function questionFile(slug: string, exam?: Exam) {
+  return exam ? join(EXAM_QUESTIONS_DIR, exam, `${slug}.json`) : join(QUESTIONS_DIR, `${slug}.json`);
 }
 
-export function readQuestions(slug: string): StoredQuestion[] {
-  const f = questionFile(slug);
+export function readQuestions(slug: string, exam?: Exam): StoredQuestion[] {
+  const f = questionFile(slug, exam);
   return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : [];
 }
 
-export function writeQuestions(slug: string, questions: GeneratedQuestion[]) {
-  const existing = readQuestions(slug);
+export function writeQuestions(slug: string, questions: GeneratedQuestion[], exam?: Exam) {
+  const existing = readQuestions(slug, exam);
   const all = [...existing, ...questions.map((q) => ({ id: randomUUID(), ...q }))];
-  writeFileSync(questionFile(slug), JSON.stringify(all, null, 2) + '\n');
+  if (exam) mkdirSync(join(EXAM_QUESTIONS_DIR, exam), { recursive: true });
+  writeFileSync(questionFile(slug, exam), JSON.stringify(all, null, 2) + '\n');
   return all.length;
 }
 
@@ -92,23 +99,27 @@ export async function importContent(prisma: PrismaClient) {
     await prisma.lesson.upsert({ where: { topicId_level: { topicId, level: 1 } }, create: { topicId, level: 1, ...data }, update: data });
     lessons++;
   }
-  for (const file of existsSync(QUESTIONS_DIR) ? readdirSync(QUESTIONS_DIR).filter((f) => f.endsWith('.json')) : []) {
-    const slug = file.replace(/\.json$/, '');
-    const topicId = topics.get(slug);
-    if (!topicId) continue;
-    for (const q of readQuestions(slug)) {
-      const data = {
-        topicId,
-        difficulty: q.difficulty,
-        type: q.type,
-        prompt: q.prompt,
-        options: q.type === 'mcq' ? q.options : undefined,
-        correctAnswer: q.correctAnswer,
-        explanation: q.explanation,
-        source: 'seed' as const,
-      };
-      await prisma.question.upsert({ where: { id: q.id }, create: { id: q.id, ...data }, update: data });
-      questions++;
+  const sources: { dir: string; exam?: Exam }[] = [{ dir: QUESTIONS_DIR }, ...EXAMS.map((exam) => ({ dir: join(EXAM_QUESTIONS_DIR, exam), exam }))];
+  for (const { dir, exam } of sources) {
+    for (const file of existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')) : []) {
+      const slug = file.replace(/\.json$/, '');
+      const topicId = topics.get(slug);
+      if (!topicId) continue;
+      for (const q of readQuestions(slug, exam)) {
+        const data = {
+          topicId,
+          difficulty: q.difficulty,
+          type: q.type,
+          prompt: q.prompt,
+          options: q.type === 'mcq' ? q.options : undefined,
+          correctAnswer: q.correctAnswer,
+          explanation: q.explanation,
+          source: 'seed' as const,
+          exams: exam ? [exam] : [],
+        };
+        await prisma.question.upsert({ where: { id: q.id }, create: { id: q.id, ...data }, update: data });
+        questions++;
+      }
     }
   }
   return { lessons, questions };

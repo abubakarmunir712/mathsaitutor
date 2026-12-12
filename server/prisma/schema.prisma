@@ -105,6 +105,8 @@ model Topic {
   orderIndex  Int
   // Included in the SS2 diagnostic test mix
   diagnostic  Boolean    @default(false)
+  // Exam syllabuses this topic belongs to, e.g. ["jamb"]
+  exams       String[]   @default([])
 
   prerequisites TopicPrerequisite[] @relation("TopicPrereqs")
   dependents    TopicPrerequisite[] @relation("PrereqOf")
@@ -150,12 +152,15 @@ model Question {
   correctAnswer String
   explanation   String
   source        QuestionSource @default(seed)
+  // Written in the style of these exams (e.g. ["jamb"]); empty = general class practice
+  exams         String[]       @default([])
   createdAt     DateTime       @default(now())
 
   topic   Topic           @relation(fields: [topicId], references: [id], onDelete: Cascade)
   answers AttemptAnswer[]
 
   @@index([topicId])
+  @@index([exams], type: Gin)
 }
 
 model DiagnosticAttempt {

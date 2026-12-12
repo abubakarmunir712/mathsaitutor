@@ -27,16 +27,31 @@ const CONTENT_RULES = `
 - Write maths in LaTeX inside $...$ (inline) or $$...$$ (display). Escape nothing else.
 - Every question must have exactly ONE correct answer that you have checked carefully step by step.`;
 
+const CLASS_STYLE = {
+  intro: (level: string) => `You write exam-style practice questions for the Nigerian ${level} mathematics curriculum (WAEC/NECO style).`,
+  mix: 'Mix: about 60% mcq and 40% short_answer; about 35% difficulty 1, 40% difficulty 2, 25% difficulty 3.',
+};
+
+/**
+ * JAMB UTME is all four-option multiple choice. Questions are original: modelled on the
+ * topics, style and difficulty of past UTME papers, never copied from them.
+ */
+const JAMB_STYLE = {
+  intro: () => `You write ORIGINAL practice questions for the JAMB UTME Mathematics exam (Nigeria). Match the syllabus, style and difficulty of real UTME questions — short, direct stems that can be solved in about one minute without a calculator — but never copy or closely paraphrase a real past question.`,
+  mix: 'ALL questions must be type "mcq". Difficulty mix: about 30% difficulty 1, 45% difficulty 2, 25% difficulty 3 (difficulty 3 = the hardest questions seen in UTME).',
+};
+
 export async function generateQuestions(
   ai: AiService,
   topic: TopicBrief,
-  opts: { count: number; avoidPrompts?: string[]; feature?: AiFeature },
+  opts: { count: number; avoidPrompts?: string[]; feature?: AiFeature; exam?: 'jamb' },
 ): Promise<GeneratedQuestion[]> {
+  const style = opts.exam === 'jamb' ? JAMB_STYLE : CLASS_STYLE;
   const avoid = opts.avoidPrompts?.length ? `\nDo NOT repeat or closely copy any of these existing questions:\n${opts.avoidPrompts.slice(-40).map((p) => `- ${p}`).join('\n')}` : '';
   const { questions } = await ai.json({
     feature: opts.feature ?? 'seed_questions',
     schema: questionBatch,
-    system: `You write exam-style practice questions for the Nigerian ${topic.classLevel} mathematics curriculum (WAEC/NECO style).${CONTENT_RULES}
+    system: `${style.intro(topic.classLevel)}${CONTENT_RULES}
 - type "mcq": exactly 4 distinct options; correctAnswer must be copied EXACTLY from one of the options; wrong options should reflect common student mistakes.
 - type "short_answer": options must be []; correctAnswer must be a single number only (integer, decimal or simple fraction like 3/4) — no units, no words, no variables. Say in the prompt what form/rounding the answer should take.
 - difficulty: 1 = basic recall/one step, 2 = standard, 3 = multi-step/challenging.
@@ -47,7 +62,7 @@ export async function generateQuestions(
         role: 'user',
         parts: [
           {
-            text: `Topic: ${topic.title} (${topic.classLevel})\nDescription: ${topic.description}\nSubtopics: ${topic.subtopics.join('; ')}\n\nWrite ${opts.count} new questions spread across the subtopics. Mix: about 60% mcq and 40% short_answer; about 35% difficulty 1, 40% difficulty 2, 25% difficulty 3.${avoid}`,
+            text: `Topic: ${topic.title} (${topic.classLevel})\nDescription: ${topic.description}\nSubtopics: ${topic.subtopics.join('; ')}\n\nWrite ${opts.count} new questions spread across the subtopics. ${style.mix}${avoid}`,
           },
         ],
       },
@@ -65,6 +80,7 @@ export async function generateQuestions(
       const opts = q.options.map(normaliseText);
       return q.options.length === 4 && new Set(opts).size === 4 && opts.includes(normaliseText(q.correctAnswer));
     }
+    if (opts.exam) return false;
     return q.options.length === 0 && parseNumber(q.correctAnswer) !== null;
   });
   return verifyQuestions(ai, topic, wellFormed, opts.feature ?? 'seed_questions');

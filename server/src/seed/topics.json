@@ -1,5 +1,5 @@
 {
-  "source": "docs/cirriculum.pdf — Nigeria Secondary School Mathematics Curriculum JSS1–SS3 (SS2 section + foundational JSS1–SS1 topics)",
+  "source": "docs/cirriculum.pdf — Nigeria Secondary School Mathematics Curriculum JSS1–SS3 (SS2 section + foundational JSS1–SS1 topics), plus the extra topics in the JAMB UTME Mathematics syllabus",
   "topics": [
     {
       "slug": "whole-number-operations",
@@ -16,7 +16,8 @@
       ],
       "prerequisites": [],
       "diagnostic": false,
-      "orderIndex": 0
+      "orderIndex": 0,
+      "exams": []
     },
     {
       "slug": "factors-hcf-lcm",
@@ -36,7 +37,8 @@
         "whole-number-operations"
       ],
       "diagnostic": true,
-      "orderIndex": 1
+      "orderIndex": 1,
+      "exams": []
     },
     {
       "slug": "fractions",
@@ -57,7 +59,10 @@
         "factors-hcf-lcm"
       ],
       "diagnostic": true,
-      "orderIndex": 2
+      "orderIndex": 2,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "directed-numbers",
@@ -76,7 +81,8 @@
         "whole-number-operations"
       ],
       "diagnostic": true,
-      "orderIndex": 3
+      "orderIndex": 3,
+      "exams": []
     },
     {
       "slug": "approximation-basics",
@@ -94,7 +100,10 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "orderIndex": 4
+      "orderIndex": 4,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ratio-percentages",
@@ -114,7 +123,10 @@
         "fractions"
       ],
       "diagnostic": false,
-      "orderIndex": 5
+      "orderIndex": 5,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "algebra-basics",
@@ -134,7 +146,8 @@
         "fractions"
       ],
       "diagnostic": true,
-      "orderIndex": 6
+      "orderIndex": 6,
+      "exams": []
     },
     {
       "slug": "expansion-substitution",
@@ -152,7 +165,8 @@
         "algebra-basics"
       ],
       "diagnostic": false,
-      "orderIndex": 7
+      "orderIndex": 7,
+      "exams": []
     },
     {
       "slug": "linear-equations",
@@ -172,7 +186,10 @@
         "fractions"
       ],
       "diagnostic": true,
-      "orderIndex": 8
+      "orderIndex": 8,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "linear-inequalities",
@@ -191,7 +208,10 @@
         "directed-numbers"
       ],
       "diagnostic": false,
-      "orderIndex": 9
+      "orderIndex": 9,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "factorisation",
@@ -210,7 +230,10 @@
         "expansion-substitution"
       ],
       "diagnostic": true,
-      "orderIndex": 10
+      "orderIndex": 10,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "simultaneous-linear-equations",
@@ -228,7 +251,10 @@
         "linear-equations"
       ],
       "diagnostic": false,
-      "orderIndex": 11
+      "orderIndex": 11,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "indices",
@@ -249,7 +275,10 @@
         "fractions"
       ],
       "diagnostic": true,
-      "orderIndex": 12
+      "orderIndex": 12,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "logarithms-basics",
@@ -267,7 +296,10 @@
         "indices"
       ],
       "diagnostic": false,
-      "orderIndex": 13
+      "orderIndex": 13,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "coordinates-graphs",
@@ -287,7 +319,10 @@
         "expansion-substitution"
       ],
       "diagnostic": false,
-      "orderIndex": 14
+      "orderIndex": 14,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "angles-polygons",
@@ -307,7 +342,10 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "orderIndex": 15
+      "orderIndex": 15,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "basic-trigonometry",
@@ -328,7 +366,10 @@
         "linear-equations"
       ],
       "diagnostic": false,
-      "orderIndex": 16
+      "orderIndex": 16,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "area-perimeter",
@@ -348,7 +389,10 @@
         "fractions"
       ],
       "diagnostic": false,
-      "orderIndex": 17
+      "orderIndex": 17,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "solids-basics",
@@ -366,7 +410,10 @@
         "area-perimeter"
       ],
       "diagnostic": false,
-      "orderIndex": 18
+      "orderIndex": 18,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "averages-data",
@@ -386,7 +433,10 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "orderIndex": 19
+      "orderIndex": 19,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "basic-probability",
@@ -404,7 +454,10 @@
         "fractions"
       ],
       "diagnostic": false,
-      "orderIndex": 20
+      "orderIndex": 20,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-approximation-errors",
@@ -424,7 +477,10 @@
         "ratio-percentages"
       ],
       "diagnostic": true,
-      "orderIndex": 21
+      "orderIndex": 21,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-logarithms",
@@ -444,7 +500,10 @@
         "logarithms-basics"
       ],
       "diagnostic": true,
-      "orderIndex": 22
+      "orderIndex": 22,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-sequences-series",
@@ -467,7 +526,10 @@
         "indices"
       ],
       "diagnostic": true,
-      "orderIndex": 23
+      "orderIndex": 23,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-quadratic-equations",
@@ -488,7 +550,10 @@
         "linear-equations"
       ],
       "diagnostic": true,
-      "orderIndex": 24
+      "orderIndex": 24,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-quadratic-graphs",
@@ -509,7 +574,10 @@
         "coordinates-graphs"
       ],
       "diagnostic": true,
-      "orderIndex": 25
+      "orderIndex": 25,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-simultaneous-equations",
@@ -528,7 +596,10 @@
         "ss2-quadratic-equations"
       ],
       "diagnostic": true,
-      "orderIndex": 26
+      "orderIndex": 26,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-coordinate-geometry",
@@ -549,7 +620,10 @@
         "linear-equations"
       ],
       "diagnostic": true,
-      "orderIndex": 27
+      "orderIndex": 27,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-linear-programming",
@@ -569,7 +643,10 @@
         "ss2-coordinate-geometry"
       ],
       "diagnostic": true,
-      "orderIndex": 28
+      "orderIndex": 28,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-circle-geometry",
@@ -589,7 +666,10 @@
         "angles-polygons"
       ],
       "diagnostic": true,
-      "orderIndex": 29
+      "orderIndex": 29,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-trigonometry",
@@ -609,7 +689,10 @@
         "basic-trigonometry"
       ],
       "diagnostic": true,
-      "orderIndex": 30
+      "orderIndex": 30,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-mensuration-solids",
@@ -630,7 +713,10 @@
         "area-perimeter"
       ],
       "diagnostic": true,
-      "orderIndex": 31
+      "orderIndex": 31,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-statistics",
@@ -652,7 +738,10 @@
         "averages-data"
       ],
       "diagnostic": true,
-      "orderIndex": 32
+      "orderIndex": 32,
+      "exams": [
+        "jamb"
+      ]
     },
     {
       "slug": "ss2-probability",
@@ -673,7 +762,244 @@
         "fractions"
       ],
       "diagnostic": true,
-      "orderIndex": 33
+      "orderIndex": 33,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "number-bases",
+      "title": "Number bases",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Converting between base ten and other bases, and doing arithmetic in bases such as two, five and eight.",
+      "subtopics": [
+        "Converting from base ten to other bases",
+        "Converting other bases to base ten",
+        "Converting between non-decimal bases",
+        "Addition, subtraction and multiplication in other bases",
+        "Solving for an unknown base"
+      ],
+      "prerequisites": [
+        "whole-number-operations",
+        "indices"
+      ],
+      "diagnostic": false,
+      "orderIndex": 34,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "surds",
+      "title": "Surds",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Simplifying, adding, multiplying and rationalising surds.",
+      "subtopics": [
+        "Simplifying surds",
+        "Adding and subtracting surds",
+        "Multiplying and dividing surds",
+        "Rationalising the denominator",
+        "Conjugates"
+      ],
+      "prerequisites": [
+        "indices"
+      ],
+      "diagnostic": false,
+      "orderIndex": 35,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "sets",
+      "title": "Sets and Venn diagrams",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Set notation, types of sets, union, intersection, complement, and solving word problems with two or three sets.",
+      "subtopics": [
+        "Set notation and types of sets",
+        "Subsets and power sets",
+        "Union, intersection and complement",
+        "Venn diagrams with two sets",
+        "Venn diagrams with three sets",
+        "Word problems"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 36,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "variation",
+      "title": "Variation",
+      "classLevel": "SS1",
+      "strand": "Algebraic processes",
+      "description": "Direct, inverse, joint and partial variation, finding constants and solving problems.",
+      "subtopics": [
+        "Direct variation",
+        "Inverse variation",
+        "Joint variation",
+        "Partial variation",
+        "Finding the constant of variation",
+        "Word problems"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "ratio-percentages"
+      ],
+      "diagnostic": false,
+      "orderIndex": 37,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "polynomials",
+      "title": "Polynomials and the factor theorem",
+      "classLevel": "SS3",
+      "strand": "Algebraic processes",
+      "description": "Operations on polynomials, the remainder and factor theorems, and factorising cubic expressions.",
+      "subtopics": [
+        "Adding, subtracting and multiplying polynomials",
+        "Dividing polynomials",
+        "Remainder theorem",
+        "Factor theorem",
+        "Factorising cubics",
+        "Roots of polynomial equations"
+      ],
+      "prerequisites": [
+        "factorisation",
+        "ss2-quadratic-equations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 38,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "binary-operations",
+      "title": "Binary operations",
+      "classLevel": "SS3",
+      "strand": "Algebraic processes",
+      "description": "Evaluating binary operations, closure, commutativity, associativity, identity and inverse elements.",
+      "subtopics": [
+        "Evaluating a binary operation",
+        "Closure",
+        "Commutative and associative properties",
+        "Identity element",
+        "Inverse of an element",
+        "Operation tables"
+      ],
+      "prerequisites": [
+        "algebra-basics",
+        "linear-equations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 39,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "matrices-determinants",
+      "title": "Matrices and determinants",
+      "classLevel": "SS3",
+      "strand": "Algebraic processes",
+      "description": "Matrix operations, determinants and inverses of 2×2 matrices, and 3×3 determinants.",
+      "subtopics": [
+        "Order and types of matrices",
+        "Adding and subtracting matrices",
+        "Multiplying matrices",
+        "Determinant of a 2×2 matrix",
+        "Inverse of a 2×2 matrix",
+        "Determinant of a 3×3 matrix"
+      ],
+      "prerequisites": [
+        "simultaneous-linear-equations",
+        "directed-numbers"
+      ],
+      "diagnostic": false,
+      "orderIndex": 40,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "differentiation",
+      "title": "Differentiation",
+      "classLevel": "SS3",
+      "strand": "Calculus",
+      "description": "Differentiating polynomials and simple functions, gradients, rates of change, and maximum and minimum points.",
+      "subtopics": [
+        "Limits and the idea of a derivative",
+        "Differentiating powers of x",
+        "Derivatives of sums and products",
+        "Gradient of a curve at a point",
+        "Rates of change",
+        "Maximum and minimum points"
+      ],
+      "prerequisites": [
+        "indices",
+        "ss2-coordinate-geometry"
+      ],
+      "diagnostic": false,
+      "orderIndex": 41,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "integration",
+      "title": "Integration",
+      "classLevel": "SS3",
+      "strand": "Calculus",
+      "description": "Integrating polynomials, definite integrals, and finding the area under a curve.",
+      "subtopics": [
+        "Integration as the reverse of differentiation",
+        "Integrating powers of x",
+        "The constant of integration",
+        "Definite integrals",
+        "Area under a curve"
+      ],
+      "prerequisites": [
+        "differentiation"
+      ],
+      "diagnostic": false,
+      "orderIndex": 42,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "permutation-combination",
+      "title": "Permutations and combinations",
+      "classLevel": "SS3",
+      "strand": "Statistics and probability",
+      "description": "Counting arrangements and selections using factorials, nPr and nCr.",
+      "subtopics": [
+        "Factorial notation",
+        "The counting principle",
+        "Permutations (nPr)",
+        "Arrangements with repeated items",
+        "Combinations (nCr)",
+        "Probability with counting"
+      ],
+      "prerequisites": [
+        "basic-probability",
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 43,
+      "exams": [
+        "jamb"
+      ]
     }
   ]
 }
