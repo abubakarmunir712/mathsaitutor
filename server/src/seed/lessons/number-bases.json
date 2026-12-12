@@ -1,0 +1,27 @@
+{
+  "title": "Mastering Number Bases",
+  "contentMarkdown": "**Why this matters:** Imagine running a local market in Lagos where instead of counting in tens, you group items in bundles of two or five! Number bases help us understand how computers and different counting systems work.\n\n## Key ideas\n\n- Base ten is our everyday decimal system using digits 0 to 9.\n- Other bases use digits strictly less than the base itself, for example, base two only uses 0 and 1.\n- Place values in base $b$ are powers of $b$, starting from $b^0$ on the right.\n\n## How to do it\n\n1. To convert from base ten to another base, divide the number repeatedly by the target base and write down the remainders.\n2. To convert to base ten, multiply each digit by its corresponding place value power of the base and add them up.\n3. For arithmetic in other bases, remember to carry over or borrow using the value of the base instead of ten.\n\n## Common mistakes\n\n- **Using the digit 5 when working in base five.** — Base five only uses digits from 0 to 4. The number 5 does not exist in base five.\n- **Adding numbers in base two like normal base ten ($1_2 + 1_2 = 2_2$).** — In base two, $1 + 1 = 10_2$ because you group in twos with a remainder of zero.\n\n## Quick check\n\n1. What is the highest digit allowed in base eight? *(Answer: 7)*\n2. Convert $10_2$ to base ten. *(Answer: 2)*",
+  "workedExamples": [
+    {
+      "problem": "Convert $13_{10}$ to base two.",
+      "steps": [
+        "Divide 13 by 2 to get 6 with a remainder of 1.",
+        "Divide 6 by 2 to get 3 with a remainder of 0.",
+        "Divide 3 by 2 to get 1 with a remainder of 1.",
+        "Divide 1 by 2 to get 0 with a remainder of 1.",
+        "Read the remainders upwards to get the final answer."
+      ],
+      "answer": "$1101_2$"
+    },
+    {
+      "problem": "Convert $23_5$ to base ten.",
+      "steps": [
+        "Write out the place values: $5^1$ and $5^0$.",
+        "Multiply each digit by its place value: $(2 \\times 5) + (3 \\times 1)$.",
+        "Calculate the products: $10 + 3$.",
+        "Add them together to get the final answer."
+      ],
+      "answer": "$13_{10}$"
+    }
+  ]
+}

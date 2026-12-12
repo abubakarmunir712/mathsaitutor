@@ -268,6 +268,8 @@ model TutorMessage {
   conversationId String   @db.Uuid
   role           String // "user" | "model"
   content        String
+  // What the model read from a photo the student sent with this message (the photo itself is not kept)
+  imageText      String?
   createdAt      DateTime @default(now())
 
   conversation TutorConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)

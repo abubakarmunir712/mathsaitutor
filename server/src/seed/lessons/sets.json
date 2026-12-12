@@ -1,0 +1,25 @@
+{
+  "title": "Sets and Venn Diagrams",
+  "contentMarkdown": "**Why this matters:** Imagine you are sharing meat at a Lagos party where some people eat beef and others eat chicken. Venn diagrams help us sort these groups clearly so nobody is left out!\n\n## Key ideas\n\n- A set is a collection of well-defined objects or numbers, written inside curly brackets like $\\lbrace 1, 2, 3 \\rbrace$.\n- The union ($A \\cup B$) brings all elements of $A$ and $B$ together without repeating.\n- The intersection ($A \\cap B$) contains only the elements found in both $A$ and $B$ at the same time.\n- The complement ($A'$) contains everything in the universal set that is not in $A$.\n\n## How to do it\n\n1. Identify the universal set $\\xi$ and all given subsets from the word problem.\n2. Draw a rectangle for the universal set and intersecting circles for each set.\n3. Fill in the intersection (middle part) first with the elements belonging to all overlapping sets.\n4. Subtract the intersection from each individual set to find the values for the remaining parts of the circles.\n5. Add all regions inside the Venn diagram together to solve for unknown totals or missing values.\n\n## Common mistakes\n\n- **Adding the total elements of set A and set B directly to find the union.** — This counts the elements in the intersection twice. You must subtract the intersection once.\n- **Forgetting to include the elements outside all the given sets but inside the universal set.** — The universal set contains everyone or everything under consideration, including those who belong to none of the specific subsets.\n\n## Quick check\n\n1. If set $A = \\lbrace 1, 2, 3 \\rbrace$ and set $B = \\lbrace 3, 4, 5 \\rbrace$, what is $A \\cap B$? *(Answer: \\lbrace 3 \\rbrace)*\n2. If $\\xi = \\lbrace 1, 2, 3, 4, 5 \\rbrace$ and $A = \\lbrace 1, 2 \\rbrace$, what is $A'$? *(Answer: \\lbrace 3, 4, 5 \\rbrace)*",
+  "workedExamples": [
+    {
+      "problem": "In a class of 30 students, 18 take Economics, 15 take Government, and 5 take neither. How many take both subjects?",
+      "steps": [
+        "Find the number of students taking at least one subject: $30 - 5 = 25$.",
+        "Use the formula $n(E \\cup G) = n(E) + n(G) - n(E \\cap G)$.",
+        "Substitute the values: $25 = 18 + 15 - n(E \\cap G)$.",
+        "Simplify to find the intersection: $25 = 33 - n(E \\cap G)$, so $n(E \\cap G) = 33 - 25 = 8$."
+      ],
+      "answer": "8 students"
+    },
+    {
+      "problem": "Given $\\xi = \\lbrace 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 \\rbrace$, $P = \\lbrace \\text{even numbers} \\rbrace$, and $Q = \\lbrace \\text{multiples of 3} \\rbrace$. Find $P \\cup Q$.",
+      "steps": [
+        "List the elements of set $P$: $\\lbrace 2, 4, 6, 8, 10 \\rbrace$.",
+        "List the elements of set $Q$: $\\lbrace 3, 6, 9 \\rbrace$.",
+        "Combine both sets without repetition: $\\lbrace 2, 3, 4, 6, 8, 9, 10 \\rbrace$."
+      ],
+      "answer": "\\lbrace 2, 3, 4, 6, 8, 9, 10 \\rbrace"
+    }
+  ]
+}

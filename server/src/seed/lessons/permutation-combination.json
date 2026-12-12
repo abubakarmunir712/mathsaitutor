@@ -1,0 +1,28 @@
+{
+  "title": "Permutations and Combinations",
+  "contentMarkdown": "**Why this matters:** Imagine you are picking 3 prefects from a class of 20 students in Lagos, or selecting 4 soup ingredients at Bodija market in Ibadan. Knowing how to count arrangements and selections helps us solve these big puzzles easily!\n\n## Key ideas\n\n- A factorial (written as $n!$) means multiplying all whole numbers from $n$ down to $1$.\n- Permutations ($nPr$) are used when order matters, like lining up for assembly.\n- Combinations ($nCr$) are used when order does not matter, like picking players for a football team.\n- Probability is simply the number of successful outcomes divided by the total number of possible outcomes.\n\n## How to do it\n\n1. Identify if order matters in the problem; if yes, use permutations, if no, use combinations.\n2. Write down the total number of items available, which is $n$.\n3. Write down the number of items being chosen or arranged, which is $r$.\n4. Apply the formula $nPr = \\frac{n!}{(n-r)!}$ for permutations or $nCr = \\frac{n!}{r!(n-r)!}$ for combinations.\n5. Evaluate the factorials carefully and simplify your final fraction.\n\n## Common mistakes\n\n- **Using $nPr$ when order does not matter.** — This makes the answer too large because it treats different arrangements of the same group as separate outcomes.\n- **Saying that $0! = 0$.** — By definition, $0! = 1$, not $0$, which is very important when evaluating formulas.\n\n## Quick check\n\n1. Evaluate $4!$. *(Answer: 24)*\n2. Find the value of $5P1$. *(Answer: 5)*",
+  "workedExamples": [
+    {
+      "problem": "Find the number of ways to arrange 3 books on a shelf out of 5 books.",
+      "steps": [
+        "Identify that order matters for books on a shelf, so we use $nPr$ where $n = 5$ and $r = 3$.",
+        "Write the formula: $5P3 = \\frac{5!}{(5-3)!}$.",
+        "Simplify the denominator: $\\frac{5!}{2!}$.",
+        "Expand the factorials: $\\frac{5 \\times 4 \\times 3 \\times 2!}{2!}$.",
+        "Cancel $2!$ to get $5 \\times 4 \\times 3 = 60$."
+      ],
+      "answer": "60 ways"
+    },
+    {
+      "problem": "A teacher wants to choose a committee of 2 students from a group of 5 students.",
+      "steps": [
+        "Identify that order does not matter on a committee, so we use combinations $nCr$ with $n = 5$ and $r = 2$.",
+        "Write the formula: $5C2 = \\frac{5!}{2!(5-2)!}$.",
+        "Simplify: $\\frac{5!}{2!3!}$.",
+        "Expand: $\\frac{5 \\times 4 \\times 3!}{2 \\times 1 \\times 3!}$.",
+        "Cancel $3!$ and calculate: $\\frac{20}{2} = 10$."
+      ],
+      "answer": "10 ways"
+    }
+  ]
+}

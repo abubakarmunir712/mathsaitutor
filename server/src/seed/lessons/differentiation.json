@@ -1,0 +1,25 @@
+{
+  "title": "Differentiation made easy",
+  "contentMarkdown": "**Why this matters:** Imagine driving from Lagos to Ibadan and wanting to know your exact speed at a particular second on the Lagos-Ibadan expressway. That is what differentiation does in real life by helping us find rates of change!\n\n## Key ideas\n\n- Differentiation helps us find the gradient or slope of a curve at any specific point.\n- The power rule is the quickest way to differentiate polynomials like $ax^n$.\n- At maximum and minimum points, the first derivative is always equal to zero.\n\n## How to do it\n\n1. Multiply the term by the current power of $x$.\n2. Subtract 1 from the power of $x$.\n3. For sums, differentiate each part separately and add the results together.\n4. To find turning points, set the first derivative to zero and solve for $x$.\n\n## Common mistakes\n\n- **Forgetting to subtract 1 from the power.** — The power rule strictly states that you must decrease the exponent by one, giving $nx^{n-1}$.\n- **Differentiating a constant number to give the number itself.** — The derivative of any plain number without $x$, like 5, is always zero because it does not change.\n\n## Quick check\n\n1. What is the derivative of $y = x^4$? *(Answer: $4x^3$)*\n2. If $y = 7$, what is $\\frac{dy}{dx}$? *(Answer: 0)*",
+  "workedExamples": [
+    {
+      "problem": "Find the derivative of $y = 3x^2 + 5x - 2$.",
+      "steps": [
+        "Bring down the power for the first term: $2 \\times 3x^{2-1} = 6x$",
+        "Differentiate the second term: $1 \\times 5x^{1-1} = 5$",
+        "Differentiate the constant $-2$, which gives $0$",
+        "Combine the results to get $6x + 5$"
+      ],
+      "answer": "$6x + 5$"
+    },
+    {
+      "problem": "Find the gradient of the curve $y = x^3 - 3x$ at the point where $x = 2$.",
+      "steps": [
+        "Find the derivative: $\\frac{dy}{dx} = 3x^2 - 3$",
+        "Substitute $x = 2$ into the derivative: $3(2)^2 - 3$",
+        "Calculate the value: $3(4) - 3 = 12 - 3 = 9$"
+      ],
+      "answer": "9"
+    }
+  ]
+}

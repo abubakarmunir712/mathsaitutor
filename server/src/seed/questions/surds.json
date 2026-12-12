@@ -1,0 +1,269 @@
+[
+  {
+    "id": "ad87e2e0-b625-4f66-b4d0-3f1a7bdb9142",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate and simplify $3\\sqrt{2} + 5\\sqrt{2}$ into the form $a\\sqrt{2}$. What is the value of $a$?",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Combine like terms by adding their coefficients: $3 + 5 = 8$. The result is $8\\sqrt{2}$, so $a = 8$."
+  },
+  {
+    "id": "7070cd2f-c746-4945-9b60-6cacd652e375",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express $\\sqrt{12} + \\sqrt{27}$ in the form $k\\sqrt{3}$. What is $k$?",
+    "options": [
+      "$5$",
+      "$3$",
+      "$2\\sqrt{3}$",
+      "$6$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "Simplify each surd: $\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$ and $\\sqrt{27} = \\sqrt{9 \\times 3} = 3\\sqrt{3}$. Add them together: $2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}$. Thus $k = 5$."
+  },
+  {
+    "id": "585fd1da-addf-48f7-8c15-e31a575054b9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Multiply the surds: $\\sqrt{8} \\times \\sqrt{18}$.",
+    "options": [
+      "$6\\sqrt{6}$",
+      "$12$",
+      "$24$",
+      "$144$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "Multiply under one square root: $\\sqrt{8 \\times 18} = \\sqrt{144}$. The square root of 144 is 12."
+  },
+  {
+    "id": "3f029be9-8b0e-4b5c-bfef-eabccee2b853",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Expand and simplify $(2 + \\sqrt{3})(2 - \\sqrt{3})$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "This is a difference of two squares: $(2)^2 - (\\Verta\\sqrt{3})^2 = 4 - 3 = 1$."
+  },
+  {
+    "id": "a75e7370-b2d4-49e3-8976-4d8135ed64f3",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Simplify $\\sqrt{50} - \\sqrt{18}$ into the form $k\\sqrt{2}$. Find the value of $k$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Simplify $\\sqrt{50} = 5\\sqrt{2}$ and $\\sqrt{18} = 3\\sqrt{2}$. Subtract them: $5\\sqrt{2} - 3\\sqrt{2} = 2\\sqrt{2}$. So $k = 2$."
+  },
+  {
+    "id": "259d662b-7db3-48f2-a477-7d929f59cd13",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Rationalise the denominator: $\\frac{4}{3 - \\sqrt{5}}$.",
+    "options": [
+      "$3 + \\sqrt{5}$",
+      "$\\frac{3 + \\sqrt{5}}{2}$",
+      "$4(3 + \\sqrt{5})$",
+      "$3 - \\sqrt{5}$"
+    ],
+    "correctAnswer": "$3 + \\sqrt{5}$",
+    "explanation": "Multiply numerator and denominator by the conjugate $(3 + \\sqrt{5})$. Denominator becomes $3^2 - (\\sqrt{5})^2 = 9 - 5 = 4$. The numerator becomes $4(3 + \\sqrt{5})$. The 4s cancel out leaving $3 + \\sqrt{5}$."
+  },
+  {
+    "id": "194bd350-da9c-45d8-ac7d-1541df693ab2",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ if $\\sqrt{x} + \\sqrt{12} = \\sqrt{75}$.",
+    "options": [],
+    "correctAnswer": "27",
+    "explanation": "Rewrite the equation: $\\sqrt{x} + 2\\sqrt{3} = 5\\sqrt{3}$. Subtract $2\\sqrt{3}$ from both sides to get $\\sqrt{x} = 3\\sqrt{3}$. Square both sides: $x = (3\\sqrt{3})^2 = 9 \\times 3 = 27$."
+  },
+  {
+    "id": "9fd36f18-7e09-4ce2-9eb9-d646beebc4a6",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following is a surd in its simplest form?",
+    "options": [
+      "$\\sqrt{8}$",
+      "$\\sqrt{12}$",
+      "$\\sqrt{11}$",
+      "$\\sqrt{27}$"
+    ],
+    "correctAnswer": "$\\sqrt{11}$",
+    "explanation": "11 is a prime number and has no square factor other than 1, so $\\sqrt{11}$ cannot be simplified further. The others can be simplified because $8 = 4 \\times 2$, $12 = 4 \\times 3$, and $27 = 9 \\times 3$."
+  },
+  {
+    "id": "08b41790-17c2-4e87-b7a1-5ff1e15685bb",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Expand and simplify $(\\sqrt{5} + \\sqrt{2})^2$.",
+    "options": [
+      "$7$",
+      "$7 + 2\\sqrt{10}$",
+      "$10 + \\sqrt{7}$",
+      "$7 + \\sqrt{10}$"
+    ],
+    "correctAnswer": "$7 + 2\\sqrt{10}$",
+    "explanation": "Use $(a+b)^2 = a^2 + 2ab + b^2$. Here: $(\\sqrt{5})^2 + 2(\\sqrt{5})(\\sqrt{2}) + (\\sqrt{2})^2 = 5 + 2\\sqrt{10} + 2 = 7 + 2\\sqrt{10}$."
+  },
+  {
+    "id": "97b6cb8a-925c-48ae-82b8-fb0f96615fa6",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Express $\\frac{1}{\\sqrt{5} - 2}$ in the form $a + \\sqrt{b}$. What is the value of $a$?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Rationalise by multiplying numerator and denominator by $\\sqrt{5} + 2$. The denominator becomes $(\\sqrt{5})^2 - 2^2 = 5 - 4 = 1$. The expression simplifies to $\\sqrt{5} + 2$, which is $2 + \\sqrt{5}$. Thus $a = 2$."
+  },
+  {
+    "id": "95beb706-28d3-45c9-aa8b-8592ecd3bc1e",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\sqrt{20} \\div \\sqrt{5}$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Combine under one root: $\\sqrt{20 \\div 5} = \\sqrt{4} = 2$."
+  },
+  {
+    "id": "9255b13d-df84-4b52-9d77-e2eefa3a0589",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify completely: $\\frac{\\sqrt{50} + \\sqrt{18}}{\\sqrt{2}}$.",
+    "options": [
+      "$8$",
+      "$4\\sqrt{2}$",
+      "$16$",
+      "$34$"
+    ],
+    "correctAnswer": "$8$",
+    "explanation": "Numerator is $5\\sqrt{2} + 3\\sqrt{2} = 8\\sqrt{2}$. Divide by $\\sqrt{2}$: $\\frac{8\\sqrt{2}}{\\sqrt{2}} = 8$."
+  },
+  {
+    "id": "a1cd9050-2ba6-4de2-9447-276a35f2545f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following surds can be simplified further?",
+    "options": [
+      "$\\sqrt{7}$",
+      "$\\sqrt{11}$",
+      "$\\sqrt{20}$",
+      "$\\sqrt{13}$"
+    ],
+    "correctAnswer": "$\\sqrt{20}$",
+    "explanation": "A surd can be simplified if the number under the root has a square factor. For $\\sqrt{20}$, we have $\\sqrt{4 \\times 5} = 2\\sqrt{5}$. The others have no square factors greater than 1."
+  },
+  {
+    "id": "59116e1f-77bb-4387-bf24-7b2ec49bab54",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Simplify the surd $\\sqrt{75}$ in the form $a\\sqrt{3}$. What is the value of $a$? Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Find the largest square factor of 75, which is 25. Then $\\sqrt{75} = \\sqrt{25 \\times 3} = \\sqrt{25} \\times \\sqrt{3} = 5\\sqrt{3}$. Thus $a = 5$."
+  },
+  {
+    "id": "b45edca5-cde7-4923-a2c1-d5f8bd549f21",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify completely: $2\\sqrt{45} - \\sqrt{20}$.",
+    "options": [
+      "$4\\sqrt{5}$",
+      "$6\\sqrt{5}$",
+      "$8\\sqrt{5}$",
+      "$10\\sqrt{5}$"
+    ],
+    "correctAnswer": "$4\\sqrt{5}$",
+    "explanation": "First simplify each term: $2\\sqrt{45} = 2\\sqrt{9 \\times 5} = 2(3\\sqrt{5}) = 6\\sqrt{5}$. And $\\sqrt{20} = \\sqrt{4 \\times 5} = 2\\sqrt{5}$. Subtracting them: $6\\sqrt{5} - 2\\sqrt{5} = 4\\sqrt{5}$."
+  },
+  {
+    "id": "2f74dfbc-73ab-4cbc-9431-5c44d02f1b68",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate the product $(3\\sqrt{2})(4\\sqrt{6})$ in the form $a\\sqrt{3}$. What is the value of $a$? Give your answer as an integer.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "Multiply the coefficients and the surds: $(3 \\times 4)(\\sqrt{2} \\times \\sqrt{6}) = 12\\sqrt{12}$. Then simplify $\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$. So $12 \\times 2\\sqrt{3} = 24\\sqrt{3}$. Thus $a = 24$."
+  },
+  {
+    "id": "64605661-c367-4af8-bc90-754892eb742e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Divide $6\\sqrt{24}$ by $2\\sqrt{3}$.",
+    "options": [
+      "$3\\sqrt{2}$",
+      "$6\\sqrt{2}$",
+      "$3\\sqrt{8}$",
+      "$12\\sqrt{2}$"
+    ],
+    "correctAnswer": "$6\\sqrt{2}$",
+    "explanation": "Divide the coefficients and the numbers under the square root: $(6 \\div 2)\\sqrt{24 \\div 3} = 3\\sqrt{8}$. Simplifying $\\sqrt{8}$ gives $2\\sqrt{2}$, so $3 \\times 2\\sqrt{2} = 6\\sqrt{2}$."
+  },
+  {
+    "id": "276472d2-2a85-4a60-8243-9783ffd98298",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Rationalise the denominator of $\\frac{10}{\\sqrt{5}}$ and write it in the form $a\\sqrt{5}$. What is the value of $a$?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Multiply numerator and denominator by $\\sqrt{5}$: $\\frac{10}{\\sqrt{5}} \\times \\frac{\\sqrt{5}}{\\sqrt{5}} = \\frac{10\\sqrt{5}}{5} = 2\\sqrt{5}$. Therefore, $a = 2$."
+  },
+  {
+    "id": "6b265473-6b8b-4af1-8918-5977f9e8420d",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Rationalise the denominator of $\\frac{2}{\\sqrt{7} + \\sqrt{5}}$.",
+    "options": [
+      "$\\sqrt{7} + \\sqrt{5}$",
+      "$\\sqrt{7} - \\sqrt{5}$",
+      "$\\frac{\\sqrt{7} - \\sqrt{5}}{2}$",
+      "$2(\\sqrt{7} - \\sqrt{5})$"
+    ],
+    "correctAnswer": "$\\sqrt{7} - \\sqrt{5}$",
+    "explanation": "Multiply numerator and denominator by the conjugate $(\\sqrt{7} - \\sqrt{5})$. The denominator becomes $(\\sqrt{7})^2 - (\\sqrt{5})^2 = 7 - 5 = 2$. The numerator becomes $2(\\sqrt{7} - \\sqrt{5})$. Dividing by 2 leaves $\\sqrt{7} - \\sqrt{5}$."
+  },
+  {
+    "id": "935111aa-dbeb-4ebe-b4f3-14a8be46fc5d",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $\\frac{6}{3 - \\sqrt{3}} = a + b\\sqrt{3}$, find the value of $a + b$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Multiply numerator and denominator by the conjugate $3 + \\sqrt{3}$. Denominator: $3^2 - (\\sqrt{3})^2 = 9 - 3 = 6$. Numerator: $6(3 + \\sqrt{3}) = 18 + 6\\sqrt{3}$. Dividing by 6 gives $3 + \\sqrt{3}$. Thus $a = 3$ and $b = 1$, so $a + b = 4$."
+  },
+  {
+    "id": "7c14d719-0a1d-4f19-8c12-ac4423bb65b2",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Expand and simplify $(\\sqrt{3} + \\sqrt{2})(\\sqrt{3} - 2\\sqrt{2})$.",
+    "options": [
+      "$3 - \\sqrt{6}$",
+      "$-3 - \\sqrt{6}$",
+      "$5 - \\sqrt{6}$",
+      "$-5 + \\sqrt{6}$"
+    ],
+    "correctAnswer": "$-3 - \\sqrt{6}$",
+    "explanation": "Expand using FOIL: $(\\sqrt{3})(\\sqrt{3}) + (\\sqrt{3})(-2\\sqrt{2}) + (\\sqrt{2})(\\sqrt{3}) + (\\sqrt{2})(-2\\sqrt{2}) = 3 - 2\\sqrt{6} + \\sqrt{6} - 2(2) = 3 - \\sqrt{6} - 4 = -3 - \\sqrt{6}$."
+  },
+  {
+    "id": "a95015fc-253f-4115-8efd-c55557d37c2a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify by collecting like terms: $4\\sqrt{5} + 3\\sqrt{5} - 2\\sqrt{5}$.",
+    "options": [
+      "$5\\sqrt{5}$",
+      "$7\\sqrt{5}$",
+      "$9\\sqrt{5}$",
+      "$5\\sqrt{15}$"
+    ],
+    "correctAnswer": "$5\\sqrt{5}$",
+    "explanation": "Combine the coefficients of the common surd: $(4 + 3 - 2)\\sqrt{5} = 5\\sqrt{5}$."
+  },
+  {
+    "id": "51f533b3-c1bc-46fc-8e4f-17fab9527e3d",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ if $\\sqrt{x} = 3\\sqrt{2} + \\sqrt{8}$. Give your answer as a single integer.",
+    "options": [],
+    "correctAnswer": "50",
+    "explanation": "Simplify $\\sqrt{8}$ to $2\\sqrt{2}$. Then $\\sqrt{x} = 3\\sqrt{2} + 2\\sqrt{2} = 5\\sqrt{2}$. Square both sides to find $x$: $x = (5\\sqrt{2})^2 = 25 \\times 2 = 50$."
+  }
+]

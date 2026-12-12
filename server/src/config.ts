@@ -26,6 +26,10 @@ const schema = z.object({
   SIGNUP_FREE_CREDITS: int(20),
   CREDIT_COST_TUTOR: int(1),
   CREDIT_COST_CHECKER: int(3),
+  // A tutor question sent as a photo (read once, then the conversation continues as text)
+  CREDIT_COST_TUTOR_PHOTO: int(1),
+  // Gemini image tokenisation: "medium" reads handwriting well at about a quarter of "high"'s tokens
+  AI_IMAGE_RESOLUTION: z.enum(['low', 'medium', 'high']).default('medium'),
   PAYSTACK_SECRET_KEY: z.string().default(''),
   PAYSTACK_PUBLIC_KEY: z.string().default(''),
   // Paystack signs webhooks with the secret key; set this only if yours differs.

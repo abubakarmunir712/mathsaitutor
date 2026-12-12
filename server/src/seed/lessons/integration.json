@@ -1,0 +1,25 @@
+{
+  "title": "Integration",
+  "contentMarkdown": "**Why this matters:** Imagine you know the speed of an okada rider in Lagos and want to find out the total distance they covered to reach Ikeja. Integration is just like that—it helps us reverse differentiation to find totals and areas under curves!\n\n## Key ideas\n\n- Integration is the reverse process of differentiation, often called anti-differentiation.\n- For any power of $x$, the rule is $\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$, where $n \\neq -1$.\n- We always add $+ C$, the constant of integration, for indefinite integrals because differentiating a constant gives zero.\n- Definite integrals have limits and give a single numerical value, representing areas like the space under a curve.\n\n## How to do it\n\n1. Identify the function you want to integrate term by term.\n2. For each term, increase the power of $x$ by 1.\n3. Divide the new term by the new power.\n4. Add the constant of integration $+ C$ if it is an indefinite integral.\n5. For definite integrals, substitute the upper limit and subtract the substitution of the lower limit.\n\n## Common mistakes\n\n- **Forgetting to add $+ C$ in indefinite integrals.** — Every constant disappears during differentiation, so we must include $+ C$ to represent any original constant value.\n- **Multiplying the power instead of increasing it by 1.** — That is differentiation! Integration is the reverse, so you must increase the power by 1 and divide.\n\n## Quick check\n\n1. Find $\\int 3x^2 dx$. *(Answer: $x^3 + C$)*\n2. Evaluate the definite integral $\\int_{0}^{2} 2x dx$. *(Answer: $4$)*",
+  "workedExamples": [
+    {
+      "problem": "Find $\\int (4x^3 + 5) dx$.",
+      "steps": [
+        "Integrate the first term: $\\frac{4x^4}{4} = x^4$",
+        "Integrate the second term: $5x$",
+        "Combine them and add C: $x^4 + 5x + C$"
+      ],
+      "answer": "$x^4 + 5x + C$"
+    },
+    {
+      "problem": "Evaluate $\\int_{1}^{3} 2x dx$.",
+      "steps": [
+        "Find the indefinite integral: $[x^2]_{1}^{3}$",
+        "Substitute the upper limit: $(3^2) = 9$",
+        "Substitute the lower limit: $(1^2) = 1$",
+        "Subtract lower from upper: $9 - 1 = 8$"
+      ],
+      "answer": "$8$"
+    }
+  ]
+}

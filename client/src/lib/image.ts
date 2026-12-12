@@ -1,8 +1,9 @@
 /**
- * Shrink a camera photo before upload: max 1280px on the long edge, JPEG ~0.7.
- * Typical phone photos go from 3–5 MB to well under 500 KB.
+ * Shrink a camera photo before upload: max 1280px on the long edge, JPEG ~0.65.
+ * Typical phone photos go from 3–5 MB to about 100–200 KB, which saves the student's
+ * data; the server reads them at Gemini's "medium" detail, which this size still fills.
  */
-export async function compressImage(file: File, maxEdge = 1280, quality = 0.7): Promise<Blob> {
+export async function compressImage(file: File, maxEdge = 1280, quality = 0.65): Promise<Blob> {
   const bitmap = await loadBitmap(file)
   const scale = Math.min(1, maxEdge / Math.max(bitmap.width, bitmap.height))
   const w = Math.round(bitmap.width * scale)

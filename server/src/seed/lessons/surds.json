@@ -1,0 +1,34 @@
+{
+  "title": "Mastering Surds",
+  "contentMarkdown": "**Why this matters:** Imagine you want to share an exact amount of money in the Lagos market, but the answer on your calculator keeps going on forever like $1.4142135...$. Surds help us keep our numbers exact without losing value!\n\n## Key ideas\n\n- A surd is a square root that cannot be simplified into a whole number, like $\\sqrt{2}$ or $\\sqrt{7}$.\n- You can simplify a surd by finding the largest square number that divides the number inside.\n- Only surds with the exact same number under the root can be added or subtracted.\n- Rationalising means removing a surd from the denominator of a fraction by multiplying by its conjugate.\n\n## How to do it\n\n1. Find the largest perfect square factor of the number inside the root, such as $4, 9, 16, 25, 36$.\n2. Split the root into two parts using the rule $\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}$.\n3. Take the square root of the perfect square to simplify the expression.\n4. For addition and subtraction, treat the surd like a letter (e.g., $2\\sqrt{3} + 5\\sqrt{3} = 7\\sqrt{3}$).\n5. For division with a surd at the bottom, multiply the numerator and denominator by the conjugate.\n\n## Common mistakes\n\n- **Adding numbers under different roots directly, like $\\sqrt{2} + \\sqrt{3} = \\sqrt{5}$.** — You can only add or subtract surds if they are 'like surds' with the same number inside the root.\n- **Finding the wrong square factor, like writing $\\sqrt{8} = \\sqrt{2} \\times \\sqrt{4}$ then stopping without finishing.** — Always ensure the number remaining inside the root has no more square factors.\n\n## Quick check\n\n1. Simplify $\\sqrt{18}$. *(Answer: $3\\sqrt{2}$)*\n2. Add $3\\sqrt{5} + 2\\sqrt{5}$. *(Answer: $5\\sqrt{5}$)*",
+  "workedExamples": [
+    {
+      "problem": "Simplify $\\sqrt{48}$ completely.",
+      "steps": [
+        "Find the largest square factor of $48$, which is $16$.",
+        "Rewrite $\\sqrt{48}$ as $\\sqrt{16 \\times 3}$.",
+        "Split into $\\sqrt{16} \\times \\sqrt{3}$.",
+        "Evaluate $\\sqrt{16}$ to get $4$."
+      ],
+      "answer": "$4\\sqrt{3}$"
+    },
+    {
+      "problem": "Evaluate $5\\sqrt{2} - 3\\sqrt{2} + \\sqrt{8}$.",
+      "steps": [
+        "Simplify $\\sqrt{8}$ to $\\sqrt{4 \\times 2} = 2\\sqrt{2}$.",
+        "Rewrite the expression as $5\\sqrt{2} - 3\\sqrt{2} + 2\\sqrt{2}$.",
+        "Combine the coefficients of the like surds: $(5 - 3 + 2)\\sqrt{2}$."
+      ],
+      "answer": "$4\\sqrt{2}$"
+    },
+    {
+      "problem": "Rationalise the denominator of $\\frac{2}{\\sqrt{3}}$",
+      "steps": [
+        "Multiply the numerator and denominator by $\\sqrt{3}$.",
+        "Write as $\\frac{2 \\times \\sqrt{3}}{\\sqrt{3} \\times \\sqrt{3}}.",
+        "Simplify the bottom to get $3$."
+      ],
+      "answer": "\\frac{2\\sqrt{3}}{3}"
+    }
+  ]
+}

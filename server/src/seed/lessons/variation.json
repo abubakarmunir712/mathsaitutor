@@ -1,0 +1,28 @@
+{
+  "title": "Mastering Variation in SS1",
+  "contentMarkdown": "**Why this matters:** Imagine you are buying meat for a big family party in Lagos; the total cost depends directly on how many kilograms you buy, just like how your phone battery drains faster the more apps you open. Understanding variation helps us solve everyday proportion problems easily!\n\n## Key ideas\n\n- Direct variation means as one quantity increases, the other also increases at a steady rate ($y = kx$).\n- Inverse variation means as one quantity increases, the other decreases ($y = \\frac{k}{x}$).\n- Joint variation involves one variable varying directly as the product of two or more other variables ($y = kxz$).\n- Partial variation is made up of two parts: a fixed part and a variable part ($y = kx + c$).\n- The letter $k$ is always the constant of variation, which you must find first using given values.\n\n## How to do it\n\n1. Identify the type of variation from the wording of the problem.\n2. Write out the general algebraic equation for that type of variation using $k$.\n3. Substitute the given initial values of the variables into your equation.\n4. Solve the resulting linear equation to find the value of the constant $k$.\n5. Rewrite the variation equation with your specific value of $k$.\n6. Substitute any new values given in the problem to find the final unknown answer.\n\n## Common mistakes\n\n- **Writing inverse variation as $y = kx$ instead of $y = \\frac{k}{x}$.** — Inverse means opposite; when one goes up, the other goes down, which requires division by the variable.\n- **Forgetting to include the constant $c$ in partial variation equations.** — Partial variation has a fixed starting fee or base value added to the varying part, like a taxi flag-down fee.\n- **Leaving $k$ out of the final calculation step.** — You must always find $k$ first because it is the specific rule connecting your variables for that exact problem.\n\n## Quick check\n\n1. If $y$ varies directly as $x$, and $y = 12$ when $x = 4$, what is the equation connecting them? *(Answer: y = 3x)*\n2. If $p$ varies inversely as $q$, what happens to $p$ if $q$ is doubled? *(Answer: p is halved)*",
+  "workedExamples": [
+    {
+      "problem": "If $y$ varies directly as $x$, and $y = 20$ when $x = 5$. Find $y$ when $x = 8$.",
+      "steps": [
+        "Write the direct variation formula: $y = kx$.",
+        "Substitute the given values: $20 = k(5)$.",
+        "Solve for $k$: $k = \\frac{20}{5} = 4$.",
+        "Write the complete equation: $y = 4x$.",
+        "Find $y$ when $x = 8$: $y = 4(8) = 32$."
+      ],
+      "answer": "32"
+    },
+    {
+      "problem": "If $p$ varies inversely as $v$, and $p = 3$ when $v = 4$. Find $p$ when $v = 6$.",
+      "steps": [
+        "Write the inverse variation formula: $p = \\frac{k}{v}$.",
+        "Substitute the given values: $3 = \\frac{k}{4}$.",
+        "Solve for $k$: $k = 3 \\times 4 = 12$.",
+        "Write the complete equation: $p = \\frac{12}{v}$.",
+        "Find $p$ when $v = 6$: $p = \\frac{12}{6} = 2$."
+      ],
+      "answer": "2"
+    }
+  ]
+}

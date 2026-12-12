@@ -1,0 +1,145 @@
+[
+  {
+    "id": "1d6271e4-a7ba-4d04-bad2-03729303244d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}$ and $A = \\{2, 4, 6, 8, 10\\}$, what is the complement of set $A$, denoted as $A'$?",
+    "options": [
+      "\\{1, 3, 5, 7, 9\\}",
+      "\\{2, 4, 6, 8, 10\\}",
+      "\\{1, 2, 3, 4, 5\\}",
+      "\\{6, 7, 8, 9, 10\\}"
+    ],
+    "correctAnswer": "\\{1, 3, 5, 7, 9\\}",
+    "explanation": "The complement of set A contains all elements in the universal set U that are not in A. Therefore, A' = \\{1, 3, 5, 7, 9\\}."
+  },
+  {
+    "id": "fee95752-b95a-4716-bffa-477f3fed9bfd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following represents an empty set (null set)?",
+    "options": [
+      "\\{x : x \\text{ is an even prime number}\\ lok",
+      "\\{x : x \\text{ is a real number and } x^2 = -1\\}",
+      "\\{0\\}",
+      "\\{x : x < 5 \\text{ and } x > 3 \\text{ where } x \\text{ is an integer}\\}"
+    ],
+    "correctAnswer": "\\{x : x \\text{ is a real number and } x^2 = -1\\}",
+    "explanation": "The square of any real number cannot be negative, so no real number satisfies x^2 = -1, making it an empty set. \\{0\\} has one element, 0 is even prime, and 4 is an integer between 3 and 5."
+  },
+  {
+    "id": "29a16a0a-433f-47e5-b9d9-b231dc10ba1b",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If set P has 3 elements, how many subsets does set P have? Give your answer as a single number.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "The number of subsets of a set with n elements is given by 2^n. For n = 3, 2^3 = 8."
+  },
+  {
+    "id": "9ab2b0d2-a5a0-4d12-83cf-a7311696f845",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $X = \\{a, b, c, d\\}$ and $Y = \\{c, d, e, f\\}$, find $X \\cap Y$.",
+    "options": [
+      "\\{a, b, c, d, e, f\\}",
+      "\\{c, d\\}",
+      "\\{a, b\\}",
+      "\\{e, f\\}"
+    ],
+    "correctAnswer": "\\{c, d\\}",
+    "explanation": "The intersection of two sets contains only the elements that are common to both sets. Both X and Y contain c and d."
+  },
+  {
+    "id": "d63932d8-a3a1-4f2f-9b5c-805825c91db0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a class of 40 students in Lagos, 25 like Jollof rice, 20 like Fried rice, and 5 like neither. How many students like both Jollof rice and Fried rice?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Let U = 40, Neither = 5. Total in Jollof or Fried = 40 - 5 = 35. n(J \\cup F) = n(J) + n(F) - n(J \\cap F). 35 = 25 + 20 - n(J \\cap F). 35 = 45 - n(J \\cap F). n(J \\cap F) = 45 - 35 = 10."
+  },
+  {
+    "id": "805e30f6-3702-48f5-986a-59eb877969ed",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $n(U) = 50$, $n(A) = 30$, $n(B) = 25$, and $n(A \\cup B)' = 8$, find the value of $n(A \\cap B)$.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "n(A \\cup B) = 50 - 8 = 42. n(A \\cup B) = n(A) + n(B) - n(A \\cap B). 42 = 30 + 25 - n(A \\cap B). 42 = 55 - n(A \\cap B). n(A \\cap B) = 55 - 42 = 13."
+  },
+  {
+    "id": "b82aff40-3d00-43f4-a7a5-c1a1336c2d60",
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Out of 60 traders in an Abuja market, 38 sell yam, 30 sell plantain, and 12 sell neither yam nor plantain. How many traders sell both yam and plantain?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "Total selling at least one item = 60 - 12 = 48. Let both be x. 38 + 30 - x = 48. 68 - x = 48. x = 20."
+  },
+  {
+    "id": "e288b18e-b008-49ac-8ce5-437bab39e4c2",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a survey of 100 SS1 students, 50 play football, 40 play basketball, and 20 play both. How many students play neither football nor basketball?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Students playing at least one game = n(F \\cup B) = n(F) + n(B) - n(F \\cap B) = 50 + 40 - 20 = 70. Students playing neither = Total - n(F \\cup B) = 100 - 70 = 30."
+  },
+  {
+    "id": "501d5542-ccb9-41cb-9486-6758eb0f6396",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $P$ and $Q$ are two sets such that $n(P \\cup Q) = 36$, $n(P - Q) = 12$, and $n(Q - P) = 15$, find $n(P \\cap Q)$.",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+    ],
+    "correctAnswer": "9",
+    "explanation": "n(P \\cup Q) = n(P - Q) + n(Q - P) + n(P \\cap Q). 36 = 12 + 15 + n(P \\cap Q). 36 = 27 + n(P \\cap Q). n(P \\cap Q) = 36 - 27 = 9."
+  },
+  {
+    "id": "40c0e383-ae6c-4486-a870-87de9cbe5c94",
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write down the number of elements in the power set of a set containing 4 elements.",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "The number of elements in the power set is 2^n. For n = 4, 2^4 = 16."
+  },
+  {
+    "id": "9c826040-7047-4f17-a50c-0789cec2e3d4",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Let $A = \\{x : 1 \\le x \\le 6, x \\in \\mathbb{N}\\}$ and $B = \\{x : 3 \\le x \\le 8, x \\in \\mathbb{N}\\}$. What is $A \\setminus B$?",
+    "options": [
+      "\\{1, 2\\}",
+      "\\{3, 4, 5, 6\\}",
+      "\\{7, 8\\}",
+      "\\{1, 2, 7, 8\\}"
+    ],
+    "correctAnswer": "\\{1, 2\\}",
+    "explanation": "A = \\{1, 2, 3, 4, 5, 6\\} and B = \\{3, 4, 5, 6, 7, 8\\}. A \\setminus B means elements in A that are not in B, which are \\{1, 2\\}."
+  },
+  {
+    "id": "ca13e6e3-0f90-4169-9cd9-31badba6d8a8",
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a class of 50 students, each student offers at least one of Economics and Government. 40 offer Economics and 30 offer Government. How many students offer both subjects?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "Since each student offers at least one, n(E \\cup G) = 50. Using formula: 50 = 40 + 30 - n(E \\cap G). 50 = 70 - n(E \\cap G). n(E \\cap G) = 70 - 50 = 20."
+  }
+]

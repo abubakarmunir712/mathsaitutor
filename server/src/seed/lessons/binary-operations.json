@@ -1,0 +1,27 @@
+{
+  "title": "Binary Operations",
+  "contentMarkdown": "**Why this matters:** Imagine you go to a Lagos market and the traders use a special rule to combine items or prices, like how $a * b = a + b - 2$. Learning binary operations helps you master these special rules for your WAEC and NECO exams!\n\n## Key ideas\n\n- A binary operation is simply a rule for combining any two numbers to get a new number.\n- Closure means combining any two numbers in the set gives an answer that is also inside the same set.\n- Commutative property means the order does not change the result, so $a * b = b * a$.\n- Associative property means grouping does not matter, so $(a * b) * c = a * (b * c)$.\n- The identity element $e$ leaves any number unchanged such that $a * e = a$.\n- The inverse element $a^{-1}$ combines with $a$ to give the identity element.\n\n## How to do it\n\n1. Substitute the given values of the numbers directly into the rule provided for the binary operation.\n2. Evaluate the arithmetic step by step using standard BODMAS rules.\n3. To check for commutativity, calculate $a * b$ and $b * a$ separately and compare if they are equal.\n4. To find the identity element $e$, solve the equation $a * e = a$ for $e$.\n5. To find the inverse $a^{-1}$, set up the equation $a * a^{-1} = e$ and solve for $a^{-1}$.\n\n## Common mistakes\n\n- **Assuming all binary operations are commutative like normal multiplication.** — Many custom operations like $a * b = a - b$ change value when you swap $a$ and $b$.\n- **Using $1$ as the identity element for every operation.** — The identity element depends entirely on the given rule and must satisfy $a * e = a$ for all $a$.\n\n## Quick check\n\n1. If $x * y = x + y + 3$, find $2 * 4$. *(Answer: 9)*\n2. If $m * n = mn - 2$, find $3 * 5$. *(Answer: 13)*",
+  "workedExamples": [
+    {
+      "problem": "Given the operation $x * y = 2x + y$, find the value of $3 * 4$.",
+      "steps": [
+        "Write down the given operation rule: $x * y = 2x + y$.",
+        "Substitute $x = 3$ and $y = 4$ into the rule: $3 * 4 = 2(3) + 4$.",
+        "Multiply $2$ by $3$: $6 + 4$.",
+        "Add the numbers to get the final result: $10$."
+      ],
+      "answer": "10"
+    },
+    {
+      "problem": "An operation is defined on set of integers as $a * b = a + b - ab$. Find the identity element $e$.",
+      "steps": [
+        "Recall the identity property equation: $a * e = a$.",
+        "Apply the rule: $a + e - ae = a$.",
+        "Subtract $a$ from both sides: $e - ae = 0$.",
+        "Factor out $e$: $e(1 - a) = 0$.",
+        "Solve for $e$: $e = 0$."
+      ],
+      "answer": "0"
+    }
+  ]
+}

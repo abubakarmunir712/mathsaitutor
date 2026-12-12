@@ -4,6 +4,7 @@ import { z } from 'zod';
 import { AiService } from '../ai/ai.service.js';
 import { config } from '../config.js';
 import { badRequest, notFound } from '../common/errors.js';
+import { photoPart } from '../common/image.js';
 import { CreditsService } from '../credits/credits.service.js';
 import { MasteryService } from '../mastery/mastery.service.js';
 import { PrismaService } from '../prisma/prisma.service.js';
@@ -35,16 +36,6 @@ export const checkerResultSchema = z.object({
 });
 export type CheckerResult = z.infer<typeof checkerResultSchema>;
 
-/** Gemini-supported image types, identified by magic bytes (never trust the client's mimetype). */
-function sniffImageType(buf: Buffer): string | null {
-  if (buf.length < 12) return null;
-  if (buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return 'image/jpeg';
-  if (buf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return 'image/png';
-  if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') return 'image/webp';
-  if (buf.toString('ascii', 4, 8) === 'ftyp' && /^(heic|heix|mif1|msf1|heif)$/.test(buf.toString('ascii', 8, 12))) return 'image/heic';
-  return null;
-}
-
 /** Make the model's output self-consistent before we store or show it. */
 export function normaliseResult(r: CheckerResult, validSlugs: Set<string>): CheckerResult {
   const steps = r.steps.map((s, i) => ({ ...s, index: i + 1 }));
@@ -71,8 +62,7 @@ export class CheckerService {
 
   async submit(userId: string, file: Express.Multer.File | undefined, fields: z.infer<typeof submitFieldsSchema>) {
     if (!file) throw badRequest('Please add a photo of your working.', 'image_required');
-    const mimeType = sniffImageType(file.buffer);
-    if (!mimeType) throw badRequest('That file is not a photo we can read. Please upload a JPG or PNG picture.', 'invalid_image');
+    const photo = photoPart(file);
 
     const cost = config.CREDIT_COST_CHECKER;
     await this.credits.assertCanAfford(userId, cost);
@@ -94,7 +84,7 @@ export class CheckerService {
           role: 'user',
           parts: [
             { text: `The question the student was solving:\n"""${fields.questionText}"""${topicHint}\n\nThe photo of the student's handwritten working:` },
-            { inlineData: { mimeType, data: file.buffer.toString('base64') } },
+            photo,
           ],
         },
       ],

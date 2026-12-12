@@ -1,5 +1,5 @@
 import { HttpStatus, Injectable, Logger } from '@nestjs/common';
-import { GoogleGenAI, ThinkingLevel, type Content } from '@google/genai';
+import { GoogleGenAI, MediaResolution, ThinkingLevel, type Content } from '@google/genai';
 import { z } from 'zod';
 import type { PrismaClient } from '../generated/prisma/client.js';
 import { config } from '../config.js';
@@ -10,6 +10,12 @@ export type AiFeature = 'tutor' | 'checker' | 'seed_lesson' | 'seed_questions' |
 
 /** Features a student triggers directly; these count against the daily cap. */
 const USER_FEATURES: AiFeature[] = ['tutor', 'checker'];
+
+const IMAGE_RESOLUTION = {
+  low: MediaResolution.MEDIA_RESOLUTION_LOW,
+  medium: MediaResolution.MEDIA_RESOLUTION_MEDIUM,
+  high: MediaResolution.MEDIA_RESOLUTION_HIGH,
+}[config.AI_IMAGE_RESOLUTION];
 
 interface CallOpts {
   feature: AiFeature;
@@ -84,6 +90,11 @@ export class AiService {
       } catch (e) {
         // Quota (429) and overload (503) errors are worth waiting out in batch mode.
         const retryAfter = e instanceof QuotaError ? e.retryAfterMs : null;
+        // Overload spikes are often brief: a student request gets one quick retry before "busy".
+        if (e instanceof QuotaError && e.overloaded && attempt === 0 && !this.batch.retries) {
+          await sleep(1500);
+          continue;
+        }
         if (retryAfter === null || attempt >= this.batch.retries) throw aiUnavailable();
         this.logger.warn(`Rate limited (${opts.feature}); retrying in ${Math.round(retryAfter / 1000)}s`);
         await sleep(retryAfter);
@@ -104,6 +115,7 @@ export class AiService {
     let inputTokens = 0;
     let outputTokens = 0;
     let success = false;
+    const hasImage = opts.contents.some((c) => c.parts?.some((p) => p.inlineData));
     try {
       const res = await this.client.models.generateContent({
         model: this.model,
@@ -113,6 +125,8 @@ export class AiService {
           maxOutputTokens: opts.maxOutputTokens,
           temperature: opts.temperature ?? 0.4,
           thinkingConfig: { thinkingLevel: opts.thinking ?? ThinkingLevel.LOW },
+          // Photos dominate input tokens; a lower tokenisation level keeps them cheap.
+          ...(hasImage ? { mediaResolution: IMAGE_RESOLUTION } : {}),
           ...(responseJsonSchema ? { responseMimeType: 'application/json', responseJsonSchema } : {}),
           abortSignal: AbortSignal.timeout(config.AI_TIMEOUT_MS),
           httpOptions: { timeout: config.AI_TIMEOUT_MS },
@@ -131,7 +145,7 @@ export class AiService {
         const secs = Number(msg.match(/retry in ([\d.]+)s/i)?.[1] ?? 30);
         throw new QuotaError(Math.ceil(secs * 1000) + 1000);
       }
-      if (/\b503\b|UNAVAILABLE|overloaded/i.test(msg)) throw new QuotaError(10_000);
+      if (/\b503\b|UNAVAILABLE|overloaded/i.test(msg)) throw new QuotaError(10_000, true);
       throw aiUnavailable();
     } finally {
       await this.prisma.aiUsageLog
@@ -144,7 +158,10 @@ export class AiService {
 }
 
 class QuotaError extends Error {
-  constructor(readonly retryAfterMs: number) {
+  constructor(
+    readonly retryAfterMs: number,
+    readonly overloaded = false,
+  ) {
     super('quota');
   }
 }

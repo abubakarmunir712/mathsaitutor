@@ -1,0 +1,24 @@
+{
+  "title": "Matrices and Determinants",
+  "contentMarkdown": "**Why this matters:** Ever tried to arrange crates of minerals and bags of garri in your school tuck shop in neat rows and columns? That is exactly how matrices work in real life to organize large sets of data!\n\n## Key ideas\n\n- A matrix is a rectangular array of numbers set out in rows and columns, usually written with capital letters like $A$.\n- The order of a matrix is given as $\\text{rows} \\times \\text{columns}$.\n- The determinant is a special number calculated from a square matrix that helps us find its inverse.\n- The inverse of a matrix acts like a reciprocal, helping us solve simultaneous equations easily.\n\n## How to do it\n\n1. To add or subtract two matrices, ensure they have the exact same order and combine the corresponding elements.\n2. To multiply two matrices, multiply the rows of the first matrix by the columns of the second matrix, ensuring the inner dimensions match.\n3. To find the determinant of a $2 \\times 2$ matrix $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, calculate $ad - bc$.\n4. To find the inverse of a $2 \\times 2$ matrix, swap the main diagonal elements, change the signs of the other two, and divide by the determinant.\n\n## Common mistakes\n\n- **Adding matrices of different orders.** — You can only add or subtract elements that have matching positions. If the orders do not match, some numbers will not have a partner.\n- **Multiplying corresponding elements for matrix multiplication.** — Matrix multiplication is not done by multiplying matching positions; you must multiply rows by columns.\n- **Forgetting to divide by the determinant when finding an inverse matrix.** — The inverse requires multiplying the adjugate matrix by $1 / \\text{determinant}$. Leaving this out changes the scale completely.\n\n## Quick check\n\n1. What is the order of a matrix with 2 rows and 3 columns? *(Answer: $2 \\times 3$)*\n2. Find the determinant of $\\begin{pmatrix} 2 & 1 \\\\ 3 & 4 \\end{pmatrix}$. *(Answer: $5$)*",
+  "workedExamples": [
+    {
+      "problem": "Add the two matrices $\\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$ and $\\begin{pmatrix} 4 & 0 \\\\ 2 & 6 \\end{pmatrix}$.",
+      "steps": [
+        "Check that both are $2 \\times 2$ matrices.",
+        "Add corresponding elements: $2+4$, $5+0$, $1+2$, and $3+6$.",
+        "Write the final matrix: $\\begin{pmatrix} 6 & 5 \\\\ 3 & 9 \\end{pmatrix}$."
+      ],
+      "answer": "$\\begin{pmatrix} 6 & 5 \\\\ 3 & 9 \\end{pmatrix}$"
+    },
+    {
+      "problem": "Calculate the determinant of $A = \\begin{pmatrix} 3 & 2 \\\\ 1 & 5 \\end{pmatrix}$.",
+      "steps": [
+        "Identify the elements: $a=3$, $b=2$, $c=1$, $d=5$.",
+        "Use the determinant formula $ad - bc$: $(3 \\times 5) - (2 \\times 1)$.",
+        "Calculate the values: $15 - 2 = 13$."
+      ],
+      "answer": "$13$"
+    }
+  ]
+}

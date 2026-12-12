@@ -1,7 +1,9 @@
-import { Body, Controller, Get, HttpCode, Param, ParseUUIDPipe, Post } from '@nestjs/common';
+import { Body, Controller, Get, HttpCode, Param, ParseUUIDPipe, Post, UploadedFile, UseInterceptors } from '@nestjs/common';
+import { FileInterceptor } from '@nestjs/platform-express';
 import { Throttle } from '@nestjs/throttler';
 import { config } from '../config.js';
 import { CurrentUser, type AuthUser } from '../common/auth.js';
+import { photoUpload } from '../common/image.js';
 import { validate } from '../common/validate.js';
 import { askSchema, TutorService } from './tutor.service.js';
 
@@ -12,8 +14,10 @@ export class TutorController {
   @Post('ask')
   @HttpCode(200)
   @Throttle({ default: { limit: config.AI_RATE_LIMIT_PER_MIN, ttl: 60_000 } })
-  ask(@CurrentUser() user: AuthUser, @Body() body: unknown) {
-    return this.tutor.ask(user.id, validate(askSchema, body));
+  // JSON for typed questions, multipart when a photo is attached.
+  @UseInterceptors(FileInterceptor('image', photoUpload))
+  ask(@CurrentUser() user: AuthUser, @UploadedFile() file: Express.Multer.File | undefined, @Body() body: unknown) {
+    return this.tutor.ask(user.id, validate(askSchema, body), file);
   }
 
   @Get('conversations')

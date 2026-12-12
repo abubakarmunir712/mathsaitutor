@@ -1,12 +1,12 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { useEffect, useRef, useState, type FormEvent } from 'react'
-import { Link, useNavigate, useParams } from 'react-router'
+import { useState, type FormEvent } from 'react'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
 import { Icon } from '../components/Icon'
 import MathText, { InlineMath } from '../components/MathText'
 import { Alert, Button, Card, ErrorState, Field, LinkButton, PageHeader, PageSkeleton, Spinner, inputClass } from '../components/ui'
 import { api, ApiError, errorMessage } from '../lib/api'
 import { useMe, useRefreshCredits } from '../lib/auth'
-import { compressImage } from '../lib/image'
+import { usePhoto } from '../lib/usePhoto'
 import { t } from '../lib/strings'
 import type { TopicSummary } from '../lib/types'
 
@@ -52,16 +52,12 @@ export default function Checker() {
   const navigate = useNavigate()
   const refreshCredits = useRefreshCredits()
   const { data: me } = useMe()
-  const fileInput = useRef<HTMLInputElement>(null)
-  const [question, setQuestion] = useState('')
-  const [topicSlug, setTopicSlug] = useState('')
-  const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null)
-  const [preparing, setPreparing] = useState(false)
-  const [photoError, setPhotoError] = useState<string | null>(null)
+  const [params] = useSearchParams()
+  const [question, setQuestion] = useState(params.get('q') ?? '')
+  const [topicSlug, setTopicSlug] = useState(params.get('topic') ?? '')
+  const { photo, preparing, error: photoError, inputRef: fileInput, pick: onFile } = usePhoto()
   const topics = useQuery({ queryKey: ['topics'], queryFn: () => api<TopicSummary[]>('/topics') })
   const recent = useQuery({ queryKey: ['checker', 'list'], queryFn: () => api<ListItem[]>('/checker') })
-
-  useEffect(() => () => { if (photo) URL.revokeObjectURL(photo.url) }, [photo])
 
   const submit = useMutation({
     mutationFn: async () => {
@@ -76,21 +72,6 @@ export default function Checker() {
       navigate(`/check/${s.id}`)
     },
   })
-
-  async function onFile(file: File | undefined) {
-    if (!file) return
-    setPhotoError(null)
-    setPreparing(true)
-    try {
-      const blob = await compressImage(file)
-      setPhoto({ blob, url: URL.createObjectURL(blob) })
-    } catch (e) {
-      setPhotoError(errorMessage(e))
-    } finally {
-      setPreparing(false)
-      if (fileInput.current) fileInput.current.value = ''
-    }
-  }
 
   function onSubmit(e: FormEvent) {
     e.preventDefault()

@@ -1,0 +1,26 @@
+{
+  "title": "Polynomials and the Factor Theorem",
+  "contentMarkdown": "**Why this matters:** Imagine you are sharing ₦1200 meatpie at a party in Ikeja such that everyone gets an equal share with nothing left over; that is just like the factor theorem where the remainder is zero!\n\n## Key ideas\n\n- A polynomial is an expression with variables and coefficients, like $P(x) = 2x^3 - 5x^2 + x - 3$.\n- The Remainder Theorem states that when $P(x)$ is divided by $(x - a)$, the remainder is $P(a)$.\n- The Factor Theorem states that if $P(a) = 0$, then $(x - a)$ is a factor of $P(x)$.\n\n## How to do it\n\n1. To test if $(x - a)$ is a factor of $P(x)$, find the value $a$ from the divisor.\n2. Substitute $x = a$ into the polynomial $P(x)$.\n3. Evaluate the expression to find the remainder $P(a)$.\n4. If $P(a) = 0$, then $(x - a)$ is a factor.\n\n## Common mistakes\n\n- **Using positive $a$ when dividing by $(x - a)$.** — If the divisor is $(x - 2)$, you must substitute $x = 2$, not $-2$, because you set $x - 2 = 0$.\n- **Concluding a number is a root when $P(a)$ is not zero.** — By the factor theorem, $(x - a)$ is only a factor if the remainder $P(a)$ is strictly equal to $0$.\n\n## Quick check\n\n1. Find the remainder when $P(x) = x^2 + 3x + 5$ is divided by $(x - 1)$. *(Answer: 9)*\n2. Is $(x - 2)$ a factor of $P(x) = x^3 - 8$? *(Answer: Yes)*",
+  "workedExamples": [
+    {
+      "problem": "Find the remainder when $P(x) = 2x^3 - 4x + 5$ is divided by $(x - 2)$.",
+      "steps": [
+        "Set the divisor to zero: $x - 2 = 0$, so $x = 2$.",
+        "Substitute $x = 2$ into the polynomial: $P(2) = 2(2)^3 - 4(2) + 5$.",
+        "Calculate the powers: $2(8) - 8 + 5 = 16 - 8 + 5$.",
+        "Simplify the arithmetic: $8 + 5 = 13$."
+      ],
+      "answer": "13"
+    },
+    {
+      "problem": "Show that $(x - 3)$ is a factor of $P(x) = x^3 - 3x^2 - x + 3$.",
+      "steps": [
+        "Set the divisor to zero to find $x$: $x - 3 = 0$, so $x = 3$.",
+        "Substitute $x = 3$ into $P(x)$: $P(3) = (3)^3 - 3(3)^2 - (3) + 3$.",
+        "Evaluate the terms: $27 - 3(9) - 3 + 3 = 27 - 27 - 3 + 3$.",
+        "Sum the values: $0$, hence $(x - 3)$ is a factor."
+      ],
+      "answer": "Remainder is 0, so it is a factor"
+    }
+  ]
+}
