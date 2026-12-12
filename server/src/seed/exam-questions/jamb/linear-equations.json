@@ -1,0 +1,282 @@
+[
+  {
+    "id": "d8813ef7-d1cc-4836-85ce-4c955fd77274",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the simple linear equation: $x - 6 = 11$",
+    "options": [
+      "5",
+      "17",
+      "-17",
+      "66"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Add 6 to both sides of the equation. $x = 11 + 6 = 17$."
+  },
+  {
+    "id": "67fd98a7-69bd-4525-904a-7c632115488a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $y$ in $5y = 45$.",
+    "options": [
+      "9",
+      "40",
+      "225",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Divide both sides by 5. $y = 45 / 5 = 9$."
+  },
+  {
+    "id": "d089e08e-0c60-4441-835c-7c7ccd22852c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve for $a$: $4a + 3 = 19$.",
+    "options": [
+      "4",
+      "5.5",
+      "16",
+      "22"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Subtract 3 from both sides to get $4a = 16$. Then divide by 4 to get $a = 4$."
+  },
+  {
+    "id": "3aa78531-01f8-43ac-94f3-cb706476b82d",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the equation involving brackets: $3(x - 2) = 15$.",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Expand the bracket to get $3x - 6 = 15$. Add 6 to both sides: $3x = 21$. Divide by 3: $x = 7$."
+  },
+  {
+    "id": "fb1e5e5b-450c-45ec-9fa5-fb40bcb4dbd9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $k$ if $2(k + 4) = 3(k - 1)$.",
+    "options": [
+      "5",
+      "7",
+      "11",
+      "13"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Expand both sides: $2k + 8 = 3k - 3$. Rearrange terms: $8 + 3 = 3k - 2k$, which gives $k = 11$."
+  },
+  {
+    "id": "d331b21f-3e38-4ab7-9368-8dca626723c1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$: $4(x - 1) - 2(x - 3) = 10$.",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Expand brackets to get $4x - 4 - 2x + 6 = 10$. Simplify to $2x + 2 = 10$. Subtract 2: $2x = 8$, so $x = 4$."
+  },
+  {
+    "id": "5ef1dbc7-f20e-4374-a325-feaf10184121",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the equation with fractions: $\\frac{x}{4} + 5 = 8$.",
+    "options": [
+      "3",
+      "12",
+      "20",
+      "52"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Subtract 5 from both sides: $\\frac{x}{4} = 3$. Multiply both sides by 4: $x = 12$."
+  },
+  {
+    "id": "99a9cc9f-e3fb-436d-ae66-5218e83e9764",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $m$: $\\frac{2m}{3} - 1 = \\frac{m}{2} + 2$.",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Multiply the entire equation by 6 (LCM of 3 and 2): $4m - 6 = 3m + 12$. Subtract $3m$ and add 6: $m = 18$."
+  },
+  {
+    "id": "8748fe7d-57f7-4068-860e-a4e21a753f14",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find $y$ if $\\frac{y - 2}{4} = \\frac{y + 1}{3}$.",
+    "options": [
+      "-10",
+      "-2",
+      "2",
+      "10"
+    ],
+    "correctAnswer": "-10",
+    "explanation": "Cross-multiply: $3(y - 2) = 4(y + 1)$. Expand: $3y - 6 = 4y + 4$. Rearrange: $-6 - 4 = 4y - 3y$, so $y = -10$."
+  },
+  {
+    "id": "49c73bb1-28c6-4285-913d-59bfcc3ac3aa",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Emeka bought some tubers of yam at ₦300 each and spent ₦500 on transport to the market in Abuja. If his total expenditure was ₦3500, find the number of yams ($y$) he bought.",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Form the equation: $300y + 500 = 3500$. Subtract 500: $300y = 3000$. Divide by 300: $y = 10$."
+  },
+  {
+    "id": "8517844b-af05-4dc1-8c2e-8707407add51",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The sum of three consecutive odd integers is 57. Find the middle integer ($x$).",
+    "options": [
+      "17",
+      "19",
+      "21",
+      "23"
+    ],
+    "correctAnswer": "19",
+    "explanation": "Let the integers be $x - 2$, $x$, and $x + 2$. Their sum is $3x = 57$. Divide by 3 to get $x = 19$."
+  },
+  {
+    "id": "30e8e3b6-f8d7-4ab4-93dc-0918cb28ae74",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A mother is 4 times as old as her daughter. In 6 years, she will be 2.5 times as old as her daughter. Find the present age of the daughter ($d$).",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Present ages: mother = $4d$, daughter = $d$. In 6 years: $4d + 6 = 2.5(d + 6)$. Expand: $4d + 6 = 2.5d + 15$. Subtract $2.5d$: $1.5d = 9$. Divide by 1.5: $d = 6$."
+  },
+  {
+    "id": "0f30d70a-0e2e-47a2-a1fc-9cc23e481c31",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Verify if $x = 3$ is the solution to $\\frac{5x - 3}{2} = 6$. What is the Left-Hand Side (LHS) when evaluated?",
+    "options": [
+      "4.5",
+      "6",
+      "7.5",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Substitute $x = 3$ into LHS: $\\frac{5(3) - 3}{2} = \\frac{15 - 3}{2} = \\frac{12}{2} = 6$. Since LHS equals RHS ($6 = 6$), $x = 3$ is verified."
+  },
+  {
+    "id": "606657c1-10ca-4248-9730-b5611c173aed",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the simple linear equation: $x - 9 = 14$.",
+    "options": [
+      "5",
+      "23",
+      "126",
+      "9/14"
+    ],
+    "correctAnswer": "23",
+    "explanation": "1. Add 9 to both sides of the equation.\n2. $x = 14 + 9$.\n3. $x = 23$."
+  },
+  {
+    "id": "b7009ae2-5fce-41f7-9c7d-3402792d4095",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $y$ if $7y = 56$.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "49"
+    ],
+    "correctAnswer": "8",
+    "explanation": "1. Divide both sides by 7.\n2. $y = 56 / 7$.\n3. $y = 8$."
+  },
+  {
+    "id": "b8ff204a-ec8f-4b6f-8862-d4d89b4f543b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$: $5(x + 2) = 35$.",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "1. Expand the bracket: $5x + 10 = 35$.\n2. Subtract 10 from both sides: $5x = 25$.\n3. Divide by 5: $x = 5$."
+  },
+  {
+    "id": "6fcf2201-05f4-4d9d-8858-2379789be73b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the equation with fractions: $\\frac{x}{3} - 2 = 4$.",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctAnswer": "18",
+    "explanation": "1. Add 2 to both sides: $\\frac{x}{3} = 6$.\n2. Multiply both sides by 3: $x = 6 \\times 3$.\n3. $x = 18$."
+  },
+  {
+    "id": "b914027b-2516-4f5f-8a17-3dfc6cc3888d",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $a$: $6a - 4 = 2a + 12$.",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "4",
+    "explanation": "1. Subtract $2a$ from both sides: $4a - 4 = 12$.\n2. Add 4 to both sides: $4a = 16$.\n3. Divide by 4: $a = 4$."
+  },
+  {
+    "id": "872fca18-db99-4a61-a3ca-1df1fcda81f4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve for $m$: $\\frac{3m - 1}{4} = \\frac{2m + 3}{3}$.",
+    "options": [
+      "11",
+      "13",
+      "15",
+      "17"
+    ],
+    "correctAnswer": "15",
+    "explanation": "1. Cross-multiply: $3(3m - 1) = 4(2m + 3)$.\n2. Expand brackets: $9m - 3 = 8m + 12$.\n3. Rearrange terms: $9m - 8m = 12 + 3$.\n4. $m = 15$."
+  },
+  {
+    "id": "fb2a8266-eecc-4215-bd8f-599e4af5cece",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bisi bought some notebooks at ₦150 each and spent ₦400 on transport to Lagos market. If her total spend was ₦2500, find the number of notebooks ($n$) she bought.",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "correctAnswer": "14",
+    "explanation": "1. Form the equation: $150n + 400 = 2500$.\n2. Subtract 400 from both sides: $150n = 2100$.\n3. Divide by 150: $n = 2100 / 150$.\n4. $n = 14$."
+  }
+]

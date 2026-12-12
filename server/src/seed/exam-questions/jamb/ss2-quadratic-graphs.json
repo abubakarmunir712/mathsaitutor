@@ -1,0 +1,282 @@
+[
+  {
+    "id": "23759f3e-6ea3-41eb-afc2-bcd5240aab63",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In completing a table of values for $y = 2x^2 - 3$, what is the value of $y$ when $x = -2$?",
+    "options": [
+      "5",
+      "8",
+      "-5",
+      "11"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Substitute $x = -2$ into the equation: $y = 2(-2)^2 - 3 = 2(4) - 3 = 8 - 3 = 5$."
+  },
+  {
+    "id": "b1dad29e-3c0f-4170-9487-003816c02641",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What are the coordinates of the y-intercept of the parabola $y = -4x^2 + 7x - 5$?",
+    "options": [
+      "(0, -5)",
+      "(0, 5)",
+      "(-5, 0)",
+      "(0, 7)"
+    ],
+    "correctAnswer": "(0, -5)",
+    "explanation": "The y-intercept occurs where $x = 0$. Substituting $x = 0$ gives $y = -4(0)^2 + 7(0) - 5 = -5$. Thus, the coordinates are $(0, -5)$."
+  },
+  {
+    "id": "9fa4da8c-776b-4bfa-83e1-ce21c5b7fff0",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the coefficient of $x^2$ in a quadratic function is negative, what is the nature of its turning point?",
+    "options": [
+      "Maximum point",
+      "Minimum point",
+      "Point of inflection",
+      "Origin"
+    ],
+    "correctAnswer": "Maximum point",
+    "explanation": "A negative coefficient of $x^2$ means the parabola opens downwards, making its vertex a maximum point."
+  },
+  {
+    "id": "ff8969ed-dffe-4809-802e-7994300cc938",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many times does the graph of $y = x^2 + 4x + 4$ touch or intersect the x-axis?",
+    "options": [
+      "Exactly once",
+      "Twice",
+      "Zero times",
+      "Infinitely many times"
+    ],
+    "correctAnswer": "Exactly once",
+    "explanation": "The equation $x^2 + 4x + 4 = 0$ can be factored as $(x + 2)^2 = 0$, giving a repeated root at $x = -2$. Therefore, the graph touches the x-axis at only one point."
+  },
+  {
+    "id": "3eeaceca-daf8-4160-84d4-c5760e571871",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the equation of the line of symmetry for the quadratic curve $y = -3x^2 + 12x - 7$.",
+    "options": [
+      "$x = 2$",
+      "$x = -2$",
+      "$x = 4$",
+      "$x = -4$"
+    ],
+    "correctAnswer": "$x = 2$",
+    "explanation": "The line of symmetry for $y = ax^2 + bx + c$ is given by $x = \\frac{-b}{2a}$. Here $a = -3$ and $b = 12$, so $x = \\frac{-12}{2(-3)} = \\frac{-12}{-6} = 2$."
+  },
+  {
+    "id": "19ea04f9-d95d-4f26-877c-5250eaadf723",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the minimum value of the quadratic function $y = x^2 - 6x + 10$?",
+    "options": [
+      "1",
+      "3",
+      "10",
+      "-1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Method 1: The minimum value occurs at $x = \\frac{-(-6)}{2(1)} = 3$. Substituting $x = 3$ gives $y = (3)^2 - 6(3) + 10 = 9 - 18 + 10 = 1$. Method 2: Complete the square: $y = (x-3)^2 + 1$, so the minimum is 1."
+  },
+  {
+    "id": "3275f96b-2f18-4285-91ba-cba2a9e5c87c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student wants to solve the quadratic equation $x^2 - 5x + 6 = 0$ using a graph. What values should they look for on the graph of $y = x^2 - 5x + 6$?",
+    "options": [
+      "The x-intercepts",
+      "The y-intercept",
+      "The maximum point",
+      "The line of symmetry"
+    ],
+    "correctAnswer": "The x-intercepts",
+    "explanation": "The solutions to $ax^2 + bx + c = 0$ correspond to the points where $y = 0$, which are the x-intercepts (roots) of the graph."
+  },
+  {
+    "id": "c1272d96-12fd-440c-8348-93922c962635",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the coordinates of the turning point of the parabola $y = x^2 + 4x - 1$.",
+    "options": [
+      "(-2, -5)",
+      "(2, 11)",
+      "(-2, 3)",
+      "(2, -1)"
+    ],
+    "correctAnswer": "(-2, -5)",
+    "explanation": "The x-coordinate of the vertex is $x = \\frac{-4}{2(1)} = -2$. Substituting $x = -2$ into $y = (-2)^2 + 4(-2) - 1 = 4 - 8 - 1 = -5$. Thus, the turning point is $(-2, -5)$."
+  },
+  {
+    "id": "9fed2347-4836-4eac-9648-7217f3647fa5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the maximum value of the function $y = -2x^2 + 8x - 3$?",
+    "options": [
+      "5",
+      "3",
+      "13",
+      "-3"
+    ],
+    "correctAnswer": "5",
+    "explanation": "The x-coordinate of the vertex is $x = \\frac{-8}{2(-2)} = 2$. Substituting $x = 2$ gives $y = -2(2)^2 + 8(2) - 3 = -8 + 16 - 3 = 5$."
+  },
+  {
+    "id": "5397d283-60f7-48a8-8a90-f3b0459872b8",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "To solve the quadratic equation $x^2 - 2x - 4 = 0$ graphically using the standard curve $y = x^2 - 4x + 3$, what straight line equation must be combined with the curve?",
+    "options": [
+      "$y = -2x + 7$",
+      "$y = 2x - 7$",
+      "$y = 2x + 7$",
+      "$y = -2x - 7$"
+    ],
+    "correctAnswer": "$y = -2x + 7$",
+    "explanation": "We want to transform $x^2 - 2x - 4 = 0$ into the form $x^2 - 4x + 3 = -2x + 7$. By equating the curve $y = x^2 - 4x + 3$ to the line $y = -2x + 7$, we get $x^2 - 4x + 3 = -2x + 7 \\implies x^2 - 2x - 4 = 0$. Thus, the line is $y = -2x + 7$."
+  },
+  {
+    "id": "156a3883-d698-4b2f-9d4f-f2c853ecba92",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the minimum value of the quadratic function $y = x^2 - 8x + c$ is $-3$, what is the value of $c$?",
+    "options": [
+      "13",
+      "5",
+      "-3",
+      "19"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The x-coordinate of the vertex is $x = \\frac{-(-8)}{2(1)} = 4$. Substituting $x = 4$ and $y = -3$ into the equation: $-3 = (4)^2 - 8(4) + c \\implies -3 = 16 - 32 + c \\implies -3 = -16 + c \\implies c = 13$."
+  },
+  {
+    "id": "04444ac8-db71-4c20-b44b-5dff953e839e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A quadratic function $y = ax^2 + bx + c$ has a turning point at $(3, -4)$ and passes through the point $(1, 0)$. What is the value of $a$?",
+    "options": [
+      "1",
+      "2",
+      "-1",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Using vertex form: $y = a(x - h)^2 + k$. Given vertex $(3, -4)$, $y = a(x - 3)^2 - 4$. Since it passes through $(1, 0)$, substitute $x = 1, y = 0$: $0 = a(1 - 3)^2 - 4 \\implies 0 = 4a - 4 \\implies 4a = 4 \\implies a = 1$."
+  },
+  {
+    "id": "8540701d-0b6f-47ef-a1b4-ee4751baaf92",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "For the quadratic curve $y = x^2 - 5x + 3$, between which two consecutive integers does its positive root lie?",
+    "options": [
+      "4 and 5",
+      "1 and 2",
+      "3 and 4",
+      "2 and 3"
+    ],
+    "correctAnswer": "4 and 5",
+    "explanation": "Evaluate $f(x) = x^2 - 5x + 3$ for integer values: $f(4) = 16 - 20 + 3 = -1$, and $f(5) = 25 - 25 + 3 = 3$. Since the value changes sign from negative to positive between $x = 4$ and $x = 5$, a root lies between 4 and 5."
+  },
+  {
+    "id": "254f34b8-0a5d-4fff-9133-f4155f2d0b3a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In constructing a table of values for the quadratic relation $y = 3x^2 - x + 2$, what is the value of $y$ when $x = -1$?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "0"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Substitute $x = -1$ into the equation: $y = 3(-1)^2 - (-1) + 2 = 3(1) + 1 + 2 = 3 + 1 + 2 = 6$."
+  },
+  {
+    "id": "b7593d7f-3662-4608-8aa8-023efdd9c5dd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the nature of the turning point of the parabola given by $y = -5x^2 + 10x - 3$?",
+    "options": [
+      "Minimum point",
+      "Maximum point",
+      "Point of inflection",
+      "Origin"
+    ],
+    "correctAnswer": "Maximum point",
+    "explanation": "Since the coefficient of $x^2$ is negative ($-5$), the parabola opens downwards, meaning its turning point is a maximum point."
+  },
+  {
+    "id": "11b98d2c-3ce2-4616-894f-75e1f9812b2f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the coordinates of the turning point of the quadratic graph $y = x^2 - 4x + 7$.",
+    "options": [
+      "(2, 3)",
+      "(-2, 19)",
+      "(2, 11)",
+      "(-2, 3)"
+    ],
+    "correctAnswer": "(2, 3)",
+    "explanation": "The x-coordinate of the turning point is given by $x = -b / (2a) = -(-4) / (2(1)) = 2$. Substitute $x = 2$ into the equation: $y = (2)^2 - 4(2) + 7 = 4 - 8 + 7 = 3$. Thus, the turning point is $(2, 3)$."
+  },
+  {
+    "id": "06720b49-d808-4447-94f3-4054317e5ea9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student plots the graph of $y = 2x^2 - 8x + 5$. What is the equation of its line of symmetry?",
+    "options": [
+      "$x = 2$",
+      "$x = -2$",
+      "$x = 4$",
+      "$x = -4$"
+    ],
+    "correctAnswer": "$x = 2$",
+    "explanation": "The line of symmetry for a parabola $y = ax^2 + bx + c$ is given by $x = -b / (2a)$. Here $a = 2$ and $b = -8$, so $x = -(-8) / (2(2)) = 8 / 4 = 2$."
+  },
+  {
+    "id": "6b567a1b-8917-46a5-b16c-930e3a2d4862",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What are the x-intercepts of the quadratic graph $y = x^2 - 5x + 6$?",
+    "options": [
+      "$x = 2$ and $x = 3$",
+      "$x = -2$ and $x = -3$",
+      "$x = 1$ and $x = 6$",
+      "$x = -1$ and $x = -6$"
+    ],
+    "correctAnswer": "$x = 2$ and $x = 3$",
+    "explanation": "Set $y = 0$: $x^2 - 5x + 6 = 0$. Factorising gives $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$."
+  },
+  {
+    "id": "1e76ac85-8a61-4cb7-a390-21325cbfcede",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "To solve the quadratic equation $x^2 - 3x - 4 = 0$ using the graphical method, a student draws the curve $y = x^2 - x + 2$ and a straight line. What is the equation of this straight line?",
+    "options": [
+      "$y = 2x + 6$",
+      "$y = -2x - 6$",
+      "$y = 2x - 6$",
+      "$y = -2x + 6$"
+    ],
+    "correctAnswer": "$y = 2x + 6$",
+    "explanation": "We want to solve $x^2 - 3x - 4 = 0$ using $y = x^2 - x + 2$. Rewrite the target equation as $x^2 - x + 2 = 2x + 6$. The left side matches the curve $y$, so the straight line to draw is $y = 2x + 6$."
+  },
+  {
+    "id": "9ab514c9-a7d3-4ba2-a4c3-03bc83be3f6b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the minimum value of the quadratic function $y = x^2 - 6x + k$ is $-2$, find the value of $k$.",
+    "options": [
+      "7",
+      "11",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The x-coordinate of the minimum is $x = -(-6) / (2(1)) = 3$. Substitute $x = 3$ and the minimum value $y = -2$ into the equation: $-2 = (3)^2 - 6(3) + k \rightarrow -2 = 9 - 18 + k \rightarrow -2 = -9 + k \rightarrow k = 7$."
+  }
+]

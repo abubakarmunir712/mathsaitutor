@@ -1,0 +1,268 @@
+[
+  {
+    "id": "4edab7ce-a504-4fe8-a583-64019b2e730a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If set $M = \\{a, b, c, d, e\\}$, how many proper subsets does $M$ have?",
+    "options": [
+      "32",
+      "31",
+      "16",
+      "15"
+    ],
+    "correctAnswer": "31",
+    "explanation": "The total number of subsets is $2^n = 2^5 = 32$. The number of proper subsets is $32 - 1 = 31."
+  },
+  {
+    "id": "4f462f92-c861-4c30-b9c9-8bef563aee5f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given that $X = \\{1, 2, 3, 4, 5\\}$ and $Y = \\{3, 4, 5, 6, 7\\}$, what is $n(X \\Delta Y)$, the symmetric difference of $X$ and $Y$?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "4",
+    "explanation": "The symmetric difference contains elements in either $X$ or $Y$ but not both. $X \\Delta Y = \\{1, 2, 6, 7\\}$, which has 4 elements."
+  },
+  {
+    "id": "479cdfbb-68af-48b4-b2dc-16be7b8afa34",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Let $A$ and $B$ be two finite sets such that $n(A) = 17$, $n(B) = 23$, and $n(A \\cup B) = 35$. Find $n(A \\cap B)$.",
+    "options": [
+      "5",
+      "8",
+      "12",
+      "15"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Using the formula $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$, we get $35 = 17 + 23 - n(A \\cap B)$, giving $n(A \\cap B) = 40 - 35 = 5."
+  },
+  {
+    "id": "c3f56c0c-f0bd-4f85-be07-68e5b9168f71",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a school hostel in Ibadan, 28 students drink tea, 24 students drink coffee, and 10 students drink both. If every student drinks at least one of the two, how many students are in the hostel?",
+    "options": [
+      "42",
+      "52",
+      "38",
+      "44"
+    ],
+    "correctAnswer": "42",
+    "explanation": "Total = $n(T \\cup C) = n(T) + n(C) - n(T \\cap C) = 28 + 24 - 10 = 42."
+  },
+  {
+    "id": "6bd07556-a209-4a31-b209-d2599787aa1f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given sets $P$ and $Q$ in a universal set $U$ such that $n(U) = 50$, $n(P) = 28$, $n(Q) = 22$, and $n(P \\cap Q) = 8$. Find the number of elements in neither $P$ nor $Q$.",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "explanation": "$n(P \\cup Q) = 28 + 22 - 8 = 42$. Elements in neither = $n(U) - n(P \\cup Q) = 50 - 42 = 8."
+  },
+  {
+    "id": "865cba24-ecbe-45dd-bc5c-c63bfe736e99",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a survey of 60 football fans, 35 watch the Premier League, 28 watch La Liga, and 15 watch the Serie A. 10 watch both Premier League and La Liga, 8 watch both Premier League and Serie A, 6 watch both La Liga and Serie A, and 3 watch all three. How many fans watch none of the three leagues?",
+    "options": [
+      "4",
+      "7",
+      "11",
+      "14"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Using inclusion-exclusion: $n(P \\cup L \\cup S) = 35 + 28 + 15 - 10 - 8 - 6 + 3 = 53$. None = $60 - 53 = 7."
+  },
+  {
+    "id": "6df5aeae-7993-4c69-bdbd-fe137cb7b5cd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If set $X = \\{\\emptyset, 1, \\{2\\}\\}$, what is the cardinality (number of elements) of set $X$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The elements of $X$ are $\\emptyset$, $1$, and $\\{2\\}$. Counting them gives a cardinality of 3."
+  },
+  {
+    "id": "b1eed3d3-4de0-4011-8b59-b16b6795af78",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following describes a finite set?",
+    "options": [
+      "$A = \\{x : x \\text{ is an even number}\\}$",
+      "$B = \\{x : x \\text{ is a star in the sky}\\}$",
+      "$C = \\{x : x \\text{ is a student in your school}\\}$",
+      "$D = \\{x : x \\text{ is a real number between } 0 \\text{ and } 1\\}$"
+    ],
+    "correctAnswer": "$C = \\{x : x \\text{ is a student in your school}\\}$",
+    "explanation": "A finite set has a countable and limited number of elements. The students in a school can be counted and have a definite limit, unlike the other infinite or uncountable sets."
+  },
+  {
+    "id": "c28b88a0-03c4-4c1d-9d00-2e6660c24b3f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $S = \\{2, 3, 5, 7, 11\\}$, what is the set-builder notation for $S$?",
+    "options": [
+      "$\\{x : x \\text{ is an odd number, } x < 12\\}$",
+      "$\\{x : x \\text{ is a prime number, } x \\le 11\\}$",
+      "$\\{x : x \\text{ is a composite number, } x < 12\\}$",
+      "$\\{x : x \\text{ is an integer, } 2 \\le x \\le 11\\}$"
+    ],
+    "correctAnswer": "$\\{x : x \\text{ is a prime number, } x \\le 11\\}$",
+    "explanation": "The elements of $S$ are 2, 3, 5, 7, and 11. All of these numbers are prime numbers less than or equal to 11."
+  },
+  {
+    "id": "b6e910c7-3174-424c-905b-ea32904c02d7",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If set $A = \\{p, q, r\\}$, how many proper subsets does $A$ have?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The total number of subsets is $2^n = 2^3 = 8$. A proper subset excludes the set itself, so the number of proper subsets is $8 - 1 = 7$."
+  },
+  {
+    "id": "a45021e1-0c53-4f8a-ba68-36c719ac65c9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}$, $A = \\{1, 3, 5, 7, 9\\}$, and $B = \\{2, 3, 5, 7\\}$, find $(A \\cup B)'$.",
+    "options": [
+      "\\{4, 6, 8, 10\\}",
+      "\\{3, 5, 7\\}",
+      "\\{1, 2, 3, 5, 7\\}",
+      "\\{4, 8, 10\\}"
+    ],
+    "correctAnswer": "\\{4, 6, 8, 10\\}",
+    "explanation": "First find $A \\cup B = \\{1, 2, 3, 5, 7, 9\\}$. Then find the complement relative to $U$, which gives elements in $U$ not in $A \\cup B$: $\\{4, 6, 8, 10\\}$."
+  },
+  {
+    "id": "49b1a980-98ac-407e-8ff4-a05877cdd02f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Let $A$ and $B$ be two sets such that $n(A) = 18$, $n(B) = 14$, and $n(A \\cap B) = 5$. Find $n(A \\cup B)$.",
+    "options": [
+      "27",
+      "32",
+      "22",
+      "37"
+    ],
+    "correctAnswer": "27",
+    "explanation": "Use the formula $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$. Substituting the values gives $18 + 14 - 5 = 32 - 5 = 27$."
+  },
+  {
+    "id": "967a12ff-1fda-4f94-919f-6ef1853c8ff5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $X = \\{x : x^2 - 5x + 6 = 0\\}$ and $Y = \\{x : (x-2)(x-4) = 0\\}$, find $X \\cup Y$.",
+    "options": [
+      "\\{2\\}",
+      "\\{3, 4\\}",
+      "\\{2, 3, 4\\}",
+      "\\{2, 3\\}"
+    ],
+    "correctAnswer": "\\{2, 3, 4\\}",
+    "explanation": "Solve $x^2 - 5x + 6 = 0$ to get $X = \\{2, 3\\}$. Solve $(x-2)(x-4) = 0$ to get $Y = \\{2, 4\\}$. Their union is the combination of all unique elements: $\\{2, 3, 4\\}$."
+  },
+  {
+    "id": "12ce1ec3-ab09-401f-862e-db278e39dcb9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a market in Enugu, 45 women sell garri, 30 sell beans, and 15 sell both. How many women sell either garri or beans?",
+    "options": [
+      "75",
+      "60",
+      "90",
+      "45"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Using the inclusion-exclusion principle: $n(G \\cup B) = n(G) + n(B) - n(G \\cap B) = 45 + 30 - 15 = 60$."
+  },
+  {
+    "id": "5d1766c8-01ad-460e-a8ef-35c58062caf1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given that $n(U) = 50$, $n(P) = 30$, and $n(P') = 20$, what can be deduced about set $P$?",
+    "options": [
+      "$P$ is an empty set",
+      "$P$ is equal to $U$",
+      "$n(P) + n(P') = n(U)$, which is consistent",
+      "$P$ and $U$ are disjoint sets"
+    ],
+    "correctAnswer": "$n(P) + n(P') = n(U)$, which is consistent",
+    "explanation": "By definition, the sum of the elements in a set and its complement equals the universal set. Here $30 + 20 = 50$, which matches $n(U)$."
+  },
+  {
+    "id": "3d5f0896-1550-4f78-815a-131583391188",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $n(A \\setminus B) = 15$, $n(B \\setminus A) = 22$, and $n(A \\cup B) = 50$, find $n(A \\cap B)$.",
+    "options": [
+      "13",
+      "11",
+      "7",
+      "37"
+    ],
+    "correctAnswer": "13",
+    "explanation": "The union of two sets can be written as the sum of disjoint parts: $n(A \\cup B) = n(A \\setminus B) + n(B \\setminus A) + n(A \\cap B)$. Thus, $50 = 15 + 22 + n(A \\cap B)$, giving $n(A \\cap B) = 50 - 37 = 13$."
+  },
+  {
+    "id": "80633f92-646c-4dc2-be0c-5843c5b46247",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a survey of 80 students, 45 read the Punch newspaper, 35 read the Guardian, and 10 read neither. How many students read both newspapers?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Number reading at least one paper = $80 - 10 = 70$. Using $n(P \\cup G) = n(P) + n(G) - n(P \\cap G)$, we have $70 = 45 + 35 - n(P \\cap G)$, so $70 = 80 - n(P \\cap G)$, which means $n(P \\cap G) = 10$."
+  },
+  {
+    "id": "2b74b67a-91e8-4771-b6fb-033950903af6",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $A$, $B$, and $C$ are subsets of a universal set such that $n(A) = 20$, $n(B) = 17$, $n(C) = 15$, $n(A \\cap B) = 8$, $n(A \\cap C) = 6$, $n(B \\cap C) = 5$, and $n(A \\cap B \\cap C) = 3$, find $n(A \\cup B \\cup C)$.",
+    "options": [
+      "32",
+      "36",
+      "38",
+      "40"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Using the 3-set inclusion-exclusion formula: $n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(A \\cap C) - n(B \\cap C) + n(A \\cap B \\cap C) = 20 + 17 + 15 - 8 - 6 - 5 + 3 = 52 - 19 + 3 = 36$."
+  },
+  {
+    "id": "87d21ed0-2aab-48f9-990a-21b8a71770ac",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a class of 60 students taking SSCE, 32 passed Mathematics, 25 passed Physics, and 20 passed Chemistry. 10 passed Maths and Physics, 7 passed Physics and Chemistry, 5 passed Maths and Chemistry, and 2 passed all three. How many students failed all three subjects?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "5",
+    "explanation": "First find those who passed at least one: $n(M \\cup P \\cup C) = 32 + 25 + 20 - 10 - 7 - 5 + 2 = 77 - 22 + 2 = 57$. Students failing all three = Total - Passed = $60 - 57 = 5$."
+  }
+]

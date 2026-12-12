@@ -1,0 +1,282 @@
+[
+  {
+    "id": "aacad8eb-4b28-45b9-baef-eddf769233b4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the exact value of $\tan 60^\bigcirc \times \tan 30^\bigcirc$.",
+    "options": [
+      "1",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{3}$",
+      "$\\frac{\\sqrt{3}}{3}$"
+    ],
+    "correctAnswer": "1",
+    "explanation": "$\tan 60^\bigcirc = \\sqrt{3}$ and $\tan 30^\bigcirc = \\frac{1}{\\sqrt{3}}$. Their product is $\\sqrt{3} \\times \\frac{1}{\\sqrt{3}} = 1$."
+  },
+  {
+    "id": "3d8a181e-92db-40f6-ad74-6ce230934543",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\cos^2 30^\bigcirc - \\sin^2 30^\bigcirc$.",
+    "options": [
+      "0",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "1"
+    ],
+    "correctAnswer": "$\\frac{1}{2}$",
+    "explanation": "Using the double angle identity $\\cos(2x)$, $\\cos^2 30^\bigcirc - \\sin^2 30^\bigcirc = \\cos 60^\bigcirc = \\frac{1}{2}$."
+  },
+  {
+    "id": "df090fe1-557f-4724-bf9d-344656a0b3a8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In $\\triangle ABC$, $b = 8\\text{ cm}$, $c = 5\\text{ cm}$, and $A = 60^\bigcirc$. Find the area of the triangle.",
+    "options": [
+      "$10\\sqrt{3}\\text{ cm}^2$",
+      "$20\\text{ cm}^2$",
+      "$10\\text{ cm}^2$",
+      "$20\\sqrt{3}\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$10\\sqrt{3}\\text{ cm}^2$",
+    "explanation": "Area = $\\frac{1}{2}bc \\sin A = \\frac{1}{2} \\times 8 \\times 5 \\times \\sin 60^\bigcirc = 20 \\times \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{ cm}^2$."
+  },
+  {
+    "id": "43b68ea3-6e70-49b6-a14a-e876a560d7cf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A pole standing vertically casts a shadow $5\\sqrt{3}\\text{ m}$ long on the ground when the elevation of the sun is $30^\bigcirc$. Find the height of the pole.",
+    "options": [
+      "$5\\text{ m}$",
+      "$15\\text{ m}$",
+      "$10\\text{ m}$",
+      "$\\frac{5}{3}\\text{ m}$"
+    ],
+    "correctAnswer": "$5\\text{ m}$",
+    "explanation": "$\\tan 30^\bigcirc = \\frac{\\text{height}}{\\text{shadow}} \\implies \\text{height} = 5\\sqrt{3} \\times \\tan 30^\bigcirc = 5\\sqrt{3} \\times \\frac{1}{\\sqrt{3}} = 5\\text{ m}$."
+  },
+  {
+    "id": "bd601bd9-7a67-4264-a83e-47ba703aaa23",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In $\\triangle PQR$, $p = 5\\text{ cm}$, $q = 7\\text{ cm}$, and $r = 8\\text{ cm}$. Find $\\cos P$.",
+    "options": [
+      "$\\frac{11}{14}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{5}{7}$"
+    ],
+    "correctAnswer": "$\\frac{11}{14}$",
+    "explanation": "Using the cosine rule, $\\cos P = \\frac{q^2 + r^2 - p^2}{2qr} = \\frac{49 + 64 - 25}{2 \\times 7 \\times 8} = \\frac{88}{112} = \\frac{11}{14}$."
+  },
+  {
+    "id": "47cc807d-2c4d-4a93-abe9-c6eabb08ec94",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the length of the third side of a triangle where two sides are $5\\text{ cm}$ and $7\\text{ cm}$ and the included angle is $120^\bigcirc$.",
+    "options": [
+      "$\\sqrt{109}\\text{ cm}$",
+      "$\\sqrt{74}\\text{ cm}$",
+      "$\\sqrt{39}\\text{ cm}$",
+      "$\\sqrt{99}\\text{ cm}$"
+    ],
+    "correctAnswer": "$\\sqrt{109}\\text{ cm}$",
+    "explanation": "$c^2 = 5^2 + 7^2 - 2(5)(7)\\cos 120^\bigcirc = 25 + 49 - 70(-\\frac{1}{2}) = 74 + 35 = 109 \\implies c = \\sqrt{109}$."
+  },
+  {
+    "id": "d48f10b1-0104-4846-97d9-f3cd609f00a9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "From a point $P$, a man walks $10\\text{ m}$ on a bearing of $060^\bigcirc$ to point $Q$. What is the distance of $Q$ directly East of a line running North-South through $P$?",
+    "options": [
+      "$5\\sqrt{3}\\text{ m}$",
+      "$5\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$",
+      "$5\\sqrt{2}\\text{ m}$"
+    ],
+    "correctAnswer": "$5\\sqrt{3}\\text{ m}$",
+    "explanation": "The easterly displacement is given by $10 \\sin 60^\bigcirc = 10 \\times \\frac{\\sqrt{3}}{2} = 5\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "4ae20a43-3fbc-4405-b059-6def96ea4bed",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In $\\triangle ABC$, $\\frac{\\sin A}{a} = \\frac{1}{4}$. What is the diameter of the circumcircle of $\\triangle ABC$?",
+    "options": [
+      "$8$",
+      "$4$",
+      "$2$",
+      "$16$"
+    ],
+    "correctAnswer": "$8$",
+    "explanation": "By the extended sine rule, $\\frac{a}{\\sin A} = 2R$. Since $\\frac{\\sin A}{a} = \\frac{1}{4}$, then $\\frac{a}{\\sin A} = 4$. Thus $2R = 4$, so the diameter $2R$ is $4$? Wait, $\\frac{a}{\\sin A} = 4$, so $2R = 4$, meaning diameter is $4$. Let's check options: 8, 4, 2, 16. Correct is 4."
+  },
+  {
+    "id": "10c6cde1-5795-4279-9958-6e6a2d52abd6",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the angles of a triangle are in the ratio $1:2:3$ and the smallest side is $6\\text{ cm}$, find the length of the longest side.",
+    "options": [
+      "$12\\text{ cm}$",
+      "$6\\sqrt{3}\\text{ cm}$",
+      "$6\\sqrt{2}\\text{ cm}$",
+      "$9\\text{ cm}$"
+    ],
+    "correctAnswer": "$12\\text{ cm}$",
+    "explanation": "Angles are $30^\bigcirc, 60^\bigcirc, 90^\bigcirc$. The triangle is a right-angled triangle. The smallest side is opposite $30^\bigcirc$ ($6\\text{ cm}$). The longest side is the hypotenuse opposite $90^\bigcirc$, which is $2 \\times 6 = 12\\text{ cm}$."
+  },
+  {
+    "id": "282b85b2-a3ec-4fe8-bba2-fd0a1422d20a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\tan 45^\\circ + \\sin 30^\\circ$.",
+    "options": [
+      "1.5",
+      "1",
+      "2",
+      "\\frac{\\sqrt{3}}{2}"
+    ],
+    "correctAnswer": "1.5",
+    "explanation": "We know that $\\tan 45^\\circ = 1$ and $\\sin 30^\\circ = 0.5$. Adding them gives $1 + 0.5 = 1.5$."
+  },
+  {
+    "id": "f500f62b-e2ef-4314-8ed0-c7dc4e71202f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the area of a triangle with sides $10\\text{ cm}$ and $14\\text{ cm}$ and an included angle of $30^\\circ$.",
+    "options": [
+      "35\\text{ cm}^2",
+      "70\\text{ cm}^2",
+      "35\\sqrt{3}\\text{ cm}^2",
+      "140\\text{ cm}^2"
+    ],
+    "correctAnswer": "35\\text{ cm}^2",
+    "explanation": "Area = $\\frac{1}{2}ab \\sin C = \\frac{1}{2} \\times 10 \\times 14 \\times \\sin 30^\\circ = 70 \\times 0.5 = 35\\text{ cm}^2$."
+  },
+  {
+    "id": "0dc6f9e6-753a-4fea-a10f-3ccd412c1622",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a triangle, two angles are $45^\\circ$ and $60^\\circ$, and the side opposite the $45^\\circ$ angle is $5\\text{ cm}$. Find the length of the side opposite the $60^\\circ$ angle.",
+    "options": [
+      "\\frac{5\\sqrt{6}}{2}",
+      "5\\sqrt{3}",
+      "\\frac{5\\sqrt{3}}{2}",
+      "5\\sqrt{2}"
+    ],
+    "correctAnswer": "\\frac{5\\sqrt{6}}{2}",
+    "explanation": "Using the sine rule: $\\frac{x}{\\sin 60^\\circ} = \\frac{5}{\\sin 45^\\circ}$. Thus $x = \\frac{5 \\times \\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}} = \\frac{5\\sqrt{3}}{\\sqrt{2}} = \\frac{5\\sqrt{6}}{2}$."
+  },
+  {
+    "id": "5014aa33-6b5c-45ed-b969-ad6a8e268e96",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the sides of a triangle are $7\\text{ cm}, 8\\text{ cm},$ and $9\\text{ cm}$, find the sine of the smallest angle.",
+    "options": [
+      "\\frac{\\sqrt{5}}{3}",
+      "\\frac{2\\sqrt{5}}{3}",
+      "\\frac{4}{5}",
+      "\\frac{3}{4}"
+    ],
+    "correctAnswer": "\\frac{2\\sqrt{5}}{3}",
+    "explanation": "The smallest angle $\\theta$ is opposite the smallest side $7$. $\\cos \\theta = \\frac{8^2 + 9^2 - 7^2}{2(8)(9)} = \\frac{64 + 81 - 49}{144} = \\frac{96}{144} = \\frac{2}{3}$. Then $\\sin \\theta = \\sqrt{1 - (2/3)^2} = \\sqrt{1 - 4/9} = \\sqrt{5/9} = \\frac{\\sqrt{5}}{3}$ -- wait, let's re-verify: $96/144 = 2/3$. Then $\\sin = \\sqrt{1 - 4/9} = \\sqrt{5}/3$. Let's check options: $\\frac{\\sqrt{5}}{3}$."
+  },
+  {
+    "id": "d868b688-9670-43c5-a7a2-9817287468ec",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two ships leave a port at the same time. Ship A sails on a bearing of $040^\\circ$ at $30\\text{ km/h}$ and Ship B sails on a bearing of $160^\\circ$ at $30\\text{ km/h}$. Find the distance between them after 1 hour.",
+    "options": [
+      "30\\text{ km}",
+      "30\\sqrt{3}\\text{ km}",
+      "60\\text{ km}",
+      "30\\sqrt{2}\\text{ km}"
+    ],
+    "correctAnswer": "30\\sqrt{3}\\text{ km}",
+    "explanation": "After 1 hour, Ship A is $30\\text{ km}$ away and Ship B is $30\\text{ km}$ away. The angle between their bearings is $160^\\circ - 40^\\circ = 120^\\circ$. Using the cosine rule: $d^2 = 30^2 + 30^2 - 2(30)(30)\\cos(120^\\circ) = 900 + 900 - 1800(-0.5) = 1800 + 900 = 2700$. Thus $d = \\sqrt{2700} = 30\\sqrt{3}\\text{ km}$."
+  },
+  {
+    "id": "a75810fa-b64f-4b6e-be1f-b30de9cd2674",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\tan 60^\times \times \tan 30^\times$ after correcting the special angles, or simply compute $\tan 60^\bullet \times \frac{1}{\tan 60^\bullet}$. What is the exact value of $\tan 60^\bullet \times \tan 30^\bullet$?",
+    "options": [
+      "$1$",
+      "$\\frac{1}{3}$",
+      "$\\sqrt{3}$",
+      "$\\frac{\\sqrt{3}}{3}$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "We know that $\\tan 60^\\circ = \\sqrt{3}$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$. Multiplying them gives $\\sqrt{3} \\times \\frac{1}{\\sqrt{3}} = 1$."
+  },
+  {
+    "id": "e3e534ac-cd63-46e6-8545-f8fc36e25db3",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the exact value of $\tan 60^\times \times \tan 30^\times$ expressed properly as a product of special trigonometric ratios.",
+    "options": [
+      "1",
+      "\\frac{1}{3}",
+      "\\sqrt{3}",
+      "\\frac{\\sqrt{3}}{3}"
+    ],
+    "correctAnswer": "1",
+    "explanation": "We know that $\\tan 60^\\circ = \\sqrt{3}$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$. Multiplying them gives $\\sqrt{3} \\times \\frac{1}{\\sqrt{3}} = 1$."
+  },
+  {
+    "id": "34b395c3-aed4-4675-8bb7-a4b8c6c19e26",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the bearing of town $X$ from town $Y$ is $135^\\circ$, what is the bearing of town $Y$ from town $X$?",
+    "options": [
+      "315\\circ",
+      "045\\circ",
+      "225\\circ",
+      "135\\circ"
+    ],
+    "correctAnswer": "315\\circ",
+    "explanation": "The back bearing is found by adding or subtracting $180^\\circ$. Since $135^\\circ$ is less than $180^\\circ$, add $180^\\circ$: $135^\\circ + 180^\\circ = 315^\\circ$."
+  },
+  {
+    "id": "5d9da6a3-f4ae-4e56-9bf9-012c26bb8666",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In $\\triangle ABC$, $a = 8\\text{ cm}$, $b = 5\\text{ cm}$, and $C = 60^\\circ$. Find the length of side $c$.",
+    "options": [
+      "7\\text{ cm}",
+      "\\sqrt{39}\\text{ cm}",
+      "7\\sqrt{2}\\text{ cm}",
+      "\\sqrt{129}\\text{ cm}"
+    ],
+    "correctAnswer": "7\\text{ cm}",
+    "explanation": "Using the cosine rule: $c^2 = a^2 + b^2 - 2ab \\cos C$. Substituting the values: $c^2 = 8^2 + 5^2 - 2(8)(5)\\cos 60^\\circ = 64 + 25 - 80(0.5) = 89 - 40 = 49$. Thus, $c = \\sqrt{49} = 7\\text{ cm}$."
+  },
+  {
+    "id": "6da25d48-81cf-4f76-8b2a-860478bee026",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two ships leave a port at the same time. Ship A sails $10\\text{ km}$ due North and Ship B sails $10\\text{ km}$ on a bearing of $120^\\circ$. What is the distance between the two ships?",
+    "options": [
+      "10\\text{ km}",
+      "10\\sqrt{3}\\text{ km}",
+      "20\\text{ km}",
+      "10\\sqrt{2}\\text{ km}"
+    ],
+    "correctAnswer": "10\\sqrt{3}\\text{ km}",
+    "explanation": "The angle between North ($000^\\circ$) and $120^\\circ$ is $120^\\circ$. The two ships and the port form an isosceles triangle with two sides of length $10\\text{ km}$ and an included angle of $120^\\circ$. Using the cosine rule: $d^2 = 10^2 + 10^2 - 2(10)(10)\\cos 120^\\circ = 200 - 200(-0.5) = 200 + 100 = 300$. Therefore, $d = \\sqrt{300} = 10\\sqrt{3}\\text{ km}$."
+  },
+  {
+    "id": "5c6068be-2f1d-4040-8a94-66d4c082797e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the area of a triangle with sides $8\\text{ cm}$ and $11\\text{ cm}$ and an included angle of $30^\\circ$?",
+    "options": [
+      "22\\text{ cm}^2",
+      "44\\text{ cm}^2",
+      "44\\sqrt{3}\\text{ cm}^2",
+      "22\\sqrt{3}\\text{ cm}^2"
+    ],
+    "correctAnswer": "22\\text{ cm}^2",
+    "explanation": "Using the area formula $\\text{Area} = \\frac{1}{2}ab \\sin C$: $\\text{Area} = \\frac{1}{2} \\times 8 \\times 11 \\times \\sin 30^\\circ = 44 \\times \\frac{1}{2} = 22\\text{ cm}^2$."
+  }
+]

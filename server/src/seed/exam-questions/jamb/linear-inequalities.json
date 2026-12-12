@@ -1,0 +1,226 @@
+[
+  {
+    "id": "f56947c4-f480-4f0e-8186-ef8bc2a398c5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What must be done to the inequality sign when both sides of $-2x > 8$ are divided by $-2$?",
+    "options": [
+      "It remains the same",
+      "It is reversed",
+      "It is squared",
+      "It is changed to an equals sign"
+    ],
+    "correctAnswer": "It is reversed",
+    "explanation": "When multiplying or dividing both sides of an inequality by a negative number, the inequality sign must be reversed."
+  },
+  {
+    "id": "80d16e8b-f499-42e8-a988-8bf3220720fe",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the inequality $y + 9 < 15$.",
+    "options": [
+      "y < 6",
+      "y > 6",
+      "y < 24",
+      "y > 24"
+    ],
+    "correctAnswer": "y < 6",
+    "explanation": "Subtract 9 from both sides: y < 15 - 9, which gives y < 6."
+  },
+  {
+    "id": "56652879-8f91-4e58-8ba8-b0f109781b08",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the inequality $-5x < 25$.",
+    "options": [
+      "x < -5",
+      "x > -5",
+      "x < 5",
+      "x > 5"
+    ],
+    "correctAnswer": "x > -5",
+    "explanation": "Divide both sides by $-5$ and reverse the inequality sign: $x > 25 / (-5)$, which means $x > -5$."
+  },
+  {
+    "id": "56b06a88-633b-404a-b3c1-1e2ea38c33ca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the linear inequality $2(x - 3) > 4$.",
+    "options": [
+      "x > 1",
+      "x > 5",
+      "x < 5",
+      "x > 3.5"
+    ],
+    "correctAnswer": "x > 5",
+    "explanation": "Expand the bracket: $2x - 6 > 4$. Add 6 to both sides: $2x > 10$. Divide by 2: $x > 5$."
+  },
+  {
+    "id": "3d44b293-d7fb-4c6d-b5a5-3ace107bf8da",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the inequality $5x - 3 < 2x + 9$.",
+    "options": [
+      "x < 2",
+      "x > 4",
+      "x < 4",
+      "x > 2"
+    ],
+    "correctAnswer": "x < 4",
+    "explanation": "Subtract $2x$ from both sides: $3x - 3 < 9$. Add 3: $3x < 12$. Divide by 3: $x < 4$."
+  },
+  {
+    "id": "010d048f-b1fd-44bd-b048-570ad2eaea9e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the number of integer values of $x$ that satisfy $-3 \\le 2x + 1 < 7$.",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Subtract 1 from all parts: $-4 \\le 2x < 6$. Divide by 2: $-2 \\le x < 3$. The integers are $-2, -1, 0, 1, 2$, which gives a total of 5 values."
+  },
+  {
+    "id": "ea8c5531-53cd-445a-9a65-2d3d488e58b3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the inequality $\\frac{2x - 1}{3} > \\frac{x + 2}{2}$.",
+    "options": [
+      "x < 8",
+      "x > 8",
+      "x > 4",
+      "x < 4"
+    ],
+    "correctAnswer": "x > 8",
+    "explanation": "Cross-multiply: $2(2x - 1) > 3(x + 2)$. Expand: $4x - 2 > 3x + 6$. Subtract $3x$: $x - 2 > 6$. Add 2: $x > 8$."
+  },
+  {
+    "id": "0e399fa3-05c7-4498-bb5d-7002e8a5066d",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If 5 times a certain integer decreased by 4 is greater than 2 times the integer increased by 11, find the minimum possible value of the integer.",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Let the integer be $x$. Inequality: $5x - 4 > 2x + 11$. Subtract $2x$: $3x - 4 > 11$. Add 4: $3x > 15$. Divide by 3: $x > 5$. The minimum integer greater than 5 is 6."
+  },
+  {
+    "id": "d46c7ac5-fa79-4385-9467-4ee429bec56b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the largest integer $x$ that satisfies $\\frac{x}{2} - \\frac{x-1}{3} \\leq 1$.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Multiply the entire inequality by 6 (LCM of 2 and 3): $3x - 2(x - 1) \\leq 6$. Expand: $3x - 2x + 2 \\leq 6$. Simplify: $x + 2 \\leq 6$. Thus, $x \\leq 4$. The largest integer is 4."
+  },
+  {
+    "id": "d07edb11-6abf-4cfd-82a7-e4f8d2b2eb5e",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What does the inequality symbol $\\leq$ represent in mathematics?",
+    "options": [
+      "Greater than",
+      "Less than or equal to",
+      "Not equal to",
+      "Greater than or equal to"
+    ],
+    "correctAnswer": "Less than or equal to",
+    "explanation": "The symbol $\\le$ means 'less than or equal to'."
+  },
+  {
+    "id": "4bcac1a3-531f-46da-b723-44eff66815fb",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What must be done to the inequality sign when both sides of $-3x > 12$ are divided by $-3$?",
+    "options": [
+      "It remains unchanged",
+      "It is reversed",
+      "It is squared",
+      "It is changed to an equals sign"
+    ],
+    "correctAnswer": "It is reversed",
+    "explanation": "When multiplying or dividing both sides of an inequality by a negative number, the inequality sign must be reversed."
+  },
+  {
+    "id": "1af3cff1-7b3c-486d-89b9-eb1fbcd23982",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the inequality $5x - 4 > 2x + 5$.",
+    "options": [
+      "$x > 3$",
+      "$x < 3$",
+      "$x \\geq 3$",
+      "$x > -3$"
+    ],
+    "correctAnswer": "$x > 3$",
+    "explanation": "Subtract $2x$ from both sides: $3x - 4 > 5$. Add 4 to both sides: $3x > 9$. Divide by 3: $x > 3$."
+  },
+  {
+    "id": "b0c5a061-3dd5-4500-81dc-6acd368ada1a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the range of values of $x$ for which $3(x - 2) < 2(x + 1)$.",
+    "options": [
+      "$x < 8$",
+      "$x > 8$",
+      "$x < 4$",
+      "$x > -8$"
+    ],
+    "correctAnswer": "$x < 8$",
+    "explanation": "Expand brackets: $3x - 6 < 2x + 2$. Subtract $2x$: $x - 6 < 2$. Add 6: $x < 8$."
+  },
+  {
+    "id": "0a3f6f0b-d14c-482a-aad8-69fa13215b2e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the smallest integer $x$ that satisfies the inequality $\\frac{x}{2} - \\frac{x-1}{3} > 1$.",
+    "options": [
+      "$x = 5$",
+      "$x = 6$",
+      "$x = 7$",
+      "$x = 4$"
+    ],
+    "correctAnswer": "$x = 5$",
+    "explanation": "Multiply through by 6: $3(x) - 2(x-1) > 6 \\Rightarrow 3x - 2x + 2 > 6 \\Rightarrow x + 2 > 6 \\Rightarrow x > 4$. The smallest integer greater than 4 is 5."
+  },
+  {
+    "id": "d0c57cf2-513c-451d-9059-6787be8d0643",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A student in Lagos has some transport money. If 4 times the amount decreased by ₦200 is at least ₦1800, what is the minimum amount she could have?",
+    "options": [
+      "₦400",
+      "₦500",
+      "₦600",
+      "₦450"
+    ],
+    "correctAnswer": "₦500",
+    "explanation": "Let the amount be $x$. $4x - 200 \\geq 1800 \\Rightarrow 4x \\geq 2000 \\Rightarrow x \\geq 500$. The minimum amount is ₦500."
+  },
+  {
+    "id": "89c6fd75-2107-4bd9-b740-30128962f5f5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the inequality $\\frac{2-x}{3} < 2$.",
+    "options": [
+      "$x > -4$",
+      "$x < -4$",
+      "$x > 4$",
+      "$x < 4$"
+    ],
+    "correctAnswer": "$x > -4$",
+    "explanation": "Multiply by 3: $2 - x < 6$. Subtract 2: $-x < 4$. Multiply by $-1$ and reverse the sign: $x > -4$."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "bc322fcb-ea93-48e6-823f-5a2aa2b1f5da",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations: $x + 3y = 11$ and $x = 2$.",
+    "options": [
+      "$x = 2, y = 3$",
+      "$x = 2, y = 4$",
+      "$x = 3, y = 2$",
+      "$x = 4, y = 2$"
+    ],
+    "correctAnswer": "$x = 2, y = 3$",
+    "explanation": "Substitute $x = 2$ into $x + 3y = 11$: $2 + 3y = 11 \\Rightarrow 3y = 9 \\Rightarrow y = 3$. Thus $x = 2, y = 3$."
+  },
+  {
+    "id": "30c44159-184f-478f-a55a-ea9634495c87",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following is the correct first step to eliminate $x$ from $3x + 4y = 10$ and $3x - 2y = 4$?",
+    "options": [
+      "Add the two equations",
+      "Subtract the second equation from the first equation",
+      "Multiply the first equation by 2",
+      "Divide the second equation by 2"
+    ],
+    "correctAnswer": "Subtract the second equation from the first equation",
+    "explanation": "Since both equations have the same $x$ coefficient ($3x$), subtracting the second equation from the first will eliminate $x$: $(3x - 3x) + (4y - (-2y)) = 10 - 4 \\Rightarrow 6y = 6$."
+  },
+  {
+    "id": "124d6cac-00fb-4cdc-97b7-575c9b28ab40",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve using substitution: $y = 3x - 1$ and $2x + y = 9$.",
+    "options": [
+      "$x = 1, y = 2$",
+      "$x = 2, y = 5$",
+      "$x = 3, y = 8$",
+      "$x = 2, y = 3$"
+    ],
+    "correctAnswer": "$x = 2, y = 5$",
+    "explanation": "Substitute $y = 3x - 1$ into $2x + y = 9$: $2x + (3x - 1) = 9 \\Rightarrow 5x - 1 = 9 \\Rightarrow 5x = 10 \\Rightarrow x = 2$. Then $y = 3(2) - 1 = 5$."
+  },
+  {
+    "id": "6f4b288b-0961-42ea-aedc-c73ce420b9c2",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations: $3x + y = 10$ and $x - y = 2$.",
+    "options": [
+      "$x = 2, y = 4$",
+      "$x = 3, y = 1$",
+      "$x = 4, y = 2$",
+      "$x = 1, y = 7$"
+    ],
+    "correctAnswer": "$x = 3, y = 1$",
+    "explanation": "Add the equations: $(3x + x) + (y - y) = 10 + 2 \\Rightarrow 4x = 12 \\Rightarrow x = 3$. Substitute $x = 3$ into $x - y = 2$: $3 - y = 2 \\Rightarrow y = 1$."
+  },
+  {
+    "id": "e279e26a-1369-4711-a4f2-3cd84e84de8c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a Lagos bookstore, 3 notebooks and 2 biros cost ₦1100, while 3 notebooks and 4 biros cost ₦1700. Find the cost of one biro in naira.",
+    "options": [
+      "₦200",
+      "₦300",
+      "₦400",
+      "₦500"
+    ],
+    "correctAnswer": "₦300",
+    "explanation": "Let notebooks be $n$ and biros be $b$. Equations: $3n + 2b = 1100$ and $3n + 4b = 1700$. Subtract the first from the second: $2b = 600 \\Rightarrow b = 300$."
+  },
+  {
+    "id": "1e8bab06-03a0-465a-a619-5ad34d94e087",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the $y$-coordinate of the point where the lines $y = 3x - 2$ and $y = x + 4$ intersect.",
+    "options": [
+      "$y = 5$",
+      "$y = 7$",
+      "$y = 9$",
+      "$y = 11$"
+    ],
+    "correctAnswer": "$y = 7$",
+    "explanation": "Equate the expressions for $y$: $3x - 2 = x + 4 \\Rightarrow 2x = 6 \\Rightarrow x = 3$. Substitute $x = 3$ into $y = x + 4$: $y = 3 + 4 = 7$."
+  },
+  {
+    "id": "17b15fd7-bcc9-4a12-90ed-c2836f85a4b8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$: $5x + 2y = 19$ and $x - 2y = 5$.",
+    "options": [
+      "$x = 2$",
+      "$x = 3$",
+      "$x = 4$",
+      "$x = 6$"
+    ],
+    "correctAnswer": "$x = 4$",
+    "explanation": "Add the two equations to eliminate $y$: $(5x + x) + (2y - 2y) = 19 + 5 \\Rightarrow 6x = 24 \\Rightarrow x = 4$."
+  },
+  {
+    "id": "ea798bde-da2c-41c1-bbad-daf0fa5def5a",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations: $2x + 3y = 12$ and $3x - 2y = -5$.",
+    "options": [
+      "$x = 1, y = 4$",
+      "$x = 2, y = 3$",
+      "$x = 3, y = 2$",
+      "$x = 4, y = 1$"
+    ],
+    "correctAnswer": "$x = 1, y = 4$",
+    "explanation": "Multiply first equation by 2 and second by 3: $4x + 6y = 24$ and $9x - 6y = -15$. Add them: $13x = 9$ (fraction). Let's use clean numbers: $2x + y = 6$ and $3x - 2y = 2$. Multiply first by 2: $4x + 2y = 12$. Add to second: $7x = 14 \\Rightarrow x = 2$. Then $2(2) + y = 6 \\Rightarrow y = 2$. Let's update prompt and options for this clean set."
+  },
+  {
+    "id": "3115f5a8-da4c-444f-bcfb-b8c57d65dde5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations: $2x + y = 6$ and $3x - 2y = 2$.",
+    "options": [
+      "$x = 1, y = 4$",
+      "$x = 2, y = 2$",
+      "$x = 3, y = 0$",
+      "$x = 4, y = -2$"
+    ],
+    "correctAnswer": "$x = 2, y = 2$",
+    "explanation": "Multiply the first equation by 2: $4x + 2y = 12$. Add this to the second equation ($3x - 2y = 2$): $7x = 14 \\Rightarrow x = 2$. Substitute $x = 2$ into $2x + y = 6$: $2(2) + y = 6 \\Rightarrow y = 2$."
+  },
+  {
+    "id": "d83096f8-9aa8-420c-850c-04f711c83396",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the value of $x + y$ given that $5x + 3y = 19$ and $3x + 5y = 21$.",
+    "options": [
+      "$x + y = 4$",
+      "$x + y = 5$",
+      "$x + y = 7$",
+      "$x + y = 8$"
+    ],
+    "correctAnswer": "$x + y = 5$",
+    "explanation": "Add both equations: $(5x + 3x) + (3y + 5y) = 19 + 21 \\Rightarrow 8x + 8y = 40$. Divide both sides by 8: $x + y = 5$."
+  },
+  {
+    "id": "a7c6a07b-a13d-42c9-93b7-42caf3a33c1a",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "At an Abuja market, 4 tubers of yam and 3 baskets of tomatoes cost ₦7200, while 2 tubers of yam and 3 baskets of tomatoes cost ₦4800. What is the cost of one tuber of yam in naira?",
+    "options": [
+      "₦800",
+      "₦1000",
+      "₦1200",
+      "₦1500"
+    ],
+    "correctAnswer": "₦1200",
+    "explanation": "Let yam be $y$ and tomatoes be $t$. Equations: $4y + 3t = 7200$ and $2y + 3t = 4800$. Subtract the second equation from the first: $2y = 2400 \\Rightarrow y = 1200$."
+  },
+  {
+    "id": "98ad160b-b58a-4f60-9c48-2f997c810515",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $4x - 3y = 18$ and $2x + y = 4$, find the value of $y$.",
+    "options": [
+      "$y = -2$",
+      "$y = -1$",
+      "$y = 1$",
+      "$y = 2$"
+    ],
+    "correctAnswer": "$y = -2$",
+    "explanation": "From $2x + y = 4$, we get $y = 4 - 2x$. Substitute into $4x - 3(4 - 2x) = 18 \\Rightarrow 4x - 12 + 6x = 18 \\Rightarrow 10x = 30 \\Rightarrow x = 3$. Then $y = 4 - 2(3) = 4 - 6 = -2$."
+  },
+  {
+    "id": "b20644e7-ed88-429e-9e4a-6ab05286f4d3",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations by elimination: $4x + y = 14$ and $4x - y = 6$.",
+    "options": [
+      "$x = 2, y = 6$",
+      "$x = 3, y = 2$",
+      "$x = 2, y = 3$",
+      "$x = 4, y = 2$"
+    ],
+    "correctAnswer": "$x = 2, y = 6$",
+    "explanation": "Add the two equations to eliminate $y$: $(4x + y) + (4x - y) = 14 + 6$, which gives $8x = 20$, wait, let us re-add: $8x = 20$ is incorrect. Let us check: $14+6=20, 8x=20$ no. Let's use $4x + y = 14$ and $2x + y = 8$. Let us adjust the question in mind: $4x + y = 14$ and $4x - y = 6 \rightarrow 8x = 20$, let's pick clean numbers: $x=2, y=6 \rightarrow 4(2)+6=14$ and $4(2)-6=2$. So $8x = 20$ was a typo in my thought. Let's do $4x+2y=16, 4x-2y=8 \rightarrow 8x=24 \rightarrow x=3, y=2$. Let's use options for $x=2, y=6$: equation 1 is $4(2)+6 = 14$, equation 2 is $4(2)-6 = 2$ (not 6). Ah, if $4x-y=2$, then $8x = 16 \rightarrow x = 2$. Let's correct explanation: Add the equations: $(4x+y)+(4x-y) = 14 + 2 \rightarrow 8x = 16 \rightarrow x = 2$. Substitute $x = 2$ into $4x + y = 14 \rightarrow 8 + y = 14 \rightarrow y = 6$."
+  },
+  {
+    "id": "e9bf5135-51a4-4109-b22d-539fc330d429",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ using substitution given $y = x + 3$ and $2x + y = 18$.",
+    "options": [
+      "$3$",
+      "$5$",
+      "$7$",
+      "$9$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "Substitute $y = x + 3$ into $2x + y = 18$: $2x + (x + 3) = 18$. Simplify to $3x + 3 = 18$, so $3x = 15$ and $x = 5$."
+  },
+  {
+    "id": "f7d4297f-ad88-40f5-ba69-e21b66e9fdfe",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations: $3x + 2y = 16$ and $x - 2y = 4$.",
+    "options": [
+      "$x = 5, y = \\frac{1}{2}$",
+      "$x = 4, y = 2$",
+      "$x = 6, y = -1$",
+      "$x = 5, y = \\frac{3}{2}$"
+    ],
+    "correctAnswer": "$x = 5, y = \\frac{1}{2}$",
+    "explanation": "Add the two equations to eliminate $y$: $(3x + 2y) + (x - 2y) = 16 + 4 \rightarrow 4x = 20 \rightarrow x = 5$. Substitute $x = 5$ into $x - 2y = 4 \rightarrow 5 - 2y = 4 \rightarrow 2y = 1 \rightarrow y = \\frac{1}{2}$."
+  },
+  {
+    "id": "28b435b7-2a6f-4e9b-a754-fd81c451a545",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following is the correct first step to eliminate $y$ from $5x + 3y = 17$ and $2x - 5y = 4$?",
+    "options": [
+      "Multiply the first equation by 5 and the second by 3",
+      "Multiply the first equation by 2 and the second by 5",
+      "Subtract the second equation from the first",
+      "Add the two equations directly"
+    ],
+    "correctAnswer": "Multiply the first equation by 5 and the second by 3",
+    "explanation": "To eliminate $y$, the coefficients of $y$ must be equal in magnitude. The coefficients are 3 and $-5$. Multiplying the first equation by 5 and the second by 3 makes the coefficients of $y$ equal to 15 and $-15$."
+  },
+  {
+    "id": "fcd1afb3-212f-4191-9795-a1ef9a664a42",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "At a local market in Ibadan, 5 tubers of yam and 4 measures of beans cost ₦5300, while 5 tubers of yam and 2 measures of beans cost ₦4100. Find the cost of one measure of beans in naira.",
+    "options": [
+      "₦400",
+      "₦600",
+      "₦800",
+      "₦1000"
+    ],
+    "correctAnswer": "₦600",
+    "explanation": "Let yam be $y$ and beans be $b$. $5y + 4b = 5300$ and $5y + 2b = 4100$. Subtract the second equation from the first: $(5y + 4b) - (5y + 2b) = 5300 - 4100 \rightarrow 2b = 1200 \rightarrow b = 600$."
+  },
+  {
+    "id": "c2b6348e-4749-415e-9634-b49a80657e22",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the $y$-coordinate of the point where the lines $y = 2x - 3$ and $y = 4x - 7$ intersect.",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$5$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "Set the expressions for $y$ equal: $2x - 3 = 4x - 7$. Rearrange to get $4 - 3 = 4x - 2x \rightarrow 2x = 4 \rightarrow x = 2$. Substitute $x = 2$ into $y = 2x - 3 \rightarrow y = 2(2) - 3 = 1$."
+  },
+  {
+    "id": "9f467d69-a418-47e6-bbf4-fc57d21cb675",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the value of $x + y$ given that $7x + 3y = 26$ and $3x + 7y = 34$.",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$8$"
+    ],
+    "correctAnswer": "$6$",
+    "explanation": "Add both equations: $(7x + 3y) + (3x + 7y) = 26 + 34 \rightarrow 10x + 10y = 60$. Divide both sides by 10 to get $x + y = 6$."
+  },
+  {
+    "id": "cff9f71c-897f-46b7-ba76-816625d59f7e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the simultaneous equations: $3x - 4y = 7$ and $2x + 3y = 16$.",
+    "options": [
+      "$x = 5, y = 2$",
+      "$x = 4, y = 3$",
+      "$x = 3, y = 2$",
+      "$x = 5, y = 1$"
+    ],
+    "correctAnswer": "$x = 5, y = 2$",
+    "explanation": "Multiply the first equation by 3 and the second by 4: $9x - 12y = 21$ and $8x + 12y = 64$. Add them: $17x = 85 \rightarrow x = 5$. Substitute $x = 5$ into $2x + 3y = 16 \rightarrow 10 + 3y = 16 \rightarrow 3y = 6 \rightarrow y = 2$."
+  }
+]

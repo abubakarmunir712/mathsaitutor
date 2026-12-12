@@ -1,0 +1,282 @@
+[
+  {
+    "id": "0b8f1af9-fbfa-4fc8-91f3-9d958873f68d",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a right-angled triangle, what is the ratio of the adjacent side to the hypotenuse called?",
+    "options": [
+      "Sine",
+      "Cosine",
+      "Tangent",
+      "Secant"
+    ],
+    "correctAnswer": "Cosine",
+    "explanation": "By definition, the cosine of an angle in a right-angled triangle is the ratio of the adjacent side to the hypotenuse (CAH)."
+  },
+  {
+    "id": "9f0e8598-fcdd-48e2-ae79-a55897cf7d54",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following represents the correct formula for the tangent of an angle $\theta$ in a right-angled triangle?",
+    "options": [
+      "$\\frac{\\text{Adjacent}}{\\text{Hypotenuse}}$",
+      "$\\frac{\\text{Opposite}}{\\text{Hypotenuse}}$",
+      "$\\frac{\\text{Opposite}}{\\text{Adjacent}}$",
+      "$\\frac{\\text{Adjacent}}{\\text{Opposite}}$"
+    ],
+    "correctAnswer": "$\\frac{\\text{Opposite}}{\\text{Adjacent}}$",
+    "explanation": "Using TOA from SOH-CAH-TOA, Tangent is Opposite divided by Adjacent."
+  },
+  {
+    "id": "88bf70b4-43d3-459f-a06a-35e991f330c4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the length of the hypotenuse of a right-angled triangle whose other two sides measure 9 cm and 12 cm?",
+    "options": [
+      "15 cm",
+      "21 cm",
+      "3 cm",
+      "$\\sqrt{63}$ cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Using Pythagoras theorem: $c^2 = 9^2 + 12^2 = 81 + 144 = 225$. Therefore, $c = \\sqrt{225} = 15$ cm."
+  },
+  {
+    "id": "662a4796-49be-48be-98bf-8dfa3f3a1b3f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a right-angled triangle, if $\\sin \\theta = \\frac{7}{25}$ and the hypotenuse is 50 cm, what is the length of the opposite side?",
+    "options": [
+      "7 cm",
+      "14 cm",
+      "25 cm",
+      "50 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "Opposite = Hypotenuse $\\times \\sin \\theta = 50 \\times \\frac{7}{25} = 14$ cm."
+  },
+  {
+    "id": "f0688260-c75a-4012-84f8-894cdc388863",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A ladder leans against a vertical wall in Kano. If the foot of the ladder is 5 meters away from the wall and the ladder reaches a height of 12 meters on the wall, what is the length of the ladder?",
+    "options": [
+      "17 meters",
+      "13 meters",
+      "7 meters",
+      "$\\sqrt{119}$ meters"
+    ],
+    "correctAnswer": "13 meters",
+    "explanation": "By Pythagoras theorem, length $L = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$ meters."
+  },
+  {
+    "id": "2affbc00-e648-4c18-80b2-fd624bf4b1d0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $\\cos \\theta = \\frac{5}{13}$ in a right-angled triangle, what is the value of $\\tan \\theta$?",
+    "options": [
+      "$\\frac{12}{5}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{12}{13}$",
+      "$\\frac{13}{12}$"
+    ],
+    "correctAnswer": "$\\frac{12}{5}$",
+    "explanation": "If $\\cos \\theta = \\frac{5}{13}$, the adjacent is 5 and hypotenuse is 13. By Pythagoras, opposite is $\\sqrt{13^2 - 5^2} = 12$. Thus $\\tan \\theta = \\frac{\\text{Opposite}}{\\text{Adjacent}} = \\frac{12}{5}$."
+  },
+  {
+    "id": "593a6032-677d-4da4-b6fb-34f63283dffe",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A security guard at a gate in Abuja looks up at the top of a security light pole at an angle of elevation of $45^\\circ$. If he is standing 8 meters away from the base of the pole, how tall is the pole?",
+    "options": [
+      "4 meters",
+      "8 meters",
+      "$8\\sqrt{2}$ meters",
+      "16 meters"
+    ],
+    "correctAnswer": "8 meters",
+    "explanation": "Height = Distance $\\times \\tan(45^\\circ) = 8 \\times 1 = 8$ meters."
+  },
+  {
+    "id": "5f463424-e572-4c1d-9e2b-c0e77fd144e5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a right-angled triangle, the side adjacent to angle $\\theta$ is 6 cm and the hypotenuse is 12 cm. What is the angle $\\theta$?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "$\\cos \\theta = \\frac{\\text{Adjacent}}{\\text{Hypotenuse}} = \\frac{6}{12} = \\frac{1}{2}$. The angle whose cosine is $\\frac{1}{2}$ is $60^\\circ$."
+  },
+  {
+    "id": "4bee9ab5-bbdc-4bf2-968b-f8a6715ddca1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate the length of the third side of a right-angled triangle where the hypotenuse is 25 cm and one leg is 20 cm.",
+    "options": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "$\\sqrt{1025}$ cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Using Pythagoras theorem, leg = $\\sqrt{25^2 - 20^2} = \\sqrt{625 - 400} = \\sqrt{225} = 15$ cm."
+  },
+  {
+    "id": "08ad2992-d02f-4d21-b646-21b839f0e087",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "An airplane flying level at a certain height over Kaduna observes a runway beacon at an angle of depression of $30^\\circ$. If the straight-line distance from the airplane to the beacon is 200 meters, find the height of the airplane.",
+    "options": [
+      "100 meters",
+      "$100\\sqrt{3}$ meters",
+      "200 meters",
+      "$\\frac{200\\sqrt{3}}{3}$ meters"
+    ],
+    "correctAnswer": "100 meters",
+    "explanation": "Height = Hypotenuse $\\times \\sin(30^\\circ) = 200 \\times \\frac{1}{2} = 100$ meters."
+  },
+  {
+    "id": "d7dcf96e-7c5b-4f5d-8680-3b135c4fee59",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\tan \\theta = \\frac{8}{15}$, what is the value of $\\sin \\theta + \\cos \\theta$?",
+    "options": [
+      "$\\frac{23}{17}$",
+      "$\\frac{7}{17}$",
+      "$\\frac{23}{15}$",
+      "$\\frac{8}{17}$"
+    ],
+    "correctAnswer": "$\\frac{23}{17}$",
+    "explanation": "Opposite = 8, Adjacent = 15. Hypotenuse = $\\sqrt{8^2 + 15^2} = 17$. Thus $\\sin \\theta = \\frac{8}{17}$ and $\\cos \\theta = \\frac{15}{17}$. Their sum is $\\frac{23}{17}$."
+  },
+  {
+    "id": "625a33bc-ab8c-4976-bda9-0a32d259cc00",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A ladder 10 meters long rests against a vertical wall. If the angle the ladder makes with the ground is $60^\\circ$, how far is the base of the ladder from the wall?",
+    "options": [
+      "5 meters",
+      "$5\\sqrt{3}$ meters",
+      "10 meters",
+      "$10\\sqrt{3}$ meters"
+    ],
+    "correctAnswer": "5 meters",
+    "explanation": "Adjacent = Hypotenuse $\\times \\cos(60^\\circ) = 10 \\times \\frac{1}{2} = 5$ meters."
+  },
+  {
+    "id": "737367d1-6abe-464f-9f2b-2fcd8c1508ea",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "From the top of a cliff 50 meters high, the angle of depression of a boat out at sea is $30^\\circ$. Find the distance of the boat from the base of the cliff.",
+    "options": [
+      "$50\\sqrt{3}$ meters",
+      "$\\frac{50\\sqrt{3}}{3}$ meters",
+      "100 meters",
+      "$25\\sqrt{3}$ meters"
+    ],
+    "correctAnswer": "$50\\sqrt{3}$ meters",
+    "explanation": "$\\tan(30^\\circ) = \\frac{\\text{Opposite}}{\\text{Adjacent}} = \\frac{50}{d}$. Therefore, $d = \\frac{50}{\\tan(30^\\circ)} = \\frac{50}{1/\\sqrt{3}} = 50\\sqrt{3}$ meters."
+  },
+  {
+    "id": "4b8f364a-602a-409a-9eba-1d01923cf452",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A boy walks 6 km due West and then 8 km due North. He then takes a direct path back to his starting point. What is the total distance of this triangular journey?",
+    "options": [
+      "14 km",
+      "20 km",
+      "24 km",
+      "10 km"
+    ],
+    "correctAnswer": "24 km",
+    "explanation": "The direct path (hypotenuse) is $\\sqrt{6^2 + 8^2} = 10$ km. Total distance = $6 + 8 + 10 = 24$ km."
+  },
+  {
+    "id": "eca1aa25-5b00-48c2-9a8f-7b67d75a219c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which trigonometric ratio represents the adjacent side divided by the hypotenuse?",
+    "options": [
+      "Sine",
+      "Cosine",
+      "Tangent",
+      "Cosecant"
+    ],
+    "correctAnswer": "Cosine",
+    "explanation": "By definition, the cosine of an angle in a right-angled triangle is the ratio of the length of the adjacent side to the length of the hypotenuse (CAH)."
+  },
+  {
+    "id": "37760bdf-5640-4886-9ff3-9cea1a119b50",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a right-angled triangle, if the two legs forming the right angle are 7 cm and 24 cm, what is the length of the hypotenuse?",
+    "options": [
+      "25 cm",
+      "31 cm",
+      "26 cm",
+      "23 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Using Pythagoras' theorem: $c^2 = a^2 + b^2 = 7^2 + 24^2 = 49 + 576 = 625$. Therefore, $c = \\sqrt{625} = 25$ cm."
+  },
+  {
+    "id": "48c2cfc6-d854-4ec9-95a0-6820fcc9a2bb",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $\\sin \\theta = \\frac{3}{5}$ in a right-angled triangle, what is the value of $\\cos \\theta$?",
+    "options": [
+      "\\frac{4}{5}",
+      "\\frac{5}{3}",
+      "\\frac{3}{4}",
+      "\\frac{5}{4}"
+    ],
+    "correctAnswer": "\\frac{4}{5}",
+    "explanation": "Since $\\sin \\theta = \\text{Opp} / \\text{Hyp} = 3/5$, the opposite side is 3 and hypotenuse is 5. By Pythagoras' theorem, the adjacent side is $\\sqrt{5^2 - 3^2} = \\sqrt{16} = 4$. Thus, $\\cos \\theta = \\text{Adj} / \\text{Hyp} = 4/5$."
+  },
+  {
+    "id": "c583adf0-91a7-4238-b66b-65782d7a20bc",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A pole stands vertically on level ground in Port Harcourt. A wire is attached to the top of the pole and anchored to the ground 6 meters away from the base. If the wire makes an angle of $60^\\circ$ with the ground, what is the height of the pole?",
+    "options": [
+      "$6\\sqrt{3}$ meters",
+      "$3\\sqrt{3}$ meters",
+      "$12$ meters",
+      "$6$ meters"
+    ],
+    "correctAnswer": "$6\\sqrt{3}$ meters",
+    "explanation": "Using tangent: $\\tan(60^\\circ) = \\frac{\\text{Height}}{6}$. Since $\\tan(60^\\circ) = \\sqrt{3}$, the height is $6 \\times \\sqrt{3} = 6\\sqrt{3}$ meters."
+  },
+  {
+    "id": "26696d71-c7d8-440d-be47-fcffddeeba82",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\tan \\theta = \\frac{15}{8}$ where $\\theta$ is an acute angle, what is the exact value of $\\sin \\theta + \\cos \\theta$?",
+    "options": [
+      "\\frac{23}{17}",
+      "\\frac{7}{17}",
+      "\\frac{23}{8}",
+      "\\frac{17}{23}"
+    ],
+    "correctAnswer": "\\frac{23}{17}",
+    "explanation": "Opposite = 15, Adjacent = 8. Hypotenuse = $\\sqrt{15^2 + 8^2} = \\sqrt{225 + 64} = \\sqrt{289} = 17$. Then $\\sin \\theta = 15/17$ and $\\cos \\theta = 8/17$. Sum = $15/17 + 8/17 = 23/17$."
+  },
+  {
+    "id": "e12e2f0a-60a6-4250-89fa-debd126445ee",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "From the top of a tower in Abuja, the angle of depression of a delivery bike on the street is $30^\\circ$. If the bike is 30 meters away from the base of the tower, find the height of the tower.",
+    "options": [
+      "$10\\sqrt{3}$ meters",
+      "$15\\sqrt{3}$ meters",
+      "$30\\sqrt{3}$ meters",
+      "$15$ meters"
+    ],
+    "correctAnswer": "$10\\sqrt{3}$ meters",
+    "explanation": "The angle of elevation from the bike to the top of the tower is also $30^\\circ$. Let height be $h$. Then $\\tan(30^\\circ) = \\frac{h}{30}$. Since $\\tan(30^\\circ) = \\frac{1}{\\sqrt{3}}$, $h = \\frac{30}{\\sqrt{3}} = \\frac{30\\sqrt{3}}{3} = 10\\sqrt{3}$ meters."
+  }
+]

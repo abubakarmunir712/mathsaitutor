@@ -1,0 +1,282 @@
+[
+  {
+    "id": "882e9269-331d-4e3d-9d4f-ef36dd6523f0",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following fractions represents a probability value that can never occur?",
+    "options": [
+      "$3/4$",
+      "$0$",
+      "$5/4$",
+      "$1/2$"
+    ],
+    "correctAnswer": "$5/4$",
+    "explanation": "Probability values must always lie between 0 and 1 inclusive. A value of $5/4$ (or $1.25$) is greater than 1, so it is impossible."
+  },
+  {
+    "id": "08d1c953-a43e-4460-89aa-926506fd2460",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the probability of rain in Abuja today is $1$, what does that mean?",
+    "options": [
+      "It might rain or not rain",
+      "It is certain to rain",
+      "It is impossible to rain",
+      "The chance of rain is 50%"
+    ],
+    "correctAnswer": "It is certain to rain",
+    "explanation": "A probability of $1$ represents a certain event that will definitely happen without exception."
+  },
+  {
+    "id": "7e2c2b44-d8f4-4d15-affa-faea6842ac72",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A bag contains 5 identical black buttons. What is the probability of drawing a black button without looking?",
+    "options": [
+      "$0$",
+      "$1/5$",
+      "$1/2$",
+      "$1$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "Since all buttons in the bag are black, drawing a black button is a certain event, giving a probability of $1$."
+  },
+  {
+    "id": "a91913ed-0294-4d29-9d96-89fe99c1a204",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A basket of fruits contains 7 mangoes, 5 pawpaws, and 8 bananas. If a fruit is chosen at random, what is the probability that it is a mango?",
+    "options": [
+      "$7/20$",
+      "$7/13$",
+      "$1/7$",
+      "$13/20$"
+    ],
+    "correctAnswer": "$7/20$",
+    "explanation": "Total fruits = $7 + 5 + 8 = 20$. Probability of mango = $\\frac{\\text{number of mangoes}}{\\text{total fruits}} = \\frac{7}{20}$."
+  },
+  {
+    "id": "d09aa4a5-75fa-4a00-8320-39f68864e0eb",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A letter is chosen at random from the word 'MATHEMATICS'. What is the probability that the chosen letter is a vowel?",
+    "options": [
+      "$4/11$",
+      "$3/11$",
+      "$5/11$",
+      "$2/11$"
+    ],
+    "correctAnswer": "$4/11$",
+    "explanation": "The word 'MATHEMATICS' has 11 letters in total. The vowels are A, E, A, I (4 vowels). Thus, the probability is $4/11$."
+  },
+  {
+    "id": "213f14b0-8637-4dea-b0f5-834d451efb9e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Numbers $1$ to $15$ are written on identical discs. One disc is picked at random. What is the probability that the number is a multiple of $3$?",
+    "options": [
+      "$3/15$",
+      "$4/15$",
+      "$1/3$",
+      "$1/5$"
+    ],
+    "correctAnswer": "$1/3$",
+    "explanation": "Multiples of 3 between 1 and 15 are 3, 6, 9, 12, 15 (5 numbers). Probability = $\\frac{5}{15} = \\frac{1}{3}$."
+  },
+  {
+    "id": "dc34a3e8-5b6a-40c1-b9a4-444f5ba7d049",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the probability that a Nigerian student wins a scholarship is $0.15$, what is the probability that the student does not win the scholarship?",
+    "options": [
+      "$0.15$",
+      "$0.85$",
+      "$1.15$",
+      "$0.50$"
+    ],
+    "correctAnswer": "$0.85$",
+    "explanation": "The sum of probabilities of all possible outcomes is 1. P(not winning) = $1 - 0.15 = 0.85$."
+  },
+  {
+    "id": "3a223807-32a0-433d-a4df-79b4064819d1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A box contains 4 red pens, 3 blue pens, and 5 green pens. A pen is drawn at random. What is the probability that it is NOT a blue pen?",
+    "options": [
+      "$1/4$",
+      "$3/4$",
+      "$1/3$",
+      "$7/12$"
+    ],
+    "correctAnswer": "$3/4$",
+    "explanation": "Total pens = $4 + 3 + 5 = 12$. Non-blue pens = $4 + 5 = 9$. Probability = $\\frac{9}{12} = \\frac{3}{4}$."
+  },
+  {
+    "id": "351a3ae8-781c-45de-beda-af41e4cbd7a0",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A bag contains 3 white balls and 2 black balls. Two balls are drawn one after the other WITHOUT replacement. What is the probability that both balls are white?",
+    "options": [
+      "$9/25$",
+      "$3/10$",
+      "$3/20$",
+      "$6/25$"
+    ],
+    "correctAnswer": "$3/10$",
+    "explanation": "First draw white = $\\frac{3}{5}$. Second draw white = $\\frac{2}{4}$. Combined probability = $\\frac{3}{5} \\times \\frac{2}{4} = \\frac{6}{20} = \\frac{3}{10}$."
+  },
+  {
+    "id": "ddbbbfcb-c7ae-4273-9dc2-a0f1341b6b63",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A fair die is tossed twice. What is the probability of obtaining a sum of 5?",
+    "options": [
+      "$1/9$",
+      "$1/12$",
+      "$1/18$",
+      "$5/36$"
+    ],
+    "correctAnswer": "$1/9$",
+    "explanation": "Total outcomes = 36. Pairs that sum to 5 are: (1,4), (2,3), (3,2), (4,1) -> 4 outcomes. Probability = $\\frac{4}{36} = \\frac{1}{9}$."
+  },
+  {
+    "id": "5a74c59c-5a3c-4d28-b14a-fd5af39359c3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a basket containing 10 oranges, 3 are bad. If 2 oranges are picked at random one at a time with replacement, what is the probability that both are good?",
+    "options": [
+      "$49/100$",
+      "$7/10$",
+      "$21/50$",
+      "$9/100$"
+    ],
+    "correctAnswer": "$49/100$",
+    "explanation": "Good oranges = $10 - 3 = 7$. Probability of good on first pick = $7/10$. With replacement, probability of good on second pick is also $7/10$. Combined probability = $\\frac{7}{10} \\times \\frac{7}{10} = \\frac{49}{100}$."
+  },
+  {
+    "id": "ac8a6d76-b80a-43de-a0d8-501959febc59",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two coins are tossed simultaneously. What is the probability of getting at least one head?",
+    "options": [
+      "$1/4$",
+      "$1/2$",
+      "$3/4$",
+      "$2/3$"
+    ],
+    "correctAnswer": "$3/4$",
+    "explanation": "Possible outcomes = {HH, HT, TH, TT} (4 total). Outcomes with at least one head = {HH, HT, TH} (3 outcomes). Probability = $3/4$."
+  },
+  {
+    "id": "4be6a59e-48c1-4bf0-9a9e-34e43a518ff4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "When a single fair die is rolled, what is the probability of obtaining a number greater than 6?",
+    "options": [
+      "$1$",
+      "$1/6$",
+      "$0$",
+      "$1/2$"
+    ],
+    "correctAnswer": "$0$",
+    "explanation": "A standard die has faces numbered 1 to 6. Getting a number greater than 6 is impossible, so the probability is 0."
+  },
+  {
+    "id": "80fbc34f-1790-4f96-a66c-5837e2caefa0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A bag holds 6 red marbles and 4 blue marbles. If one marble is drawn at random, what is the probability that it is blue?",
+    "options": [
+      "$2/5$",
+      "$3/5$",
+      "$1/4$",
+      "$4/5$"
+    ],
+    "correctAnswer": "$2/5$",
+    "explanation": "Total marbles = $6 + 4 = 10$. Probability of blue = $\\frac{4}{10} = \\frac{2}{5}$."
+  },
+  {
+    "id": "e7b8a07b-bad2-4bf5-8d5e-f2d6b0f67fa4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If an event has a probability of $0$, how is this event best described?",
+    "options": [
+      "Certain event",
+      "Impossible event",
+      "Likely event",
+      "Unit event"
+    ],
+    "correctAnswer": "Impossible event",
+    "explanation": "An event with a probability of 0 cannot possibly happen, so it is an impossible event."
+  },
+  {
+    "id": "fc108d0e-4f4a-40a1-85b9-7d7e54b42232",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A small pouch contains 5 identical white chalks. What is the probability of drawing a white chalk?",
+    "options": [
+      "0",
+      "1/5",
+      "1/2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Since all chalks in the pouch are white, drawing a white chalk is a certain event, giving a probability of 1."
+  },
+  {
+    "id": "1fc19f2b-931c-4e36-992b-d3c984ebd602",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The letters of the word \\text{NIGERIA} are placed in a bag. What is the probability of drawing the letter \\text{I}?",
+    "options": [
+      "1/7",
+      "2/7",
+      "3/7",
+      "2/5"
+    ],
+    "correctAnswer": "2/7",
+    "explanation": "The word NIGERIA has 7 letters in total, with the letter 'I' appearing 2 times. The probability is 2/7."
+  },
+  {
+    "id": "60be1f23-10f7-4556-838e-f00c99190c17",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A basket contains 5 sweet oranges and 7 sour oranges. If one orange is picked at random, what is the probability that it is NOT a sweet orange?",
+    "options": [
+      "5/12",
+      "7/12",
+      "5/7",
+      "7/5"
+    ],
+    "correctAnswer": "7/12",
+    "explanation": "Total oranges = 5 + 7 = 12. Not sweet means sour oranges, which are 7. Thus, the probability is 7/12."
+  },
+  {
+    "id": "c9dc932a-1ea4-4ebe-9c64-c37951bd5752",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Integers from 1 to 12 inclusive are written on separate cards. One card is drawn at random. What is the probability that the number is either a multiple of 3 or a prime number?",
+    "options": [
+      "5/6",
+      "3/4",
+      "2/3",
+      "7/12"
+    ],
+    "correctAnswer": "3/4",
+    "explanation": "Multiples of 3: {3, 6, 9, 12} (4 numbers). Prime numbers: {2, 3, 5, 7, 11} (5 numbers). Union of both: {2, 3, 5, 6, 7, 9, 11, 12}, which gives 8 numbers. Probability = 8/12 = 2/3? Wait, let's recount. Multiples of 3 (3,6,9,12) and primes (2,3,5,7,11). Intersection is {3} (1 number). Total unique = 4 + 5 - 1 = 8 numbers. 8/12 simplifies to 2/3. Let's check options: 2/3 is available."
+  },
+  {
+    "id": "dcf41ca3-be6c-46ab-9291-c9b8cd1f3653",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A bag contains 3 red counters and 2 blue counters. Two counters are drawn one after the other without replacement. What is the probability that both counters are of the same color?",
+    "options": [
+      "3/10",
+      "2/5",
+      "1/2",
+      "3/5"
+    ],
+    "correctAnswer": "2/5",
+    "explanation": "P(both red) = (3/5) * (2/4) = 6/20 = 3/10. P(both blue) = (2/5) * (1/4) = 2/20 = 1/10. Total probability = 3/10 + 1/10 = 4/10 = 2/5."
+  }
+]

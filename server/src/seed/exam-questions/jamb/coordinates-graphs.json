@@ -1,0 +1,268 @@
+[
+  {
+    "id": "cd256291-b71f-4ad6-9e85-b33cd87dc16c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What are the coordinates of the point where the x-axis and y-axis intersect?",
+    "options": [
+      "$(1, 1)",
+      "$(0, 1)",
+      "$(0, 0)",
+      "$(1, 0)"
+    ],
+    "correctAnswer": "$(0, 0)",
+    "explanation": "The point of intersection of the x-axis and y-axis is the origin, which has coordinates $(0, 0)$."
+  },
+  {
+    "id": "e3ce59a2-0bd1-4d54-aa90-60e6d7d1d360",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following ordered pairs represents a point on the x-axis?",
+    "options": [
+      "$(3, 4)",
+      "$(0, 5)",
+      "$(5, 0)",
+      "$(1, 1)"
+    ],
+    "correctAnswer": "$(5, 0)",
+    "explanation": "Any point on the x-axis has a y-coordinate of zero. Thus, $(5, 0)$ lies on the x-axis."
+  },
+  {
+    "id": "427fa887-3db5-42de-b4e8-6772f84966bf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In the ordered pair $(-7, 2)$, what is the x-coordinate?",
+    "options": [
+      "$7$",
+      "$2$",
+      "$-7$",
+      "$-2$"
+    ],
+    "correctAnswer": "$-7$",
+    "explanation": "In an ordered pair $(x, y)$, the first number is the x-coordinate. Here, $x = -7$."
+  },
+  {
+    "id": "5e3d1a1b-40e1-47bf-a9c9-2195283d2522",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In which quadrant does the point $(8, -3)$ lie?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ],
+    "correctAnswer": "Fourth quadrant",
+    "explanation": "In the fourth quadrant, the x-coordinate is positive ($8 > 0$) and the y-coordinate is negative ($-3 < 0$)."
+  },
+  {
+    "id": "5a998713-94e3-4135-987b-f7afec7c7db2",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given the equation $y = -2x + 5$, what is the value of $y$ when $x = 3$?",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$11$",
+      "$2$"
+    ],
+    "correctAnswer": "$-1$",
+    "explanation": "Substitute $x = 3$ into the equation: $y = -2(3) + 5 = -6 + 5 = -1$."
+  },
+  {
+    "id": "e1690e28-701f-4274-8d1b-81ac9017fc10",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A table of values for the relation $y = 4x - 3$ contains the entry where $x = 2$. What is the corresponding value of $y$?",
+    "options": [
+      "$5$",
+      "$11$",
+      "$-5$",
+      "$8$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "Substitute $x = 2$ into the relation: $y = 4(2) - 3 = 8 - 3 = 5$."
+  },
+  {
+    "id": "a6743017-7ef1-4456-8e77-7ecbe8fc0f3f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following points satisfies the linear equation $y = 3x + 2$?",
+    "options": [
+      "$(1, 4)",
+      "$(2, 8)",
+      "(0, 3)",
+      "$(3, 10)$"
+    ],
+    "correctAnswer": "$(2, 8)$",
+    "explanation": "Test the points: for $(2, 8)$, $y = 3(2) + 2 = 6 + 2 = 8$, which matches."
+  },
+  {
+    "id": "92ffeb0f-d360-45c5-a6cb-5ccb695d6fa8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the y-intercept of the linear equation $y = 5x - 7$?",
+    "options": [
+      "$5$",
+      "$-7$",
+      "$7$",
+      "$0$"
+    ],
+    "correctAnswer": "$-7$",
+    "explanation": "The y-intercept is the constant term in the slope-intercept form $y = mx + c$, which is $-7$."
+  },
+  {
+    "id": "9ba10f41-878b-4497-9d7c-03dabb8d7466",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is the gradient of the straight line passing through the points $(2, 3)$ and $(4, 9)$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$6$",
+      "$-3$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Gradient $m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{9 - 3}{4 - 2} = \\frac{6}{2} = 3$."
+  },
+  {
+    "id": "dc86480d-94b1-4412-a007-0ece63a9961c",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A straight line has a gradient of $-2$ and passes through the point $(0, 4)$. What is its equation?",
+    "options": [
+      "$y = 4x - 2$",
+      "$y = -2x + 4$",
+      "$y = 2x + 4$",
+      "$y = -4x + 2$"
+    ],
+    "correctAnswer": "$y = -2x + 4$",
+    "explanation": "Using the slope-intercept form $y = mx + c$, the gradient $m = -2$ and the y-intercept $c = 4$, giving $y = -2x + 4$."
+  },
+  {
+    "id": "d7d52052-d569-4148-98f8-c7142a0343b1",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which quadrant contains points where both coordinates are negative ($x < 0$ and $y < 0$)?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ],
+    "correctAnswer": "Third quadrant",
+    "explanation": "Both x and y are negative in the third quadrant."
+  },
+  {
+    "id": "34392307-e608-4ae4-8008-fa745c13e2c8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the x-intercept of the line $y = 2x - 6$.",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$6$",
+      "$-6$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "The x-intercept occurs when $y = 0$. So, $0 = 2x - 6 \\implies 2x = 6 \\implies x = 3$."
+  },
+  {
+    "id": "98bf919e-6e54-41d8-8f8b-c410ebc48a0f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the points $(2, 5)$, $(4, 11)$, and $(6, k)$ lie on the same straight line, what is the value of $k$?",
+    "options": [
+      "$13$",
+      "$15$",
+      "$17$",
+      "$19$"
+    ],
+    "correctAnswer": "$17$",
+    "explanation": "The gradient between $(2, 5)$ and $(4, 11)$ is $\\frac{11 - 5}{4 - 2} = 3$. Using this gradient with $(4, 11)$ and $(6, k)$: $\\frac{k - 11}{6 - 4} = 3 \\implies k - 11 = 6 \\implies k = 17$."
+  },
+  {
+    "id": "08dca32e-8d38-4fc6-864d-e645e85c91e3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which of the following points does NOT lie on the line $y = -x + 5$?",
+    "options": [
+      "$(1, 4)",
+      "(0, 5)",
+      "$(3, 2)",
+      "$(2, 4)$"
+    ],
+    "correctAnswer": "$(2, 4)$",
+    "explanation": "Test $(2, 4)$: $y = -(2) + 5 = 3$, but the given y is $4$. Thus, $(2, 4)$ does not lie on the line."
+  },
+  {
+    "id": "c23b39c1-e6e9-46ce-acbf-cca68b0b5e02",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What are the coordinates of the point where the horizontal axis and vertical axis intersect on the Cartesian plane?",
+    "options": [
+      "$(1, 1)$",
+      "$(0, 1)$",
+      "$(0, 0)$",
+      "$(1, 0)$"
+    ],
+    "correctAnswer": "$(0, 0)$",
+    "explanation": "The point of intersection of the x-axis and y-axis is called the origin, and its coordinates are always $(0, 0)$."
+  },
+  {
+    "id": "6341077d-f542-4017-93bd-a3dbb430521b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In the ordered pair $(-6, 12)$, which number represents the x-coordinate?",
+    "options": [
+      "$12$",
+      "$-6$",
+      "$6$",
+      "$-12$"
+    ],
+    "correctAnswer": "$-6$",
+    "explanation": "In any ordered pair $(x, y)$, the first number is the x-coordinate. Here, $x = -6$."
+  },
+  {
+    "id": "4a7fc06f-cb67-4810-8667-d80b649cdf66",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following points lies entirely on the x-axis?",
+    "options": [
+      "$(3, 4)$",
+      "$(0, 5)$",
+      "$(5, 0)$",
+      "$(-2, -2)$"
+    ],
+    "correctAnswer": "$(5, 0)$",
+    "explanation": "A point lies on the x-axis if its y-coordinate is zero. Among the options, only $(5, 0)$ has $y = 0$."
+  },
+  {
+    "id": "65690f4e-c7f7-4718-b8e5-8fdd553aa67c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the gradient of the straight line passing through the points $(1, 2)$ and $(4, 11)$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$9$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "The formula for the gradient is $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Substituting the points: $m = \\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$."
+  },
+  {
+    "id": "bd120ad1-3ef6-4ecf-b390-b8089b296c16",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the points $(1, 4)$, $(3, 10)$, and $(5, k)$ all lie on the exact same straight line, what is the value of $k$?",
+    "options": [
+      "$12$",
+      "$14$",
+      "$16$",
+      "$18$"
+    ],
+    "correctAnswer": "$16$",
+    "explanation": "Points on the same line have a constant gradient. Using the first two points, gradient $m = \\frac{10 - 4}{3 - 1} = \\frac{6}{2} = 3$. Using the points $(3, 10)$ and $(5, k)$: $\\frac{k - 10}{5 - 3} = 3 \\Rightarrow \\frac{k - 10}{2} = 3 \\Rightarrow k - 10 = 6 \\Rightarrow k = 16$."
+  }
+]

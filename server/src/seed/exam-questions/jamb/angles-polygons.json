@@ -1,0 +1,240 @@
+[
+  {
+    "id": "957244b6-c3c2-44a9-9ef3-2c4ebd51fd48",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "When two straight lines intersect, the vertically opposite angles are always:",
+    "options": [
+      "Supplementary",
+      "Equal",
+      "Complementary",
+      "Right angles"
+    ],
+    "correctAnswer": "Equal",
+    "explanation": "By definition, intersecting lines form vertically opposite angles that are equal to each other."
+  },
+  {
+    "id": "a3b48f68-945e-4b65-9b50-f8e6fd1e6365",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Consecutive interior angles formed by two parallel lines cut by a transversal are always:",
+    "options": [
+      "Equal",
+      "Complementary",
+      "Supplementary",
+      "Right angles"
+    ],
+    "correctAnswer": "Supplementary",
+    "explanation": "Consecutive interior angles (co-interior angles) add up to $180^\theata$, making them supplementary."
+  },
+  {
+    "id": "80c05c88-ad66-4388-841d-a970175e3cea",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the sum of the interior angles of a regular polygon is four times the sum of its exterior angles, how many sides does the polygon have?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Sum of exterior angles is always $360^\theata$. Interior sum is $4 \\times 360^\theata = 1440^\theata$. Using $(n-2)180^\theata = 1440^\theata$, $n-2 = 8$, so $n = 10$."
+  },
+  {
+    "id": "1af60cfa-65f8-4560-b884-2158458dffd5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a polygon, the sum of the interior angles is $1980^\theata$. Find the number of sides of the polygon.",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Using the formula $(n-2) \\times 180^\theata = 1980^\theata$, divide by $180$ to get $n-2 = 11$, which gives $n = 13$."
+  },
+  {
+    "id": "9cf031d0-5a02-4e90-83b6-c2c7c7786215",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An exterior angle of a regular polygon is one-fifth of its corresponding interior angle. Find the number of sides of the polygon.",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Let exterior angle be $x$, interior be $5x$. $x + 5x = 180^\theata \\implies 6x = 180^\theata \\implies x = 30^\theata$. Number of sides $n = 360 / 30 = 12$."
+  },
+  {
+    "id": "0fa1ca99-9c7c-4e97-a67a-aa5731ba0e14",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following geometric figures has diagonals that are always equal in length and bisect each other at right angles?",
+    "options": [
+      "Parallelogram",
+      "Rectangle",
+      "Square",
+      "Rhombus"
+    ],
+    "correctAnswer": "Square",
+    "explanation": "A square has all the properties of both a rectangle (equal diagonals) and a rhombus (diagonals bisect at right angles)."
+  },
+  {
+    "id": "3f2fa458-bb30-4a69-bf73-3fda517f1932",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. If an interior angle on one side is $(2x + 15)^\text{o}$ and the alternate interior angle is $(3x - 10)^\text{o}$, find $x$.",
+    "options": [
+      "$15$",
+      "$25$",
+      "$30$",
+      "$40$"
+    ],
+    "correctAnswer": "$25$",
+    "explanation": "Alternate interior angles are equal. So, $2x + 15 = 3x - 10$, which implies $x = 25$."
+  },
+  {
+    "id": "69832e1f-c1d8-4944-9b5e-3c02c1bef2b1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The exterior angle of a regular polygon is $30^\text{o}$. Find the number of sides of the polygon.",
+    "options": [
+      "$10$",
+      "$12$",
+      "$15$",
+      "$18$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "The number of sides $n$ of a regular polygon is given by $360^\text{o}$ divided by the exterior angle. Thus, $n = 360 / 30 = 12$."
+  },
+  {
+    "id": "f13c0c10-f959-4a8f-8ea7-9067a9d21332",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Each interior angle of a regular polygon is $140^\text{o}$. How many sides does the polygon have?",
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
+    "correctAnswer": "$9$",
+    "explanation": "The exterior angle is $180^\text{o} - 140^\text{o} = 40^\text{o}$. The number of sides is $360 / 40 = 9$."
+  },
+  {
+    "id": "5841606e-6e09-4dc0-9074-aaaf557f60b1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following statements is true for a parallelogram?",
+    "options": [
+      "Diagonals are equal in length",
+      "Diagonals bisect each other",
+      "All four sides are equal",
+      "All interior angles are $90^\text{o}$"
+    ],
+    "correctAnswer": "Diagonals bisect each other",
+    "explanation": "A general parallelogram has diagonals that bisect each other, but they are not necessarily equal or perpendicular, and angles are not $90^\text{o}$."
+  },
+  {
+    "id": "9fdd321e-124c-477b-9208-d8fe09f5466b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The sum of the interior angles of a polygon is four times the sum of its exterior angles. Find the number of sides of the polygon.",
+    "options": [
+      "$8$",
+      "$10$",
+      "$12$",
+      "$14$"
+    ],
+    "correctAnswer": "$10$",
+    "explanation": "Sum of interior angles = $(n-2) \times 180^\text{o}$. Sum of exterior angles = $360^\text{o}$. Given $(n-2) \times 180 = 4 \times 360$, so $n-2 = 8$, which gives $n = 10$."
+  },
+  {
+    "id": "b494584e-27db-4ed9-8d0e-8a5817b47e71",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An exterior angle of a regular polygon is one-quarter of its adjacent interior angle. How many sides does the polygon have?",
+    "options": [
+      "$8$",
+      "$10$",
+      "$12$",
+      "$16$"
+    ],
+    "correctAnswer": "$10$",
+    "explanation": "Interior + Exterior = $180^\text{o}$. Let exterior be $x$, then interior is $4x$. So $x + 4x = 180 \rightarrow 5x = 180 \rightarrow x = 36^\text{o}$. Number of sides = $360 / 36 = 10$."
+  },
+  {
+    "id": "930346f1-2a3a-4e47-b248-2dd324f7416b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If two adjacent angles on a straight line are given as $3x^\bigstar$ and $2x^\bigstar$, what is the value of $x$?",
+    "options": [
+      "18",
+      "36",
+      "45",
+      "90"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Angles on a straight line sum up to $180^\bigstar$. Therefore, $3x + 2x = 180$, which means $5x = 180$. Dividing by 5 gives $x = 36$."
+  },
+  {
+    "id": "96d40cd5-2a51-4d81-bc56-63bf422d076f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. If one interior angle is $(4x - 10)^\bigstar$ and the consecutive interior angle on the same side is $(2x + 40)^\bigstar$, find the value of $x$.",
+    "options": [
+      "25",
+      "30",
+      "45",
+      "60"
+    ],
+    "correctAnswer": "25",
+    "explanation": "Consecutive interior angles are supplementary, so their sum is $180^\bigstar$. Thus, $(4x - 10) + (2x + 40) = 180$. Simplifying gives $6x + 30 = 180$, so $6x = 150$, which means $x = 25$."
+  },
+  {
+    "id": "07c53e1c-bfce-431d-9d15-8192bc001a97",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of the following properties is true for a rhombus but NOT necessarily for a parallelogram?",
+    "options": [
+      "Opposite sides are parallel",
+      "Diagonals bisect each other",
+      "Diagonals bisect each other at right angles",
+      "Opposite angles are equal"
+    ],
+    "correctAnswer": "Diagonals bisect each other at right angles",
+    "explanation": "Both share most properties, but only in a rhombus and a square do the diagonals intersect at $90^\bigstar$ (perpendicular)."
+  },
+  {
+    "id": "6d9e03d5-fb9e-4ebe-9003-24c8634a13f4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An exterior angle of a regular polygon is one-third of its adjacent interior angle. How many sides does the polygon have?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Let the interior angle be $I$ and exterior be $E$. We know $E + I = 180^\bigstar$ and $E = I/3$. Substituting gives $I/3 + I = 180^\bigstar$, so $4I/3 = 180^\bigstar$, meaning $I = 135^\bigstar$ and $E = 45^\bigstar$. Number of sides $n = 360 / E = 360 / 45 = 8$."
+  },
+  {
+    "id": "430c80d1-ac83-4cac-a7a0-7c06e1d51c3c",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If the sum of the interior angles of a regular polygon is five times the sum of its exterior angles, find the number of sides of the polygon.",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "correctAnswer": "12",
+    "explanation": "The sum of exterior angles is always $360^\bigstar$. The sum of interior angles is $5 \times 360^\bigstar = 1800^\bigstar$. Using the formula $(n-2) \times 180 = 1800$, we get $n - 2 = 10$, so $n = 12$."
+  }
+]

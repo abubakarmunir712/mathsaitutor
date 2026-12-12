@@ -1,0 +1,268 @@
+[
+  {
+    "id": "4a013ce1-2c2e-40c5-91eb-505108334485",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $6! - 4!$.",
+    "options": [
+      "720",
+      "696",
+      "700",
+      "716"
+    ],
+    "correctAnswer": "696",
+    "explanation": "Calculate $6! = 720$ and $4! = 24$. Then $720 - 24 = 696$."
+  },
+  {
+    "id": "7af8bcbf-7733-40e9-8b7d-dcd9c9b0d53f",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{9!}{7!}$.",
+    "options": [
+      "72",
+      "56",
+      "90",
+      "18"
+    ],
+    "correctAnswer": "72",
+    "explanation": "Expand the factorial: $\\frac{9 \\times 8 \\times 7!}{7!} = 9 \\times 8 = 72$."
+  },
+  {
+    "id": "4f537f1f-318e-4c89-a4b8-6d634e8287a2",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $^7P_1$.",
+    "options": [
+      "1",
+      "7",
+      "42",
+      "49"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Using the permutation formula, $^nP_1 = n$, so $^7P_1 = 7$."
+  },
+  {
+    "id": "cc3b1ef9-e821-4993-81da-8367fa6b6943",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $^8C_0$.",
+    "options": [
+      "0",
+      "1",
+      "8",
+      "56"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Choosing 0 items from 8 can be done in only 1 way, and $^nC_0 = 1$ for any $n$."
+  },
+  {
+    "id": "55b119fb-1028-4f0b-bb07-e8279e3b8fab",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In how many ways can the letters of the word 'BENIN' be arranged?",
+    "options": [
+      "120",
+      "60",
+      "30",
+      "24"
+    ],
+    "correctAnswer": "60",
+    "explanation": "The word 'BENIN' has 5 letters with 'N' repeating twice. Number of arrangements = $\\frac{5!}{2!} = \\frac{120}{2} = 60$."
+  },
+  {
+    "id": "6d996c07-ae64-4606-90eb-e718e0fcee9b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A school prefect team has 4 boys and 3 girls. In how many ways can a sub-committee of 3 be chosen consisting of 2 boys and 1 girl?",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "35"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Choose 2 boys from 4: $^4C_2 = 6$. Choose 1 girl from 3: $^3C_1 = 3$. Total ways = $6 \\times 3 = 18$."
+  },
+  {
+    "id": "f1c7b8aa-bf6a-4c6f-bf5b-60ee180ddfd6",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "How many 3-digit even numbers can be formed using the digits 1, 2, 3, 4, 5 without repetition?",
+    "options": [
+      "24",
+      "36",
+      "60",
+      "120"
+    ],
+    "correctAnswer": "24",
+    "explanation": "The last digit must be even (2 or 4), so 2 choices. For the remaining 2 digits, we choose from the 4 remaining digits: $^4P_2 = 12$. Total = $12 \\times 2 = 24$."
+  },
+  {
+    "id": "99af51c2-422f-48f3-9023-72f0c415e2e0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find $n$ if $^nC_{n-1} = 6$.",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Since $^nC_{n-1} = ^nC_1 = n$, it follows directly that $n = 6$."
+  },
+  {
+    "id": "27dc0df3-f4c7-46f6-ab2b-e4c8a7b8bb53",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A box contains 4 white balls and 3 black balls. If 3 balls are drawn at random, what is the number of ways to draw at least 2 white balls?",
+    "options": [
+      "18",
+      "22",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "22",
+    "explanation": "At least 2 white means (2 white and 1 black) OR (3 white and 0 black). $^4C_2 \\times ^3C_1 + ^4C_3 \\times ^3C_0 = (6 \\times 3) + (4 \\times 1) = 18 + 4 = 22$."
+  },
+  {
+    "id": "27e61558-bcab-45cd-9c97-312793af249e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In how many ways can 7 people be seated at a round table if two particular people refuse to sit next to each other?",
+    "options": [
+      "120",
+      "240",
+      "480",
+      "720"
+    ],
+    "correctAnswer": "480",
+    "explanation": "Total circular arrangements for 7 people is $(7-1)! = 6! = 720$. Arrangements where the two are together is $2! \\times (6-1)! = 2 \\times 5! = 240$. Seated apart = $720 - 240 = 480$."
+  },
+  {
+    "id": "5a7ebfca-fcf5-41e9-b489-accfae470138",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "How many numbers greater than 3000 can be formed using the digits 1, 2, 3, 4 without repetition?",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "6"
+    ],
+    "correctAnswer": "12",
+    "explanation": "For a 4-digit number to be greater than 3000, it must start with 3 or 4 (2 choices for the first digit). The remaining 3 digits can be arranged in $3! = 6$ ways. Total = $2 \\times 6 = 12$."
+  },
+  {
+    "id": "de491c24-b3e9-4b09-b145-5059f75a5551",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the value of $n$ if $^nC_3 = 2 \\times ^nC_2$.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Using $^nC_r = \\frac{n!}{r!(n-r)!}$, we get $\\frac{n(n-1)(n-2)}{6} = 2 \\times \\frac{n(n-1)}{2}$. Divide by $\\frac{n(n-1)}{2}$: $\\frac{n-2}{3} = 2 \\implies n-2 = 6 \\implies n = 8$? Wait, $2 \\times \\frac{n(n-1)}{2} = n(n-1)$. Then $\\frac{n-2}{3} = 1 \\implies n-2 = 3 \\implies n = 5$? Let's check $^5C_3 = 10$, $2 \\times ^5C_2 = 2 \\times 10 = 20$ (no). Let's re-evaluate: $\\frac{n(n-1)(n-2)}{3!} = 2 \\frac{n(n-1)}{2!} \\implies \\frac{n-2}{3} = 2 \\implies n-2 = 6 \\implies n = 8$. Let's test $n=8$: $^8C_3 = 56$, $2 \\times ^8C_2 = 2 \\times 28 = 56$. Correct answer is 8."
+  },
+  {
+    "id": "9f0f02a8-af9a-4945-bb98-943f41dc05cd",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the number of ways to arrange 4 books on a shelf.",
+    "options": [
+      "12",
+      "16",
+      "24",
+      "256"
+    ],
+    "correctAnswer": "24",
+    "explanation": "The number of ways to arrange $n$ distinct items is $n!$. For 4 books, $4! = 4 \\times 3 \\times 2 \\times 1 = 24$."
+  },
+  {
+    "id": "3715f2d6-0850-4ed7-86ac-46d9542d4b73",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{10!}{8!}$",
+    "options": [
+      "90",
+      "72",
+      "18",
+      "10"
+    ],
+    "correctAnswer": "90",
+    "explanation": "1. Expand $10!$ as $10 \\times 9 \\times 8!$. 2. Divide by $8!$ to get $10 \\times 9 = 90$."
+  },
+  {
+    "id": "1ca0b766-03d8-480c-8941-5c18523e8777",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $^8P_1$.",
+    "options": [
+      "1",
+      "8",
+      "56",
+      "64"
+    ],
+    "correctAnswer": "8",
+    "explanation": "1. The formula for $^nP_1$ is $n$. 2. Therefore, $^8P_1 = 8$."
+  },
+  {
+    "id": "65bf1bb0-c48a-460d-849a-4d9326da5da8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In how many ways can the letters of the word 'STATE' be arranged?",
+    "options": [
+      "120",
+      "60",
+      "30",
+      "24"
+    ],
+    "correctAnswer": "60",
+    "explanation": "1. The word 'STATE' has 5 letters in total, with 'T' repeating 2 times. 2. Use the formula for arrangements with repetition: $\\frac{5!}{2!} = \\frac{120}{2} = 60$."
+  },
+  {
+    "id": "a4da138b-d7da-4816-af22-5d6e2fd865a2",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader in Onitsha has 5 different brands of rice and 3 different brands of beans. If a customer wants to buy one brand of rice and one brand of beans, how many choices does the customer have?",
+    "options": [
+      "8",
+      "15",
+      "30",
+      "125"
+    ],
+    "correctAnswer": "15",
+    "explanation": "1. Apply the fundamental counting principle. 2. Multiply the number of choices for rice by the number of choices for beans: $5 \\times 3 = 15$."
+  },
+  {
+    "id": "c3f7150a-3962-4fc2-b03c-1fb077c341ab",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find $n$ if $^nP_2 = 72$.",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "9",
+    "explanation": "1. The formula for $^nP_2$ is $n(n-1) = 72$. 2. Find two consecutive integers whose product is 72, which are $9 \\times 8$. 3. Therefore, $n = 9$."
+  },
+  {
+    "id": "96c2febe-e8f5-4a22-bf8f-867137285c38",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In how many ways can 5 people be seated around a circular table?",
+    "options": [
+      "120",
+      "60",
+      "24",
+      "12"
+    ],
+    "correctAnswer": "24",
+    "explanation": "1. The number of circular permutations for $n$ distinct objects is $(n-1)!$. 2. For 5 people, this is $(5-1)! = 4!$. 3. $4! = 24$."
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "f4ce460f-b58b-4273-b55f-c7cce968fa31",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the next term in the sequence $2, 6, 18, 54, \nu$, representing a geometric progression?",
+    "options": [
+      "108",
+      "162",
+      "216",
+      "324"
+    ],
+    "correctAnswer": "162",
+    "explanation": "Find the common ratio $r = 6 / 2 = 3$. Multiply the last term by the common ratio: $54 \times 3 = 162$."
+  },
+  {
+    "id": "5084bf17-864e-4afc-8ebc-9778ce507093",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Identify the common difference of the arithmetic progression $-5, -1, 3, 7, \nu$.",
+    "options": [
+      "-4",
+      "-2",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Subtract the first term from the second term: $-1 - (-5) = -1 + 5 = 4$."
+  },
+  {
+    "id": "8628f123-5b22-43ad-8fa9-5db29fd9ecf5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What does an arithmetic progression have that a geometric progression does not?",
+    "options": [
+      "A common ratio",
+      "A common difference",
+      "A first term",
+      "An nth term"
+    ],
+    "correctAnswer": "A common difference",
+    "explanation": "An AP has a constant difference between consecutive terms, whereas a GP has a constant ratio."
+  },
+  {
+    "id": "312a8067-bfd4-499a-95c4-e479b6880e3b",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the 4th term of an AP is 15 and the 1st term is 3, what is the common difference $d$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Using $T_n = a + (n-1)d$, we get $15 = 3 + 3d$, so $12 = 3d$, which means $d = 4$."
+  },
+  {
+    "id": "861ca8f6-72bc-4a0e-840a-af19c4419141",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the 7th term of the geometric progression $64, 32, 16, 8, \nu$.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "1/2"
+    ],
+    "correctAnswer": "1",
+    "explanation": "First term $a = 64$, common ratio $r = 1/2$. $T_7 = ar^{6} = 64 \times (1/2)^6 = 64 \times (1/64) = 1$."
+  },
+  {
+    "id": "fd1811f7-5e21-45f3-a1fc-f2db65d59efd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "An arithmetic progression has first term 7 and common difference 3. Which term is equal to 34?",
+    "options": [
+      "8th",
+      "9th",
+      "10th",
+      "11th"
+    ],
+    "correctAnswer": "10th",
+    "explanation": "Set $34 = 7 + (n-1)3$. Then $27 = 3(n-1)$, so $9 = n-1$, giving $n = 10$."
+  },
+  {
+    "id": "e3876e60-f914-471e-b3bc-c505b8882bbf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate the sum of the first 6 terms of the AP $1, 4, 7, 10, \nu$.",
+    "options": [
+      "45",
+      "51",
+      "60",
+      "75"
+    ],
+    "correctAnswer": "51",
+    "explanation": "Use $S_n = \frac{n}{2}[2a + (n-1)d]$. $S_6 = \frac{6}{2}[2(1) + 5(3)] = 3[2 + 15] = 3 \times 17 = 51$."
+  },
+  {
+    "id": "28e7e868-80ad-4668-8b4b-95ea1f5048c4",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the sum to infinity of the GP $9, 3, 1, \frac{1}{3}, \nu$.",
+    "options": [
+      "12",
+      "13.5",
+      "27/2",
+      "9/2"
+    ],
+    "correctAnswer": "13.5",
+    "explanation": "Use $S_∞ = \frac{a}{1 - r}$. Here $a = 9, r = 1/3$. $S_∞ = \frac{9}{1 - 1/3} = \frac{9}{2/3} = \frac{27}{2} = 13.5$."
+  },
+  {
+    "id": "8284c2eb-c804-464d-924c-833009de0228",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student in Lagos saves ₦50 on day one, ₦100 on day two, ₦150 on day three, in AP. What is his total savings after 10 days?",
+    "options": [
+      "₦2,500",
+      "₦2,750",
+      "₦3,000",
+      "₦5,000"
+    ],
+    "correctAnswer": "₦2,750",
+    "explanation": "$S_{10} = \frac{10}{2}[2(50) + 9(50)] = 5[100 + 450] = 5 \times 550 = 2750$."
+  },
+  {
+    "id": "8e06a39a-3df2-4da4-a620-416fe346aef4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The sum of the first two terms of a GP is 4, and the sum of the third and fourth terms is 36. Find the positive common ratio $r$.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$a + ar = 4$ and $ar^2 + ar^3 = 36 → r^2(a + ar) = 36 → r^2(4) = 36 → r^2 = 9 → r = 3$."
+  },
+  {
+    "id": "9d2f2051-fba6-491c-aa09-cae1b0adc0f9",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In an AP, the sum of the first 4 terms is 26 and the 10th term is 31. Find the first term $a$.",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "2",
+    "explanation": "$S_4 = 2(2a + 3d) = 26 → 2a + 3d = 13$. Also $a + 9d = 31$. Solving simultaneously gives $a = 2, d = 3$."
+  },
+  {
+    "id": "a8c2b2a3-7e5f-4044-9a55-fa0ece1f44bb",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The 2nd, 3rd, and 4th terms of a GP form consecutive terms of another sequence. If the 2nd term is 6 and the 4th term is 24, find the positive 3rd term.",
+    "options": [
+      "9",
+      "12",
+      "16",
+      "18"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Let terms be $ar, ar^2, ar^3$. $ar = 6, ar^3 = 24$. Then $r^2 = 24/6 = 4$, so $r = 2$ (positive). $ar^2 = (ar) × r = 6 × 2 = 12$."
+  },
+  {
+    "id": "f6049e21-957b-471d-bede-b3217fbc365b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following represents a sequence where each term after the first is obtained by multiplying the preceding term by a constant?",
+    "options": [
+      "Arithmetic progression",
+      "Geometric progression",
+      "Harmonic progression",
+      "Linear sequence"
+    ],
+    "correctAnswer": "Geometric progression",
+    "explanation": "A geometric progression is defined by a constant ratio between consecutive terms, meaning each term is found by multiplying the previous term by this common ratio."
+  },
+  {
+    "id": "2a926524-61a8-49c1-8559-e0328303de5b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the 4th term of the geometric progression $64, 32, 16, \not\theta$.",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "8",
+    "explanation": "The first term $a = 64$ and the common ratio $r = 32 / 64 = 1/2$. The 4th term is given by $ar^3 = 64 \times (1/2)^3 = 64 \times (1/8) = 8$."
+  },
+  {
+    "id": "aac3910c-3802-4665-a94f-50a97193e6b9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The 5th term of an arithmetic progression is 18 and the 1st term is 2. What is the common difference $d$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Using the formula $T_n = a + (n-1)d$, we have $T_5 = 2 + 4d = 18$. Thus $4d = 16$, which gives $d = 4$."
+  },
+  {
+    "id": "4d0ff440-8df1-4fbc-9522-84fa57b12d16",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the sum of the first 5 terms of the geometric progression $2, 6, 18, \not\theta$?",
+    "options": [
+      "242",
+      "121",
+      "81",
+      "243"
+    ],
+    "correctAnswer": "242",
+    "explanation": "Here $a = 2$, $r = 3$, and $n = 5$. The sum is $S_n = \frac{a(r^n - 1)}{r - 1} = \frac{2(3^5 - 1)}{3 - 1} = \frac{2(243 - 1)}{2} = 242$."
+  },
+  {
+    "id": "ba8bbfcb-fd02-4527-a009-1fe099d983bf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the sum to infinity of the geometric progression $16, 8, 4, 2, \not\theta$.",
+    "options": [
+      "16",
+      "32",
+      "64",
+      "8"
+    ],
+    "correctAnswer": "32",
+    "explanation": "The first term $a = 16$ and common ratio $r = 8/16 = 1/2$. The sum to infinity is $S_∞ = \frac{a}{1 - r} = \frac{16}{1 - 1/2} = \frac{16}{1/2} = 32$."
+  },
+  {
+    "id": "00ab020b-1f2b-45b6-8de6-542792c5e009",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a geometric progression, the sum of the first two terms is 4 and the fourth term is 8 times the first term. Find the common ratio $r$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "We are given $a + ar = 4$ and $ar^3 = 8a$. Since $a ≠ 0$, $r^3 = 8$, which means $r = 2$. Checking: $a(1 + 2) = 4 → 3a = 4$. For $r=2$, $ar^3 = 8a$, which holds true."
+  }
+]

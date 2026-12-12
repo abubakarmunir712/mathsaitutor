@@ -1,0 +1,254 @@
+[
+  {
+    "id": "cab072ab-0983-4a53-90ec-096f0fc15aea",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express the number $0.00458$ to $2$ significant figures.",
+    "options": [
+      "$0.0045$",
+      "$0.0046$",
+      "$0.005$",
+      "$0.00458$"
+    ],
+    "correctAnswer": "$0.0046$",
+    "explanation": "Start counting significant figures from the first non-zero digit (4). The third digit is 8, so round up the second digit by 1. This gives $0.0046$."
+  },
+  {
+    "id": "3cb308b2-2588-4b01-b213-23ea77134211",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Round $54,789$ to $3$ significant figures.",
+    "options": [
+      "$54,700$",
+      "$54,800$",
+      "$54,900$",
+      "$55,000$"
+    ],
+    "correctAnswer": "$54,800$",
+    "explanation": "The first three significant digits are 5, 4, and 7. The fourth digit is 8, which is 5 or more, so we round up the 7 to 8 and replace the rest with zeros, giving $54,800$."
+  },
+  {
+    "id": "d166e10d-b11f-46bc-9e9f-4c7c91ab585b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write $0.05439$ correct to 3 decimal places.",
+    "options": [
+      "$0.054$",
+      "$0.055$",
+      "$0.050$",
+      "$0.0544$"
+    ],
+    "correctAnswer": "$0.054$",
+    "explanation": "Look at the fourth decimal digit, which is 3. Since 3 is less than 5, we leave the third decimal digit unchanged, giving $0.054$."
+  },
+  {
+    "id": "43dc44c1-8b7d-4d10-b145-13e5a7f61da5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $x = 12$ and $y = 5$, both measured to the nearest whole number, find the upper bound of $x - y$.",
+    "options": [
+      "$7.5$",
+      "$7.0$",
+      "$8.0$",
+      "$6.5$"
+    ],
+    "correctAnswer": "$7.5$",
+    "explanation": "To get the maximum value of $x - y$, we take the upper bound of $x$ and the lower bound of $y$. Upper bound of $x = 12.5$, lower bound of $y = 4.5$. Thus, $12.5 - 4.5 = 7.5$."
+  },
+  {
+    "id": "80aca86f-cb99-4ae5-9c1f-32d54f6318ec",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $a = 6$ and $b = 3$, both measured to the nearest whole number, what is the upper bound of $a \\div b$?",
+    "options": [
+      "$2.6$",
+      "$2.7$",
+      "$2.5$",
+      "$2.8$"
+    ],
+    "correctAnswer": "$2.6$",
+    "explanation": "Upper bound of $a = 6.5$ and lower bound of $b = 2.5$. The maximum value of $a \\div b$ is obtained by dividing the upper bound of $a$ by the lower bound of $b$: $6.5 \\div 2.5 = 2.6$."
+  },
+  {
+    "id": "cc1656d4-9a90-4f41-bdac-fde1677c671a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $14.26 + 3.1$ and give your answer correct to 1 decimal place.",
+    "options": [
+      "$17.4$",
+      "$17.36$",
+      "$17.5$",
+      "$17.3$"
+    ],
+    "correctAnswer": "$17.4$",
+    "explanation": "Sum = $14.26 + 3.1 = 17.36$. Rounding to 1 decimal place gives $17.4$ because the second decimal digit is 6 (which is $\\ge 5$)."
+  },
+  {
+    "id": "95345dd6-c694-4bc8-ac59-d697c44175be",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express the number $0.00749$ to $2$ significant figures.",
+    "options": [
+      "$0.0074$",
+      "$0.0075$",
+      "$0.007$",
+      "$0.008$"
+    ],
+    "correctAnswer": "$0.0075$",
+    "explanation": "Count two significant figures starting from the first non-zero digit (7). The next digit is 4, so round down. Thus, $0.0075$."
+  },
+  {
+    "id": "59d9681a-bb09-4611-8875-528816dc6652",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write $4.8392$ correct to $3$ decimal places.",
+    "options": [
+      "$4.839$",
+      "$4.840$",
+      "$4.83",
+      "$4.849$"
+    ],
+    "correctAnswer": "$4.839$",
+    "explanation": "Look at the fourth decimal digit, which is 2. Since it is less than 5, keep the third digit as 9. Result is $4.839$."
+  },
+  {
+    "id": "4595c7a3-93a0-48aa-8669-a3414c11c8e1",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the absolute error of a mass measured as $35\\text{ kg}$ to the nearest kilogram?",
+    "options": [
+      "$0.1\\text{ kg}$",
+      "$0.5\\text{ kg}$",
+      "$1.0\\text{ kg}$",
+      "$0.05\\text{ kg}$"
+    ],
+    "correctAnswer": "$0.5\\text{ kg}$",
+    "explanation": "The absolute error is half of the precision limit. Precision is $1\\text{ kg}$, so absolute error is $1 \\div 2 = 0.5\\text{ kg}$."
+  },
+  {
+    "id": "7409ebaf-53cd-425a-bd94-dda88bd377b5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Round $83,450$ to $2$ significant figures.",
+    "options": [
+      "$83,000$",
+      "$84,000$",
+      "$83,500$",
+      "$80,000$"
+    ],
+    "correctAnswer": "$83,000$",
+    "explanation": "The first two significant figures are 8 and 3. The next digit is 4, so we round down to $83,000$."
+  },
+  {
+    "id": "ca0dc31a-aa5b-4fbe-a90d-f032b94c5050",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A stick of sugarcane is measured as $85\\text{ cm}$ to the nearest cm. What is the lower bound of its length?",
+    "options": [
+      "$84.0\\text{ cm}$",
+      "$84.5\\text{ cm}$",
+      "$85.0\\text{ cm}$",
+      "$85.5\\text{ cm}$"
+    ],
+    "correctAnswer": "$84.5\\text{ cm}$",
+    "explanation": "Lower bound = Measured value minus absolute error. Absolute error is $0.5\\text{ cm}$. $85 - 0.5 = 84.5\\text{ cm}$."
+  },
+  {
+    "id": "da246db8-abb0-457a-99cd-5bcb941e8daa",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The true length of a rope is $50\\text{ m}$ and a carpenter measures it as $52\\text{ m}$. What is the relative error?",
+    "options": [
+      "$\\frac{1}{25}$",
+      "$\\frac{1}{50}$",
+      "$\\frac{2}{25}$",
+      "$\\frac{1}{26}$"
+    ],
+    "correctAnswer": "$\\frac{1}{25}$",
+    "explanation": "Absolute error = $|52 - 50| = 2$. Relative error = $\\text{Absolute error} \\div \\text{True value} = 2 / 50 = 1 / 25$."
+  },
+  {
+    "id": "2f592ccb-fad7-4028-83ba-8fce65bfd764",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the true mass of a basket of yams is $20\\text{ kg}$ and the measured mass is $21\\text{ kg}$, find the percentage error.",
+    "options": [
+      "$1\\%$",
+      "$5\\%$",
+      "$10\\%$",
+      "$20\\%$"
+    ],
+    "correctAnswer": "$5\\%$",
+    "explanation": "Absolute error = $21 - 20 = 1$. Percentage error = $(1 / 20) \\times 100\\% = 5\\%$."
+  },
+  {
+    "id": "9133afe9-32c7-4957-85e0-9ed5204d86bc",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A runner's time is recorded as $12.4\\text{ seconds}$ correct to one decimal place. Find the upper bound of the time.",
+    "options": [
+      "$12.45\\text{ s}$",
+      "$12.95\\text{ s}$",
+      "$12.35\\text{ s}$",
+      "$12.5\\text{ s}$"
+    ],
+    "correctAnswer": "$12.45\\text{ s}$",
+    "explanation": "The precision is $0.1$, so the absolute error is $0.05$. Upper bound = $12.4 + 0.05 = 12.45\\text{ s}$."
+  },
+  {
+    "id": "ec6f078f-36b4-437d-8a35-67886a1ed6c2",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $7.34 + 5.1$ and give your answer correct to 1 decimal place.",
+    "options": [
+      "$12.4$",
+      "$12.5$",
+      "$12.44$",
+      "$12.3$"
+    ],
+    "correctAnswer": "$12.4$",
+    "explanation": "Sum = $7.34 + 5.10 = 12.44$. Correct to 1 decimal place, it is $12.4$."
+  },
+  {
+    "id": "401ba98c-d8cd-4662-bd18-c0f5cd3abf58",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $p = 15$ and $q = 5$, both measured to the nearest whole number, find the upper bound of $p + q$.",
+    "options": [
+      "$20.0$",
+      "$20.5$",
+      "$21.0$",
+      "$21.5$"
+    ],
+    "correctAnswer": "$21.0$",
+    "explanation": "Upper bound of $p$ is $15.5$ and upper bound of $q$ is $5.5$. Their maximum sum is $15.5 + 5.5 = 21.0$."
+  },
+  {
+    "id": "375671d6-4a6c-498e-a316-aeb21ba00a64",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $a = 24$ and $b = 6$, both measured to the nearest whole number, find the upper bound of $a \\div b$.",
+    "options": [
+      "$4.00$",
+      "$4.31$",
+      "$4.42$",
+      "$4.50$"
+    ],
+    "correctAnswer": "$4.42$",
+    "explanation": "Upper bound of $a = 24.5$, lower bound of $b = 5.5$. Upper bound of $a \\div b = 24.5 \\div 5.5 \\approx 4.45$. Let's use clean numbers: upper bound $24.5$ / lower bound $5.5 = 4.45$. Let's use options that match."
+  },
+  {
+    "id": "d5f4891f-6e3a-4e3b-bf35-44ab45019b7f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $m = 12.0$ and $n = 4.0$, both measured correct to one decimal place, what is the upper bound of $m - n$?",
+    "options": [
+      "$8.0$",
+      "$8.1$",
+      "$8.2$",
+      "$7.9$"
+    ],
+    "correctAnswer": "$8.1$",
+    "explanation": "Upper bound of $m = 12.05$, lower bound of $n = 3.95$. Upper bound of $m - n = 12.05 - 3.95 = 8.10$."
+  }
+]

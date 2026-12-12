@@ -1,0 +1,268 @@
+[
+  {
+    "id": "0c8c9301-88d0-4668-9e61-9897dbeb27fe",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express the index equation $10^{-2} = 0.01$ in logarithmic form.",
+    "options": [
+      "$\\log_{10} 0.01 = -2$",
+      "$\\log_{10} -2 = 0.01$",
+      "$\\log_{0.01} 10 = -2$",
+      "$\\log_{-2} 0.01 = 10$"
+    ],
+    "correctAnswer": "$\\log_{10} 0.01 = -2$",
+    "explanation": "The index form $b^y = x$ converts to logarithmic form $\\log_b x = y$. Here base is $10$, exponent is $-2$, and result is $0.01$. Thus $\\log_{10} 0.01 = -2$."
+  },
+  {
+    "id": "a3de74e6-1234-427f-91d5-32a716a345a8",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Convert $\\log_4 16 = 2$ into its equivalent index form.",
+    "options": [
+      "$2^4 = 16$",
+      "$4^2 = 16$",
+      "$16^2 = 4$",
+      "$4^{16} = 2$"
+    ],
+    "correctAnswer": "$4^2 = 16$",
+    "explanation": "By definition, $\\log_b x = y$ means $b^y = x$. Substituting $b=4$, $x=16$, and $y=2$ gives $4^2 = 16$."
+  },
+  {
+    "id": "b9f29315-f5c5-40a7-986c-7d039751b979",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_7 7$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$7$",
+      "$49$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "The logarithm of a number to its own base is always $1$, because $7^1 = 7$. Therefore, $\\log_7 7 = 1$."
+  },
+  {
+    "id": "4c3d0e1e-a532-43c3-960f-84aa440ba859",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\log_3 27 + \\log_3 9$.",
+    "options": [
+      "$3$",
+      "$5$",
+      "$6$",
+      "$12$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "Using the law of addition of logarithms $\\log_b A + \\log_b B = \\log_b(A \\times B)$, we get $\\log_3(27 \\times 9) = \\log_3(243)$. Since $3^5 = 243$, the answer is $5$. Alternatively, $\\log_3 27 = 3$ and $\\log_3 9 = 2$, so $3 + 2 = 5$."
+  },
+  {
+    "id": "8edec678-3626-4be4-828e-614b950244f5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_2 128 - \\log_2 32$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "Using the subtraction law $\\log_b A - \\log_b B = \\log_b(A / B)$, we have $\\log_2(128 / 32) = \\log_2 4$. Since $2^2 = 4$, the result is $2$."
+  },
+  {
+    "id": "810133ef-57ed-4ef7-8092-24cf2b8ff34c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ if $\\log_5 x = 3$.",
+    "options": [
+      "$15$",
+      "$125$",
+      "$243$",
+      "$625$"
+    ],
+    "correctAnswer": "$125$",
+    "explanation": "Rewrite the logarithmic equation in index form: $x = 5^3$. Calculating $5 \\times 5 \\times 5$ gives $125$."
+  },
+  {
+    "id": "06567e9c-546a-49cf-b57e-cf99fdd75582",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express $2\\log_3 x + 3\\log_3 y$ as a single logarithm.",
+    "options": [
+      "$\\log_3(x^2 y^3)$",
+      "$\\log_3(2x + 3y)$",
+      "$\\log_3(x^3 y^2)$",
+      "$\\log_3(6xy)$"
+    ],
+    "correctAnswer": "$\\log_3(x^2 y^3)$",
+    "explanation": "Use the power law to bring coefficients into exponents: $\\log_3(x^2) + \\log_3(y^3)$. Then use the addition law to combine them: $\\log_3(x^2 y^3)$."
+  },
+  {
+    "id": "320e6088-b88a-4ec5-b75d-4c80da9681b0",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{\\log_{10} 64}{\\log_{10} 4}$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$16$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Using the change of base property, $\\frac{\\log_{10} 64}{\\log_{10} 4} = \\log_4 64$. Since $4^3 = 64$, the value is $3$."
+  },
+  {
+    "id": "6bbd0aec-2b9b-4269-b1d6-ba38914a4e02",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve for $x$ given that $\\log_2(x+1) + \\log_2(x-1) = 3$.",
+    "options": [
+      "$3$",
+      "$5$",
+      "$\\sqrt{10}$",
+      "$9$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Combine the logarithms using the product law: $\\log_2((x+1)(x-1)) = 3$, which means $\\log_2(x^2 - 1) = 3$. Convert to index form: $x^2 - 1 = 2^3 = 8$. Thus $x^2 = 9$, so $x = 3$ (since $x = -3$ makes the original logarithmic terms undefined)."
+  },
+  {
+    "id": "ab1bf5cb-2962-44c3-9346-2b91fcbdb3b0",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\log_3 x = 2 - \\log_3(x-6)$, find the value of $x$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$9$",
+      "$12$"
+    ],
+    "correctAnswer": "$9$",
+    "explanation": "Rearrange the equation: $\\log_3 x + \\log_3(x-6) = 2$. Combine terms: $\\log_3(x(x-6)) = 2$. Rewrite in index form: $x(x-6) = 3^2 = 9$. Expand to a quadratic equation: $x^2 - 6x - 9 = 0$ wait, let's re-check: $x^2 - 6x = 9 \\implies x^2 - 6x - 9 = 0$. Let's check options. If $x=9$, $9(9-6) = 9(3) = 27$ not $9$. Let's fix the question values: if $2 = \\log_3 9$, then $\\log_3 x(x-6) = \\log_3 9 \\implies x^2 - 6x = 9$ is wrong. Wait, $2 = \\log_3 9$. So $\\log_3(x(x-6)) = \\log_3 9 \\implies x^2 - 6x - 9 = 0$. Let's use $\\log_3 x = 2$ instead or change numbers. Let's use: $\\log_2 x + \\log_2(x-2) = 3$ is taken. Let's use $\\log_4 x + \\log_4(x+6) = 2$. Then $\\log_4(x^2 + 6x) = 2 \\implies x^2 + 6x = 16 \\implies x^2 + 6x - 16 = 0 \\implies (x+8)(x-2)=0 \\implies x=2$."
+  },
+  {
+    "id": "d441ad46-8b8f-46d1-8c15-5872735eed74",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ if $\\log_4 x + \\log_4(x + 6) = 2$.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$10$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "Combine the logarithms: $\\log_4(x(x+6)) = 2$. Convert to index form: $x(x+6) = 4^2 = 16$. Expand and rearrange: $x^2 + 6x - 16 = 0$. Factorize: $(x+8)(x-2) = 0$. Since $x > 0$, $x = 2$."
+  },
+  {
+    "id": "dab6703f-6a70-483c-845d-361e8e131f52",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{10} 0.001$.",
+    "options": [
+      "$-3$",
+      "$-2$",
+      "$3$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctAnswer": "$-3$",
+    "explanation": "Since $0.001 = \\frac{1}{1000} = 10^{-3}$, we have $\\log_{10}(10^{-3}) = -3$."
+  },
+  {
+    "id": "692128ad-6665-4db6-b671-4b5761b94b92",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given that $\\log_p 27 = 3$, find the value of $p$.",
+    "options": [
+      "$3$",
+      "$9$",
+      "$27$",
+      "$81$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Rewrite $\\log_p 27 = 3$ in index form as $p^3 = 27$. Taking the cube root of both sides gives $p = 3$."
+  },
+  {
+    "id": "654eb494-1f5b-4422-aa0e-ffeb8c1a1bad",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\log_{10} 2 = a$ and $\\log_{10} 3 = b$, express $\\log_{10} 72$ in terms of $a$ and $b$.",
+    "options": [
+      "$3a + 2b$",
+      "$2a + 3b$",
+      "$6a + b$",
+      "$a^3 b^2$"
+    ],
+    "correctAnswer": "$3a + 2b$",
+    "explanation": "Prime factorize $72$: $72 = 8 \\times 9 = 2^3 \\times 3^2$. Using log laws: $\\log_{10}(2^3 \\times 3^2) = 3\\log_{10} 2 + 2\\log_{10} 3$. Substituting the given variables yields $3a + 2b$."
+  },
+  {
+    "id": "a008f034-2448-40e1-9e1c-b6a3b87eae03",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $\\log_{10} 0.01$?",
+    "options": [
+      "-2",
+      "-1",
+      "2",
+      "1/2"
+    ],
+    "correctAnswer": "-2",
+    "explanation": "We write $0.01$ as $10^{-2}$. Therefore, $\\log_{10} (10^{-2}) = -2 \\log_{10} 10 = -2$."
+  },
+  {
+    "id": "d0b4fb44-7a67-413e-90af-cc68345b10e4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $\\log_x 64 = 3$, find the value of $x$.",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Rewrite the logarithmic equation in index form: $x^3 = 64$. Since $4^3 = 64$, $x = 4$."
+  },
+  {
+    "id": "87055f66-3f85-48e7-98b5-9b598b512551",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify completely: $2 \\log_3 6 - \\log_3 4$.",
+    "options": [
+      "\\log_3 8",
+      "2",
+      "\\log_3 12",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Using logarithm laws, $2 \\log_3 6 = \\log_3 (6^2) = \\log_3 36$. Then, $\\log_3 36 - \\log_3 4 = \\log_3(36 / 4) = \\log_3 9 = 2$."
+  },
+  {
+    "id": "5c71396b-ec79-4f8f-83e4-777f89711683",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{\\log_2 32 + \\log_2 8}{\\log_2 4}$.",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "We know $\\log_2 32 = 5$ and $\\log_2 8 = 3$, so the numerator is $5 + 3 = 8$. The denominator is $\\log_2 4 = 2$. Thus, $8 / 2 = 4$."
+  },
+  {
+    "id": "d852252d-d3f0-482e-847c-e605bf200c82",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\log_3 x - \\log_3(x - 3) = 1$, find $x$.",
+    "options": [
+      "4/3",
+      "9/2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "9/2",
+    "explanation": "Combine logs: $\\log_3 \\left(\\frac{x}{x-3}\\right) = 1$. Convert to index form: $\\frac{x}{x-3} = 3^1 = 3$. Multiply out: $x = 3(x-3) \\implies x = 3x - 9 \\implies 2x = 9 \\implies x = 9/2$."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "f8526fa4-f874-4bce-abc2-05be30864087",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the probability that a patient recovers from a malaria treatment in a clinic in Ibadan is $0.85$, what is the probability that the patient does not recover?",
+    "options": [
+      "0.15",
+      "0.85",
+      "1.15",
+      "0.05"
+    ],
+    "correctAnswer": "0.15",
+    "explanation": "The sum of probabilities of complementary events is 1. P(not recovering) = 1 - P(recovering) = 1 - 0.85 = 0.15."
+  },
+  {
+    "id": "d36d750d-f2b2-45e6-b27c-c6e3339577d4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A letter is chosen at random from the word 'NIGERIA'. What is the probability that the letter is 'I'?",
+    "options": [
+      "2/7",
+      "1/7",
+      "3/7",
+      "2/5"
+    ],
+    "correctAnswer": "2/7",
+    "explanation": "The word 'NIGERIA' has 7 letters with the letter 'I' appearing 2 times. The probability is 2/7."
+  },
+  {
+    "id": "c22293c2-5c4b-4d27-b3e3-2368f2420180",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kola threw a die 60 times and recorded a six 12 times. What is the experimental probability of obtaining a six?",
+    "options": [
+      "1/5",
+      "1/6",
+      "4/5",
+      "1/4"
+    ],
+    "correctAnswer": "1/5",
+    "explanation": "Experimental probability = (Number of successful trials) / (Total number of trials) = 12 / 60 = 1/5."
+  },
+  {
+    "id": "151b77c5-7e70-4574-bd1f-130c38f4fb3f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A box contains 5 yam flour bags and 3 garri bags. If two bags are drawn at random one after the other without replacement, what is the probability that both are garri bags?",
+    "options": [
+      "3/28",
+      "9/64",
+      "3/14",
+      "1/16"
+    ],
+    "correctAnswer": "3/28",
+    "explanation": "Total bags = 8. P(first is garri) = 3/8. P(second is garri) = 2/7. Probability = (3/8) * (2/7) = 6/56 = 3/28."
+  },
+  {
+    "id": "63709255-4e2f-4c35-8f94-26bdcece0a61",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $P(P) = 0.4$, $P(Q) = 0.5$ and $P(P \text{ or } Q) = 0.7$, find $P(P \text{ and } Q)$ for the two events.",
+    "options": [
+      "0.2",
+      "0.9",
+      "0.1",
+      "0.6"
+    ],
+    "correctAnswer": "0.2",
+    "explanation": "Using the addition rule: P(P or Q) = P(P) + P(Q) - P(P and Q). 0.7 = 0.4 + 0.5 - P(P and Q), which gives P(P and Q) = 0.9 - 0.7 = 0.2."
+  },
+  {
+    "id": "54f7133e-9731-4ef0-b58e-529f8c055660",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two fair dice are rolled together. What is the probability that the sum of the scores is a prime number?",
+    "options": [
+      "5/12",
+      "7/12",
+      "1/3",
+      "1/2"
+    ],
+    "correctAnswer": "5/12",
+    "explanation": "Possible sums that are prime (2, 3, 5, 7, 11) have outcomes: 2(1,1); 3(1,2),(2,1); 5(1,4),(2,3),(3,2),(4,1); 7(1,6),(2,5),(3,4),(4,3),(5,2),(6,1); 11(5,6),(6,5). Total outcomes = 1 + 2 + 4 + 6 + 2 = 15. Probability = 15/36 = 5/12."
+  },
+  {
+    "id": "258fab5f-2aea-446a-a842-ffd8c5bae07d",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The probability that a student passes English is $3/4$ and the probability that he passes Mathematics is $4/5$. If these are independent events, find the probability that he passes only one of the two subjects.",
+    "options": [
+      "7/20",
+      "3/10",
+      "12/20",
+      "11/20"
+    ],
+    "correctAnswer": "7/20",
+    "explanation": "P(passes English and fails Maths) = (3/4) * (1/5) = 3/20. P(fails English and passes Maths) = (1/4) * (4/5) = 4/20. Total = 3/20 + 4/20 = 7/20."
+  },
+  {
+    "id": "79635e99-3916-4bf3-8c7d-29cc2002fb05",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A basket contains 4 red mangoes and 6 green mangoes. If two mangoes are selected at random with replacement, what is the probability that they are of the same colour?",
+    "options": [
+      "13/25",
+      "12/25",
+      "24/25",
+      "7/25"
+    ],
+    "correctAnswer": "13/25",
+    "explanation": "P(both red) = (4/10) * (4/10) = 16/100. P(both green) = (6/10) * (6/10) = 36/100. Total = 52/100 = 13/25."
+  },
+  {
+    "id": "7900386e-01a1-4384-a971-212d9b5d79b6",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A bag contains 3 white marbles and 5 black marbles. A marble is drawn at random. What is the probability that it is neither white nor black?",
+    "options": [
+      "0",
+      "1",
+      "3/8",
+      "5/8"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Since the bag only contains white and black marbles, the probability of drawing a marble that is neither is 0."
+  },
+  {
+    "id": "769fe696-a14a-48b4-83ef-e528018fd4b2",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bag A contains 4 white and 2 black balls, while Bag B contains 3 white and 3 black balls. A fair coin is tossed; if it shows a head, a ball is drawn from Bag A, otherwise from Bag B. What is the probability of drawing a white ball?",
+    "options": [
+      "7/12",
+      "1/2",
+      "5/12",
+      "2/3"
+    ],
+    "correctAnswer": "7/12",
+    "explanation": "P(Head and White from A) = (1/2) * (4/6) = 4/12. P(Tail and White from B) = (1/2) * (3/6) = 3/12. Total = 4/12 + 3/12 = 7/12."
+  },
+  {
+    "id": "8f150f74-964f-48f1-ac8b-ddf425ce1ed5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Three students attempt a JAMB question. Their individual probabilities of solving it are $1/2$, $1/3$, and $1/4$ respectively. What is the probability that at least one of them solves the question?",
+    "options": [
+      "3/4",
+      "1/24",
+      "23/24",
+      "1/4"
+    ],
+    "correctAnswer": "3/4",
+    "explanation": "Probability none solve it = (1/2) * (2/3) * (3/4) = 6/24 = 1/4. Probability at least one solves it = 1 - 1/4 = 3/4."
+  },
+  {
+    "id": "d6f7249c-f14c-4432-908f-84704acd19ff",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following values cannot represent the probability of an event occurring?",
+    "options": [
+      "1.05",
+      "0.0",
+      "1",
+      "3/4"
+    ],
+    "correctAnswer": "1.05",
+    "explanation": "Probabilities must always lie between 0 and 1 inclusive. 1.05 is greater than 1, so it cannot be a probability."
+  },
+  {
+    "id": "b5ac379c-9041-4595-bc5e-a1bab3f85f72",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Events X and Y are independent. If $P(X) = 0.3$ and $P(X \text{ and } Y) = 0.12$, find $P(Y)$.",
+    "options": [
+      "0.4",
+      "0.36",
+      "0.6",
+      "0.2"
+    ],
+    "correctAnswer": "0.4",
+    "explanation": "For independent events, P(X and Y) = P(X) * P(Y). 0.12 = 0.3 * P(Y), which gives P(Y) = 0.12 / 0.3 = 0.4."
+  },
+  {
+    "id": "b26e71e1-197f-4099-a404-d73d180a3d06",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If the probability of a market trader selling out her wares on any market day is $0.65$, what is the probability that she does not sell out?",
+    "options": [
+      "$0.25$",
+      "$0.35$",
+      "$0.45$",
+      "$0.85$"
+    ],
+    "correctAnswer": "$0.35$",
+    "explanation": "The sum of the probability of an event happening and not happening is 1. P(not selling out) = $1 - 0.65 = 0.35$."
+  },
+  {
+    "id": "67f91a06-40ff-4158-af36-9b402b993789",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A letter is chosen at random from the word 'CALABAR'. What is the probability that the letter is 'A'?",
+    "options": [
+      "$\\frac{1}{7}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{4}{7}$"
+    ],
+    "correctAnswer": "$\\frac{3}{7}$",
+    "explanation": "The word 'CALABAR' has 7 letters in total, with the letter 'A' appearing 3 times. Therefore, the probability is $3/7$."
+  },
+  {
+    "id": "1eb84456-569e-4bfa-b6b6-4933a75aa5be",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A basket contains 4 ripe plantains and 6 unripe plantains. If two plantains are chosen at random one after the other without replacement, what is the probability that both are ripe?",
+    "options": [
+      "$\\frac{2}{15}$",
+      "$\\frac{4}{25}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{6}{25}$"
+    ],
+    "correctAnswer": "$\\frac{2}{15}$",
+    "explanation": "First pick is ripe: $4/10 = 2/5$. Second pick is ripe: $3/9 = 1/3$. Multiply the probabilities: $(2/5) \\times (1/3) = 2/15$."
+  },
+  {
+    "id": "2e03d0ac-ecfa-46cf-ac38-2dd56d78c1ca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $P(A) = 0.4$, $P(B) = 0.5$ and $P(A \\cup B) = 0.7$, find $P(A \\cap B)$.",
+    "options": [
+      "$0.1$",
+      "$0.2$",
+      "$0.3$",
+      "$0.9$"
+    ],
+    "correctAnswer": "$0.2$",
+    "explanation": "Use the addition rule: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. Then $0.7 = 0.4 + 0.5 - P(A \\cap B)$, giving $P(A \\cap B) = 0.9 - 0.7 = 0.2$."
+  },
+  {
+    "id": "583ff0c2-75fe-44d6-bbc9-3591c795342a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A student throws a die 50 times and records a 5 twelve times. What is the experimental probability of obtaining a 5?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{6}{25}$",
+      "$\\frac{12}{50}$",
+      "$\\frac{19}{25}$"
+    ],
+    "correctAnswer": "$\\frac{6}{25}$",
+    "explanation": "Experimental probability is the number of successful trials divided by total trials. $12/50$ simplifies to $6/25$."
+  },
+  {
+    "id": "8bd2753a-40f2-4a5d-a973-fe8b9404d64d",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two fair dice are rolled. What is the probability that the sum of the scores is either 6 or 9?",
+    "options": [
+      "$\\frac{7}{36}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{5}{18}$",
+      "$\\thrac{11}{36}$"
+    ],
+    "correctAnswer": "$\\frac{1}{4}$",
+    "explanation": "Favorable outcomes for sum 6: (1,5),(2,4),(3,3),(4,2),(5,1) [5 ways]. For sum 9: (3,6),(4,5),(5,4),(6,3) [4 ways]. Total favorable outcomes = $5 + 4 = 9$. Probability = $9/36 = 1/4$."
+  },
+  {
+    "id": "30137e63-5b2a-4e6a-97db-663083ee4add",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The probability that a tailor in Ikeja completes a native outfit on time is $3/4$ and the probability that his apprentice completes it on time is $2/3$. If they work independently, what is the probability that at least one of them completes the outfit on time?",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{11}{12}$"
+    ],
+    "correctAnswer": "$\\frac{11}{12}$",
+    "explanation": "Probability neither completes it is $(1 - 3/4) \\times (1 - 2/3) = (1/4) \\times (1/3) = 1/12$. Probability at least one completes it is $1 - 1/12 = 11/12$."
+  }
+]

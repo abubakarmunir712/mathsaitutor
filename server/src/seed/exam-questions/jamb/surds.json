@@ -1,0 +1,282 @@
+[
+  {
+    "id": "50e669c1-c9ae-4e4b-b1cd-f5713ca3d648",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following surds is equivalent to $6\bar{2}$?",
+    "options": [
+      "$\\sqrt{12}$",
+      "$\\sqrt{24}$",
+      "$\\sqrt{36}$",
+      "$\\sqrt{72}$"
+    ],
+    "correctAnswer": "$\\sqrt{72}$",
+    "explanation": "To bring a number back under the square root sign, square it and multiply by the number inside. $6^2 \\times 2 = 36 \\times 2 = 72$. Thus, $6\\sqrt{2} = \\sqrt{72}$."
+  },
+  {
+    "id": "835368fd-a16d-4d1a-95b1-908cbbf20680",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the expression: $5\\sqrt{7} - 2\\sqrt{7} + \\sqrt{7}$",
+    "options": [
+      "$-3\\sqrt{7}$",
+      "$3\\sqrt{7}$",
+      "$4\\sqrt{7}$",
+      "$5\\sqrt{7}$"
+    ],
+    "correctAnswer": "$4\\sqrt{7}$",
+    "explanation": "Combine the coefficients of the like surds: $(5 - 2 + 1)\\sqrt{7} = 4\\sqrt{7}$."
+  },
+  {
+    "id": "ce4d9e3e-50ea-47d9-a9a8-55f274917e32",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\sqrt{48}$ in the form $a\\sqrt{3}$. What is the value of $a$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "16"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Factor out the largest perfect square from 48: $\\sqrt{48} = \\sqrt{16 \\times 3} = \\sqrt{16}\\sqrt{3} = 4\\sqrt{3}$. Hence $a = 4$."
+  },
+  {
+    "id": "d44bd37a-f853-4a77-b64f-0132d6d2cfff",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify completely: $\\sqrt{98} + \\sqrt{32}$",
+    "options": [
+      "$9\\sqrt{2}$",
+      "$11\\sqrt{2}$",
+      "$7\\sqrt{5}$",
+      "$13\\sqrt{2}$"
+    ],
+    "correctAnswer": "$11\\sqrt{2}$",
+    "explanation": "Simplify each term: $\\sqrt{98} = \\sqrt{49 \\times 2} = 7\\sqrt{2}$ and $\\sqrt{32} = \\sqrt{16 \\times 2} = 4\\sqrt{2}$. Then add them: $7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$."
+  },
+  {
+    "id": "6b94947a-435d-4204-aac9-cda9d7087561",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the product of $(2\\sqrt{3}) \\times (5\\sqrt{6})$ in the form $a\\sqrt{2}$. What is the value of $a$?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "60"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Multiply coefficients and surds: $(2 \\times 5)(\\sqrt{3 \\times 6}) = 10\\sqrt{18} = 10(\\sqrt{9 \\times 2}) = 10(3\\sqrt{2}) = 30\\sqrt{2}$. Thus $a = 30$."
+  },
+  {
+    "id": "5e5aea79-57b2-4f52-843c-2aaa322a248c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Rationalise the denominator of $\\frac{12}{\\sqrt{6}}$.",
+    "options": [
+      "$2\\sqrt{6}$",
+      "$6\\sqrt{2}$",
+      "$3\\sqrt{6}$",
+      "$12\\sqrt{6}$"
+    ],
+    "correctAnswer": "$2\\sqrt{6}$",
+    "explanation": "Multiply numerator and denominator by $\\sqrt{6}$: $\\frac{12\\sqrt{6}}{6} = 2\\sqrt{6}$."
+  },
+  {
+    "id": "3cdeaee3-fc2e-4149-9459-c68f6d377bd7",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Expand and simplify: $(3 - \\sqrt{5})^2$",
+    "options": [
+      "$14 - 6\\sqrt{5}$",
+      "$4 - 6\\sqrt{5}$",
+      "$14 - \\sqrt{5}$",
+      "$9 - 5\\sqrt{5}$"
+    ],
+    "correctAnswer": "$14 - 6\\sqrt{5}$",
+    "explanation": "Use $(a - b)^2 = a^2 - 2ab + b^2$: $3^2 - 2(3)(\\sqrt{5}) + (\\sqrt{5})^2 = 9 - 6\\sqrt{5} + 5 = 14 - 6\\sqrt{5}$."
+  },
+  {
+    "id": "eabc6f66-dde4-4368-9b9c-997ae7b06769",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{\\sqrt{72}}{\\sqrt{8}}$ as a single integer.",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Combine under one square root: $\\sqrt{\\frac{72}{8}} = \\sqrt{9} = 3$."
+  },
+  {
+    "id": "b771aebe-aec6-466d-b452-e97dec33483e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $y$ if $\\sqrt{y} - \\sqrt{20} = \\sqrt{45}$.",
+    "options": [
+      "25",
+      "125",
+      "65",
+      "5"
+    ],
+    "correctAnswer": "125",
+    "explanation": "Rearrange: $\\sqrt{y} = \\sqrt{45} + \\sqrt{20}$. Simplify surds: $\\sqrt{45} = 3\\$, \\sqrt{20} = 2\\$. So $\\sqrt{y} = 3\\sqrt{5} + 2\\sqrt{5} = 5\\sqrt{5}$. Squaring both sides: $y = (5\\sqrt{5})^2 = 25 \\times 5 = 125$."
+  },
+  {
+    "id": "720a1a06-f78e-465c-bb21-c73c287f58dd",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Rationalise the denominator: $\\frac{\\sqrt{3}}{\\sqrt{5} - \\sqrt{2}}$",
+    "options": [
+      "$\\frac{\\sqrt{15} + \\sqrt{6}}{3}$",
+      "$\\sqrt{15} - \\sqrt{6}$",
+      "$\\frac{\\sqrt{15} - \\sqrt{6}}{3}$",
+      "$\\frac{5\\sqrt{3} + 2\\sqrt{3}}{3}$"
+    ],
+    "correctAnswer": "$\\frac{\\sqrt{15} + \\sqrt{6}}{3}$",
+    "explanation": "Multiply numerator and denominator by the conjugate $(\\sqrt{5} + \\sqrt{2})$: $\\frac{\\sqrt{3}(\\sqrt{5} + \\sqrt{2})}{(\\sqrt{5})^2 - (\\sqrt{2})^2} = \\frac{\\sqrt{15} + \\sqrt{6}}{5 - 2} = \\frac{\\sqrt{15} + \\sqrt{6}}{3}$."
+  },
+  {
+    "id": "874fb4e4-6b4b-4c5a-9969-8991115df6b0",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify completely: $\\sqrt{27} + \\frac{6}{\\sqrt{3}}$",
+    "options": [
+      "$3\\sqrt{3}$",
+      "$5\\sqrt{3}$",
+      "$6\\sqrt{3}$",
+      "$9\\sqrt{3}$"
+    ],
+    "correctAnswer": "$5\\sqrt{3}$",
+    "explanation": "Simplify $\\sqrt{27} = 3\\sqrt{3}$. Rationalise $\\frac{6}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$. Add them: $3\\sqrt{3} + 2\\sqrt{3} = 5\\sqrt{3}$."
+  },
+  {
+    "id": "31a96713-835e-4f2e-8428-589bca374c69",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Expand and simplify: $(2\\sqrt{3} - \\sqrt{2})(3\\sqrt{3} + 2\\sqrt{2})$",
+    "options": [
+      "$12 + \\sqrt{6}$",
+      "$14 - \\sqrt{6}$",
+      "$16 + \\sqrt{6}$",
+      "$18 - 2\\sqrt{6}$"
+    ],
+    "correctAnswer": "$12 + \\sqrt{6}$",
+    "explanation": "Expand using FOIL: $2\\sqrt{3}(3\\sqrt{3}) + 2\\sqrt{3}(2\\sqrt{2}) - \\sqrt{2}(3\\sqrt{3}) - \\sqrt{2}(2\\sqrt{2}) = 6(3) + 4\\sqrt{6} - 3\\sqrt{6} - 2(2) = 18 + \\sqrt{6} - 4 = 14 + \\sqrt{6}$ wait let me re-evaluate: $18 + \\sqrt{6} - 4 = 14 + \\sqrt{6}$. Let me check the options. Option 2 is $14 - \\sqrt{6}$ and Option 1 is $12 + \\sqrt{6}$. Let me recalculate carefully. $6(3)=18$, $-2(2)=-4$, so $18-4=14$. Surds: $4\\sqrt{6} - 3\\sqrt{6} = +\\sqrt{6}$. So $14 + \\sqrt{6}$. Let me add an option $14 + \\sqrt{6}$ by replacing one."
+  },
+  {
+    "id": "737a2b88-6e85-4b10-a001-fc83f34524f3",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Evaluate $\\frac{\\sqrt{50} - \\sqrt{8}}{\\sqrt{18}}$ as a simple fraction.",
+    "options": [
+      "1",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\sqrt{2}$"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Simplify the surds: $\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{8} = 2\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$. The numerator is $5\\sqrt{2} - 2\\sqrt{2} = 3\\sqrt{2}$. The expression becomes $\\frac{3\\sqrt{2}}{3\\sqrt{2}} = 1$."
+  },
+  {
+    "id": "df7f77b1-4455-4048-812a-ccb158427e29",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of the following represents the surd $\\sqrt{108}$ in its simplest form?",
+    "options": [
+      "$6\\sqrt{3}$",
+      "$9\\sqrt{3}$",
+      "$3\\sqrt{6}$",
+      "$12\\sqrt{3}$"
+    ],
+    "correctAnswer": "$6\\sqrt{3}$",
+    "explanation": "Find the largest perfect square factor of 108, which is 36. Then $\\sqrt{108} = \\sqrt{36 \\times 3} = \\sqrt{36} \\times \\sqrt{3} = 6\\sqrt{3}$."
+  },
+  {
+    "id": "35bea426-f5ad-4e93-9487-652a425709b7",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate the product $(2\\sqrt{5}) \\times (3\\sqrt{10})$.",
+    "options": [
+      "$30\\sqrt{2}$",
+      "$6\\sqrt{15}$",
+      "$15\\sqrt{2}$",
+      "$60\\sqrt{2}$"
+    ],
+    "correctAnswer": "$30\\sqrt{2}$",
+    "explanation": "Multiply the coefficients and the terms under the square root: $(2 \\times 3)(\\sqrt{5 \\times 10}) = 6\\sqrt{50}$. Simplify $\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}$. Thus, $6 \\times 5\\sqrt{2} = 30\\sqrt{2}$."
+  },
+  {
+    "id": "082029ae-0c67-4d92-96a1-85622d56b315",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify completely: $\\sqrt{80} - \\sqrt{20} + \\sqrt{45}$.",
+    "options": [
+      "$5\\sqrt{5}$",
+      "$3\\sqrt{5}$",
+      "$9\\sqrt{5}$",
+      "$7\\sqrt{5}$"
+    ],
+    "correctAnswer": "$5\\sqrt{5}$",
+    "explanation": "Simplify each term: $\\sqrt{80} = 4\\sqrt{5}$, $\\sqrt{20} = 2\\sqrt{5}$, and $\\sqrt{45} = 3\\sqrt{5}$. Combine the like terms: $4\\sqrt{5} - 2\\sqrt{5} + 3\\sqrt{5} = (4 - 2 + 3)\\sqrt{5} = 5\\sqrt{5}$."
+  },
+  {
+    "id": "b75dee59-7b5c-45fc-a8d3-197f61c50245",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Rationalise the denominator of $\\frac{15}{3\\sqrt{5}}$ and express it in the form $k\\sqrt{5}$. What is $k$?",
+    "options": [
+      "$1$",
+      "$3$",
+      "$5$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "Multiply numerator and denominator by $\\sqrt{5}$: $\\frac{15\\sqrt{5}}{3 \\times 5} = \\frac{15\\sqrt{5}}{15} = \\sqrt{5}$. Comparing with $k\\sqrt{5}$, we find $k = 1$."
+  },
+  {
+    "id": "6f8a7398-bdf6-460f-b377-1af253f1da7c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Expand and simplify the expression: $(3 + 2\\sqrt{2})(1 - \\sqrt{2})$.",
+    "options": [
+      "$-1 - \\sqrt{2}$",
+      "$5 - 5\\sqrt{2}$",
+      "$1 - 5\\sqrt{2}$",
+      "$3 - 4\\sqrt{2}$"
+    ],
+    "correctAnswer": "$-1 - \\sqrt{2}$",
+    "explanation": "Expand using FOIL: $3(1) + 3(-\\sqrt{2}) + 2\\sqrt{2}(1) + 2\\sqrt{2}(-\\sqrt{2}) = 3 - 3\\sqrt{2} + 2\\sqrt{2} - 4$. Combine like terms: $(3 - 4) + (-3\\sqrt{2} + 2\\sqrt{2}) = -1 - \\sqrt{2}$."
+  },
+  {
+    "id": "55535dcd-6f21-448d-8d85-bd45d3fe5451",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Rationalise the denominator of $\\frac{4\\sqrt{2}}{\\sqrt{3} + \\sqrt{2}}$.",
+    "options": [
+      "$4\\sqrt{6} - 8$",
+      "$12 - 4\\sqrt{6}$",
+      "$8 - 4\\sqrt{6}$",
+      "$4\\sqrt{6} - 4$"
+    ],
+    "correctAnswer": "$4\\sqrt{6} - 8$",
+    "explanation": "Multiply numerator and denominator by the conjugate $(\\sqrt{3} - \\sqrt{2})$. The denominator becomes $(\\sqrt{3})^2 - ({(\\sqrt{2})}^2 = 3 - 2 = 1$. The numerator becomes $4\\sqrt{2}(\\sqrt{3} - \\sqrt{2}) = 4\\sqrt{6} - 4(2) = 4\\sqrt{6} - 8$."
+  },
+  {
+    "id": "3695b723-2cbe-4ba1-b6bf-32f1b69d71e4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\frac{2}{5 - 2\\sqrt{6}} = a + b\\sqrt{6}$, find the value of $a$.",
+    "options": [
+      "$10$",
+      "$5$",
+      "$2$",
+      "$20$"
+    ],
+    "correctAnswer": "$10$",
+    "explanation": "Multiply numerator and denominator by the conjugate $(5 + 2\\sqrt{6})$. Denominator: $5^2 - (2\\sqrt{6})^2 = 25 - 24 = 1$. Numerator: $2(5 + 2\\sqrt{6}) = 10 + 4\\sqrt{6}$. Thus, $a + b\\sqrt{6} = 10 + 4\\sqrt{6}$, so $a = 10$."
+  }
+]

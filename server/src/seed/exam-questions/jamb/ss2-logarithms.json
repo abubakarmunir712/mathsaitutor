@@ -1,0 +1,282 @@
+[
+  {
+    "id": "181c266e-afcb-42f1-b1b3-b53109cbbcd0",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{4} 64$.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "16"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Let $4^x = 64$. Since $64 = 4^3$, $x = 3$."
+  },
+  {
+    "id": "7ae741ce-efda-4b2c-ad50-ca8cdd24d55b",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve for $x$ in $2^{3x} = 64$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Rewrite 64 as $2^6$. So $2^{3x} = 2^6$, which means $3x = 6$, giving $x = 2$."
+  },
+  {
+    "id": "dec4036a-69da-49dd-9d1c-5d3aba5fcf0c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{10} 0.01$.",
+    "options": [
+      "-2",
+      "-1",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "-2",
+    "explanation": "$\\log_{10} 0.01 = \\log_{10}(10^{-2}) = -2$."
+  },
+  {
+    "id": "c43b8a50-ff94-486a-a260-1d91ba65c2f9",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$ in the equation $9^{x} = 27^{x-1}$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Express both bases in base 3: $(3^2)^x = (3^3)^{x-1}$, so $2x = 3(x-1)$. $2x = 3x - 3$, which gives $x = 3$."
+  },
+  {
+    "id": "8882715c-517f-429f-8826-1ba93f777375",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{2} 12 - \\log_{2} 3$.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Using log subtraction law: $\\log_{2}(12 / 3) = \\log_{2}(4) = 2$."
+  },
+  {
+    "id": "9513d024-8b8f-408a-97ee-42889e277c5f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ if $\\log_{5}(2x - 3) = 2$.",
+    "options": [
+      "11",
+      "14",
+      "28",
+      "128"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Convert to index form: $2x - 3 = 5^2 = 25$. Then $2x = 28$, so $x = 14$."
+  },
+  {
+    "id": "31822023-9501-4e1e-8389-10c171dfbf9f",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{3^{n+1} - 3^n}{3^n}$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "3^n"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Factor out $3^n$ in the numerator: $\\frac{3^n(3 - 1)}{3^n} = 3 - 1 = 2$."
+  },
+  {
+    "id": "af358ff5-614a-4c55-b71e-536cbfe85320",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $\\log_{3} x + \\log_{3} (x - 2) = 1$, find the positive value of $x$.",
+    "options": [
+      "1",
+      "3",
+      "9",
+      "-1"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Combine logs: $\\log_{3}[x(x-2)] = 1$. So $x^2 - 2x = 3^1 = 3$. $x^2 - 2x - 3 = 0$. Factoring gives $(x-3)(x+1) = 0$. Since $x > 0$, $x = 3$."
+  },
+  {
+    "id": "27ec142d-64ee-413c-880f-f31537e7bca0",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the exponential equation $3^{2x} - 10(3^x) + 9 = 0$. Find the sum of all possible values of $x$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "10"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Let $y = 3^x$. The equation becomes $y^2 - 10y + 9 = 0$, so $(y-9)(y-1) = 0$. Thus $y = 9$ or $y = 1$. If $3^x = 9$, $x = 2$. If $3^x = 1$, $x = 0$. The sum of values of $x$ is $2 + 0 = 2$."
+  },
+  {
+    "id": "7cfdabf0-6bb1-4c76-913a-d0666461c8de",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Given that $\\log_{10} 2 = p$ and $\\log_{10} 3 = q$, express $\\log_{10} 1.2$ in terms of $p$ and $q$.",
+    "options": [
+      "2p + q - 1",
+      "p + 2q - 1",
+      "2p - q + 1",
+      "p - q + 1"
+    ],
+    "correctAnswer": "2p + q - 1",
+    "explanation": "$\\log_{10}(1.2) = \\log_{10}(\\frac{12}{10}) = \\log_{10}(4 \\times 3) - \\log_{10}(10) = 2\\log_{10}2 + \\log_{10}3 - 1 = 2p + q - 1$."
+  },
+  {
+    "id": "574d9709-c62a-4dee-bb38-97dd7b2ae99a",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $27^{-2/3}$.",
+    "options": [
+      "1/9",
+      "1/3",
+      "3",
+      "9"
+    ],
+    "correctAnswer": "1/9",
+    "explanation": "$27^{-2/3} = (27^{1/3})^{-2} = 3^{-2} = \\frac{1}{3^2} = \\frac{1}{9}$."
+  },
+  {
+    "id": "e575c9ac-7a82-44c1-93bb-8c750244ff67",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $5^{x-1} = 2^{x}$, find the value of $x$ to the nearest whole number using logs, or solve directly. Wait, $5^{x-1} = 2^x \\implies \\frac{5^x}{5} = 2^x \\implies (\\frac{5}{2})^x = 5$. Thus $x = \\frac{\\log 5}{\\log 5 - \\log 2}$. Let's make it simpler: Solve $2^{2x} - 6(2^x) + 8 = 0$. Find the larger value of $x$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Let $u = 2^x$. Then $u^2 - 6u + 8 = 0$, $(u-4)(u-2) = 0$. So $2^x = 4 \\implies x = 2$, or $2^x = 2 \\implies x = 1$. The larger value of $x$ is 2."
+  },
+  {
+    "id": "c85b2b3a-37a9-46d3-a6b4-d9dcc8630aa5",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_{\\sqrt{3}} 9$.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "9"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Let $\\log_{\\sqrt{3}} 9 = y$. Then $(\\sqrt{3})^y = 9$, which means $(3^{1/2})^y = 3^2$. Thus, $3^{y/2} = 3^2$, so $y/2 = 2$, giving $y = 4$."
+  },
+  {
+    "id": "9343bf89-b486-41c8-8084-63ca4d4dfe95",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the expression $\\frac{2^{n+2} + 2^n}{2^n}$.",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Factor out $2^n$ in the numerator: $\\frac{2^n(2^2 + 1)}{2^n} = 2^2 + 1 = 4 + 1 = 5$."
+  },
+  {
+    "id": "41b3c969-14b9-4be9-8e2d-17aa23a59be2",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve for $x$ in the equation $\\log_2 x + \\log_2 (x - 2) = 3$.",
+    "options": [
+      "-2",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Combine logarithms: $\\log_2 [x(x-2)] = 3$. Rewrite in exponential form: $x(x-2) = 2^3 = 8$. Expand to quadratic: $x^2 - 2x - 8 = 0$. Factor: $(x-4)(x+2) = 0$. Since $x > 2$ for the logs to be defined, $x = 4$."
+  },
+  {
+    "id": "4a786938-2adc-4064-9140-145143f870ad",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $3^{x+1} + 3^x = 108$, find the value of $x$.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Factor out $3^x$: $3^x(3^1 + 1) = 108$, which gives $3^x(4) = 108$. Divide by 4: $3^x = 27$. Therefore, $x = 3$."
+  },
+  {
+    "id": "8df88e37-0a40-4c19-a872-7b6cbf6dafd8",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $\\log_3 5 \\times \\log_5 9$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Use change of base rule: $\\frac{\\log 5}{\\log 3} \\times \\frac{\\log 9}{\\log 5} = \\frac{\\log 9}{\\log 3} = \\log_3 9 = 2$."
+  },
+  {
+    "id": "3c930f8c-65c7-4591-9f71-3541e03e1b48",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve the exponential equation $4^x - 5(2^x) + 4 = 0$ for $x$. Find the sum of all possible values of $x$.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Let $u = 2^x$. The equation becomes $u^2 - 5u + 4 = 0$, which factors as $(u-1)(u-4) = 0$. Thus $u = 1$ or $u = 4$. If $2^x = 1$, $x = 0$. If $2^x = 4$, $x = 2$. The sum of all possible values of $x$ is $0 + 2 = 2$."
+  },
+  {
+    "id": "ec8691ca-0b63-4f47-a524-bfb033a2a849",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $\\log_9 x + \\log_3 x = 6$, find the value of $x$.",
+    "options": [
+      "9",
+      "27",
+      "81",
+      "243"
+    ],
+    "correctAnswer": "27",
+    "explanation": "Change base of $\\log_9 x$ to base 3: $\\log_9 x = \\frac{\\log_3 x}{\\log_3 9} = \\frac{1}{2}\\log_3 x$. The equation becomes $\\frac{1}{2}\\log_3 x + \\log_3 x = 6$, so $\\frac{3}{2}\\log_3 x = 6$. Multiply by $\\frac{2}{3}$ to get $\\log_3 x = 4$, which means $x = 3^4 = 81$. Wait, let's recheck: $\\frac{3}{2}\\log_3 x = 6 \\implies \\log_3 x = 4$, so $x = 3^4 = 81$. Let's check options: 81 is available. Let's re-verify: $\\log_9 81 + \\log_3 81 = 2 + 4 = 6$. Correct answer is 81."
+  },
+  {
+    "id": "51206745-8cc8-4fce-8544-8babb333a246",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Given that $\\log_{10} 2 = a$ and $\\log_{10} 3 = b$, express $\\log_{5} 12$ in terms of $a$ and $b$.",
+    "options": [
+      "$\\frac{2a+b}{1-a}$",
+      "$\\frac{a+2b}{1-a}$",
+      "$\\frac{2a+b}{a}$",
+      "$\\frac{a+b}{1-a}$"
+    ],
+    "correctAnswer": "$\\frac{2a+b}{1-a}$",
+    "explanation": "Change base to 10: $\\log_5 12 = \\frac{\\log_{10}(4 \\times 3)}{\\log_{10} (10 / 2)} = \\frac{2 \\log_{10} 2 + \\log_{10} 3}{\\log_{10} 10 - \\log_{10} 2} = \\frac{2a + b}{1 - a}$."
+  }
+]

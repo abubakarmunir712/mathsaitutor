@@ -1,0 +1,282 @@
+[
+  {
+    "id": "5a7a104d-80f9-4c86-8d9f-8b3c2791b352",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise completely: $14a^3b - 7ab^2$",
+    "options": [
+      "$7ab(2a^2 - b)$",
+      "$7ab(2a^2b - b)$",
+      "$7a(2a^2b - b^2)$",
+      "$7ab(14a^2 - 7b)$"
+    ],
+    "correctAnswer": "$7ab(2a^2 - b)$",
+    "explanation": "Find the HCF of the coefficients and variables, which is $7ab$. Divide each term by $7ab$ to get $7ab(2a^2 - b)$."
+  },
+  {
+    "id": "64aff56a-8969-484e-8b86-b1fcc4ad57d4",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise the expression: $x^2 - 64$",
+    "options": [
+      "$(x - 8)(x - 8)$",
+      "$(x + 8)(x - 8)$",
+      "$(x + 32)(x - 32)$",
+      "$(x + 4)(x - 16)$"
+    ],
+    "correctAnswer": "$(x + 8)(x - 8)$",
+    "explanation": "This is a difference of two squares: $x^2 - 8^2 = (x + 8)(x - 8)$."
+  },
+  {
+    "id": "ad833a3d-04b5-4442-8564-8f00f743cbf3",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise the quadratic expression: $x^2 + 8x + 15$",
+    "options": [
+      "$(x + 3)(x + 5)$",
+      "$(x + 1)(x + 15)$",
+      "$(x - 3)(x - 5)$",
+      "$(x + 2)(x + 6)$"
+    ],
+    "correctAnswer": "$(x + 3)(x + 5)$",
+    "explanation": "Find two numbers that multiply to $15$ and add up to $8$. These numbers are $3$ and $5$. Thus, the expression factorises to $(x + 3)(x + 5)$."
+  },
+  {
+    "id": "162a7f68-381a-41bd-9d2c-8d62c4443061",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely by grouping: $3pq + 3pr + 2rq + 2r^2$",
+    "options": [
+      "$(3p + 2r)(q + r)$",
+      "$(3p + r)(q + 2r)$",
+      "$(3q + 2r)(p + r)$",
+      "$(3p + 2q)(r + p)$"
+    ],
+    "correctAnswer": "$(3p + 2r)(q + r)$",
+    "explanation": "Group the terms: $3p(q + r) + 2r(q + r)$. Factor out the common binomial $(q + r)$ to get $(3p + 2r)(q + r)$."
+  },
+  {
+    "id": "dc60a6a7-6dc3-4870-9255-5a4d23831c9e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $4x^2 - 36$",
+    "options": [
+      "$4(x - 9)(x + 9)$",
+      "$4(x - 3)(x + 3)$",
+      "$(2x - 6)(2x + 6)$",
+      "$2(x - 3)(x + 3)$"
+    ],
+    "correctAnswer": "$4(x - 3)(x + 3)$",
+    "explanation": "Factor out the common factor $4$ first: $4(x^2 - 9)$. Then apply difference of two squares: $4(x - 3)(x + 3)$."
+  },
+  {
+    "id": "ce84ee9e-1506-46d3-a4c9-5d5f0faab68a",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise the quadratic expression: $x^2 - 5x - 24$",
+    "options": [
+      "$(x - 8)(x + 3)$",
+      "$(x + 8)(x - 3)$",
+      "$(x - 6)(x + 4)$",
+      "$(x - 12)(x + 2)$"
+    ],
+    "correctAnswer": "$(x - 8)(x + 3)$",
+    "explanation": "Find two numbers that multiply to $-24$ and add up to $-5$. These are $-8$ and $3$. Hence, $(x - 8)(x + 3)$."
+  },
+  {
+    "id": "1ea45c05-0fed-4d94-bcb4-85155425e58c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $78^2 - 22^2$ using factorisation.",
+    "options": [
+      "5600",
+      "7800",
+      "4500",
+      "6000"
+    ],
+    "correctAnswer": "5600",
+    "explanation": "Use difference of two squares: $a^2 - b^2 = (a - b)(a + b)$. Here, $(78 - 22)(78 + 22) = (56)(100) = 5600$."
+  },
+  {
+    "id": "21a922ee-bf28-4854-9d81-48493dfca2a7",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $5x^2 - 13x - 6$",
+    "options": [
+      "$(5x + 2)(x - 3)$",
+      "$(5x - 2)(x + 3)$",
+      "$(5x - 3)(x + 2)$",
+      "$(5x + 3)(x - 2)$"
+    ],
+    "correctAnswer": "$(5x + 2)(x - 3)$",
+    "explanation": "Find two numbers that multiply to $5 \\times (-6) = -30$ and add up to $-13$. These are $-15$ and $2$. Rewrite the middle term: $5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3) = (5x + 2)(x - 3)$."
+  },
+  {
+    "id": "1a56c433-ae31-4e98-bb5a-b37261c3ebdd",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $am - an - bm + bn$",
+    "options": [
+      "$(a - b)(m - n)$",
+      "$(a + b)(m - n)$",
+      "$(a - b)(m + n)$",
+      "$(a + b)(m + n)$"
+    ],
+    "correctAnswer": "$(a - b)(m - n)$",
+    "explanation": "Group terms: $a(m - n) - b(m - n)$. Factor out $(m - n)$ to get $(a - b)(m - n)$."
+  },
+  {
+    "id": "004c93a4-d269-468e-86cd-3f8c848dbc0b",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $2x^3 - 32x$",
+    "options": [
+      "$2x(x - 4)(x + 4)$",
+      "$2x(x - 2)(x + 8)$",
+      "$2x(x^2 - 16)$",
+      "$x(2x - 8)(x + 4)$"
+    ],
+    "correctAnswer": "$2x(x - 4)(x + 4)$",
+    "explanation": "Factor out $2x$ first to get $2x(x^2 - 16)$. Then factor the difference of two squares: $2x(x - 4)(x + 4)$."
+  },
+  {
+    "id": "ee2699fa-5182-44f6-8187-2464dab41009",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $3x^2 - 15x - 18$",
+    "options": [
+      "$3(x - 6)(x + 1)$",
+      "$3(x + 6)(x - 1)$",
+      "$3(x - 3)(x - 2)$",
+      "$(3x - 9)(x + 2)$"
+    ],
+    "correctAnswer": "$3(x - 6)(x + 1)$",
+    "explanation": "Factor out the common factor $3$ first: $3(x^2 - 5x - 6)$. Then factor the quadratic inside the bracket: $3(x - 6)(x + 1)$."
+  },
+  {
+    "id": "113a0a91-32a5-4bf5-8aaa-3fa93772c7a0",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $x^4 - 81$",
+    "options": [
+      "$(x - 3)(x + 3)(x^2 + 9)$",
+      "$(x - 3)^2(x + 3)^2$",
+      "$(x^2 - 9)(x^2 + 9)$",
+      "$(x - 3)(x + 3)(x - 3)(x + 3)$"
+    ],
+    "correctAnswer": "$(x - 3)(x + 3)(x^2 + 9)$",
+    "explanation": "Treat as a difference of two squares: $(x^2)^2 - 9^2 = (x^2 - 9)(x^2 + 9)$. Further factorise $(x^2 - 9)$ to get $(x - 3)(x + 3)(x^2 + 9)$."
+  },
+  {
+    "id": "04c124f8-9302-473d-ad02-adf464974006",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise completely: $9x + 18$",
+    "options": [
+      "$9(x + 2)$",
+      "$3(3x + 6)$",
+      "$9(x + 9)$",
+      "$x(9 + 18)$"
+    ],
+    "correctAnswer": "$9(x + 2)$",
+    "explanation": "The greatest common divisor of $9x$ and $18$ is $9$. Factoring out $9$ gives $9(x + 2)$."
+  },
+  {
+    "id": "e743d51a-43b3-465b-aa57-e6d4a0dacbcc",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $6x^2 + 11x + 4$",
+    "options": [
+      "$(2x + 1)(3x + 4)$",
+      "$(2x - 1)(3x - 4)$",
+      "$(6x + 1)(x + 4)$",
+      "$(3x + 1)(2x + 4)$"
+    ],
+    "correctAnswer": "$(2x + 1)(3x + 4)$",
+    "explanation": "Find two numbers that multiply to $6 \\times 4 = 24$ and add to $11$. These are $8$ and $3$. Split the middle term: $6x^2 + 8x + 3x + 4 = 2x(3x + 4) + 1(3x + 4) = (2x + 1)(3x + 4)$."
+  },
+  {
+    "id": "4c98e4bd-7e3e-4de2-996b-9a49d7433a08",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise completely: $15p^2q - 10pq^2$",
+    "options": [
+      "$5pq(3p - 2q)$",
+      "$5p^2q(3 - 2q)$",
+      "$5pq(3p + 2q)$",
+      "$5pq^2(3p - 2)$"
+    ],
+    "correctAnswer": "$5pq(3p - 2q)$",
+    "explanation": "Find the highest common factor of the coefficients and variables, which is $5pq$. Divide each term by $5pq$ to get $3p - 2q$. Thus, $5pq(3p - 2q)$."
+  },
+  {
+    "id": "057b9800-b213-4abc-97fb-67746a1d6422",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Factorise the expression: $100 - x^2$",
+    "options": [
+      "$(10 - x)(10 + x)$",
+      "$(10 - x)^2$",
+      "$(50 - x)(50 + x)$",
+      "$(x - 10)(x + 10)$"
+    ],
+    "correctAnswer": "$(10 - x)(10 + x)$",
+    "explanation": "This is a difference of two squares: $10^2 - x^2$. Using $a^2 - b^2 = (a - b)(a + b)$, we get $(10 - x)(10 + x)$."
+  },
+  {
+    "id": "8f5f3e8b-9657-4474-b848-bef2487e4c7e",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise completely: $x^2 - 10x + 21$",
+    "options": [
+      "$(x - 3)(x - 7)$",
+      "$(x + 3)(x + 7)$",
+      "$(x - 1)(x - 21)$",
+      "$(x - 3)(x + 7)$"
+    ],
+    "correctAnswer": "$(x - 3)(x - 7)$",
+    "explanation": "Look for two numbers that multiply to $21$ and add up to $-10$. These numbers are $-3$ and $-7$. Therefore, the factorised form is $(x - 3)(x - 7)$."
+  },
+  {
+    "id": "c0f5d57e-f6c3-4d4b-954b-be9de2d6e3dc",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Factorise by grouping: $px - py - qx + qy$",
+    "options": [
+      "$(p - q)(x - y)$",
+      "$(p + q)(x - y)$",
+      "$(p - q)(x + y)$",
+      "$(p + q)(x + y)$"
+    ],
+    "correctAnswer": "$(p - q)(x - y)$",
+    "explanation": "Group the terms in pairs: $p(x - y) - q(x - y)$. Factor out the common binomial $(x - y)$ to get $(p - q)(x - y)$."
+  },
+  {
+    "id": "3cbc8e84-a868-4cb8-ae5c-e6b9d6e9a04e",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $4x^2 - 12x - 7$",
+    "options": [
+      "$(2x - 7)(2x + 1)$",
+      "$(4x - 7)(x + 1)$",
+      "$(2x - 1)(2x + 7)$",
+      "$(2x - 7)(x - 1)$"
+    ],
+    "correctAnswer": "$(2x - 7)(2x + 1)$",
+    "explanation": "Find two numbers that multiply to $4 \\times (-7) = -28$ and add to $-12$. These are $-14$ and $2$. Split the middle term: $4x^2 - 14x + 2x - 7$. Factor by grouping: $2x(2x - 7) + 1(2x - 7) = (2x - 7)(2x + 1)$."
+  },
+  {
+    "id": "0accd936-d112-437d-a578-ea120a21abe4",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Factorise completely: $2x^4 - 32$",
+    "options": [
+      "$2(x - 2)(x + 2)(x^2 + 4)$",
+      "$2(x^2 - 4)(x^2 + 4)$",
+      "$2(x - 2)^2(x + 2)^2$",
+      "$2(x - 4)(x + 4)(x^2 + 2)$"
+    ],
+    "correctAnswer": "$2(x - 2)(x + 2)(x^2 + 4)$",
+    "explanation": "First, factor out the common factor $2$: $2(x^4 - 16)$. Apply the difference of two squares to $x^4 - 16$: $2(x^2 - 4)(x^2 + 4)$. Further factorise $x^2 - 4$: $2(x - 2)(x + 2)(x^2 + 4)$."
+  }
+]

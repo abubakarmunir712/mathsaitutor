@@ -1,0 +1,282 @@
+[
+  {
+    "id": "9e5cfd77-bca8-4a86-87ae-46b057813cdb",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the ratio $18 : 24$ to its lowest terms.",
+    "options": [
+      "$3 : 4$",
+      "$4 : 3$",
+      "$2 : 3$",
+      "$3 : 5$"
+    ],
+    "correctAnswer": "$3 : 4$",
+    "explanation": "Find the highest common factor of 18 and 24, which is 6. Divide both numbers by 6 to get $3 : 4$."
+  },
+  {
+    "id": "68c1fa39-a3b1-4605-af27-9ad2c2261d14",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Share ₦15,000 between Amina and Bola in the ratio $2 : 3$. How much does Bola receive?",
+    "options": [
+      "₦6,000",
+      "₦9,000",
+      "₦10,000",
+      "₦5,000"
+    ],
+    "correctAnswer": "₦9,000",
+    "explanation": "Total parts = $2 + 3 = 5$. Bola's share is $\\frac{3}{5} \\times 15,000 = 3 \\times 3,000 = \\text{₦9,000}$."
+  },
+  {
+    "id": "fbc476ca-e440-4f8b-9f2d-14fc3bfa65e5",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If 3 baskets of tomatoes cost ₦4,500, how much will 7 such baskets cost?",
+    "options": [
+      "₦9,000",
+      "₦10,500",
+      "₦12,000",
+      "₦15,000"
+    ],
+    "correctAnswer": "₦10,500",
+    "explanation": "Cost of 1 basket = $4,500 / 3 = \\text{₦1,500}$. Cost of 7 baskets = $7 \\times 1,500 = \\text{₦10,500}$."
+  },
+  {
+    "id": "4521c1ac-592e-440e-a6b3-79b69f6be660",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Increase ₦6,000 by $15\\%$.",
+    "options": [
+      "₦6,900",
+      "₦7,100",
+      "₦6,450",
+      "₦7,500"
+    ],
+    "correctAnswer": "₦6,900",
+    "explanation": "Calculate $15\\%$ of ₦6,000 which is $\\frac{15}{100} \\times 6000 = 900$. Add it to the original amount: $6,000 + 900 = \\text{₦6,900}$."
+  },
+  {
+    "id": "d50e57b9-e6f4-4c26-8d07-6a426b82fdec",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express the ratio $45\\text{ cm}$ to $1.5\\text{ m}$ in its simplest form.",
+    "options": [
+      "$3 : 10$",
+      "$3 : 5$",
+      "$9 : 20$",
+      "$1 : 3$"
+    ],
+    "correctAnswer": "$3 : 10$",
+    "explanation": "Convert $1.5\\text{ m}$ to centimeters: $1.5 \\times 100 = 150\\text{ cm}$. Ratio is $45 : 150$. Divide both by their HCF, 15, to get $3 : 10$."
+  },
+  {
+    "id": "9328367b-1eca-44d3-80e9-836c959e1e0f",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $y$ is directly proportional to $x$, and $y = 15$ when $x = 6$, find the value of $y$ when $x = 10$.",
+    "options": [
+      "$25$",
+      "$24$",
+      "$20$",
+      "$22.5$"
+    ],
+    "correctAnswer": "$25$",
+    "explanation": "Since $y = kx$, find $k = \\frac{15}{6} = \\frac{5}{2}$. When $x = 10$, $y = \\frac{5}{2} \\times 10 = 25$."
+  },
+  {
+    "id": "60a7313a-4f2a-47e9-bd4d-944d60594364",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The ratio of cars to buses in a Lagos motor park is $7 : 3$. If there are 80 more cars than buses, how many vehicles are in the park altogether?",
+    "options": [
+      "$280$",
+      "$200$",
+      "$140$",
+      "$320$"
+    ],
+    "correctAnswer": "$200$",
+    "explanation": "Difference in ratio parts = $7 - 3 = 4$ parts. 4 parts = 80 vehicles, so 1 part = 20 vehicles. Total parts = $7 + 3 = 10$ parts. Total vehicles = $10 \\times 20 = 200$."
+  },
+  {
+    "id": "1d6e42c6-868e-452b-91e5-ad994088bba5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An item was sold for ₦13,800 after a $15\\%$ discount was applied. What was the original marked price?",
+    "options": [
+      "₦15,000",
+      "₦16,000",
+      "₦15,870",
+      "₦16,200"
+    ],
+    "correctAnswer": "₦16,000",
+    "explanation": "The selling price represents $100\\% - 15\\% = 85\\%$ of the marked price. Let marked price be $M$. $0.85M = 13,800$, so $M = \\frac{13,800}{0.85} = \\text{₦16,000}$."
+  },
+  {
+    "id": "6f646288-d2b5-4958-82be-53b35b0330b5",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If 10 men can clear a farmland in 6 days, how many days will 12 men take, working at the same rate?",
+    "options": [
+      "$5$",
+      "$4$",
+      "$7.2$",
+      "$8$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "This is inverse proportion. Total man-days = $10 \\times 6 = 60$. For 12 men, days = $\\frac{60}{12} = 5$ days."
+  },
+  {
+    "id": "711f3bb4-6dbe-4884-a184-98dd52b38773",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the ratio $2\\frac{1}{2} : 3\\frac{1}{2}$ to its lowest terms of integers.",
+    "options": [
+      "$5 : 7$",
+      "$2 : 3$",
+      "$4 : 5$",
+      "$3 : 5$"
+    ],
+    "correctAnswer": "$5 : 7$",
+    "explanation": "Multiply both mixed fractions by 2 to clear the denominators: $\\frac{5}{2} \\times 2 : \\frac{7}{2} \\times 2 = 5 : 7$."
+  },
+  {
+    "id": "01c7fa05-e5a6-48fa-a2df-adc0ceae2d1c",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A fan was bought for ₦12,000 and sold at a loss of $10\\%$. What was the selling price?",
+    "options": [
+      "₦10,800",
+      "₦11,000",
+      "₦10,200",
+      "₦11,500"
+    ],
+    "correctAnswer": "₦10,800",
+    "explanation": "Loss = $10\\%$ of $12,000 = \\text{₦1,200}$. Selling price = $12,000 - 1,200 = \\text{₦10,800}$."
+  },
+  {
+    "id": "283fc208-c301-426f-b2ab-35ace085370c",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify the ratio $50\\text{ cm}$ to $2\\text{ m}$ in its simplest form.",
+    "options": [
+      "1 : 4",
+      "1 : 2",
+      "25 : 1",
+      "1 : 5"
+    ],
+    "correctAnswer": "1 : 4",
+    "explanation": "Convert both quantities to the same unit. $2\\text{ m} = 200\\text{ cm}$. The ratio is $50 : 200$. Divide both sides by 50 to get $1 : 4$."
+  },
+  {
+    "id": "665d36b5-3a1c-426a-b1f0-0ef7cb2c5421",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Convert $0.65$ to a percentage.",
+    "options": [
+      "6.5%",
+      "65%",
+      "650%",
+      "0.65%"
+    ],
+    "correctAnswer": "65%",
+    "explanation": "To convert a decimal to a percentage, multiply by 100%. $0.65 \\times 100\\% = 65\\%$."
+  },
+  {
+    "id": "fce77657-d2e6-46a4-84b3-2639e71b4ee3",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Share ₦18,000 among three brothers, Chinedu, David, and Ekaete in the ratio $2 : 3 : 4$. How much does Ekaete receive?",
+    "options": [
+      "₦4,000",
+      "₦6,000",
+      "₦8,000",
+      "₦9,000"
+    ],
+    "correctAnswer": "₦8,000",
+    "explanation": "Total parts = $2 + 3 + 4 = 9$. Ekaete's share is $\\frac{4}{9} \\times ₦18,000 = ₦8,000$."
+  },
+  {
+    "id": "cbc83108-dd6f-4c17-bf77-8df71a41b8f1",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If 6 notebooks cost ₦2,700, how much will 11 notebooks cost at the same rate?",
+    "options": [
+      "₦4,500",
+      "₦4,950",
+      "₦5,100",
+      "₦5,400"
+    ],
+    "correctAnswer": "₦4,950",
+    "explanation": "Cost of 1 notebook = $2700 / 6 = ₦450$. Cost of 11 notebooks = $450 \\times 11 = ₦4,950$."
+  },
+  {
+    "id": "9151c4d7-3583-4e8a-864a-ce4e578a740d",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader bought a generator for ₦45,000 and sold it for ₦51,750. What is the percentage profit?",
+    "options": [
+      "12%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "correctAnswer": "15%",
+    "explanation": "Profit = $51750 - 45000 = ₦6,750$. Percentage profit = $(\\frac{6750}{45000}) \\times 100\\% = 15\\%$."
+  },
+  {
+    "id": "a1eafe32-526c-4ec3-9a11-fe8c95e24764",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $p$ is directly proportional to $q$, and $p = 24$ when $q = 8$, find the value of $p$ when $q = 14$.",
+    "options": [
+      "36",
+      "42",
+      "48",
+      "56"
+    ],
+    "correctAnswer": "42",
+    "explanation": "Since $p = kq$, $24 = k(8)$ so $k = 3$. When $q = 14$, $p = 3 \\times 14 = 42$."
+  },
+  {
+    "id": "1d63e88d-a4e7-41ec-b157-f675e1751396",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The ratio of men to women at a Lagos event is $4 : 5$. If 20 more men arrive, the ratio becomes $1 : 1$. How many people were at the event originally?",
+    "options": [
+      "160",
+      "180",
+      "200",
+      "220"
+    ],
+    "correctAnswer": "180",
+    "explanation": "Let men be $4x$ and women be $5x$. After 20 men arrive, $(4x + 20) = 5x$, which gives $x = 20$. Original total = $4x + 5x = 9x = 9(20) = 180$."
+  },
+  {
+    "id": "d39626a8-0d64-4acc-8937-c1244ede8efd",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A shopkeeper marks up his goods by $25\\%$ above the cost price, but offers a $10\\%$ discount on the marked price during a promo. What is his actual percentage profit?",
+    "options": [
+      "12.5%",
+      "15%",
+      "17.5%",
+      "20%"
+    ],
+    "correctAnswer": "12.5%",
+    "explanation": "Let CP = 100. Marked Price (MP) = 125. Selling Price (SP) = $125 - (0.10 \\times 125) = 125 - 12.5 = 112.5$. Profit = $112.5 - 100 = 12.5$, which is $12.5\\%$."
+  },
+  {
+    "id": "cc3ea458-3f7f-44ce-8659-9b136e9b892a",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If 15 men can complete a road project in 12 days working 8 hours a day, how many days will 10 men take to complete the same project working 9 hours a day?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "18"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Total man-hours required = $15 \\times 12 \\times 8 = 1440$ hours. For 10 men working 9 hours/day, daily hours = 90. Days required = $1440 / 90 = 16$ days."
+  }
+]
