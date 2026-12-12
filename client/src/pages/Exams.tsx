@@ -254,7 +254,7 @@ function MockPaper({ mock }: { mock: Mock }) {
 
   return (
     <div className="space-y-4">
-      <div className="sticky top-16 z-10 -mx-4 flex items-center justify-between gap-3 border-b border-slate-200 bg-paper/95 px-4 py-2 backdrop-blur">
+      <div className="sticky top-16 z-10 -mx-4 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2 backdrop-blur">
         <div className="min-w-0">
           <p className="truncate text-sm font-bold text-ink">{mock.name}</p>
           <p className="text-xs text-slate-600">{answered} of {mock.questions.length} answered</p>

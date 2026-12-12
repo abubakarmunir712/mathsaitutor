@@ -101,7 +101,7 @@ export default function Checker() {
           <input ref={fileInput} type="file" accept="image/*" capture="environment" className="sr-only" id="photo" onChange={(e) => onFile(e.target.files?.[0])} />
           {photo ? (
             <div className="space-y-2">
-              <img src={photo.url} alt="Preview of your working" className="max-h-80 w-full rounded-xl border border-slate-200 bg-white object-contain" />
+              <img src={photo.url} alt="Preview of your working" className="max-h-80 w-full rounded-xl border border-line bg-white object-contain" />
               <p className="text-xs text-slate-500">Photo ready ({Math.round(photo.blob.size / 1024)} KB)</p>
               <Button type="button" variant="secondary" onClick={() => fileInput.current?.click()}>
                 <Icon name="refresh" className="h-5 w-5" /> Retake photo

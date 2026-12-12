@@ -11,7 +11,7 @@ export function TopicResultList({ topics }: { topics: TopicResult[] }) {
         <li key={t.slug}>
           <Link to={`/topics/${t.slug}`} className="block py-3">
             <div className="flex items-start justify-between gap-2">
-              <span className="font-semibold text-slate-900">{t.title}</span>
+              <span className="font-semibold text-ink">{t.title}</span>
               <StatusBadge status={t.status} />
             </div>
             <div className="mt-2 flex items-center gap-2">

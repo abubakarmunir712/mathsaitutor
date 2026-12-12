@@ -74,7 +74,7 @@ function Account() {
   return (
     <Card className="space-y-2">
       <p className="text-sm text-slate-600">
-        Logged in as <strong className="text-slate-900">{me?.name}</strong> ({me?.email}) · {me?.classLevel}
+        Logged in as <strong className="text-ink">{me?.name}</strong> ({me?.email}) · {me?.classLevel}
       </p>
       <div className="flex flex-wrap gap-2">
         <Link to="/credits" className="flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-brand-800 hover:bg-brand-50">Credits &amp; top up</Link>
@@ -89,8 +89,8 @@ function Account() {
 
 function Stat({ label, value }: { label: string; value: number }) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-3 text-center shadow-sm">
-      <span className="block text-2xl font-extrabold text-slate-900">{value}</span>
+    <div className="rounded-2xl border border-line bg-white p-3 text-center shadow-sm">
+      <span className="block text-2xl font-extrabold text-ink">{value}</span>
       <span className="text-xs text-slate-600">{label}</span>
     </div>
   )

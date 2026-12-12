@@ -37,7 +37,7 @@ export function PathCard({ item, step }: { item: PathItem; step?: number }) {
         <StatusBadge status={item.status} />
       </div>
       <div>
-        <Link to={`/topics/${item.slug}`} className="text-lg font-bold leading-snug text-slate-900 underline-offset-2 hover:underline">
+        <Link to={`/topics/${item.slug}`} className="text-lg font-bold leading-snug text-ink underline-offset-2 hover:underline">
           {item.topic.title}
         </Link>
         {item.topic.classLevel && <p className="text-xs text-slate-500">{item.topic.classLevel}</p>}
@@ -64,7 +64,8 @@ export default function Learn() {
   if (path.isPending || topics.isPending) return <PageSkeleton />
   if (path.isError) return <ErrorState message={errorMessage(path.error)} onRetry={() => path.refetch()} />
   const ss2 = topics.data?.filter((t) => t.classLevel === 'SS2') ?? []
-  const foundations = topics.data?.filter((t) => t.classLevel !== 'SS2') ?? []
+  const ss3 = topics.data?.filter((t) => t.classLevel === 'SS3') ?? []
+  const foundations = topics.data?.filter((t) => t.classLevel !== 'SS2' && t.classLevel !== 'SS3') ?? []
   return (
     <div className="space-y-6">
       <PageHeader title="Your learning path" subtitle="Fix the basics first, then prove it with fresh questions." />
@@ -85,8 +86,17 @@ export default function Learn() {
           ))}
         </ol>
       )}
+      <Link to="/exams/jamb" className="grid-ink flex items-center gap-3 rounded-2xl p-4 text-white">
+        <Icon name="trophy" className="h-7 w-7 shrink-0 text-sun-400" />
+        <span className="min-w-0 flex-1">
+          <span className="block font-display font-bold">Preparing for JAMB?</span>
+          <span className="text-sm text-slate-300">Mock exams and practice across the whole UTME syllabus</span>
+        </span>
+        <Icon name="arrow" className="h-5 w-5 shrink-0 text-sun-400" />
+      </Link>
       <TopicGroup title="SS2 topics" topics={ss2} />
       <TopicGroup title="Foundations (JSS1 – SS1)" topics={foundations} />
+      {ss3.length > 0 && <TopicGroup title="SS3 & JAMB topics" topics={ss3} />}
     </div>
   )
 }
@@ -101,7 +111,7 @@ function TopicGroup({ title, topics }: { title: string; topics: TopicSummary[] }
             <li key={t.slug}>
               <Link to={`/topics/${t.slug}`} className="flex min-h-14 items-center justify-between gap-2 px-4 py-3">
                 <span className="min-w-0">
-                  <span className="block font-semibold text-slate-900">{t.title}</span>
+                  <span className="block font-semibold text-ink">{t.title}</span>
                   {t.classLevel !== 'SS2' && <span className="text-xs text-slate-500">{t.classLevel}</span>}
                 </span>
                 <StatusBadge status={t.mastery.status} />

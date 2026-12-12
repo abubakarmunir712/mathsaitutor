@@ -187,7 +187,7 @@ function PhotoCheck({
       <input ref={photo.inputRef} type="file" accept="image/*" capture="environment" className="sr-only" id="practice-photo" onChange={(e) => photo.pick(e.target.files?.[0])} />
       {photo.photo ? (
         <div className="space-y-2">
-          <img src={photo.photo.url} alt="Your working" className="max-h-60 w-full rounded-xl border border-slate-200 bg-white object-contain" />
+          <img src={photo.photo.url} alt="Your working" className="max-h-60 w-full rounded-xl border border-line bg-white object-contain" />
           <div className="flex gap-2">
             <Button type="button" variant="secondary" onClick={photo.open} disabled={pending}>Retake</Button>
             <Button type="button" onClick={onSend} loading={pending} disabled={balance < cost}>Check it ({cost} credits)</Button>

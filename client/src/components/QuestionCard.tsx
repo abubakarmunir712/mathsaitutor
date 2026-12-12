@@ -7,7 +7,7 @@ import type { PublicQuestion } from '../lib/types'
 export function QuestionCard({ q, value, onChange }: { q: PublicQuestion; value: string; onChange: (v: string) => void }) {
   return (
     <div>
-      <MathText className="text-lg font-medium text-slate-900">{q.prompt}</MathText>
+      <MathText className="text-lg font-medium text-ink">{q.prompt}</MathText>
       {q.type === 'mcq' && q.options ? (
         <div className="mt-4 space-y-2" role="radiogroup">
           {q.options.map((opt, i) => {
@@ -20,7 +20,7 @@ export function QuestionCard({ q, value, onChange }: { q: PublicQuestion; value:
                 aria-checked={selected}
                 onClick={() => onChange(opt)}
                 className={`flex min-h-14 w-full items-center gap-3 rounded-xl border-2 px-4 py-2 text-left text-base ${
-                  selected ? 'border-brand-600 bg-brand-50' : 'border-slate-200 bg-white hover:border-slate-300'
+                  selected ? 'border-brand-600 bg-brand-50' : 'border-line bg-white hover:border-slate-300'
                 }`}
               >
                 <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${selected ? 'bg-brand-700 text-white' : 'bg-slate-100 text-slate-700'}`}>

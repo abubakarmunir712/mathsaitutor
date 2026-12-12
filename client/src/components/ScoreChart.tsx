@@ -27,8 +27,8 @@ export default function ScoreChart({ points }: { points: HistoryPoint[] }) {
               if (!active || !payload?.length) return null
               const d = payload[0].payload as (typeof data)[number]
               return (
-                <div className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm shadow">
-                  <p className="font-semibold text-slate-900">{d.score}%</p>
+                <div className="rounded-lg border border-line bg-white px-3 py-2 text-sm shadow">
+                  <p className="font-semibold text-ink">{d.score}%</p>
                   <p className="text-slate-600">{d.label}</p>
                   <p className="text-xs text-slate-500">{d.date}</p>
                 </div>
