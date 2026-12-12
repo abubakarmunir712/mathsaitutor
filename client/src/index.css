@@ -1,20 +1,28 @@
+@import '@fontsource-variable/lexend/wght.css';
+@import '@fontsource-variable/bricolage-grotesque/wght.css';
 @import 'tailwindcss';
 
+/*
+ * Maths AI Bridge identity: an exercise-book feel. Nigerian green for actions, deep ink
+ * for focus surfaces, chalk-yellow for highlights, on warm paper with a faint maths grid.
+ */
 @theme {
-  --color-brand-50: #f0fdfa;
-  --color-brand-100: #ccfbf1;
-  --color-brand-200: #99f6e4;
-  --color-brand-500: #14b8a6;
-  --color-brand-600: #0d9488;
-  --color-brand-700: #0f766e;
-  --color-brand-800: #115e59;
-  --color-brand-900: #134e4a;
-  --color-sun-400: #fbbf24;
-  --color-sun-100: #fef3c7;
-  --color-ink: #0f172a;
-  --color-paper: #f8fafc;
-  --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --color-brand-50: #edfbf3;
+  --color-brand-100: #d3f5e1;
+  --color-brand-200: #a8eac4;
+  --color-brand-500: #17a35a;
+  --color-brand-600: #0b8a4a;
+  --color-brand-700: #08733d;
+  --color-brand-800: #0a5c33;
+  --color-brand-900: #0b4a2b;
+  --color-sun-100: #fff3c4;
+  --color-sun-400: #ffc933;
+  --color-ink: #14213d;
+  --color-ink-700: #24345a;
+  --color-paper: #fbf9f4;
+  --color-line: #e8e3d6;
+  --font-display: 'Bricolage Grotesque Variable', 'Lexend Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Lexend Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 html {
@@ -22,7 +30,43 @@ html {
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased;
+  @apply bg-paper text-ink antialiased;
+  /* Faint graph-paper grid, like a maths exercise book. */
+  background-image:
+    linear-gradient(to right, rgb(20 33 61 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(20 33 61 / 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+/* Graph-paper texture for dark "chalkboard" panels. */
+.grid-ink {
+  background-color: var(--color-ink);
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .float-slow {
+    animation: float 7s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0) rotate(var(--r, 0deg));
+    }
+    50% {
+      transform: translateY(-8px) rotate(var(--r, 0deg));
+    }
+  }
 }
 
 /* Long equations scroll inside their own block, never the page. */

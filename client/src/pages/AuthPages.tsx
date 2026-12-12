@@ -1,6 +1,7 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { useState, type FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router'
+import { Logo, Wordmark } from '../components/Logo'
 import { Alert, Button, Field, inputClass } from '../components/ui'
 import { api, errorMessage } from '../lib/api'
 import { t } from '../lib/strings'
@@ -16,12 +17,20 @@ const CLASSES = [
 
 function AuthShell({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="mx-auto flex min-h-dvh max-w-md flex-col px-4 py-6">
-      <Link to="/" className="flex min-h-11 items-center gap-2 font-bold text-brand-800">
-        <img src="/favicon.svg" alt="" className="h-8 w-8" /> {t.appName}
-      </Link>
-      <h1 className="mb-6 mt-6 text-2xl font-bold">{title}</h1>
-      {children}
+    <div className="min-h-dvh">
+      <div className="grid-ink px-4 pb-10 pt-5 text-white">
+        <div className="mx-auto max-w-md">
+          <Link to="/" className="flex min-h-11 items-center gap-2" aria-label={t.appName}>
+            <Logo className="h-9 w-9 rounded-[10px] ring-1 ring-white/20" />
+            <Wordmark light />
+          </Link>
+          <h1 className="mt-6 font-display text-3xl font-extrabold">{title}</h1>
+          <p className="mt-1 text-slate-300">Learn maths step by step — and understand every answer.</p>
+        </div>
+      </div>
+      <div className="mx-auto -mt-5 max-w-md px-4 pb-8">
+        <div className="rounded-2xl border border-line bg-white p-5 shadow-sm">{children}</div>
+      </div>
     </div>
   )
 }

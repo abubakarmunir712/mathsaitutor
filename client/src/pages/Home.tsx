@@ -17,9 +17,11 @@ export default function Home() {
 
   return (
     <div className="space-y-4">
-      <div>
-        <h1 className="text-2xl font-bold">Hi {firstName} 👋</h1>
-        <p className="text-slate-600">{fresh ? "Let's find out where you are in SS2 maths." : 'Ready for your next step?'}</p>
+      <div className="grid-ink relative -mx-4 -mt-4 overflow-hidden px-4 pb-6 pt-5 text-white">
+        <span className="pointer-events-none absolute -right-2 -top-3 font-display text-8xl font-bold text-white/10" aria-hidden="true">x²</span>
+        <p className="text-sm font-semibold text-sun-400">{greeting()}</p>
+        <h1 className="font-display text-3xl font-extrabold">Hi {firstName} 👋</h1>
+        <p className="mt-1 text-slate-200">{fresh ? "Let's find out where you are in maths." : 'Ready for your next step?'}</p>
       </div>
 
       {fresh ? (
@@ -49,8 +51,17 @@ export default function Home() {
 
       <div className="grid grid-cols-2 gap-3">
         <QuickAction to="/check" icon="camera" title="Check my working" text="Photo of your solution" />
-        <QuickAction to="/tutor" icon="tutor" title="Ask the tutor" text="Any maths question" />
+        <QuickAction to="/tutor" icon="tutor" title="Ask the tutor" text="Type or snap a question" />
       </div>
+
+      <Link to="/exams/jamb" className="grid-ink flex items-center gap-4 rounded-2xl p-4 text-white">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sun-400 font-display text-xs font-extrabold text-ink">JAMB</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-display text-lg font-bold">JAMB exam prep</span>
+          <span className="text-sm text-slate-300">Timed mocks + practice on your weak topics</span>
+        </span>
+        <Icon name="arrow" className="h-5 w-5 shrink-0 text-sun-400" />
+      </Link>
 
       <div className="grid grid-cols-3 gap-2">
         <Stat label="Credits" value={s.credits} to="/credits" />
@@ -87,8 +98,8 @@ export default function Home() {
 
 function QuickAction({ to, icon, title, text }: { to: string; icon: string; title: string; text: string }) {
   return (
-    <Link to={to} className="flex min-h-28 flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm hover:border-brand-500">
-      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-100 text-brand-800">
+    <Link to={to} className="flex min-h-28 flex-col justify-between rounded-2xl border border-line bg-white p-4 shadow-sm hover:border-brand-500">
+      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-ink text-sun-400">
         <Icon name={icon} />
       </span>
       <span>
@@ -101,9 +112,14 @@ function QuickAction({ to, icon, title, text }: { to: string; icon: string; titl
 
 function Stat({ label, value, to }: { label: string; value: number; to: string }) {
   return (
-    <Link to={to} className="rounded-2xl border border-slate-200 bg-white p-3 text-center shadow-sm">
-      <span className="block text-2xl font-extrabold text-slate-900">{value}</span>
+    <Link to={to} className="rounded-2xl border border-line bg-white p-3 text-center shadow-sm">
+      <span className="block font-display text-2xl font-extrabold text-ink">{value}</span>
       <span className="text-xs text-slate-600">{label}</span>
     </Link>
   )
+}
+
+function greeting() {
+  const h = new Date().getHours()
+  return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'
 }

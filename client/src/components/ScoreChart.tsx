@@ -2,7 +2,7 @@ import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YA
 import type { HistoryPoint } from '../lib/progress'
 
 // Validated against the light surface (chroma + 3:1 contrast).
-const SERIES = '#0d9488'
+const SERIES = '#0b8a4a'
 
 const fmtDate = (d: string) => new Date(d).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })
 

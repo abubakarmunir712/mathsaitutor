@@ -6,7 +6,7 @@ import { Icon } from './Icon'
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
 
 const VARIANTS: Record<Variant, string> = {
-  primary: 'bg-brand-700 text-white hover:bg-brand-800 disabled:bg-slate-300 disabled:text-slate-500',
+  primary: 'bg-brand-700 text-white shadow-[0_2px_0_0_var(--color-brand-900)] hover:bg-brand-800 active:translate-y-px active:shadow-none disabled:bg-slate-300 disabled:text-slate-500 disabled:shadow-none',
   secondary: 'bg-white text-brand-800 border-2 border-brand-200 hover:border-brand-500 disabled:text-slate-400',
   ghost: 'text-brand-800 hover:bg-brand-50',
   danger: 'bg-red-600 text-white hover:bg-red-700',
@@ -40,7 +40,10 @@ export function LinkButton({ to, variant = 'primary', full = true, children }: {
 }
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <div className={`rounded-2xl border border-slate-200 bg-white p-4 shadow-sm ${className}`}>{children}</div>
+  // Defaults only apply when the caller doesn't set its own background or border colour.
+  const bg = /(^|\s)!?bg-/.test(className) ? '' : 'bg-white'
+  const border = /(^|\s)!?border-(?!dashed|2\b)[a-z]/.test(className) ? '' : 'border-line'
+  return <div className={`rounded-2xl border ${border} ${bg} p-4 shadow-[0_1px_2px_rgb(20_33_61/0.04)] ${className}`}>{children}</div>
 }
 
 export function Spinner({ className = 'h-8 w-8' }: { className?: string }) {
@@ -122,7 +125,7 @@ export function PageHeader({ title, subtitle, back }: { title: string; subtitle?
           <Icon name="back" className="h-4 w-4" /> Back
         </Link>
       )}
-      <h1 className="text-2xl font-bold text-slate-900">{title}</h1>
+      <h1 className="font-display text-[1.65rem] font-extrabold leading-tight text-ink">{title}</h1>
       {subtitle && <p className="mt-1 text-slate-600">{subtitle}</p>}
     </div>
   )
