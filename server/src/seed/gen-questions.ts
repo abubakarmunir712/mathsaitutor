@@ -8,7 +8,8 @@
 import { AiService } from '../ai/ai.service.js';
 import { createPrismaClient } from '../prisma/prisma.service.js';
 import { generateQuestions } from '../questions/generate.js';
-import { EXAMS, importContent, loadTopics, readQuestions, seedTopics, writeQuestions, type Exam } from './data.js';
+import { EXAMS, type Exam } from '../common/exams.js';
+import { importContent, loadTopics, readQuestions, seedTopics, writeQuestions } from './data.js';
 import { parseArgs, pool } from './util.js';
 
 const args = parseArgs();

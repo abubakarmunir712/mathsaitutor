@@ -83,8 +83,12 @@ export default function Lesson() {
           </Button>
         )}
         {complete.isError && <Alert kind="error">{errorMessage(complete.error)}</Alert>}
-        <Button variant={l.completedAt ? 'primary' : 'secondary'} loading={retest.isPending} onClick={() => retest.mutate(l.topic.slug)}>
-          <Icon name="target" className="h-5 w-5" /> Practice: take a retest
+        <LinkButton to={`/practice/${l.topic.slug}`} variant={l.completedAt ? 'primary' : 'secondary'}>
+          <Icon name="target" className="h-5 w-5" /> Practise: answer or snap your working
+        </LinkButton>
+        <p className="text-center text-xs text-slate-600">Questions get harder as you get them right.</p>
+        <Button variant="secondary" loading={retest.isPending} onClick={() => retest.mutate(l.topic.slug)}>
+          <Icon name="star" className="h-5 w-5" /> Take a retest
         </Button>
         {retest.isError && <Alert kind="error">{errorMessage(retest.error)}</Alert>}
         <LinkButton to={`/tutor?topic=${l.topic.slug}`} variant="ghost">

@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { EXAMS, type Exam } from '../common/exams.js';
 import type { ClassLevel, PrismaClient } from '../generated/prisma/client.js';
 import type { GeneratedLesson, GeneratedQuestion, TopicBrief } from '../questions/generate.js';
 
@@ -9,8 +10,6 @@ export const LESSONS_DIR = join(SEED_DIR, 'lessons');
 export const QUESTIONS_DIR = join(SEED_DIR, 'questions');
 /** Exam-style questions live in seed/exam-questions/<exam>/<slug>.json. */
 export const EXAM_QUESTIONS_DIR = join(SEED_DIR, 'exam-questions');
-export const EXAMS = ['jamb'] as const;
-export type Exam = (typeof EXAMS)[number];
 
 export interface TopicSeed extends TopicBrief {
   strand: string;

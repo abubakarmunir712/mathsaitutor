@@ -9,6 +9,14 @@ import { MasteryService } from '../mastery/mastery.service.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { generateQuestions } from '../questions/generate.js';
 import { publicQuestion, shuffle } from '../questions/questions.js';
+import { baseLevel } from '../practice/difficulty.js';
+
+/** Share of warm-up / standard / challenge questions in a retest, by the student's current level. */
+const RETEST_MIX: Record<number, [number, number, number]> = {
+  1: [0.5, 0.34, 0.16],
+  2: [0.17, 0.5, 0.33],
+  3: [0.17, 0.33, 0.5],
+};
 
 export const startSchema = z.object({ topicSlug: z.string().min(1).max(80) });
 export const submitSchema = z.object({ answers: z.record(z.string(), z.string().max(200)) });
@@ -53,16 +61,18 @@ export class RetestsService {
     }
     if (!unseen.length) throw new AppError(HttpStatus.SERVICE_UNAVAILABLE, 'no_questions', 'No questions are available for this topic yet. Please try again later.');
 
-    // Mix of difficulties, easiest first.
+    // Difficulty mix follows the student's level: weaker students get more warm-up questions,
+    // stronger ones more challenge questions. Easiest first.
+    const scoreBefore = await this.mastery.scoreFor(userId, topic.id);
+    const quota = RETEST_MIX[baseLevel(scoreBefore)].map((share) => Math.round(share * n));
     const byLevel = [1, 2, 3].map((d) => shuffle(unseen.filter((q) => q.difficulty === d)));
-    const picked: typeof unseen = [];
-    for (let i = 0; picked.length < n && byLevel.some((l) => l.length); i = (i + 1) % 3) {
-      const q = byLevel[i].shift();
-      if (q) picked.push(q);
-    }
+    const picked: typeof unseen = byLevel.flatMap((qs, i) => qs.splice(0, quota[i]));
+    // Top up from whatever is left (closest to the student's level first) if a level ran short.
+    const rest = byLevel.flat().sort((a, b) => Math.abs(a.difficulty - baseLevel(scoreBefore)) - Math.abs(b.difficulty - baseLevel(scoreBefore)));
+    picked.push(...rest.slice(0, Math.max(0, n - picked.length)));
     picked.sort((a, b) => a.difficulty - b.difficulty);
     const attempt = await this.prisma.retestAttempt.create({
-      data: { userId, topicId: topic.id, questionIds: picked.map((q) => q.id), scoreBefore: await this.mastery.scoreFor(userId, topic.id) },
+      data: { userId, topicId: topic.id, questionIds: picked.slice(0, n).map((q) => q.id), scoreBefore },
     });
     return { id: attempt.id, resumed: false };
   }

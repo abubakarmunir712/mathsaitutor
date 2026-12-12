@@ -1,6 +1,6 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
 import { useState, type FormEvent } from 'react'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { Icon } from '../components/Icon'
 import MathText, { InlineMath } from '../components/MathText'
 import { Alert, Button, Card, ErrorState, Field, LinkButton, PageHeader, PageSkeleton, Spinner, inputClass } from '../components/ui'
@@ -158,6 +158,9 @@ export default function Checker() {
 
 export function CheckerResultPage() {
   const { id } = useParams()
+  // Checks started from practice return there; others return to the checker.
+  const state = useLocation().state as { back?: string; backLabel?: string } | null
+  const back = state?.back ?? '/check'
   const q = useQuery({ queryKey: ['checker', id], queryFn: () => api<Submission>(`/checker/${id}`) })
   if (q.isPending) return <PageSkeleton />
   if (q.isError) return <ErrorState message={errorMessage(q.error)} onRetry={() => q.refetch()} />
@@ -167,14 +170,14 @@ export function CheckerResultPage() {
   if (!s.readable) {
     return (
       <div className="space-y-4">
-        <PageHeader title="Couldn't read your photo" back="/check" />
+        <PageHeader title="Couldn't read your photo" back={back} />
         <Card className="space-y-2 text-center">
           <Icon name="image" className="mx-auto h-12 w-12 text-slate-400" />
           <p className="text-slate-700">{t.errors.photo}</p>
           {r.encouragement && <p className="text-sm text-slate-600">{r.encouragement}</p>}
           <p className="text-sm font-semibold text-green-800">You were not charged any credits.</p>
         </Card>
-        <LinkButton to="/check"><Icon name="camera" className="h-5 w-5" /> Take a new photo</LinkButton>
+        <LinkButton to={back}><Icon name="camera" className="h-5 w-5" /> Take a new photo</LinkButton>
       </div>
     )
   }
@@ -182,7 +185,11 @@ export function CheckerResultPage() {
   const allCorrect = r.firstIncorrectStepIndex === null
   return (
     <div className="space-y-4">
-      <PageHeader title={allCorrect ? 'All steps correct! 🎉' : `Mistake found in step ${r.firstIncorrectStepIndex}`} subtitle={s.questionText} back="/check" />
+      <PageHeader title={allCorrect ? 'All steps correct! 🎉' : `Mistake found in step ${r.firstIncorrectStepIndex}`} back={back} />
+      <Card className="bg-slate-50">
+        <p className="mb-1 text-xs font-bold uppercase tracking-wide text-slate-500">Question</p>
+        <MathText>{s.questionText.replace(/\nOptions: (.*)$/, '\n\nOptions: $1')}</MathText>
+      </Card>
       <Card>
         <h2 className="mb-3 font-bold">Your working</h2>
         <ol className="space-y-2">
@@ -242,7 +249,11 @@ export function CheckerResultPage() {
         </Card>
       )}
       <div className="space-y-2">
-        <LinkButton to="/check"><Icon name="camera" className="h-5 w-5" /> Check another solution</LinkButton>
+        {state?.back ? (
+          <LinkButton to={state.back}><Icon name="arrow" className="h-5 w-5" /> {state.backLabel ?? 'Back'}</LinkButton>
+        ) : (
+          <LinkButton to="/check"><Icon name="camera" className="h-5 w-5" /> Check another solution</LinkButton>
+        )}
         {s.topic && (
           <LinkButton to={`/tutor?topic=${s.topic.slug}`} variant="ghost">
             <Icon name="tutor" className="h-5 w-5" /> Ask the tutor about {s.topic.title.toLowerCase()}

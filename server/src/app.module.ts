@@ -19,6 +19,7 @@ import { TutorModule } from './tutor/tutor.module.js';
 import { CheckerModule } from './checker/checker.module.js';
 import { ProgressModule } from './progress/progress.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
+import { PracticeModule } from './practice/practice.module.js';
 import { HealthController } from './health/health.controller.js';
 
 @Module({
@@ -38,6 +39,7 @@ import { HealthController } from './health/health.controller.js';
     CheckerModule,
     ProgressModule,
     PaymentsModule,
+    PracticeModule,
   ],
   controllers: [HealthController],
   providers: [

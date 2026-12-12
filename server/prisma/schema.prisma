@@ -47,6 +47,8 @@ enum AttemptStatus {
 enum AnswerContext {
   diagnostic
   retest
+  practice
+  mock
 }
 
 enum CreditTxType {

@@ -41,8 +41,11 @@ export default function Topic() {
             <Icon name="learn" className="h-5 w-5" /> {t.lesson.completed ? 'Read the lesson again' : 'Study the lesson'}
           </LinkButton>
         )}
-        <Button variant={t.lesson && !t.lesson.completed ? 'secondary' : 'primary'} loading={retest.isPending} onClick={() => retest.mutate(t.slug)}>
-          <Icon name="target" className="h-5 w-5" /> Take a retest (free)
+        <LinkButton to={`/practice/${t.slug}`} variant={t.lesson && !t.lesson.completed ? 'secondary' : 'primary'}>
+          <Icon name="target" className="h-5 w-5" /> Practise (gets harder as you improve)
+        </LinkButton>
+        <Button variant="secondary" loading={retest.isPending} onClick={() => retest.mutate(t.slug)}>
+          <Icon name="star" className="h-5 w-5" /> Take a retest (free)
         </Button>
         {retest.isPending && <p className="text-center text-sm text-slate-600">Getting fresh questions ready…</p>}
         {retest.isError && <Alert kind="error">{errorMessage(retest.error)}</Alert>}

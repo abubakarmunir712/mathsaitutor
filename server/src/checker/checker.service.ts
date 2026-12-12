@@ -13,6 +13,8 @@ import { checkerSystemPrompt } from './checker.prompt.js';
 export const submitFieldsSchema = z.object({
   questionText: z.string().trim().min(3, 'Type the question you solved').max(1000),
   topicSlug: z.string().max(80).optional().transform((v) => v || undefined),
+  // A practice question from our bank: its answer key is given to the marker.
+  questionId: z.preprocess((v) => v || undefined, z.uuid().optional()),
 });
 
 export const checkerResultSchema = z.object({
@@ -70,7 +72,17 @@ export class CheckerService {
 
     const topics = await this.prisma.topic.findMany({ select: { slug: true, title: true }, orderBy: { orderIndex: 'asc' } });
     const validSlugs = new Set(topics.map((t) => t.slug));
+    const bankQuestion = fields.questionId
+      ? await this.prisma.question.findUnique({ where: { id: fields.questionId }, include: { topic: { select: { slug: true } } } })
+      : null;
+    if (bankQuestion) {
+      fields = { ...fields, questionText: bankQuestion.prompt + (bankQuestion.type === 'mcq' ? `\nOptions: ${(bankQuestion.options as string[]).join(' | ')}` : ''), topicSlug: bankQuestion.topic.slug };
+    }
     const topicHint = fields.topicSlug && validSlugs.has(fields.topicSlug) ? `\nTopic chosen by the student: ${fields.topicSlug}` : '';
+    // A verified answer key lets the marker check the final answer reliably; it must never just reveal it.
+    const keyHint = bankQuestion
+      ? `\nAnswer key (verified, for your checking only): ${bankQuestion.correctAnswer}\nWorked solution from the answer key: ${bankQuestion.explanation}`
+      : '';
 
     // The image lives only in memory for this request: it is sent to Gemini and
     // never written to disk or the database, so nothing needs cleaning up afterwards.
@@ -83,14 +95,15 @@ export class CheckerService {
         {
           role: 'user',
           parts: [
-            { text: `The question the student was solving:\n"""${fields.questionText}"""${topicHint}\n\nThe photo of the student's handwritten working:` },
+            { text: `The question the student was solving:\n"""${fields.questionText}"""${topicHint}${keyHint}\n\nThe photo of the student's handwritten working:` },
             photo,
           ],
         },
       ],
       maxOutputTokens: 6000,
       temperature: 0.1,
-      thinking: ThinkingLevel.MEDIUM,
+      // With a verified answer key the marker needs less reasoning of its own: cheaper and just as reliable.
+      thinking: bankQuestion ? ThinkingLevel.LOW : ThinkingLevel.MEDIUM,
     });
     file.buffer = Buffer.alloc(0);
 
