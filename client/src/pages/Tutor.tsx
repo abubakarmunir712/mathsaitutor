@@ -242,7 +242,7 @@ export default function Tutor() {
       {photo.error && <Alert kind="error">{photo.error}</Alert>}
       <div ref={bottom} />
 
-      <form onSubmit={onSubmit} className="sticky bottom-20 z-10 rounded-2xl border border-line bg-white p-2 shadow-lg">
+      <form onSubmit={onSubmit} className="sticky bottom-20 z-10 rounded-2xl md:bottom-6 border border-line bg-white p-2 shadow-lg">
         {(photo.photo || photo.preparing) && (
           <div className="mb-2 flex items-center gap-3 rounded-xl bg-brand-50 p-2">
             {photo.photo ? (

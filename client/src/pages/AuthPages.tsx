@@ -1,6 +1,7 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { useState, type FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router'
+import { Icon } from '../components/Icon'
 import { Logo, Wordmark } from '../components/Logo'
 import { Alert, Button, Field, inputClass } from '../components/ui'
 import { api, errorMessage } from '../lib/api'
@@ -17,18 +18,26 @@ const CLASSES = [
 
 function AuthShell({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="min-h-dvh">
-      <div className="grid-ink px-4 pb-10 pt-5 text-white">
-        <div className="mx-auto max-w-md">
+    <div className="min-h-dvh lg:grid lg:grid-cols-2">
+      <div className="grid-ink px-4 pb-10 pt-5 text-white lg:flex lg:flex-col lg:justify-center lg:px-16">
+        <div className="mx-auto w-full max-w-md">
           <Link to="/" className="flex min-h-11 items-center gap-2" aria-label={t.appName}>
             <Logo className="h-9 w-9 rounded-[10px] ring-1 ring-white/20" />
             <Wordmark light />
           </Link>
           <h1 className="mt-6 font-display text-3xl font-extrabold">{title}</h1>
           <p className="mt-1 text-slate-300">Learn maths step by step — and understand every answer.</p>
+          <ul className="mt-10 hidden space-y-4 lg:block">
+            {['Snap your working and see exactly where it went wrong', 'A tutor that teaches you how, not just the answer', 'Practice that levels up as you improve', 'Timed JAMB mock exams'].map((x) => (
+              <li key={x} className="flex items-center gap-3 text-slate-200">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sun-400 text-ink"><Icon name="check" className="h-4 w-4" /></span>
+                {x}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
-      <div className="mx-auto -mt-5 max-w-md px-4 pb-8">
+      <div className="mx-auto -mt-5 w-full max-w-md px-4 pb-8 lg:mt-0 lg:flex lg:flex-col lg:justify-center">
         <div className="rounded-2xl border border-line bg-white p-5 shadow-sm">{children}</div>
       </div>
     </div>

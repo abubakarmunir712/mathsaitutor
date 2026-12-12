@@ -17,7 +17,7 @@ export default function Home() {
 
   return (
     <div className="space-y-4">
-      <div className="grid-ink relative -mx-4 -mt-4 overflow-hidden px-4 pb-6 pt-5 text-white">
+      <div className="grid-ink relative -mx-4 -mt-4 overflow-hidden px-4 pb-6 pt-5 text-white md:mx-0 md:mt-0 md:rounded-3xl md:px-8 md:py-8">
         <span className="pointer-events-none absolute -right-2 -top-3 font-display text-8xl font-bold text-white/10" aria-hidden="true">x²</span>
         <p className="text-sm font-semibold text-sun-400">{greeting()}</p>
         <h1 className="font-display text-3xl font-extrabold">Hi {firstName} 👋</h1>
@@ -63,7 +63,7 @@ export default function Home() {
         <Icon name="arrow" className="h-5 w-5 shrink-0 text-sun-400" />
       </Link>
 
-      <div className="grid grid-cols-3 gap-2">
+      <div className="grid grid-cols-3 gap-2 lg:hidden">
         <Stat label="Credits" value={s.credits} to="/credits" />
         <Stat label="Tests taken" value={s.testsTaken} to="/progress" />
         <Stat label="Lessons done" value={s.lessonsCompleted} to="/learn" />
@@ -77,7 +77,7 @@ export default function Home() {
               <li key={c.id}>
                 <Link to={`/check/${c.id}`} className="flex min-h-12 items-center gap-2 py-2">
                   <Icon name="camera" className="h-5 w-5 shrink-0 text-slate-500" />
-                  <span className="min-w-0 flex-1 truncate">{c.title}</span>
+                  <span className="min-w-0 flex-1 truncate">{c.title.replace(/\$/g, '')}</span>
                 </Link>
               </li>
             ))}
@@ -85,7 +85,7 @@ export default function Home() {
               <li key={c.id}>
                 <Link to={`/tutor?c=${c.id}`} className="flex min-h-12 items-center gap-2 py-2">
                   <Icon name="tutor" className="h-5 w-5 shrink-0 text-slate-500" />
-                  <span className="min-w-0 flex-1 truncate">{c.title}</span>
+                  <span className="min-w-0 flex-1 truncate">{c.title.replace(/\$/g, '')}</span>
                 </Link>
               </li>
             ))}
