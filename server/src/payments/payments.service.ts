@@ -1,11 +1,29 @@
 import { HttpStatus, Injectable, Logger } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
-import { config } from '../config.js';
+import { config, isProd } from '../config.js';
 import { AppError, notFound } from '../common/errors.js';
 import { CreditsService } from '../credits/credits.service.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { PaystackClient, type PaystackTransaction } from './paystack.js';
+
+/**
+ * Where Paystack sends the student back to. Normally CLIENT_URL; outside production the address the
+ * student is browsing from is used when it is localhost or a Cloudflare dev tunnel, so demos over a
+ * tunnel return to the tunnel and not to the developer's own localhost.
+ */
+export function returnBaseUrl(origin?: string): string {
+  if (origin && !isProd) {
+    try {
+      const u = new URL(origin);
+      const host = u.hostname;
+      if (host === 'localhost' || host === '127.0.0.1' || host.endsWith('.trycloudflare.com')) return u.origin;
+    } catch {
+      // fall through to the configured URL
+    }
+  }
+  return config.CLIENT_URL;
+}
 
 export const initializeSchema = z.object({ packageCode: z.string().min(1).max(40) });
 
@@ -19,7 +37,7 @@ export class PaymentsService {
     private readonly credits: CreditsService,
   ) {}
 
-  async initialize(userId: string, packageCode: string) {
+  async initialize(userId: string, packageCode: string, origin?: string) {
     if (!this.paystack.configured) {
       throw new AppError(HttpStatus.SERVICE_UNAVAILABLE, 'payments_unavailable', 'Buying credits is not available yet. Please check back soon.');
     }
@@ -30,13 +48,15 @@ export class PaymentsService {
     await this.prisma.payment.create({
       data: { userId, packageId: pkg.id, reference, credits: pkg.credits, amountKobo: pkg.priceKobo },
     });
+    const returnBase = returnBaseUrl(origin);
+    this.logger.log(`Starting payment ${reference}; student returns to ${returnBase}`);
     try {
       const tx = await this.paystack.initialize({
         // Paystack needs an email; students who signed up with a username get a non-routable placeholder.
         email: user.email.includes('@') ? user.email : `${user.id}@students.mathsaibridge.invalid`,
         amountKobo: pkg.priceKobo,
         reference,
-        callbackUrl: `${config.CLIENT_URL}/credits/callback`,
+        callbackUrl: `${returnBase}/credits/callback`,
         metadata: { userId, packageCode: pkg.code, credits: pkg.credits },
       });
       return { authorizationUrl: tx.authorization_url, reference };

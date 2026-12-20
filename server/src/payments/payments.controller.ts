@@ -17,8 +17,8 @@ export class PaymentsController {
 
   @Post('initialize')
   @HttpCode(200)
-  initialize(@CurrentUser() user: AuthUser, @Body() body: unknown) {
-    return this.payments.initialize(user.id, validate(initializeSchema, body).packageCode);
+  initialize(@CurrentUser() user: AuthUser, @Body() body: unknown, @Headers('origin') origin?: string) {
+    return this.payments.initialize(user.id, validate(initializeSchema, body).packageCode, origin);
   }
 
   @Get('verify/:reference')
