@@ -2,6 +2,7 @@ import { HttpStatus, Injectable } from '@nestjs/common';
 import type { CreditTxType, Prisma } from '../generated/prisma/client.js';
 import { AppError } from '../common/errors.js';
 import { PrismaService } from '../prisma/prisma.service.js';
+import { creditsToCharge, PricingStore, type UsageTally } from '../pricing/pricing.js';
 
 type Tx = Prisma.TransactionClient;
 
@@ -10,7 +11,26 @@ export const insufficientCredits = () =>
 
 @Injectable()
 export class CreditsService {
-  constructor(private readonly prisma: PrismaService) {}
+  private readonly pricing: PricingStore;
+
+  constructor(private readonly prisma: PrismaService) {
+    this.pricing = new PricingStore(prisma);
+  }
+
+  /** The least an AI request can cost, used to refuse before spending anything on Gemini. */
+  async minimumCharge(fixed: number) {
+    const s = await this.pricing.settings();
+    return s.mode === 'fixed' ? fixed : s.minCredits;
+  }
+
+  /**
+   * What to charge for an AI request that has already been answered: the fixed price, or the real
+   * token cost plus markup. Never more than the student holds, so an expensive answer can't fail the charge.
+   */
+  async aiCharge(userId: string, fixed: number, tally: UsageTally) {
+    const want = creditsToCharge(fixed, tally, await this.pricing.settings());
+    return Math.max(1, Math.min(want, await this.balance(userId)));
+  }
 
   async balance(userId: string) {
     const user = await this.prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { creditBalance: true } });

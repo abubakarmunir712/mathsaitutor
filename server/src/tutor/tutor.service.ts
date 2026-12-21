@@ -1,6 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { ThinkingLevel } from '@google/genai';
 import { z } from 'zod';
+import { newTally } from '../pricing/pricing.js';
 import { AiService } from '../ai/ai.service.js';
 import { config } from '../config.js';
 import { badRequest, notFound } from '../common/errors.js';
@@ -50,8 +51,9 @@ export class TutorService {
   async ask(userId: string, input: z.infer<typeof askSchema>, file?: Express.Multer.File) {
     const photo = file ? photoPart(file) : null;
     if (!photo && input.message.length < 2) throw badRequest('Type your maths question or add a photo of it.', 'message_required');
-    const cost = photo ? config.CREDIT_COST_TUTOR_PHOTO : config.CREDIT_COST_TUTOR;
-    await this.credits.assertCanAfford(userId, cost);
+    const fixedCost = photo ? config.CREDIT_COST_TUTOR_PHOTO : config.CREDIT_COST_TUTOR;
+    await this.credits.assertCanAfford(userId, await this.credits.minimumCharge(fixedCost));
+    const usage = newTally();
     await this.ai.assertWithinDailyCap(userId);
 
     const conversation = input.conversationId
@@ -72,6 +74,7 @@ export class TutorService {
       const res = await this.ai.json({
         feature: 'tutor',
         userId,
+        usage,
         schema: photoReplySchema,
         system: tutorSystemPrompt(topic?.title) + PHOTO_RULES,
         contents: [...contents, { role: 'user', parts: [{ text: input.message || '(The student sent only a photo.)' }, photo] }],
@@ -94,6 +97,7 @@ export class TutorService {
         (await this.ai.text({
           feature: 'tutor',
           userId,
+          usage,
           system: tutorSystemPrompt(topic?.title),
           contents: [...contents, { role: 'user', parts: [{ text: input.message }] }],
           maxOutputTokens: 2500,
@@ -103,7 +107,8 @@ export class TutorService {
       if (cacheKey && !cached) this.toCache(cacheKey, answer);
     }
 
-    // Charge only after a successful answer; save the exchange in the same transaction.
+    // Charge only after a successful answer (a cached answer costs the student the minimum); save the exchange in the same transaction.
+    const cost = await this.credits.aiCharge(userId, fixedCost, usage);
     const result = await this.prisma.$transaction(async (tx) => {
       const conv =
         conversation ??

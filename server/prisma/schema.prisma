@@ -375,10 +375,38 @@ model AiUsageLog {
   outputTokens Int      @default(0)
   success      Boolean
   latencyMs    Int
+  /// Cost in USD at the model prices in force when the call was made.
+  costUsd      Float    @default(0)
   createdAt    DateTime @default(now())
 
   user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
 
   @@index([userId, createdAt])
   @@index([feature, createdAt])
+}
+
+/// Gemini list prices per 1M tokens (USD), editable by an admin. Thinking tokens bill as output.
+model ModelPrice {
+  model          String   @id
+  label          String
+  inputUsdPerM   Float
+  outputUsdPerM  Float
+  note           String?
+  updatedAt      DateTime @updatedAt
+}
+
+enum BillingMode {
+  fixed
+  metered
+}
+
+/// Single row (id = 1): how AI usage is turned into credits.
+model PricingSettings {
+  id             Int         @id @default(1)
+  mode           BillingMode @default(metered)
+  usdToNgn       Float       @default(1500)
+  nairaPerCredit Float       @default(8)
+  markup         Float       @default(2)
+  minCredits     Int         @default(1)
+  updatedAt      DateTime    @updatedAt
 }

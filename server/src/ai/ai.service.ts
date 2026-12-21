@@ -5,6 +5,7 @@ import type { PrismaClient } from '../generated/prisma/client.js';
 import { config } from '../config.js';
 import { AppError } from '../common/errors.js';
 import { PrismaService } from '../prisma/prisma.service.js';
+import { PricingStore, tokenCostUsd, type UsageTally } from '../pricing/pricing.js';
 
 export type AiFeature = 'tutor' | 'checker' | 'seed_lesson' | 'seed_questions' | 'retest_topup';
 
@@ -25,6 +26,8 @@ interface CallOpts {
   maxOutputTokens: number;
   temperature?: number;
   thinking?: ThinkingLevel;
+  /** Adds this call's tokens and cost, so the caller can charge the student for what was actually used. */
+  usage?: UsageTally;
 }
 
 export const aiUnavailable = () =>
@@ -38,6 +41,7 @@ export class AiService {
   readonly model = config.GEMINI_MODEL;
 
   private nextSlot = 0;
+  private readonly pricing: PricingStore;
 
   /**
    * Typed as PrismaClient so seed scripts can construct it outside Nest.
@@ -49,6 +53,7 @@ export class AiService {
     private readonly batch: { minIntervalMs: number; retries: number } = { minIntervalMs: 0, retries: 0 },
   ) {
     this.client = new GoogleGenAI({ apiKey: config.GEMINI_API_KEY });
+    this.pricing = new PricingStore(prisma as PrismaClient);
   }
 
   async assertWithinDailyCap(userId: string) {
@@ -148,11 +153,29 @@ export class AiService {
       if (/\b503\b|UNAVAILABLE|overloaded/i.test(msg)) throw new QuotaError(10_000, true);
       throw aiUnavailable();
     } finally {
+      const costUsd = await this.costOf(inputTokens, outputTokens);
+      if (opts.usage) {
+        opts.usage.inputTokens += inputTokens;
+        opts.usage.outputTokens += outputTokens;
+        opts.usage.costUsd += costUsd;
+      }
       await this.prisma.aiUsageLog
         .create({
-          data: { userId: opts.userId, feature: opts.feature, model: this.model, inputTokens, outputTokens, success, latencyMs: Date.now() - started },
+          data: { userId: opts.userId, feature: opts.feature, model: this.model, inputTokens, outputTokens, costUsd, success, latencyMs: Date.now() - started },
         })
         .catch((e: unknown) => this.logger.error(`Failed to log AI usage: ${String(e)}`));
+    }
+  }
+
+  private async costOf(inputTokens: number, outputTokens: number) {
+    if (!inputTokens && !outputTokens) return 0;
+    try {
+      const { rates, known } = await this.pricing.ratesFor(this.model);
+      if (!known) this.logger.warn(`No price set for model ${this.model}; billing at the dearest known price. Add it in the admin Pricing page.`);
+      return tokenCostUsd(rates, inputTokens, outputTokens);
+    } catch (e) {
+      this.logger.error(`Could not price AI usage: ${String(e)}`);
+      return 0;
     }
   }
 }

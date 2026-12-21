@@ -1,6 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { ThinkingLevel } from '@google/genai';
 import { z } from 'zod';
+import { newTally } from '../pricing/pricing.js';
 import { AiService } from '../ai/ai.service.js';
 import { config } from '../config.js';
 import { badRequest, notFound } from '../common/errors.js';
@@ -66,8 +67,9 @@ export class CheckerService {
     if (!file) throw badRequest('Please add a photo of your working.', 'image_required');
     const photo = photoPart(file);
 
-    const cost = config.CREDIT_COST_CHECKER;
-    await this.credits.assertCanAfford(userId, cost);
+    const fixedCost = config.CREDIT_COST_CHECKER;
+    await this.credits.assertCanAfford(userId, await this.credits.minimumCharge(fixedCost));
+    const usage = newTally();
     await this.ai.assertWithinDailyCap(userId);
 
     const topics = await this.prisma.topic.findMany({ select: { slug: true, title: true }, orderBy: { orderIndex: 'asc' } });
@@ -89,6 +91,7 @@ export class CheckerService {
     const raw = await this.ai.json({
       feature: 'checker',
       userId,
+      usage,
       schema: checkerResultSchema,
       system: checkerSystemPrompt(topics),
       contents: [
@@ -109,6 +112,8 @@ export class CheckerService {
 
     const result = normaliseResult(raw, validSlugs);
     const readable = result.readable && result.steps.length > 0;
+    // Unreadable photos are free; otherwise charge the fixed price or the metered cost of this check.
+    const cost = readable ? await this.credits.aiCharge(userId, fixedCost, usage) : 0;
 
     const submission = await this.prisma.$transaction(async (tx) => {
       const created = await tx.checkerSubmission.create({
@@ -122,7 +127,7 @@ export class CheckerService {
           finalAnswerCorrect: readable ? result.finalAnswerCorrect : null,
           likelyTopicSlug: readable ? result.likelyTopicSlug || fields.topicSlug || null : null,
           rootCauseTopicSlugs: readable ? result.likelyRootCauseTopicSlugs : [],
-          creditsCharged: readable ? cost : 0,
+          creditsCharged: cost,
         },
       });
       // Unreadable photos are free.
