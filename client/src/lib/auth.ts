@@ -17,7 +17,7 @@ export function useMe() {
       try {
         return await api<Me>('/me')
       } catch (e) {
-        if (e instanceof ApiError && e.statusCode === 401) return null
+        if (e instanceof ApiError && (e.statusCode === 401 || e.code === 'account_suspended')) return null
         throw e
       }
     },

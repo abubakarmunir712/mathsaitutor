@@ -1,10 +1,10 @@
 import { useQuery } from '@tanstack/react-query'
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router'
+import { Link, useSearchParams } from 'react-router'
 import { api, errorMessage } from '../../lib/api'
-import { ErrorState, inputClass, PageHeader, Skeleton } from '../../components/ui'
-import { AdminTabs, Pager, Table, Td, Th } from './shared'
+import { ErrorState, inputClass, Skeleton } from '../../components/ui'
 import { day, naira, num } from './format'
+import { Page, Pager, Table, Td, Th } from './shared'
 
 interface Row {
   id: string
@@ -12,6 +12,7 @@ interface Row {
   email: string
   classLevel: string | null
   credits: number
+  suspended: boolean
   joined: string
   lastActive: string | null
   aiCalls: number
@@ -20,7 +21,17 @@ interface Row {
   paidNgn: number
 }
 
+const FILTERS = [
+  ['all', 'All students'],
+  ['paying', 'Have paid'],
+  ['nocredits', 'Out of credits'],
+  ['suspended', 'Suspended'],
+]
+
 export default function AdminStudents() {
+  const [params, setParams] = useSearchParams()
+  const filter = params.get('filter') ?? 'all'
+  const [sort, setSort] = useState('newest')
   const [text, setText] = useState('')
   const [q, setQ] = useState('')
   const [page, setPage] = useState(1)
@@ -32,21 +43,41 @@ export default function AdminStudents() {
     return () => clearTimeout(id)
   }, [text])
   const list = useQuery({
-    queryKey: ['admin', 'students', q, page],
-    queryFn: () => api<{ items: Row[]; total: number; pageSize: number }>(`/admin/students?page=${page}${q ? `&q=${encodeURIComponent(q)}` : ''}`),
+    queryKey: ['admin', 'students', q, filter, sort, page],
+    queryFn: () => api<{ items: Row[]; total: number; pageSize: number }>(`/admin/students?page=${page}&filter=${filter}&sort=${sort}${q ? `&q=${encodeURIComponent(q)}` : ''}`),
     placeholderData: (prev) => prev,
   })
   return (
-    <div>
-      <PageHeader title="Students" subtitle="Everyone who has signed up, with what they have paid and what their AI use costs you." />
-      <AdminTabs />
-      <input className={`${inputClass} mb-3 max-w-md`} type="search" placeholder="Search by name or email" value={text} onChange={(e) => setText(e.target.value)} aria-label="Search students" />
+    <Page title="Students" subtitle="Everyone who has signed up, with what they have paid and what their AI use costs you.">
+      <div className="flex flex-wrap gap-2">
+        <input className={`${inputClass} max-w-xs`} type="search" placeholder="Search by name or email" value={text} onChange={(e) => setText(e.target.value)} aria-label="Search students" />
+        <select
+          className={`${inputClass} w-auto`}
+          value={filter}
+          aria-label="Show"
+          onChange={(e) => {
+            setPage(1)
+            setParams(e.target.value === 'all' ? {} : { filter: e.target.value })
+          }}
+        >
+          {FILTERS.map(([v, l]) => (
+            <option key={v} value={v}>
+              {l}
+            </option>
+          ))}
+        </select>
+        <select className={`${inputClass} w-auto`} value={sort} aria-label="Sort by" onChange={(e) => setSort(e.target.value)}>
+          <option value="newest">Newest first</option>
+          <option value="credits">Most credits</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
       {list.isPending ? (
         <Skeleton className="h-64" />
       ) : list.isError ? (
         <ErrorState message={errorMessage(list.error)} onRetry={() => list.refetch()} />
       ) : (
-        <>
+        <div className={list.isPlaceholderData ? 'opacity-60' : ''}>
           <Table>
             <thead>
               <tr>
@@ -68,6 +99,7 @@ export default function AdminStudents() {
                     <Link to={`/admin/students/${s.id}`} className="font-semibold text-brand-800 hover:underline">
                       {s.name}
                     </Link>
+                    {s.suspended && <span className="ml-2 rounded-full bg-red-100 px-2 py-0.5 text-xs font-bold text-red-900">Suspended</span>}
                     <span className="block text-xs text-slate-500">{s.email}</span>
                   </Td>
                   <Td>{s.classLevel ?? '—'}</Td>
@@ -80,11 +112,16 @@ export default function AdminStudents() {
                   <Td>{day(s.joined)}</Td>
                 </tr>
               ))}
+              {list.data.items.length === 0 && (
+                <tr>
+                  <Td className="text-slate-500">No students match.</Td>
+                </tr>
+              )}
             </tbody>
           </Table>
           <Pager page={page} pageSize={list.data.pageSize} total={list.data.total} onPage={setPage} />
-        </>
+        </div>
       )}
-    </div>
+    </Page>
   )
 }

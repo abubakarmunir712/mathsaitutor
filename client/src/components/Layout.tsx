@@ -17,7 +17,6 @@ const TABS = [
 
 /** Desktop sidebar has room for everything, including what mobile reaches from Home. */
 const SIDEBAR = [...TABS.slice(0, 4), { to: '/check', label: 'Check my working', icon: 'camera' }, TABS[4], { to: '/credits', label: 'Credits', icon: 'coin' }]
-const ADMIN_ITEM = { to: '/admin', label: 'Admin', icon: 'chart' }
 
 /** Focused screens (a running test, a chat) hide the right-hand panel, like a lesson in a language app. */
 const FOCUS = [/^\/tutor/, /^\/mocks\/[^/]+$/, /^\/diagnostic\/[^/]+$/, /^\/retest\/[^/]+$/]
@@ -26,8 +25,6 @@ export function Layout() {
   const { data: me } = useMe()
   const { pathname } = useLocation()
   const focus = FOCUS.some((r) => r.test(pathname))
-  const admin = pathname.startsWith('/admin')
-  const sidebar = me?.role === 'admin' ? [...SIDEBAR, ADMIN_ITEM] : SIDEBAR
 
   return (
     <div className="min-h-dvh">
@@ -39,7 +36,7 @@ export function Layout() {
         </Link>
         <nav aria-label="Main" className="flex-1">
           <ul className="space-y-1">
-            {sidebar.map((tab) => (
+            {SIDEBAR.map((tab) => (
               <li key={tab.to}>
                 <NavLink
                   to={tab.to}
@@ -61,7 +58,7 @@ export function Layout() {
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink font-display font-bold text-sun-400">{me?.name.charAt(0).toUpperCase()}</span>
           <span className="min-w-0">
             <span className="block truncate text-sm font-semibold text-ink">{me?.name}</span>
-            <span className="block text-xs text-slate-500">{me?.role === 'admin' ? 'Administrator' : `${me?.classLevel} student`}</span>
+            <span className="block text-xs text-slate-500">{me?.classLevel} student</span>
           </span>
         </Link>
       </aside>
@@ -83,15 +80,15 @@ export function Layout() {
       </header>
 
       <div className="md:pl-60 xl:pl-64">
-        <div className={`mx-auto flex gap-8 px-4 md:px-8 ${focus ? 'max-w-3xl' : admin ? 'max-w-7xl' : 'max-w-6xl'}`}>
+        <div className={`mx-auto flex gap-8 px-4 md:px-8 ${focus ? 'max-w-3xl' : 'max-w-6xl'}`}>
           <main className="min-w-0 flex-1 pb-28 pt-4 md:pb-12 md:pt-8">
-            <div className={focus || admin ? '' : 'mx-auto max-w-2xl'}>
+            <div className={focus ? '' : 'mx-auto max-w-2xl'}>
               <Suspense key={pathname} fallback={<PageSkeleton />}>
                 <Outlet />
               </Suspense>
             </div>
           </main>
-          {!focus && !admin && (
+          {!focus && (
             <aside className="hidden w-80 shrink-0 lg:block" aria-label="Your stats">
               <div className="sticky top-0 space-y-4 py-8">
                 <RightRail />

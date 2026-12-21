@@ -81,12 +81,16 @@ When a student runs out of unseen questions for a retest, the API generates a sm
 
 ## Admin panel
 
-Sign in as an admin and open **Admin** in the sidebar (`/admin`). Make an account an admin with `npm run admin -- make-admin <email>`; the role is checked on the server for every admin request.
+A separate console at `/admin`, with its own sign-in (`/admin/login`), dark sidebar and navigation. Admins never see the student app: signing in at the student page sends an admin to the console, and student accounts are refused by the admin sign-in and by every `/api/admin` route (the role is checked in the database on each request). Make an account an admin with `npm run admin -- make-admin <email>` or from **Admins** in the console.
 
-- **Overview:** students, revenue, AI cost and what is left after it, credits sold and used, cost by feature and per day.
-- **Students:** searchable list; each profile shows payment history, credit history, tokens and AI cost per feature, activity and topic mastery. Admins can add or remove credits (with a reason, kept in the ledger) and reset a password.
-- **Payments:** every Paystack attempt with its status and reference.
-- **AI pricing:** model prices (USD per million tokens, prefilled from Google's Gemini pricing page) and how usage turns into credits.
+- **Dashboard:** revenue, AI cost, revenue less AI cost, new and active students and AI requests for the last 7, 30 or 90 days, each compared with the previous period. Charts: revenue and AI cost per day, sign-ups per day, AI requests per day, AI cost by feature and the students using the most AI. Every chart has a hover readout and a table view.
+- **Students:** search, filter (paid, out of credits, suspended) and sort. A profile shows payment history, credit history, tokens and AI cost per feature, a 30-day AI cost chart, activity, topic mastery and the admin actions taken on the account. Controls: add or remove credits, reset the password, suspend or reinstate (a suspended student is signed out of everything).
+- **Payments:** every Paystack attempt; a pending one can be re-checked with Paystack, which credits it if it was in fact paid.
+- **Credit bundles:** edit names, credits and prices, hide or add bundles.
+- **Give credits:** give credits to a group at once (out of credits, running low, new, active, paying, everyone), with a live count and a confirmation step.
+- **AI pricing:** model prices (USD per million tokens, from Google's Gemini pricing page), how usage turns into credits, and the sign-up bonus.
+- **Activity log:** who changed what, to whom, and when. Every control above writes to it.
+- **Admins:** add or remove admin access.
 
 **How credits are charged.** Every Gemini call records its input and output tokens (thinking tokens count as output) and its cost at the model's price. In *metered* mode a tutor question or work check costs `ceil(AI cost in ₦ × markup ÷ ₦ per credit)` credits, never below the minimum and never more than the student holds. In *fixed* mode it costs `CREDIT_COST_TUTOR` / `CREDIT_COST_CHECKER` as before. Defaults: ₦1,500 per $, ₦8 per credit (the Standard bundle), ×2 markup, minimum 1 credit. **Check the exchange rate and ₦ per credit before launch.** The model in use is still `GEMINI_MODEL`; add its price on the AI pricing page when you switch models.
 

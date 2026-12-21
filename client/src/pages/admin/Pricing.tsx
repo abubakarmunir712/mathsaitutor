@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useState, type FormEvent } from 'react'
 import { api, errorMessage } from '../../lib/api'
-import { Alert, Button, Card, ErrorState, Field, inputClass, PageHeader, PageSkeleton } from '../../components/ui'
-import { AdminTabs, Table, Td, Th } from './shared'
+import { Alert, Button, Card, ErrorState, Field, inputClass, PageSkeleton } from '../../components/ui'
+import { Page, Table, Td, Th } from './shared'
 import { FEATURE_LABEL, naira, num, usd } from './format'
 
 interface Settings {
@@ -11,6 +11,7 @@ interface Settings {
   nairaPerCredit: number
   markup: number
   minCredits: number
+  signupCredits: number
 }
 interface Model {
   model: string
@@ -46,11 +47,7 @@ export default function AdminPricing() {
   if (q.isError) return <ErrorState message={errorMessage(q.error)} onRetry={() => q.refetch()} />
   const d = q.data
   return (
-    <div className="space-y-6">
-      <div>
-        <PageHeader title="AI pricing" subtitle="Set what the AI costs you and how that turns into credits for students." />
-        <AdminTabs />
-      </div>
+    <Page title="AI pricing" subtitle="Set what the AI costs you and how that turns into credits for students.">
       {!d.activeModelHasPrice && (
         <Alert kind="warn">
           The model in use (<strong>{d.activeModel}</strong>) has no price below, so it is being billed at your dearest model. Add its price.
@@ -58,7 +55,7 @@ export default function AdminPricing() {
       )}
       <BillingCard key={JSON.stringify(d.settings)} d={d} packages={packages.data ?? []} onSaved={set} />
       <ModelsCard d={d} onSaved={set} />
-    </div>
+    </Page>
   )
 }
 
@@ -69,9 +66,10 @@ function BillingCard({ d, packages, onSaved }: { d: Pricing; packages: Pkg[]; on
     nairaPerCredit: String(d.settings.nairaPerCredit),
     markup: String(d.settings.markup),
     minCredits: String(d.settings.minCredits),
+    signupCredits: String(d.settings.signupCredits),
   })
-  const draft: Settings = { mode, usdToNgn: Number(f.usdToNgn), nairaPerCredit: Number(f.nairaPerCredit), markup: Number(f.markup), minCredits: Math.floor(Number(f.minCredits)) }
-  const valid = draft.usdToNgn > 0 && draft.nairaPerCredit > 0 && draft.markup >= 0.1 && draft.minCredits >= 1
+  const draft: Settings = { mode, usdToNgn: Number(f.usdToNgn), nairaPerCredit: Number(f.nairaPerCredit), markup: Number(f.markup), minCredits: Math.floor(Number(f.minCredits)), signupCredits: Math.floor(Number(f.signupCredits)) }
+  const valid = draft.usdToNgn > 0 && draft.nairaPerCredit > 0 && draft.markup >= 0.1 && draft.minCredits >= 1 && draft.signupCredits >= 0
   const save = useMutation({ mutationFn: () => api<Pricing>('/admin/pricing/settings', { method: 'PUT', json: draft }), onSuccess: onSaved })
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -114,6 +112,11 @@ function BillingCard({ d, packages, onSaved }: { d: Pricing; packages: Pkg[]; on
           </Field>
           <Field label="Minimum credits" hint="Charged per request">
             <input className={inputClass} type="number" min="1" step="1" value={f.minCredits} onChange={(e) => setF({ ...f, minCredits: e.target.value })} />
+          </Field>
+        </div>
+        <div className="max-w-xs">
+          <Field label="Sign-up bonus (credits)" hint="Free credits a new student gets when they register">
+            <input className={inputClass} type="number" min="0" step="1" value={f.signupCredits} onChange={(e) => setF({ ...f, signupCredits: e.target.value })} />
           </Field>
         </div>
         {mode === 'metered' && (

@@ -1,15 +1,18 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useState, type FormEvent } from 'react'
-import { useParams } from 'react-router'
+import { Link, useParams } from 'react-router'
 import { api, errorMessage } from '../../lib/api'
-import { Alert, Button, Card, ErrorState, Field, inputClass, PageHeader, PageSkeleton, StatusBadge, type Status } from '../../components/ui'
-import { AdminTabs, PayStatus, Stat, Table, Td, Th } from './shared'
-import { day, dayTime, FEATURE_LABEL, naira, num, usd } from './format'
+import { Alert, Button, Card, ErrorState, Field, inputClass, PageSkeleton, StatusBadge, type Status } from '../../components/ui'
+import { Page, PayStatus, Stat, Table, Td, Th } from './shared'
+import { ChartCard, ColumnChart } from './charts'
+import { ACTION_LABEL, COLORS, FEATURE_LABEL, day, dayTime, naira, num, shortDay, usd } from './format'
 
 interface Detail {
-  profile: { id: string; name: string; email: string; classLevel: string | null; credits: number; joined: string }
+  profile: { id: string; name: string; email: string; classLevel: string | null; credits: number; joined: string; suspendedAt: string | null }
   money: { paidNgn: number; aiCostUsd: number; aiCostNgn: number; usdToNgn: number }
   activity: { lessonsCompleted: number; diagnostics: number; retests: number; mocks: number; tutorChats: number; checks: number }
+  dailyUsage: { day: string; aiCostNgn: number; requests: number }[]
+  adminTrail: { id: string; action: string; detail: string; admin: string; createdAt: string }[]
   payments: { id: string; reference: string; package: string; credits: number; amountNgn: number; status: string; paidAt: string | null; createdAt: string }[]
   ledger: { id: string; type: string; amount: number; balanceAfter: number; note: string | null; createdAt: string }[]
   usageByFeature: { feature: string; calls: number; inputTokens: number; outputTokens: number; costUsd: number }[]
@@ -34,12 +37,16 @@ export default function AdminStudentDetail() {
   const d = q.data
   const net = d.money.paidNgn - d.money.aiCostNgn
   return (
-    <div className="space-y-6">
-      <div>
-        <PageHeader title={d.profile.name} subtitle={`${d.profile.email} · ${d.profile.classLevel ?? 'No class'} · joined ${day(d.profile.joined)}`} back="/admin/students" />
-        <AdminTabs />
-      </div>
-
+    <Page
+      title={d.profile.name}
+      subtitle={`${d.profile.email} · ${d.profile.classLevel ?? 'No class'} · joined ${day(d.profile.joined)}`}
+      actions={
+        <Link to="/admin/students" className="inline-flex min-h-11 items-center gap-1 rounded-xl px-3 text-sm font-semibold text-brand-800 hover:bg-brand-50">
+          ← All students
+        </Link>
+      }
+    >
+      {d.profile.suspendedAt && <Alert kind="error">This account is suspended since {day(d.profile.suspendedAt)}. The student cannot sign in or use the app.</Alert>}
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat label="Credits left" value={num(d.profile.credits)} />
         <Stat label="Paid" value={naira(d.money.paidNgn)} sub={`${d.payments.filter((p) => p.status === 'success').length} successful payments`} />
@@ -66,8 +73,16 @@ export default function AdminStudentDetail() {
             ))}
           </dl>
         </Card>
-        <AdjustCredits studentId={d.profile.id} />
+        <AdjustCredits studentId={d.profile.id} suspended={!!d.profile.suspendedAt} />
       </div>
+
+      <ChartCard
+        title="AI cost, last 30 days"
+        subtitle="Naira per day"
+        table={{ columns: ['Day', 'Requests', 'AI cost'], rows: d.dailyUsage.map((r) => [shortDay(r.day), r.requests, naira(r.aiCostNgn)]) }}
+      >
+        <ColumnChart data={d.dailyUsage} valueKey="aiCostNgn" label="AI cost" color={COLORS.cost} fmt={(n) => naira(Math.round(n * 100) / 100)} height={170} />
+      </ChartCard>
 
       <section>
         <h2 className="mb-2 font-display text-lg font-bold">Payment history</h2>
@@ -215,11 +230,38 @@ export default function AdminStudentDetail() {
           </div>
         )}
       </section>
-    </div>
+
+      {d.adminTrail.length > 0 && (
+        <section>
+          <h2 className="mb-2 font-display text-lg font-bold">Admin actions on this account</h2>
+          <Table>
+            <thead>
+              <tr>
+                <Th>When</Th>
+                <Th>Action</Th>
+                <Th>Details</Th>
+                <Th>By</Th>
+              </tr>
+            </thead>
+            <tbody>
+              {d.adminTrail.map((a) => (
+                <tr key={a.id}>
+                  <Td>{dayTime(a.createdAt)}</Td>
+                  <Td>{ACTION_LABEL[a.action] ?? a.action}</Td>
+                  <Td className="max-w-md truncate text-slate-600">{a.detail}</Td>
+                  <Td>{a.admin}</Td>
+                </tr>
+              ))}
+            </tbody>
+          </Table>
+        </section>
+      )}
+    </Page>
   )
 }
 
-function AdjustCredits({ studentId }: { studentId: string }) {
+
+function AdjustCredits({ studentId, suspended }: { studentId: string; suspended: boolean }) {
   const qc = useQueryClient()
   const [amount, setAmount] = useState('')
   const [note, setNote] = useState('')
@@ -242,6 +284,13 @@ function AdjustCredits({ studentId }: { studentId: string }) {
       setPw('')
     },
   })
+  const suspend = useMutation({
+    mutationFn: () => api(`/admin/students/${studentId}/suspend`, { method: 'POST', json: { suspended: !suspended, reason: '' } }),
+    onSuccess: () => {
+      setDone(suspended ? 'Account reinstated.' : 'Account suspended. The student is signed out of everything.')
+      refresh()
+    },
+  })
   const onAdjust = (e: FormEvent) => {
     e.preventDefault()
     setDone(null)
@@ -252,7 +301,7 @@ function AdjustCredits({ studentId }: { studentId: string }) {
     setDone(null)
     reset.mutate()
   }
-  const error = adjust.error ?? reset.error
+  const error = adjust.error ?? reset.error ?? suspend.error
   return (
     <Card className="space-y-4">
       <h2 className="font-display text-lg font-bold">Admin actions</h2>
@@ -281,6 +330,11 @@ function AdjustCredits({ studentId }: { studentId: string }) {
           Reset
         </Button>
       </form>
+      <div className="border-t border-line pt-3">
+        <Button type="button" variant={suspended ? 'secondary' : 'danger'} full={false} loading={suspend.isPending} onClick={() => suspend.mutate()}>
+          {suspended ? 'Reinstate account' : 'Suspend account'}
+        </Button>
+      </div>
       {done && <Alert kind="success">{done}</Alert>}
       {error && <Alert kind="error">{errorMessage(error)}</Alert>}
     </Card>

@@ -27,11 +27,17 @@ const Credits = lazy(() => import('./pages/Credits'))
 const PaymentCallback = lazy(() => import('./pages/Credits').then((m) => ({ default: m.PaymentCallback })))
 const DiagnosticIntro = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticIntro })))
 const DiagnosticRun = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticRun })))
-const AdminOverview = lazy(() => import('./pages/admin/Overview'))
+const AdminShell = lazy(() => import('./pages/admin/AdminShell').then((m) => ({ default: m.AdminShell })))
+const AdminLogin = lazy(() => import('./pages/admin/AdminLogin'))
+const AdminDashboard = lazy(() => import('./pages/admin/Dashboard'))
 const AdminStudents = lazy(() => import('./pages/admin/Students'))
 const AdminStudentDetail = lazy(() => import('./pages/admin/StudentDetail'))
 const AdminPayments = lazy(() => import('./pages/admin/Payments'))
+const AdminBundles = lazy(() => import('./pages/admin/Packages'))
+const AdminCredits = lazy(() => import('./pages/admin/CreditTools'))
 const AdminPricing = lazy(() => import('./pages/admin/Pricing'))
+const AdminActivity = lazy(() => import('./pages/admin/Activity'))
+const AdminAdmins = lazy(() => import('./pages/admin/Admins'))
 const DiagnosticResult = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticResult })))
 
 function RequireAuth({ children }: { children: ReactNode }) {
@@ -39,19 +45,21 @@ function RequireAuth({ children }: { children: ReactNode }) {
   if (isPending) return <PageSkeleton />
   if (isError) return <div className="p-4"><ErrorState message={errorMessage(error)} onRetry={() => refetch()} /></div>
   if (!me) return <Navigate to="/login" replace />
+  if (me.role === 'admin') return <Navigate to="/admin" replace />
   return children
 }
 
-/** Admin pages are also protected on the server; this only keeps students from landing on an empty screen. */
+/** Admin pages are also protected on the server; this sends everyone else to the admin sign-in. */
 function RequireAdmin({ children }: { children: ReactNode }) {
-  const { data: me } = useMe()
-  return me?.role === 'admin' ? children : <Navigate to="/home" replace />
+  const { data: me, isPending } = useMe()
+  if (isPending) return <PageSkeleton />
+  return me?.role === 'admin' ? children : <Navigate to="/admin/login" replace />
 }
 
 function GuestOnly({ children }: { children: ReactNode }) {
   const { data: me, isPending } = useMe()
   if (isPending) return <PageSkeleton />
-  if (me) return <Navigate to="/home" replace />
+  if (me) return <Navigate to={me.role === 'admin' ? '/admin' : '/home'} replace />
   return children
 }
 
@@ -64,6 +72,18 @@ export default function App() {
           <Route path="/login" element={<GuestOnly><Login /></GuestOnly>} />
           <Route path="/register" element={<GuestOnly><Register /></GuestOnly>} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/admin" element={<RequireAdmin><AdminShell /></RequireAdmin>}>
+            <Route index element={<AdminDashboard />} />
+            <Route path="students" element={<AdminStudents />} />
+            <Route path="students/:id" element={<AdminStudentDetail />} />
+            <Route path="payments" element={<AdminPayments />} />
+            <Route path="bundles" element={<AdminBundles />} />
+            <Route path="credits" element={<AdminCredits />} />
+            <Route path="pricing" element={<AdminPricing />} />
+            <Route path="activity" element={<AdminActivity />} />
+            <Route path="admins" element={<AdminAdmins />} />
+          </Route>
           <Route element={<RequireAuth><Layout /></RequireAuth>}>
             <Route path="/home" element={<Home />} />
             <Route path="/tutor" element={<Tutor />} />
@@ -83,11 +103,6 @@ export default function App() {
             <Route path="/practice/:slug" element={<Practice />} />
             <Route path="/retest/:id" element={<RetestRun />} />
             <Route path="/retest/:id/result" element={<RetestResult />} />
-            <Route path="/admin" element={<RequireAdmin><AdminOverview /></RequireAdmin>} />
-            <Route path="/admin/students" element={<RequireAdmin><AdminStudents /></RequireAdmin>} />
-            <Route path="/admin/students/:id" element={<RequireAdmin><AdminStudentDetail /></RequireAdmin>} />
-            <Route path="/admin/payments" element={<RequireAdmin><AdminPayments /></RequireAdmin>} />
-            <Route path="/admin/pricing" element={<RequireAdmin><AdminPricing /></RequireAdmin>} />
             <Route path="/diagnostic" element={<DiagnosticIntro />} />
             <Route path="/diagnostic/:id" element={<DiagnosticRun />} />
             <Route path="/diagnostic/:id/result" element={<DiagnosticResult />} />
