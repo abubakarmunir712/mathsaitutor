@@ -1,7 +1,17 @@
+{
+	# Let's Encrypt contact for certificate expiry notices.
+	email {$ACME_EMAIL}
+}
+
+# www -> apex
+www.{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}
+
 {$DOMAIN:localhost} {
 	encode zstd gzip
 
-	# Photo uploads are compressed client-side; this is a safety cap.
+	# Photo uploads are compressed client-side; this is a safety cap on every request.
 	request_body {
 		max_size 6MB
 	}
@@ -23,6 +33,7 @@
 	}
 
 	header {
+		Strict-Transport-Security "max-age=31536000"
 		X-Content-Type-Options nosniff
 		Referrer-Policy strict-origin-when-cross-origin
 		-Server

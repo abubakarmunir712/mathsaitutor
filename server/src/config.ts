@@ -23,7 +23,6 @@ const schema = z.object({
   GEMINI_MODEL: z.string().default('gemini-3.5-flash-lite'),
   AI_TIMEOUT_MS: int(45000),
   AI_DAILY_CAP: int(60),
-  SIGNUP_FREE_CREDITS: int(20),
   CREDIT_COST_TUTOR: int(1),
   CREDIT_COST_CHECKER: int(3),
   // A tutor question sent as a photo (read once, then the conversation continues as text)
@@ -34,6 +33,10 @@ const schema = z.object({
   PAYSTACK_PUBLIC_KEY: z.string().default(''),
   // Paystack signs webhooks with the secret key; set this only if yours differs.
   PAYSTACK_WEBHOOK_SECRET: z.string().default(''),
+  // First admin, created at startup when no admin exists yet (see seed/first-run.ts)
+  ADMIN_NAME: z.string().trim().default('Administrator'),
+  ADMIN_EMAIL: z.string().trim().toLowerCase().default(''),
+  ADMIN_PASSWORD: z.string().default(''),
   MAX_UPLOAD_MB: int(4),
   RATE_LIMIT_PER_MIN: int(30),
   AI_RATE_LIMIT_PER_MIN: int(8),
@@ -46,5 +49,24 @@ const schema = z.object({
   RETEST_QUESTIONS: int(6),
 });
 
-export const config = schema.parse(process.env);
+// In production a half-configured server must refuse to start, with a message that says what to fix.
+const checked = schema
+  .superRefine((v, ctx) => {
+    const bad = (path: string, message: string) => ctx.addIssue({ code: 'custom', path: [path], message });
+    if (v.ADMIN_EMAIL && !v.ADMIN_PASSWORD) bad('ADMIN_PASSWORD', 'is required when ADMIN_EMAIL is set');
+    if (v.ADMIN_PASSWORD && v.ADMIN_PASSWORD.length < 10) bad('ADMIN_PASSWORD', 'must be at least 10 characters');
+    if (v.NODE_ENV !== 'production') return;
+    if (v.JWT_SECRET.length < 32) bad('JWT_SECRET', 'must be at least 32 characters in production (generate one with: openssl rand -hex 32)');
+    if (!v.CLIENT_URL.startsWith('https://')) bad('CLIENT_URL', 'must start with https:// in production');
+    if (!v.GEMINI_API_KEY) bad('GEMINI_API_KEY', 'is required in production');
+  })
+  .safeParse(process.env);
+
+if (!checked.success) {
+  console.error('Invalid configuration. Fix these in .env and start again:');
+  for (const i of checked.error.issues) console.error(`  - ${i.path.join('.')}: ${i.message}`);
+  process.exit(1);
+}
+
+export const config = checked.data;
 export const isProd = config.NODE_ENV === 'production';

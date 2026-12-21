@@ -1,5 +1,14 @@
-# Production stack for a single VPS: Postgres + API + Caddy (static web + HTTPS).
-# Usage: cp .env.example .env (fill it in), then `docker compose up -d --build`.
+# Production stack for a single VPS: Postgres + API + Caddy (static web app, HTTPS, www redirect).
+# Only Caddy is exposed (80/443). The API and database are reachable from inside the stack only.
+# First deploy:  cp .env.example .env && nano .env && docker compose up -d --build
+# Update:        git pull && docker compose up -d --build
+# Data lives in ./data (database and HTTPS certificates), so it survives rebuilds.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
 services:
   postgres:
     image: postgres:17-alpine
@@ -9,12 +18,13 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
       POSTGRES_DB: mathsaibridge
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - ./data/postgres:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U mab -d mathsaibridge"]
       interval: 10s
       timeout: 5s
       retries: 5
+    logging: *logging
 
   api:
     build: ./server
@@ -33,10 +43,15 @@ services:
       interval: 30s
       timeout: 5s
       retries: 3
+      # The first start loads about 1,800 questions before the API comes up.
+      start_period: 120s
+    security_opt:
+      - no-new-privileges:true
     deploy:
       resources:
         limits:
           memory: 1g
+    logging: *logging
 
   web:
     build:
@@ -45,17 +60,14 @@ services:
     restart: unless-stopped
     environment:
       DOMAIN: ${DOMAIN}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL in .env (Let's Encrypt sends expiry warnings there)}
     ports:
       - "80:80"
       - "443:443"
       - "443:443/udp"
     volumes:
-      - caddy_data:/data
-      - caddy_config:/config
+      - ./data/caddy/data:/data
+      - ./data/caddy/config:/config
     depends_on:
       - api
-
-volumes:
-  pgdata:
-  caddy_data:
-  caddy_config:
+    logging: *logging

@@ -24,6 +24,7 @@
     "prisma:migrate": "prisma migrate dev",
     "prisma:deploy": "prisma migrate deploy",
     "seed": "tsx src/seed/seed.ts",
+    "first-run": "tsx src/seed/first-run.ts",
     "seed:lessons": "tsx src/seed/gen-lessons.ts",
     "seed:questions": "tsx src/seed/gen-questions.ts",
     "admin": "tsx src/seed/grant-credits.ts"

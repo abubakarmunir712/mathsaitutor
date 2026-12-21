@@ -17,7 +17,7 @@ async function bootstrap() {
   app.use(helmet());
   app.use(cookieParser());
   app.enableCors({ origin: config.CLIENT_URL, credentials: true });
-  app.setGlobalPrefix('api', { exclude: ['health'] });
+  app.setGlobalPrefix('api', { exclude: ['health', 'api/health'] });
   app.useBodyParser('json', { limit: '200kb' });
   app.enableShutdownHooks();
   await app.listen(config.PORT);

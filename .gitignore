@@ -12,3 +12,6 @@ server/uploads/
 .idea/
 server/src/generated/
 *.tsbuildinfo
+
+# Production data (database, certificates)
+/data/

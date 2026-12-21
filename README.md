@@ -133,34 +133,112 @@ Password reset is admin-only in the MVP (no email sending yet).
 
 1. In the Paystack dashboard copy the **test** keys into `.env` (`PAYSTACK_SECRET_KEY=sk_test_…`, `PAYSTACK_PUBLIC_KEY=pk_test_…`).
 2. Set the webhook URL to `https://<your-domain>/api/payments/webhook`. Paystack signs webhooks with the secret key; leave `PAYSTACK_WEBHOOK_SECRET` empty unless yours differs.
-3. Packages (50 / 150 / 400 credits for ₦500 / ₦1,200 / ₦2,800) live in the `CreditPackage` table — edit `CREDIT_PACKAGES` in `server/src/seed/data.ts` and re-run `npm run seed`, or update the table directly.
+3. Packages (50 / 150 / 400 credits for ₦500 / ₦1,200 / ₦2,800) are created on first start and are edited afterwards in the admin console (**Credit bundles**). Re-seeding never overwrites them.
 
 Credits are added only after server-side confirmation (verify API on redirect, or the signed `charge.success` webhook), with amount and currency checked. Fulfilment is idempotent per reference. Until keys are set, the top-up buttons show "not available yet".
 
-## Deploying to a VPS
+## Deploying to a VPS (mathsaitutor.com)
 
-Minimum 4 GB RAM (8 GB recommended), Ubuntu 24.04 or similar. **Do not deploy the API to serverless** — AI calls can take 10–30 s.
+One server runs three containers with Docker Compose: **Caddy** (the only thing exposed, on ports 80 and 443: it gets and renews the Let's Encrypt certificate, redirects `www` to the bare domain, compresses and caps request size, and serves the web app), the **API** (NestJS, runs as the unprivileged `node` user, internal only) and **Postgres** (internal only). The database and certificates live in `./data` on the server, so they survive rebuilds. Don't deploy the API to serverless: AI calls can take 10–30 s.
 
-1. Point a DNS A record (e.g. `mathsaibridge.com.ng`) at the server. Open ports 80 and 443.
-2. Install Docker + the Compose plugin (<https://docs.docker.com/engine/install/>).
-3. Copy the repo to `/opt/maths-ai-bridge` and create `.env` from `.env.example`:
-   - `DOMAIN` — your domain (Caddy gets HTTPS certificates for it automatically)
-   - `POSTGRES_PASSWORD` — a long random password
-   - `JWT_SECRET` — `openssl rand -hex 32`
-   - `GEMINI_API_KEY`, `GEMINI_MODEL`, Paystack keys
-   (`DATABASE_URL`, `CLIENT_URL` and `NODE_ENV` are set by `docker-compose.yml`.)
-4. Start everything — migrations run automatically on API start:
-   ```bash
-   docker compose up -d --build
-   docker compose exec api npm run seed      # first deploy only (safe to re-run)
-   curl https://$DOMAIN/health
-   ```
-5. Backups — install the cron entry from `deploy/backup.sh` (daily `pg_dump`, 14 days kept in `/var/backups/maths-ai-bridge`). Copy them off the server too (e.g. `rclone` to object storage). Restore:
-   ```bash
-   gunzip -c /var/backups/maths-ai-bridge/<file>.sql.gz | docker compose exec -T postgres psql -U mab -d mathsaibridge
-   ```
-6. Updates: `git pull && docker compose up -d --build`.
-7. Logs: `docker compose logs -f api` (one JSON object per line in production). Health: `GET /health`.
+**Server:** Ubuntu 24.04, at least 4 GB RAM (8 GB is comfortable), ports 80 and 443 open.
+
+### 1. DNS (at your domain registrar)
+
+Create two `A` records pointing at the server's public IP address:
+
+| Name | Type | Value |
+|---|---|---|
+| `@` (mathsaitutor.com) | A | server IP |
+| `www` | A | server IP |
+
+Wait until `ping mathsaitutor.com` shows the server IP. Caddy can only get the certificate once DNS points at the server and port 80 is reachable.
+
+### 2. Prepare the server (once)
+
+```bash
+ssh root@SERVER_IP
+apt update && apt install -y git ufw
+curl -fsSL https://get.docker.com | sh          # installs Docker + the Compose plugin
+ufw allow OpenSSH && ufw allow 80,443/tcp && ufw allow 443/udp && ufw --force enable
+```
+
+### 3. First deploy
+
+```bash
+git clone git@github.com:abubakarmunir712/mathsaitutor.git /opt/app
+cd /opt/app
+cp .env.example .env
+nano .env
+docker compose up -d --build
+```
+
+If the repository is private, the server needs access to it: run `ssh-keygen -t ed25519` on the server and add the contents of `~/.ssh/id_ed25519.pub` as a read-only **deploy key** in GitHub (repository → Settings → Deploy keys).
+
+Fill in these lines in `.env` (the rest can stay as they are):
+
+| Variable | What to put |
+|---|---|
+| `NODE_ENV` | `production` |
+| `DOMAIN` | `mathsaitutor.com` (no `https://`, no `www`) |
+| `ACME_EMAIL` | your email; Let's Encrypt sends certificate warnings here |
+| `POSTGRES_PASSWORD` | `openssl rand -hex 24` |
+| `JWT_SECRET` | `openssl rand -hex 32` (the API refuses to start with a short one) |
+| `GEMINI_API_KEY` | your key, ideally on a billing-enabled project |
+| `PAYSTACK_SECRET_KEY`, `PAYSTACK_PUBLIC_KEY` | the **live** keys at launch (test keys until then) |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | your first admin account (password at least 10 characters) |
+
+The first start takes a few minutes: it builds the images, applies the database migrations, loads the lessons and about 1,800 questions, and creates the admin account. Watch it with `docker compose logs -f api`. It is ready when the log shows `API listening`.
+
+Then check it:
+
+```bash
+curl https://mathsaitutor.com/api/health      # {"status":"ok",...}
+```
+
+Open <https://mathsaitutor.com> and sign in to the console at <https://mathsaitutor.com/admin/login>. After the first start, delete the `ADMIN_PASSWORD` line from `.env`. A bad `.env` makes the API refuse to start and print which variable to fix (`docker compose logs api`).
+
+### 4. Paystack
+
+In the Paystack dashboard (Settings → API Keys & Webhooks) set the **webhook URL** to `https://mathsaitutor.com/api/payments/webhook`. Test with the test keys first; switch to live keys (and edit `.env`, then `docker compose up -d`) when the business account is approved.
+
+### 5. Backups
+
+```bash
+chmod +x /opt/app/deploy/backup.sh
+( crontab -l 2>/dev/null; echo "15 2 * * * /opt/app/deploy/backup.sh >> /var/log/mab-backup.log 2>&1" ) | crontab -
+/opt/app/deploy/backup.sh                       # run once now to check it works
+```
+
+This writes a compressed, verified database dump daily to `/var/backups/maths-ai-bridge` and keeps 14 days. **Copy those files off the server too** (rclone to object storage, or your host's snapshots); a backup on the same disk does not protect against losing the server. Keep a copy of `.env` somewhere safe as well. Restore:
+
+```bash
+gunzip -c /var/backups/maths-ai-bridge/<file>.sql.gz | docker compose exec -T postgres psql -U mab -d mathsaibridge
+```
+
+### 6. Updating
+
+```bash
+cd /opt/app && git pull && docker compose up -d --build
+```
+
+Migrations run automatically on start. Content, bundles and accounts already in the database are never overwritten.
+
+### Everyday commands
+
+```bash
+docker compose ps                               # what is running and healthy
+docker compose logs -f api                      # API logs (one JSON object per line)
+docker compose logs -f web                      # Caddy: certificates and requests
+docker compose exec api npm run admin -- make-admin someone@example.com
+docker compose exec api npm run admin -- reset-password student@example.com NewPass123
+```
+
+### If something goes wrong
+
+- **No certificate / browser shows a certificate error:** DNS isn't pointing at the server yet, or ports 80/443 are blocked (firewall, or your hosting provider's security group). Check `docker compose logs web`.
+- **API keeps restarting:** `docker compose logs api` names the `.env` variable that is missing or invalid.
+- **"Busy" messages from the tutor:** the Gemini key is on the free tier (15 requests/min); enable billing.
 
 ## Privacy
 
@@ -169,6 +247,7 @@ Students are minors, so the app stores only name, email/username, class, hashed 
 ## Known limitations / next steps
 
 - Gemini key is on the free tier (15 requests/min): enable billing before launch or students will see "busy" messages at peak times.
+- The Docker images were written and checked (compose file, both production builds, the server booting in production mode, migrations and first-run from an empty database) but not built on a machine with a Docker daemon yet. Watch the first `docker compose up --build`.
 - Password reset by email (currently admin CLI).
 - Only SS2 can register for now (the diagnostic test is SS2-based); the data model supports JSS1–SS3 (`ClassLevel`). JAMB prep is open to every student. WAEC and NECO show as "coming soon".
 - PWA/offline mode, analytics, Sentry — not yet added.

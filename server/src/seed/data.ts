@@ -54,9 +54,10 @@ export async function seedTopics(prisma: PrismaClient) {
   return topics.length;
 }
 
+/** Creates the starter bundles. Existing ones are left alone so prices an admin has edited survive a re-seed. */
 export async function seedPackages(prisma: PrismaClient) {
   for (const p of CREDIT_PACKAGES) {
-    await prisma.creditPackage.upsert({ where: { code: p.code }, create: p, update: p });
+    await prisma.creditPackage.upsert({ where: { code: p.code }, create: p, update: {} });
   }
 }
 
