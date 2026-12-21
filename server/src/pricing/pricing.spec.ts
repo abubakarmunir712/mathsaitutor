@@ -1,6 +1,6 @@
 import { creditsForCost, creditsToCharge, tokenCostUsd, type PricingSettings } from './pricing.js';
 
-const settings: PricingSettings = { mode: 'metered', usdToNgn: 1500, nairaPerCredit: 8, markup: 2, minCredits: 1 };
+const settings: PricingSettings = { mode: 'metered', usdToNgn: 1500, nairaPerCredit: 8, markup: 2, minCredits: 1, signupCredits: 20 };
 const flashLite = { inputUsdPerM: 0.3, outputUsdPerM: 2.5 };
 
 describe('tokenCostUsd', () => {

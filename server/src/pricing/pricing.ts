@@ -6,6 +6,7 @@ export interface PricingSettings {
   nairaPerCredit: number;
   markup: number;
   minCredits: number;
+  signupCredits: number;
 }
 
 export interface ModelRates {
@@ -52,8 +53,8 @@ export class PricingStore {
     cache = {
       at: Date.now(),
       settings: row
-        ? { mode: row.mode, usdToNgn: row.usdToNgn, nairaPerCredit: row.nairaPerCredit, markup: row.markup, minCredits: row.minCredits }
-        : { mode: 'metered', usdToNgn: 1500, nairaPerCredit: 8, markup: 2, minCredits: 1 },
+        ? { mode: row.mode, usdToNgn: row.usdToNgn, nairaPerCredit: row.nairaPerCredit, markup: row.markup, minCredits: row.minCredits, signupCredits: row.signupCredits }
+        : { mode: 'metered', usdToNgn: 1500, nairaPerCredit: 8, markup: 2, minCredits: 1, signupCredits: 20 },
       rates: new Map(prices.map((p) => [p.model, { inputUsdPerM: p.inputUsdPerM, outputUsdPerM: p.outputUsdPerM }])),
     };
     return cache;

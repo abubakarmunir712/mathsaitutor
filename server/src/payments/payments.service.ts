@@ -82,6 +82,23 @@ export class PaymentsService {
     return { reference, status: fresh.status, credits: fresh.credits, balance: await this.credits.balance(userId) };
   }
 
+  /** Admin tool: ask Paystack about a payment still marked pending (e.g. the student never came back to the app). */
+  async recheck(reference: string) {
+    if (!this.paystack.configured) throw new AppError(HttpStatus.SERVICE_UNAVAILABLE, 'payments_unavailable', 'Paystack is not configured.');
+    const payment = await this.prisma.payment.findUnique({ where: { reference } });
+    if (!payment) throw notFound('Payment');
+    if (payment.status === 'pending') {
+      try {
+        await this.applyTransaction(await this.paystack.verify(reference));
+      } catch (e) {
+        this.logger.warn(`Recheck failed for ${reference}: ${e instanceof Error ? e.message : e}`);
+        throw new AppError(HttpStatus.BAD_GATEWAY, 'paystack_unreachable', "Couldn't reach Paystack to check this payment. Try again in a moment.");
+      }
+    }
+    const fresh = await this.prisma.payment.findUniqueOrThrow({ where: { reference } });
+    return { reference, status: fresh.status };
+  }
+
   /** Webhook entry point (signature already checked by the controller). */
   async handleEvent(event: { event?: string; data?: PaystackTransaction }) {
     if (event.event !== 'charge.success' || !event.data?.reference) return;

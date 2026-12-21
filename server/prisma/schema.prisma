@@ -67,27 +67,30 @@ enum PaymentStatus {
 }
 
 model User {
-  id            String   @id @default(uuid()) @db.Uuid
+  id            String    @id @default(uuid()) @db.Uuid
   name          String
-  email         String   @unique
+  email         String    @unique
   passwordHash  String
-  role          Role     @default(student)
-  creditBalance Int      @default(0)
-  createdAt     DateTime @default(now())
-  updatedAt     DateTime @updatedAt
+  role          Role      @default(student)
+  creditBalance Int       @default(0)
+  /// Set when an admin suspends the account; the student can't sign in or use the app.
+  suspendedAt   DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
 
-  profile             StudentProfile?
-  diagnosticAttempts  DiagnosticAttempt[]
-  answers             AttemptAnswer[]
-  mastery             TopicMastery[]
-  lessonProgress      LessonProgress[]
-  retestAttempts      RetestAttempt[]
-  mockExams           MockExam[]
-  tutorConversations  TutorConversation[]
-  checkerSubmissions  CheckerSubmission[]
-  creditTransactions  CreditTransaction[]
-  payments            Payment[]
-  aiUsageLogs         AiUsageLog[]
+  profile            StudentProfile?
+  diagnosticAttempts DiagnosticAttempt[]
+  answers            AttemptAnswer[]
+  mastery            TopicMastery[]
+  lessonProgress     LessonProgress[]
+  retestAttempts     RetestAttempt[]
+  adminActions       AdminAction[]       @relation("AdminActor")
+  mockExams          MockExam[]
+  tutorConversations TutorConversation[]
+  checkerSubmissions CheckerSubmission[]
+  creditTransactions CreditTransaction[]
+  payments           Payment[]
+  aiUsageLogs        AiUsageLog[]
 }
 
 model StudentProfile {
@@ -387,12 +390,12 @@ model AiUsageLog {
 
 /// Gemini list prices per 1M tokens (USD), editable by an admin. Thinking tokens bill as output.
 model ModelPrice {
-  model          String   @id
-  label          String
-  inputUsdPerM   Float
-  outputUsdPerM  Float
-  note           String?
-  updatedAt      DateTime @updatedAt
+  model         String   @id
+  label         String
+  inputUsdPerM  Float
+  outputUsdPerM Float
+  note          String?
+  updatedAt     DateTime @updatedAt
 }
 
 enum BillingMode {
@@ -408,5 +411,22 @@ model PricingSettings {
   nairaPerCredit Float       @default(8)
   markup         Float       @default(2)
   minCredits     Int         @default(1)
+  /// Free credits a new student gets when they register.
+  signupCredits  Int         @default(20)
   updatedAt      DateTime    @updatedAt
+}
+
+/// Who did what in the admin console (credits, suspensions, prices, ...).
+model AdminAction {
+  id           String   @id @default(uuid()) @db.Uuid
+  adminId      String?  @db.Uuid
+  action       String
+  targetUserId String?  @db.Uuid
+  detail       String   @default("")
+  createdAt    DateTime @default(now())
+
+  admin User? @relation("AdminActor", fields: [adminId], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+  @@index([targetUserId, createdAt])
 }

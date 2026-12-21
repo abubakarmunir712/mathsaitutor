@@ -1,6 +1,8 @@
 import { HttpStatus, Injectable } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
 import bcrypt from 'bcryptjs';
+import { PricingStore } from '../pricing/pricing.js';
+import { suspended } from '../common/auth.js';
 import { z } from 'zod';
 import { config } from '../config.js';
 import { AppError } from '../common/errors.js';
@@ -30,11 +32,15 @@ export const loginSchema = z.object({
 
 @Injectable()
 export class AuthService {
+  private readonly pricing: PricingStore;
+
   constructor(
     private readonly prisma: PrismaService,
     private readonly jwt: JwtService,
     private readonly credits: CreditsService,
-  ) {}
+  ) {
+    this.pricing = new PricingStore(prisma);
+  }
 
   async register(input: z.infer<typeof registerSchema>) {
     const exists = await this.prisma.user.findUnique({ where: { email: input.email } });
@@ -44,9 +50,8 @@ export class AuthService {
       const u = await tx.user.create({
         data: { name: input.name, email: input.email, passwordHash, profile: { create: { classLevel: input.classLevel } } },
       });
-      if (config.SIGNUP_FREE_CREDITS > 0) {
-        await this.credits.grant(u.id, 'signup_bonus', config.SIGNUP_FREE_CREDITS, { note: 'Welcome bonus' }, tx);
-      }
+      const bonus = (await this.pricing.settings()).signupCredits;
+      if (bonus > 0) await this.credits.grant(u.id, 'signup_bonus', bonus, { note: 'Welcome bonus' }, tx);
       return u;
     });
     return this.sign(user.id, user.role);
@@ -57,6 +62,7 @@ export class AuthService {
     if (!user || !(await bcrypt.compare(input.password, user.passwordHash))) {
       throw new AppError(HttpStatus.UNAUTHORIZED, 'invalid_credentials', 'Wrong email/username or password.');
     }
+    if (user.suspendedAt) throw suspended();
     return this.sign(user.id, user.role);
   }
 
