@@ -21,6 +21,7 @@ import { ProgressModule } from './progress/progress.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
 import { PracticeModule } from './practice/practice.module.js';
 import { ExamsModule } from './exams/exams.module.js';
+import { AdminModule } from './admin/admin.module.js';
 import { HealthController } from './health/health.controller.js';
 
 @Module({
@@ -42,6 +43,7 @@ import { HealthController } from './health/health.controller.js';
     PaymentsModule,
     PracticeModule,
     ExamsModule,
+    AdminModule,
   ],
   controllers: [HealthController],
   providers: [
