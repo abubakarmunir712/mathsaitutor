@@ -79,6 +79,17 @@ The seed scripts pace calls (4.5 s apart) and wait out rate limits, because a **
 
 When a student runs out of unseen questions for a retest, the API generates a small verified batch on the fly and caches it in the bank (`source = ai`) for everyone.
 
+## Admin panel
+
+Sign in as an admin and open **Admin** in the sidebar (`/admin`). Make an account an admin with `npm run admin -- make-admin <email>`; the role is checked on the server for every admin request.
+
+- **Overview:** students, revenue, AI cost and what is left after it, credits sold and used, cost by feature and per day.
+- **Students:** searchable list; each profile shows payment history, credit history, tokens and AI cost per feature, activity and topic mastery. Admins can add or remove credits (with a reason, kept in the ledger) and reset a password.
+- **Payments:** every Paystack attempt with its status and reference.
+- **AI pricing:** model prices (USD per million tokens, prefilled from Google's Gemini pricing page) and how usage turns into credits.
+
+**How credits are charged.** Every Gemini call records its input and output tokens (thinking tokens count as output) and its cost at the model's price. In *metered* mode a tutor question or work check costs `ceil(AI cost in ₦ × markup ÷ ₦ per credit)` credits, never below the minimum and never more than the student holds. In *fixed* mode it costs `CREDIT_COST_TUTOR` / `CREDIT_COST_CHECKER` as before. Defaults: ₦1,500 per $, ₦8 per credit (the Standard bundle), ×2 markup, minimum 1 credit. **Check the exchange rate and ₦ per credit before launch.** The model in use is still `GEMINI_MODEL`; add its price on the AI pricing page when you switch models.
+
 ## Admin tasks
 
 ```bash

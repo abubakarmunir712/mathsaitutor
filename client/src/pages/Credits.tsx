@@ -57,8 +57,8 @@ export default function Credits() {
       <Card>
         <h2 className="mb-1 font-bold">What uses credits?</h2>
         <ul className="space-y-1 text-slate-700">
-          <li>• Tutor question: <strong>1 credit</strong></li>
-          <li>• Checking your working: <strong>3 credits</strong> (free if we can't read the photo)</li>
+          <li>• Tutor question: usually <strong>1 credit</strong> (longer answers can use a little more)</li>
+          <li>• Checking your working: usually <strong>2 credits</strong> (free if we can't read the photo)</li>
           <li>• Diagnostic test, lessons and retests: <strong>free</strong></li>
         </ul>
       </Card>
