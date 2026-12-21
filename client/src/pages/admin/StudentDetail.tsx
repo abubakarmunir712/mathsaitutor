@@ -320,15 +320,17 @@ function AdjustCredits({ studentId, suspended }: { studentId: string; suspended:
           Change credits
         </Button>
       </form>
-      <form onSubmit={onReset} className="flex items-end gap-2 border-t border-line pt-3">
+      <form onSubmit={onReset} className="flex items-start gap-2 border-t border-line pt-3">
         <div className="flex-1">
           <Field label="New password" hint="At least 6 characters">
             <input className={inputClass} type="text" autoComplete="off" value={pw} onChange={(e) => setPw(e.target.value)} minLength={6} maxLength={100} />
           </Field>
         </div>
-        <Button type="submit" variant="secondary" full={false} loading={reset.isPending} disabled={pw.length < 6}>
-          Reset
-        </Button>
+        <div className="mt-6">
+          <Button type="submit" variant="secondary" full={false} loading={reset.isPending} disabled={pw.length < 6}>
+            Reset
+          </Button>
+        </div>
       </form>
       <div className="border-t border-line pt-3">
         <Button type="button" variant={suspended ? 'secondary' : 'danger'} full={false} loading={suspend.isPending} onClick={() => suspend.mutate()}>

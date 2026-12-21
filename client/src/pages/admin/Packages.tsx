@@ -79,7 +79,7 @@ function BundleRow({ p, onSaved }: { p: Pkg; onSaved: (p: Pkg[]) => void }) {
           <Field label="Order">
             <input className={inputClass} type="number" min="0" step="1" value={f.sort} onChange={(e) => setF({ ...f, sort: e.target.value })} />
           </Field>
-          <label className="flex min-h-12 items-center gap-2 self-end font-semibold">
+          <label className="flex min-h-12 items-center gap-2 self-start font-semibold lg:mt-6">
             <input type="checkbox" className="h-5 w-5 accent-[#08733d]" checked={f.active} onChange={(e) => setF({ ...f, active: e.target.checked })} />
             Visible
           </label>
