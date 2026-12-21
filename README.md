@@ -1,8 +1,8 @@
-# Maths AI Bridge
+# Maths AI Tutor
 
 A mobile-first web app that helps Nigerian secondary school students understand maths, find *why* they struggle, fix the root cause, and prepare for JAMB.
 
-> Solve mathematics the way you normally do — on paper. Take a picture. Maths AI Bridge helps you understand every step, identify your mistakes and make sure you can solve the next problem yourself.
+> Solve mathematics the way you normally do — on paper. Take a picture. Maths AI Tutor helps you understand every step, identify your mistakes and make sure you can solve the next problem yourself.
 
 **Features:** registration with free credits · diagnostic test with per-topic strengths/weaknesses · AI maths tutor that *teaches* (concept → similar example → your turn → checks your attempt), with typed or photographed questions · handwritten-solution checker that finds the first incorrect step · rule-based learning path that fixes weak foundations first · lessons with worked examples · adaptive practice that gets harder as you improve, with photo checking of your working · retests with unseen questions · **JAMB UTME prep**: timed 40-question mocks, readiness by syllabus topic, personalised practice on weak topics · progress dashboard · Paystack credit top-ups.
 

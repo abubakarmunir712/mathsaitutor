@@ -9,8 +9,8 @@ import { AppError } from '../common/errors.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { CreditsService } from '../credits/credits.service.js';
 
-/** Classes open for sign-up. Others exist in the data model but are "coming soon". */
-export const ENABLED_CLASSES = ['SS2'] as const;
+/** Every class from JSS1 to SS3 can sign up. */
+export const CLASS_LEVELS = ['JSS1', 'JSS2', 'JSS3', 'SS1', 'SS2', 'SS3'] as const;
 
 export const registerSchema = z.object({
   name: z.string().trim().min(2, 'Please enter your name').max(80),
@@ -22,7 +22,7 @@ export const registerSchema = z.object({
     .max(120)
     .regex(/^[a-z0-9._@+-]+$/, 'Use only letters, numbers and . _ @ + -'),
   password: z.string().min(6, 'Password must be at least 6 characters').max(100),
-  classLevel: z.enum(ENABLED_CLASSES, { message: 'Only SS2 is available right now' }),
+  classLevel: z.enum(CLASS_LEVELS, { message: 'Choose your class' }),
 });
 
 export const loginSchema = z.object({

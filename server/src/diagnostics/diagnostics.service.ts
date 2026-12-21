@@ -5,12 +5,15 @@ import { AppError, notFound } from '../common/errors.js';
 import { isCorrect } from '../common/marking.js';
 import { MasteryService } from '../mastery/mastery.service.js';
 import { PrismaService } from '../prisma/prisma.service.js';
+import { nextClass } from '../users/classes.js';
 import { publicQuestion, shuffle, type TopicResult } from '../questions/questions.js';
 
 export const answerSchema = z.object({
   questionId: z.uuid(),
   answer: z.string().trim().max(200),
 });
+
+const MOVE_UP_FROM = 0.8;
 
 export function statusForAccuracy(accuracy: number): TopicResult['status'] {
   if (accuracy < config.WEAK_BELOW) return 'weak';
@@ -30,8 +33,11 @@ export class DiagnosticsService {
     const open = await this.prisma.diagnosticAttempt.findFirst({ where: { userId, status: 'in_progress' }, orderBy: { startedAt: 'desc' } });
     if (open) return { id: open.id, resumed: true };
 
+    // The test covers the student's own class. SS2 keeps its hand-picked mix, which includes basics.
+    const profile = await this.prisma.studentProfile.findUnique({ where: { userId }, select: { classLevel: true } });
+    const classLevel = profile?.classLevel ?? 'SS2';
     const topics = await this.prisma.topic.findMany({
-      where: { diagnostic: true },
+      where: { OR: [{ classLevel }, ...(classLevel === 'SS2' ? [{ diagnostic: true }] : [])] },
       orderBy: { orderIndex: 'asc' },
       select: { id: true, questions: { where: { difficulty: { lte: 2 } }, select: { id: true } } },
     });
@@ -140,11 +146,17 @@ export class DiagnosticsService {
     ]);
     const byId = new Map(questions.map((q) => [q.id, q]));
     const correct = answers.filter((a) => a.isCorrect).length;
+    const total = attempt.questionIds.length;
+    const profile = await this.prisma.studentProfile.findUnique({ where: { userId }, select: { classLevel: true } });
+    const next = profile ? nextClass(profile.classLevel) : null;
     return {
       id,
+      classLevel: profile?.classLevel ?? null,
+      // A strong score on their own class is the cue to offer the next one.
+      moveUp: next && total > 0 && correct / total >= MOVE_UP_FROM ? next : null,
       submittedAt: attempt.submittedAt,
       correct,
-      total: attempt.questionIds.length,
+      total,
       topics: topicResults.sort((a, b) => a.accuracy - b.accuracy),
       review: attempt.questionIds
         .filter((qid) => byId.has(qid))

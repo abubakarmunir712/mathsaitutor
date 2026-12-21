@@ -8,6 +8,7 @@ import { QuizRunner } from '../components/QuizRunner'
 import { TopicResultList } from '../components/TopicResultList'
 import { Alert, Button, Card, ErrorState, LinkButton, PageHeader, PageSkeleton } from '../components/ui'
 import { api, errorMessage } from '../lib/api'
+import { useMe, useSetClass } from '../lib/auth'
 import type { PublicQuestion, ReviewItem, TopicResult } from '../lib/types'
 
 interface Latest {
@@ -18,6 +19,7 @@ interface Latest {
 
 export function DiagnosticIntro() {
   const navigate = useNavigate()
+  const { data: me } = useMe()
   const latest = useQuery({ queryKey: ['diagnostic', 'latest'], queryFn: () => api<Latest>('/diagnostics/latest') })
   const start = useMutation({
     mutationFn: () => api<{ id: string }>('/diagnostics/start', { method: 'POST' }),
@@ -31,7 +33,7 @@ export function DiagnosticIntro() {
       <Card className="space-y-3">
         <ul className="space-y-2 text-slate-700">
           <li className="flex gap-2"><Icon name="check" className="h-5 w-5 shrink-0 text-brand-700" /> About 20 questions, 15–20 minutes</li>
-          <li className="flex gap-2"><Icon name="check" className="h-5 w-5 shrink-0 text-brand-700" /> Covers SS2 topics and the basics they need</li>
+          <li className="flex gap-2"><Icon name="check" className="h-5 w-5 shrink-0 text-brand-700" /> Covers the topics in your class ({me?.classLevel ?? 'SS2'}), so we can see what to work on</li>
           <li className="flex gap-2"><Icon name="check" className="h-5 w-5 shrink-0 text-brand-700" /> Free — no credits used</li>
           <li className="flex gap-2"><Icon name="check" className="h-5 w-5 shrink-0 text-brand-700" /> Have paper and a pen ready. It's fine to skip what you don't know.</li>
         </ul>
@@ -93,11 +95,15 @@ interface Result {
   total: number
   topics: TopicResult[]
   review: ReviewItem[]
+  classLevel: string | null
+  moveUp: string | null
 }
 
 export function DiagnosticResult() {
   const { id } = useParams()
+  const navigate = useNavigate()
   const [showReview, setShowReview] = useState(false)
+  const setClass = useSetClass()
   const result = useQuery({ queryKey: ['diagnostic', id, 'result'], queryFn: () => api<Result>(`/diagnostics/${id}/result`) })
   if (result.isPending) return <PageSkeleton />
   if (result.isError) return <ErrorState message={errorMessage(result.error)} onRetry={() => result.refetch()} />
@@ -116,6 +122,16 @@ export function DiagnosticResult() {
           {weak > 0 ? `${weak} topic${weak > 1 ? 's need' : ' needs'} work. Let's fix the basics first.` : 'Great work! Keep practising to stay strong.'}
         </p>
       </Card>
+      {r.moveUp && (
+        <Card className="space-y-2 border-sun-400 bg-sun-400/10">
+          <p className="font-bold">You're ready for {r.moveUp}! 🚀</p>
+          <p className="text-slate-700">You did really well on {r.classLevel} topics. Move up to {r.moveUp} to get tested and taught on the next level.</p>
+          <Button loading={setClass.isPending} onClick={() => setClass.mutate(r.moveUp!, { onSuccess: () => navigate('/diagnostic') })}>
+            Move up to {r.moveUp}
+          </Button>
+          {setClass.isError && <Alert kind="error">{errorMessage(setClass.error)}</Alert>}
+        </Card>
+      )}
       <LinkButton to="/learn">
         Start fixing weak topics <Icon name="arrow" className="h-5 w-5" />
       </LinkButton>

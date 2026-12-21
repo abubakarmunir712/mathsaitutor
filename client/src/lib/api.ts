@@ -8,7 +8,7 @@ export class ApiError extends Error {
   }
 }
 
-const NETWORK_MESSAGE = "Can't reach Maths AI Bridge. Check your internet connection and try again."
+const NETWORK_MESSAGE = "Can't reach Maths AI Tutor. Check your internet connection and try again."
 
 export async function api<T = unknown>(path: string, init: RequestInit & { json?: unknown } = {}): Promise<T> {
   const { json, ...rest } = init

@@ -14,7 +14,7 @@ export function Logo({ className = 'h-9 w-9' }: { className?: string }) {
 export function Wordmark({ light = false }: { light?: boolean }) {
   return (
     <span className={`font-display text-lg font-extrabold tracking-tight ${light ? 'text-white' : 'text-ink'}`}>
-      Maths<span className={light ? 'text-brand-500' : 'text-brand-600'}> AI </span>Bridge
+      Maths<span className={light ? 'text-brand-500' : 'text-brand-600'}> AI </span>Tutor
     </span>
   )
 }

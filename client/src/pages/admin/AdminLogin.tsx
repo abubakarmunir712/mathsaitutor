@@ -37,7 +37,7 @@ export default function AdminLogin() {
         <div className="mb-6 flex flex-col items-center text-center text-white">
           <Logo className="h-14 w-14" />
           <h1 className="mt-3 font-display text-2xl font-extrabold">Admin console</h1>
-          <p className="text-sm text-slate-300">Maths AI Bridge · staff only</p>
+          <p className="text-sm text-slate-300">Maths AI Tutor · staff only</p>
         </div>
         <form onSubmit={submit} className="space-y-4 rounded-2xl bg-white p-5 shadow-xl">
           <Field label="Email">

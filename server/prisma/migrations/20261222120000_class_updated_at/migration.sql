@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "StudentProfile" ADD COLUMN "classUpdatedAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP;

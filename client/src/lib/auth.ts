@@ -1,4 +1,4 @@
-import { useQuery, useQueryClient } from '@tanstack/react-query'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { api, ApiError } from './api'
 
 export interface Me {
@@ -8,6 +8,9 @@ export interface Me {
   role: 'student' | 'admin'
   creditBalance: number
   classLevel: string | null
+  nextClass: string | null
+  /** A new school year has started since they chose their class. */
+  moveUpDue: boolean
 }
 
 export function useMe() {
@@ -32,4 +35,15 @@ export function useRefreshCredits() {
     qc.invalidateQueries({ queryKey: ['me'] })
     qc.invalidateQueries({ queryKey: ['credits'] })
   }
+}
+
+export const CLASS_LEVELS = ['JSS1', 'JSS2', 'JSS3', 'SS1', 'SS2', 'SS3'] as const
+
+/** Change class (moving up, or fixing a wrong choice); everything class-based refreshes. */
+export function useSetClass() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: (classLevel: string) => api('/me/class', { method: 'PUT', json: { classLevel } }),
+    onSuccess: () => qc.invalidateQueries(),
+  })
 }

@@ -14,7 +14,7 @@ export interface AuthUser {
 }
 
 export const suspended = () =>
-  new AppError(HttpStatus.FORBIDDEN, 'account_suspended', 'This account has been suspended. Please contact your teacher or the Maths AI Bridge admin.');
+  new AppError(HttpStatus.FORBIDDEN, 'account_suspended', 'This account has been suspended. Please contact your teacher or the Maths AI Tutor admin.');
 
 /** Suspension is checked on every request; a short cache keeps that off the database hot path. */
 const SUSPENSION_TTL_MS = 15_000;

@@ -1,4 +1,4 @@
-# PRD: Maths AI Bridge
+# PRD: Maths AI Tutor
 
 **Project directory:** `maths-ai-bridge`
 **Version:** 1.0 (MVP)
@@ -19,10 +19,10 @@
 
 ## 1. Overview
 
-Maths AI Bridge is a mobile-first web platform that helps Nigerian secondary school students understand mathematics, find *why* they struggle, and fix the root cause. It starts with **SS2 Mathematics**.
+Maths AI Tutor is a mobile-first web platform that helps Nigerian secondary school students understand mathematics, find *why* they struggle, and fix the root cause. It starts with **SS2 Mathematics**.
 
 **Core promise:**
-> "Solve mathematics the way you normally do — on paper. Take a picture. Maths AI Bridge helps you understand every step, identify your mistakes and make sure you can solve the next problem yourself."
+> "Solve mathematics the way you normally do — on paper. Take a picture. Maths AI Tutor helps you understand every step, identify your mistakes and make sure you can solve the next problem yourself."
 
 **Example of the target experience:**
 "You are struggling with factorisation because you have not fully understood common factors. Let's fix that first. Now solve this new question yourself."

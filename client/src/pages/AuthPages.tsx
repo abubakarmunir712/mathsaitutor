@@ -7,14 +7,7 @@ import { Alert, Button, Field, inputClass } from '../components/ui'
 import { api, errorMessage } from '../lib/api'
 import { t } from '../lib/strings'
 
-const CLASSES = [
-  { value: 'SS2', enabled: true },
-  { value: 'JSS1', enabled: false },
-  { value: 'JSS2', enabled: false },
-  { value: 'JSS3', enabled: false },
-  { value: 'SS1', enabled: false },
-  { value: 'SS3', enabled: false },
-]
+const CLASSES = ['JSS1', 'JSS2', 'JSS3', 'SS1', 'SS2', 'SS3']
 
 function AuthShell({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -91,7 +84,7 @@ export function Login() {
 
 export function Register() {
   const m = useAuthMutation('/auth/register')
-  const [form, setForm] = useState({ name: '', email: '', password: '', classLevel: 'SS2' })
+  const [form, setForm] = useState({ name: '', email: '', password: '', classLevel: '' })
   const submit = (e: FormEvent) => {
     e.preventDefault()
     m.mutate(form)
@@ -114,14 +107,13 @@ export function Register() {
           <div className="grid grid-cols-3 gap-2">
             {CLASSES.map((c) => (
               <label
-                key={c.value}
+                key={c}
                 className={`flex min-h-14 flex-col items-center justify-center rounded-xl border-2 px-2 text-center ${
-                  !c.enabled ? 'border-slate-200 bg-slate-100 text-slate-400' : form.classLevel === c.value ? 'border-brand-600 bg-brand-50 text-brand-900' : 'border-slate-300 bg-white'
+                  form.classLevel === c ? 'border-brand-600 bg-brand-50 text-brand-900' : 'border-slate-300 bg-white'
                 }`}
               >
-                <input type="radio" name="classLevel" className="sr-only" value={c.value} disabled={!c.enabled} checked={form.classLevel === c.value} onChange={() => setForm({ ...form, classLevel: c.value })} />
-                <span className="font-bold">{c.value}</span>
-                {!c.enabled && <span className="text-[11px]">{t.auth.comingSoon}</span>}
+                <input type="radio" name="classLevel" className="sr-only" value={c} required checked={form.classLevel === c} onChange={() => setForm({ ...form, classLevel: c })} />
+                <span className="font-bold">{c}</span>
               </label>
             ))}
           </div>

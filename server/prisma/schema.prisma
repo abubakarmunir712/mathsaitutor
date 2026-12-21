@@ -99,6 +99,8 @@ model StudentProfile {
   id         String     @id @default(uuid()) @db.Uuid
   userId     String     @unique @db.Uuid
   classLevel ClassLevel
+  // When the class was chosen or last moved up: drives the "new school year" prompt.
+  classUpdatedAt DateTime @default(now())
   user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 

@@ -3,6 +3,7 @@ import { Icon } from '../components/Icon'
 import { PathCard } from './Learn'
 import { Card, ErrorState, LinkButton, PageSkeleton } from '../components/ui'
 import { errorMessage } from '../lib/api'
+import { ClassCard } from '../components/ClassCard'
 import { useMe } from '../lib/auth'
 import { useSummary } from '../lib/progress'
 
@@ -62,6 +63,8 @@ export default function Home() {
         </span>
         <Icon name="arrow" className="h-5 w-5 shrink-0 text-sun-400" />
       </Link>
+
+      {me?.classLevel && <ClassCard classLevel={me.classLevel} nextClass={me.nextClass} moveUpDue={me.moveUpDue} />}
 
       <div className="grid grid-cols-3 gap-2 lg:hidden">
         <Stat label="Credits" value={s.credits} to="/credits" />

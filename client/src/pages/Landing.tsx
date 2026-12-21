@@ -26,7 +26,7 @@ export default function Landing() {
         <FloatingSymbols />
         <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-5 md:pb-20">
           <nav className="flex items-center justify-between gap-3">
-            <Link to="/" className="flex items-center gap-2" aria-label="Maths AI Bridge">
+            <Link to="/" className="flex items-center gap-2" aria-label="Maths AI Tutor">
               <Logo className="h-9 w-9 ring-1 ring-white/20 rounded-[10px]" />
               <Wordmark light />
             </Link>
@@ -50,7 +50,7 @@ export default function Landing() {
                 </span>
               </h1>
               <p className="mt-5 max-w-xl text-lg text-slate-200">
-                Maths AI Bridge is your personal maths teacher. Snap a photo of your working, see exactly where it went wrong, and fix the topic behind
+                Maths AI Tutor is your personal maths teacher. Snap a photo of your working, see exactly where it went wrong, and fix the topic behind
                 the mistake — then get ready for WAEC, NECO and JAMB.
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -155,7 +155,7 @@ export default function Landing() {
       </section>
 
       <footer className="border-t border-line py-6 text-center text-sm text-slate-500">
-        <span className="font-semibold text-ink">Maths AI Bridge</span> · Learn maths, step by step ·{' '}
+        <span className="font-semibold text-ink">Maths AI Tutor</span> · Learn maths, step by step ·{' '}
         <Link to="/privacy" className="underline">
           Privacy notice
         </Link>

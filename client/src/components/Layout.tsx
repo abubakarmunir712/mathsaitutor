@@ -30,7 +30,7 @@ export function Layout() {
     <div className="min-h-dvh">
       {/* Desktop: fixed sidebar */}
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r border-line bg-white px-3 py-5 md:flex xl:w-64">
-        <Link to="/home" className="mb-6 flex items-center gap-2 px-3" aria-label="Maths AI Bridge home">
+        <Link to="/home" className="mb-6 flex items-center gap-2 px-3" aria-label="Maths AI Tutor home">
           <Logo className="h-9 w-9" />
           <Wordmark />
         </Link>
@@ -65,7 +65,7 @@ export function Layout() {
 
       {/* Mobile: top bar */}
       <header className="sticky top-0 z-20 flex h-16 items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2 backdrop-blur md:hidden">
-        <Link to="/home" className="flex min-h-11 items-center gap-2" aria-label="Maths AI Bridge home">
+        <Link to="/home" className="flex min-h-11 items-center gap-2" aria-label="Maths AI Tutor home">
           <Logo className="h-8 w-8" />
           <Wordmark />
         </Link>
