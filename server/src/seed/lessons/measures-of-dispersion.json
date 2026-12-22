@@ -1,0 +1,30 @@
+{
+  "title": "Measures of Dispersion",
+  "contentMarkdown": "**Why this matters:** Two SS3 classes in Kano can both average 60% in mock WAEC, yet one class has everybody near 60 while the other has some students on 95 and others on 25. The mean alone hides this, so we measure how spread out the scores are.\n\n## Key ideas\n\n- The **range** is the highest value minus the lowest value; it is quick but uses only two numbers.\n- The **variance** is the mean of the squared deviations: $\\frac{\\sum(x-\\bar{x})^{2}}{n}$, or for a frequency table $\\frac{\\sum f(x-\\bar{x})^{2}}{\\sum f}$.\n- The **standard deviation** is the square root of the variance, and it has the same units as the data.\n- The quartiles $Q_{1}$, $Q_{2}$, $Q_{3}$ divide ordered data into four equal parts, and the **inter-quartile range** is $Q_{3}-Q_{1}$.\n- A small standard deviation means the data are close to the mean; a large one means they are widely spread.\n\n## How to do it\n\n1. Arrange the data in order and find the mean $\\bar{x}$. For $2,3,5,6,9$: $\\bar{x}=\\frac{25}{5}=5$.\n2. Find each deviation $x-\\bar{x}$: $-3,-2,0,1,4$.\n3. Square each deviation: $9,4,0,1,16$.\n4. Add them and divide by $n$ (or by $\\sum f$ for a table) to get the variance: $\\frac{30}{5}=6$.\n5. Take the square root for the standard deviation: $\\sqrt{6}\\approx2.45$.\n6. For quartiles, find the median, then find the median of the lower half ($Q_{1}$) and of the upper half ($Q_{3}$).\n7. Subtract to get the inter-quartile range: $Q_{3}-Q_{1}$.\n\n## Common mistakes\n\n- **Forgetting to square the deviations.** — The plain deviations always add up to 0; squaring is what makes the spread count.\n- **Giving the variance when the standard deviation is asked.** — Always take the square root at the end for the standard deviation.\n- **Finding quartiles from unsorted data.** — Always write the data in ascending order first, otherwise the median and quartiles are wrong.\n\n## Quick check\n\n1. Find the range of $3, 8, 5, 12, 7$. *(Answer: 9)*\n2. The variance of some data is 25. Find the standard deviation. *(Answer: 5)*\n3. If $Q_{1}=14$ and $Q_{3}=30$, find the inter-quartile range. *(Answer: 16)*",
+  "workedExamples": [
+    {
+      "problem": "Find the range and the mean of $4,6,8,10,12$.",
+      "steps": [
+        "Range $=12-4=8$.",
+        "Mean $=\\frac{40}{5}=8$."
+      ],
+      "answer": "Range 8; mean 8"
+    },
+    {
+      "problem": "Find the variance of $2,3,5,6,9$.",
+      "steps": [
+        "Mean $=5$; squared deviations are $9,4,0,1,16$.",
+        "Variance $=\\frac{30}{5}=6$."
+      ],
+      "answer": "6"
+    },
+    {
+      "problem": "Find the inter-quartile range of $2,3,5,8,9,12,14$.",
+      "steps": [
+        "Median $=8$; lower half $2,3,5$ gives $Q_{1}=3$.",
+        "Upper half $9,12,14$ gives $Q_{3}=12$, so IQR $=12-3=9$."
+      ],
+      "answer": "9"
+    }
+  ]
+}

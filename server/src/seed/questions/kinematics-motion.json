@@ -1,0 +1,357 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A body moves so that $s = 5t^{2}$. Find its velocity $v$.",
+    "options": [
+      "$v = 10t$",
+      "$v = 5t$",
+      "$v = 10$",
+      "$v = 5t^{3}$"
+    ],
+    "correctAnswer": "$v = 10t$",
+    "explanation": "$v = \\frac{ds}{dt} = 2\\times 5t = 10t$.",
+    "id": "fa928770-e182-4fee-934a-a849cc97485a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The velocity of a body is $v = 3t + 2$. Find its acceleration.",
+    "options": [
+      "2",
+      "3",
+      "$3t$",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$a = \\frac{dv}{dt} = 3$ (a constant).",
+    "id": "6d8950e8-93a1-4714-95d3-28d3470e3e95"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $s = 2t^{2} + t$, find the velocity when $t = 1$.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$v = 4t + 1$. At $t=1$, $v = 4+1 = 5$.",
+    "id": "0dd83d3f-8e74-452d-90d5-0eb3c3c33cac"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Acceleration is the rate of change of which quantity?",
+    "options": [
+      "Displacement",
+      "Distance only",
+      "Time",
+      "Velocity"
+    ],
+    "correctAnswer": "Velocity",
+    "explanation": "$a = \\frac{dv}{dt}$, the derivative of velocity.",
+    "id": "220af14b-f396-4bf5-a638-0dec02af4544"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A body starts with $u = 2$ m/s, $a = 3$ m/s$^{2}$. Find its velocity after 4 s.",
+    "options": [
+      "14 m/s",
+      "12 m/s",
+      "10 m/s",
+      "20 m/s"
+    ],
+    "correctAnswer": "14 m/s",
+    "explanation": "$v = u + at = 2 + 3\\times 4 = 14$ m/s.",
+    "id": "3839458d-897c-4081-b879-1866b427795d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the velocity of a body at the instant it is momentarily at rest?",
+    "options": [
+      "Its acceleration",
+      "0",
+      "Its displacement",
+      "1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "At rest means the velocity is zero.",
+    "id": "a6751e43-707f-4094-a358-72a4b4821aa5"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A body has $s = 3t^{2}$ (metres). Find its velocity at $t = 2$ s in m/s.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "$v = 6t = 12$ m/s.",
+    "id": "5507af7e-6f79-40ed-9bd8-8cc459862cbf"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The velocity of a body is $v = 10 + 2t$. Find its acceleration in m/s$^{2}$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$a = \\frac{dv}{dt} = 2$.",
+    "id": "5acb17c6-5af9-4cdf-899a-6aa497e03150"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A bus starts from rest ($u=0$) with $a = 5$ m/s$^{2}$. Find its velocity after 6 s in m/s.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "$v = u + at = 0 + 5\\times 6 = 30$ m/s.",
+    "id": "59790ec5-77af-4ff1-8fe6-0932d4822ca9"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $s = t^{3} + t$, find the velocity at $t = 2$ in m/s.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "$v = 3t^{2} + 1 = 3(4) + 1 = 13$.",
+    "id": "78ee3668-311e-46c1-beeb-a8fc07355b4f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A particle moves with $s = 2t^{3} - 3t^{2}$. Find its velocity at $t = 3$.",
+    "options": [
+      "27",
+      "54",
+      "36",
+      "18"
+    ],
+    "correctAnswer": "36",
+    "explanation": "$v = 6t^{2} - 6t = 6(9) - 18 = 54 - 18 = 36$.",
+    "id": "29168dae-7229-4f92-9d32-a4b26dccd0da"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A particle moves with $s = t^{3} - 4t^{2}$. Find its acceleration at $t = 2$.",
+    "options": [
+      "-8",
+      "12",
+      "0",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "$v = 3t^{2} - 8t$, $a = 6t - 8$. At $t=2$, $a = 12 - 8 = 4$.",
+    "id": "b3ad1f7e-5f7b-4366-904d-a93352037425"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For $s = t^{3} - 6t^{2} + 9t$, at what times is the particle at rest?",
+    "options": [
+      "$t = 1$ and $t = 3$",
+      "$t = 0$ and $t = 3$",
+      "$t = 1$ and $t = 9$",
+      "$t = 3$ only"
+    ],
+    "correctAnswer": "$t = 1$ and $t = 3$",
+    "explanation": "$v = 3t^{2} - 12t + 9 = 3(t-1)(t-3) = 0$, so $t = 1$ or $t = 3$.",
+    "id": "f0c478ff-3779-4d68-82c8-d0e0645ec95c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A body has $u = 4$ m/s and $a = 2$ m/s$^{2}$. Find the distance covered in 3 s.",
+    "options": [
+      "18 m",
+      "21 m",
+      "12 m",
+      "24 m"
+    ],
+    "correctAnswer": "21 m",
+    "explanation": "$s = ut + \\frac{1}{2}at^{2} = 4(3) + \\frac{1}{2}(2)(9) = 12 + 9 = 21$ m.",
+    "id": "e057e4f0-6ea2-473a-ab9b-36adc1ed500f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A body starts from rest with $a = 2$ m/s$^{2}$. Find its speed after covering 25 m.",
+    "options": [
+      "5 m/s",
+      "50 m/s",
+      "10 m/s",
+      "25 m/s"
+    ],
+    "correctAnswer": "10 m/s",
+    "explanation": "$v^{2} = u^{2} + 2as = 0 + 2(2)(25) = 100$, so $v = 10$ m/s.",
+    "id": "2355d86c-eb71-4d30-b935-f5d860186559"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A car starts from rest with $a = 2$ m/s$^{2}$ for 5 s. How far does it travel?",
+    "options": [
+      "10 m",
+      "50 m",
+      "20 m",
+      "25 m"
+    ],
+    "correctAnswer": "25 m",
+    "explanation": "$s = \\frac{1}{2}at^{2} = \\frac{1}{2}(2)(25) = 25$ m.",
+    "id": "3588680f-71ff-4e7c-b6b7-1e429b6c665d"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $s = 2t^{3} - t^{2}$, find the velocity at $t = 1$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$v = 6t^{2} - 2t = 6 - 2 = 4$.",
+    "id": "84a42efe-02e1-490a-9bc5-95f85a443538"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A particle has $s = t^{3} - 3t$. Find its acceleration at $t = 3$ in m/s$^{2}$.",
+    "options": [],
+    "correctAnswer": "18",
+    "explanation": "$v = 3t^{2} - 3$, $a = 6t = 18$.",
+    "id": "bdb7acb1-f29a-4413-8344-785efa5441ec"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A particle has $s = t^{3} - 2t^{2} + t$. Find its velocity at $t = 2$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$v = 3t^{2} - 4t + 1 = 12 - 8 + 1 = 5$.",
+    "id": "592c125d-e651-42bc-9bc3-06dc499ff6b4"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A particle has velocity $v = t^{2} - 4t + 3$. At what time $t$ is its acceleration zero?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$a = 2t - 4 = 0$, so $t = 2$.",
+    "id": "bb2951ca-e333-438f-bd9a-127425563745"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A body has $u = 5$ m/s and $a = 4$ m/s$^{2}$. Find its final speed after covering 12 m, in m/s.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "$v^{2} = 25 + 2(4)(12) = 25 + 96 = 121$, so $v = 11$.",
+    "id": "d3062893-a06c-4dac-b3fb-4f525226ef7e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A cyclist has $u = 10$ m/s and $a = -2$ m/s$^{2}$. Find the distance covered in 4 s, in metres.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "$s = ut + \\frac{1}{2}at^{2} = 40 + \\frac{1}{2}(-2)(16) = 40 - 16 = 24$.",
+    "id": "0c5b859b-256c-47b3-86c5-26f596c0f712"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A particle moves with $s = t^{3} - 9t^{2} + 24t$. Find its acceleration at $t = 2$.",
+    "options": [
+      "6",
+      "0",
+      "-6",
+      "-12"
+    ],
+    "correctAnswer": "-6",
+    "explanation": "$v = 3t^{2} - 18t + 24$, $a = 6t - 18$. At $t = 2$, $a = 12 - 18 = -6$.",
+    "id": "062569c0-473a-417a-a403-d359c9ab7ffd"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A particle moves with $s = 2t^{3} - 9t^{2} + 12t$. Find its displacement when it first comes to rest.",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$v = 6t^{2} - 18t + 12 = 6(t-1)(t-2)$, first at rest when $t = 1$. $s = 2 - 9 + 12 = 5$.",
+    "id": "1d340658-97c2-4b96-978a-124ac5f3418b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A train has $u = 10$ m/s and $a = 0.5$ m/s$^{2}$. How far does it travel in 20 s?",
+    "options": [
+      "300 m",
+      "200 m",
+      "100 m",
+      "210 m"
+    ],
+    "correctAnswer": "300 m",
+    "explanation": "$s = 10(20) + \\frac{1}{2}(0.5)(400) = 200 + 100 = 300$ m.",
+    "id": "251aacdd-7775-4ccf-abf1-886814cda485"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A Lagos danfo moving at 30 m/s brakes uniformly and stops in 150 m. Find its acceleration.",
+    "options": [
+      "$-6$ m/s$^{2}$",
+      "$-3$ m/s$^{2}$",
+      "$3$ m/s$^{2}$",
+      "$-5$ m/s$^{2}$"
+    ],
+    "correctAnswer": "$-3$ m/s$^{2}$",
+    "explanation": "$0 = 900 + 2a(150)$, so $300a = -900$ and $a = -3$ m/s$^{2}$.",
+    "id": "45840132-9a12-42d9-95e4-a6d678b2f660"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "For $s = t^{3} - 6t^{2} + 5t$, find the velocity when the acceleration is zero.",
+    "options": [
+      "7",
+      "5",
+      "-7",
+      "-12"
+    ],
+    "correctAnswer": "-7",
+    "explanation": "$v = 3t^{2} - 12t + 5$, $a = 6t - 12 = 0$ gives $t = 2$. $v = 12 - 24 + 5 = -7$.",
+    "id": "715d0d75-93db-4dd6-b4b9-792138b9661b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "For $s = 2t^{3} - 15t^{2} + 36t$, find the displacement at the first time the particle is at rest.",
+    "options": [],
+    "correctAnswer": "28",
+    "explanation": "$v = 6t^{2} - 30t + 36 = 6(t-2)(t-3)$; first rest at $t = 2$. $s = 16 - 60 + 72 = 28$.",
+    "id": "c86d9484-d5c3-481d-8eeb-09cd57430467"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A car starts from rest with uniform acceleration and covers 100 m in 10 s. Find its acceleration in m/s$^{2}$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$100 = \\frac{1}{2}a(100)$, so $50a = 100$ and $a = 2$.",
+    "id": "222de371-194d-4eb0-aa34-5f175d7145f5"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A motorcycle moving at 15 m/s decelerates uniformly at 3 m/s$^{2}$ until it stops. Find the distance it travels, in metres.",
+    "options": [],
+    "correctAnswer": "37.5",
+    "explanation": "$0 = 225 + 2(-3)s$, so $6s = 225$ and $s = 37.5$ m.",
+    "id": "e0a83b27-1113-41b0-9240-a57d3a979a4e"
+  }
+]

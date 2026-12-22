@@ -1,0 +1,347 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of the digit 7 in 4,732?",
+    "options": [
+      "700",
+      "70",
+      "7,000",
+      "7"
+    ],
+    "correctAnswer": "700",
+    "explanation": "The 7 is in the hundreds place, so its value is $7 \\times 100 = 700$.",
+    "id": "6d5f6d60-db6c-44cb-9c26-8f47c31d5136"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which Roman numeral stands for 14?",
+    "options": [
+      "XVI",
+      "XIV",
+      "VI",
+      "XXIV"
+    ],
+    "correctAnswer": "XIV",
+    "explanation": "10 is X and 4 is IV, so 14 is XIV.",
+    "id": "61367f02-7ca0-45ba-b983-244b75e973cb"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write $3000 + 400 + 5$ as a single number.",
+    "options": [],
+    "correctAnswer": "3405",
+    "explanation": "Thousands 3, hundreds 4, tens 0, units 5 gives 3,405.",
+    "id": "3224a0d4-86ac-4305-9a76-1de922a93f0c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which Roman numeral stands for 9?",
+    "options": [
+      "VIIII",
+      "XI",
+      "IX",
+      "IIX"
+    ],
+    "correctAnswer": "IX",
+    "explanation": "9 is one less than 10, so we write I before X: IX.",
+    "id": "1d7d7c2f-a0ab-4ea0-beb7-8bac52184ba4"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "How many hundreds are there in 3,200?",
+    "options": [],
+    "correctAnswer": "32",
+    "explanation": "$3200 \\div 100 = 32$.",
+    "id": "a163e60e-7e78-418f-a856-de8d204d35b8"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the place value of the digit 5 in 25,306?",
+    "options": [
+      "500",
+      "50,000",
+      "5",
+      "5,000"
+    ],
+    "correctAnswer": "5,000",
+    "explanation": "Digits from the right: 6 units, 0 tens, 3 hundreds, 5 thousands, 2 ten-thousands. So the 5 is worth 5,000.",
+    "id": "07156755-1bda-46d0-81c1-bb8d7666fe45"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write the Roman numeral XXVII as an ordinary number.",
+    "options": [],
+    "correctAnswer": "27",
+    "explanation": "XX = 20, V = 5, II = 2. So $20 + 5 + 2 = 27$.",
+    "id": "7a8845f1-a6c5-4943-ada5-c8197326aa67"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these numbers is the largest?",
+    "options": [
+      "4,895",
+      "4,589",
+      "4,598",
+      "4,859"
+    ],
+    "correctAnswer": "4,895",
+    "explanation": "All have 4 thousands. Compare hundreds: 5, 5, 8, 8. Then tens: 9 versus 5 in the last two, so 4,895 is largest.",
+    "id": "8bd51cb7-7ffd-468a-a221-ea7dc29c707d"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write the Roman numeral XL as an ordinary number.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "XL means 10 less than 50, which is 40.",
+    "id": "19ed76a8-3ed0-4319-8c83-682d3215d598"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How do we write 6,000,000 in words?",
+    "options": [
+      "six hundred thousand",
+      "six million",
+      "sixty million",
+      "six thousand"
+    ],
+    "correctAnswer": "six million",
+    "explanation": "1,000,000 is one million, so 6,000,000 is six million.",
+    "id": "360db68f-d21e-44d2-b7f6-a989eae615bf"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which is the expanded form of 5,046?",
+    "options": [
+      "5,000 + 400 + 6",
+      "500 + 40 + 6",
+      "5,000 + 40 + 6",
+      "5,000 + 4 + 6"
+    ],
+    "correctAnswer": "5,000 + 40 + 6",
+    "explanation": "The digits are 5 thousands, 0 hundreds, 4 tens and 6 units: $5000 + 40 + 6$.",
+    "id": "70ecad37-e6b1-44e4-9ce7-c21d0ed5632c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write the Roman numeral XLIX as an ordinary number.",
+    "options": [],
+    "correctAnswer": "49",
+    "explanation": "XL = 40 and IX = 9. So $40 + 9 = 49$.",
+    "id": "025f8108-a8ad-49e6-af79-191f0242ee16"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which is the Roman numeral for 2,024?",
+    "options": [
+      "MMXXIIII",
+      "MMXIV",
+      "MXXIV",
+      "MMXXIV"
+    ],
+    "correctAnswer": "MMXXIV",
+    "explanation": "2000 = MM, 20 = XX, 4 = IV. So 2,024 = MMXXIV.",
+    "id": "ec211964-0c6e-4b7a-8a99-d1e861bdbcd2"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "What is the sum of the place values of the digits 8 and 3 in 8,530?",
+    "options": [],
+    "correctAnswer": "8030",
+    "explanation": "8 is in the thousands place (8,000) and 3 is in the tens place (30). $8000 + 30 = 8030$.",
+    "id": "15541f27-3066-4411-ad13-1c654fe73594"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the number $3{,}000{,}000 + 40{,}000 + 500 + 2$?",
+    "options": [
+      "3,040,502",
+      "3,400,502",
+      "3,004,502",
+      "304,502"
+    ],
+    "correctAnswer": "3,040,502",
+    "explanation": "Place each part: 3 million, 0 hundred-thousands, 4 ten-thousands, 0 thousands, 5 hundreds, 0 tens, 2 units: 3,040,502.",
+    "id": "82c8511e-1433-4878-b680-556520bb17a5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "How many thousands are there in 45,000?",
+    "options": [],
+    "correctAnswer": "45",
+    "explanation": "$45000 \\div 1000 = 45$.",
+    "id": "ced7c1dd-e0b7-4703-942b-57d9182c35a6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What digit is in the hundreds place of 1,206,483?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "From the right: 3 units, 8 tens, 4 hundreds. So the digit is 4.",
+    "id": "10d8f94c-e555-40bb-9eec-e3a935faf538"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "What is the place value of the digit 6 in 2,603,451? Write it as a number without commas.",
+    "options": [],
+    "correctAnswer": "600000",
+    "explanation": "Digits: 2 millions, 6 hundred-thousands. So the 6 is worth 600,000.",
+    "id": "5700e496-9c41-4b0a-a0fa-80ac506c62e9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these is NOT a correct Roman numeral?",
+    "options": [
+      "XIX",
+      "CD",
+      "VX",
+      "MC"
+    ],
+    "correctAnswer": "VX",
+    "explanation": "V, L and D are never written before a bigger letter, so VX is not allowed (9 is IX). XIX = 19, CD = 400 and MC = 1100 are all correct.",
+    "id": "fc0113ce-5c35-4fc4-b500-cd7e2704978c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write the Roman numeral CCCXLV as an ordinary number.",
+    "options": [],
+    "correctAnswer": "345",
+    "explanation": "CCC = 300, XL = 40, V = 5. So $300 + 40 + 5 = 345$.",
+    "id": "9def05e0-5455-4be4-a4ec-d404fe3ef299"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Using the digits 4, 0, 7, 2 once each (no zero at the front), what is the smallest number you can form?",
+    "options": [
+      "2,074",
+      "2,407",
+      "2,740",
+      "2,047"
+    ],
+    "correctAnswer": "2,047",
+    "explanation": "Put the smallest non-zero digit 2 first, then the next smallest digits in order: 0, 4, 7. This gives 2,047.",
+    "id": "04c922eb-a05d-44cc-8abb-970a01e049ce"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write as a number: 2 millions, 5 hundred-thousands and 3 thousands. Write it without commas.",
+    "options": [],
+    "correctAnswer": "2503000",
+    "explanation": "2,000,000 + 500,000 + 3,000 = 2,503,000.",
+    "id": "67e30e7d-b7aa-4d28-951f-99b7c67f522e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Write the Roman numeral MCDXCII as an ordinary number.",
+    "options": [],
+    "correctAnswer": "1492",
+    "explanation": "M = 1000, CD = 400, XC = 90, II = 2. So $1000 + 400 + 90 + 2 = 1492$.",
+    "id": "e861bda1-000d-4ea5-9b1f-a56bce9cae7f"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is XC + XL written as a Roman numeral?",
+    "options": [
+      "CXXX",
+      "CXL",
+      "CLX",
+      "XCXL"
+    ],
+    "correctAnswer": "CXXX",
+    "explanation": "XC = 90 and XL = 40. $90 + 40 = 130 = 100 + 30$, which is CXXX.",
+    "id": "3e5912b0-fc81-41b8-ab14-35731a729171"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The population of a town is 3,046,215. What is the place value of the digit 4? Write it without commas.",
+    "options": [],
+    "correctAnswer": "40000",
+    "explanation": "Digits from the left: 3 millions, 0 hundred-thousands, 4 ten-thousands. So the 4 is worth 40,000.",
+    "id": "4ded9f82-73a7-4525-8999-481c61a2c335"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Using the digits 3, 9, 0, 5, 1 once each, write the largest 5-digit number you can form.",
+    "options": [],
+    "correctAnswer": "95310",
+    "explanation": "Arrange the digits from biggest to smallest: 9, 5, 3, 1, 0.",
+    "id": "9916c886-3996-4bc1-b273-97ad1caa10d7"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which is the expanded form of 70,305?",
+    "options": [
+      "7,000 + 300 + 5",
+      "70,000 + 300 + 5",
+      "70,000 + 3,000 + 5",
+      "70,000 + 30 + 5"
+    ],
+    "correctAnswer": "70,000 + 300 + 5",
+    "explanation": "The digits are 7 ten-thousands, 0 thousands, 3 hundreds, 0 tens and 5 units: $70000 + 300 + 5$.",
+    "id": "9ecea179-7ae2-45fb-963e-6d01998521d3"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Write the Roman numeral MMCMXLIV as an ordinary number.",
+    "options": [],
+    "correctAnswer": "2944",
+    "explanation": "MM = 2000, CM = 900, XL = 40, IV = 4. So $2000 + 900 + 40 + 4 = 2944$.",
+    "id": "3710f5c6-9abf-4919-9b3e-15fa6300c10b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A trader in Kano has ₦2,450,000 in ₦1,000 notes. How many notes does he have?",
+    "options": [],
+    "correctAnswer": "2450",
+    "explanation": "$2450000 \\div 1000 = 2450$ notes.",
+    "id": "b9e190b3-06c7-4b44-a38d-2e425028dc87"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In the number 5,053 there are two 5s. What is the difference between their place values?",
+    "options": [
+      "5,050",
+      "4,500",
+      "4,950",
+      "5,000"
+    ],
+    "correctAnswer": "4,950",
+    "explanation": "The first 5 is worth 5,000 and the second is worth 50. $5000 - 50 = 4950$.",
+    "id": "1cb76ce7-e0a9-468e-85fa-5535afd5a5c1"
+  }
+]

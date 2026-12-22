@@ -1,0 +1,362 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How is the number 5 shown using tally marks?",
+    "options": [
+      "Five separate dots",
+      "Four strokes with a fifth stroke across them",
+      "The number 5 written twice",
+      "A small circle"
+    ],
+    "correctAnswer": "Four strokes with a fifth stroke across them",
+    "explanation": "A tally of 5 is four upright strokes crossed by a fifth stroke.",
+    "id": "bd1802c5-fc03-408d-9e05-517497571cc1"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A tally shows two bundles of five and 3 single strokes. What is the frequency?",
+    "options": [
+      "13",
+      "8",
+      "15",
+      "10"
+    ],
+    "correctAnswer": "13",
+    "explanation": "2 x 5 = 10, and 10 + 3 = 13.",
+    "id": "56e68d48-7fea-473a-b1e9-6aa3a44d7a35"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a frequency table, the frequency of a value tells us",
+    "options": [
+      "the biggest number in the data",
+      "how many times the value occurs",
+      "the average of the data",
+      "the range of the data"
+    ],
+    "correctAnswer": "how many times the value occurs",
+    "explanation": "Frequency means how many times something occurs.",
+    "id": "bafbb6a8-d562-4688-9c90-5ff5c4e1ea24"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the mode of 2, 3, 3, 4, 5.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "3 appears twice and the others once.",
+    "id": "7ab36e3a-b904-44ba-8f54-09a83d3bc4b0"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the range of 4, 9, 6, 12, 2.",
+    "options": [
+      "12",
+      "10",
+      "9",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "12 - 2 = 10.",
+    "id": "4717e343-348e-4abe-8e2a-32495f0b7fe4"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A pictogram uses",
+    "options": [
+      "pictures or symbols",
+      "only numbers",
+      "only letters",
+      "tally marks only"
+    ],
+    "correctAnswer": "pictures or symbols",
+    "explanation": "A pictogram uses pictures or symbols to show data.",
+    "id": "14a75c44-a307-4773-9bce-110cb803e838"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "In a pictogram each symbol stands for 10 pupils. How many pupils do 4 symbols show?",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "4 x 10 = 40.",
+    "id": "daa9b302-956a-4e7e-a1d9-78bd72f33cbb"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a bar chart, the height of each bar shows the",
+    "options": [
+      "colour",
+      "title",
+      "frequency",
+      "date"
+    ],
+    "correctAnswer": "frequency",
+    "explanation": "The height of a bar shows the frequency.",
+    "id": "bce3dbbf-2172-4bd8-bd44-5cb94e412ced"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A frequency table shows Red 5, Blue 8 and Green 3. Find the total frequency.",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "5 + 8 + 3 = 16.",
+    "id": "263cf18d-291c-4246-a148-1758f8f55919"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the mode of 1, 2, 2, 2, 5, 7?",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "2",
+    "explanation": "2 appears three times.",
+    "id": "bb6d2988-ba5a-4de9-89a3-881cbe09dbc9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the mode of 5, 3, 7, 5, 2, 3, 5, 8.",
+    "options": [
+      "3",
+      "7",
+      "8",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "5 appears 3 times, 3 appears twice, and the rest once.",
+    "id": "bf43fe21-d652-4f92-a885-f039f15728c0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the range of 15, 22, 9, 31, 18.",
+    "options": [
+      "31",
+      "9",
+      "22",
+      "40"
+    ],
+    "correctAnswer": "22",
+    "explanation": "31 - 9 = 22.",
+    "id": "fa016b46-a8fb-4764-b6fe-8c0684e6d543"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A frequency table shows the fruits sold: Mango 12, Orange 9, Banana 15, Pawpaw 6. Which fruit is the mode?",
+    "options": [
+      "Mango",
+      "Orange",
+      "Banana",
+      "Pawpaw"
+    ],
+    "correctAnswer": "Banana",
+    "explanation": "Banana has the highest frequency, 15.",
+    "id": "88545f3d-9fab-4082-be7a-f4339fd1090e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Mango 12, Orange 9, Banana 15, Pawpaw 6 were sold. How many more bananas than pawpaw were sold?",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "15 - 6 = 9.",
+    "id": "e5ad9e77-2cae-469b-9081-840b5b070684"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a pictogram one symbol stands for 4 books and there are 7 symbols. How many books are shown?",
+    "options": [
+      "11",
+      "24",
+      "14",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "explanation": "7 x 4 = 28.",
+    "id": "0429fada-e756-43b4-b351-cfcff8e4f177"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a bar chart each square on the scale stands for 2 pupils. A bar is 7 squares high. How many pupils does it show?",
+    "options": [
+      "7",
+      "9",
+      "14",
+      "3.5"
+    ],
+    "correctAnswer": "14",
+    "explanation": "7 x 2 = 14.",
+    "id": "47859deb-6a37-4ce6-8992-ae026eb5f4f5"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "JSS1A has 32 pupils, JSS1B has 28 and JSS1C has 35. How many pupils are there altogether?",
+    "options": [
+      "85",
+      "95",
+      "105",
+      "60"
+    ],
+    "correctAnswer": "95",
+    "explanation": "32 + 28 + 35 = 95.",
+    "id": "fbe9d392-fb6f-47eb-94ef-7957044abd44"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which tally shows the number 12?",
+    "options": [
+      "Two bundles of five and 2 strokes",
+      "One bundle of five and 2 strokes",
+      "Three bundles of five",
+      "Two bundles of five and 1 stroke"
+    ],
+    "correctAnswer": "Two bundles of five and 2 strokes",
+    "explanation": "2 x 5 + 2 = 12.",
+    "id": "a658bde7-9575-4d8c-8fba-87bdaeb06f5a"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a test, 3 pupils scored 1, 5 scored 2, 7 scored 3 and 2 scored 4. How many pupils scored more than 2?",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "Scores of 3 and 4: 7 + 2 = 9.",
+    "id": "5b4cb6a3-943f-4b56-bdf1-00955deb8655"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a pictogram one symbol stands for 20 bags. A row shows 3 and a half symbols. How many bags is that?",
+    "options": [
+      "60",
+      "23.5",
+      "70",
+      "80"
+    ],
+    "correctAnswer": "70",
+    "explanation": "3.5 x 20 = 70.",
+    "id": "0092a516-36e5-4fe5-9aa2-c8f333be5b22"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which set of numbers has mode 4 and range 5?",
+    "options": [
+      "2, 3, 3, 7",
+      "4, 4, 6, 9",
+      "4, 5, 6, 8",
+      "4, 7, 7, 8"
+    ],
+    "correctAnswer": "4, 4, 6, 9",
+    "explanation": "For 4, 4, 6, 9 the mode is 4 and the range is 9 - 4 = 5.",
+    "id": "2e84de8f-9ccb-49d5-95b2-43d69f5f2246"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Sales this week: Mon 14, Tue 20, Wed 11, Thu 25, Fri 18. Find the difference between the highest and lowest sales.",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "25 - 11 = 14.",
+    "id": "fd8e5028-aabb-409e-95fe-2175cc0c4aed"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Shoe sizes: 38 has 4 pupils, 39 has 7, 40 has 10, 41 has 5 and 42 has 2. How many pupils are in the class?",
+    "options": [],
+    "correctAnswer": "28",
+    "explanation": "4 + 7 + 10 + 5 + 2 = 28.",
+    "id": "fbad67bb-c3f8-4cff-80ef-984f204f48e0"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Using the same shoe size table (38: 4, 39: 7, 40: 10, 41: 5, 42: 2), how many pupils wear size 40 or bigger?",
+    "options": [],
+    "correctAnswer": "17",
+    "explanation": "10 + 5 + 2 = 17.",
+    "id": "36188bbd-49a3-4dd3-9d77-4b7995bd7207"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a bar chart, 1 cm of height stands for 5 pupils. The bar for football is 6.4 cm high. How many pupils chose football?",
+    "options": [],
+    "correctAnswer": "32",
+    "explanation": "6.4 x 5 = 32.",
+    "id": "ac43cddb-ecc8-4aed-bf5f-e3a1a3ec266b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a class of 40 pupils, 15 like football, 9 like basketball and 7 like athletics. The rest like swimming. How many like swimming?",
+    "options": [
+      "31",
+      "9",
+      "11",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "15 + 9 + 7 = 31. 40 - 31 = 9.",
+    "id": "3d1f45ff-7b04-4e2b-a708-0831b35a1754"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The lowest value of a set of data is 8 and the highest is 3 times the lowest. Find the range.",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "Highest = 3 x 8 = 24. Range = 24 - 8 = 16.",
+    "id": "2fbc31fd-0fd5-4591-8a74-cb6bccc81988"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a pictogram one symbol stands for 6 oranges. A seller has 27 oranges. How many symbols are needed?",
+    "options": [
+      "4 symbols",
+      "4 and a half symbols",
+      "5 symbols",
+      "6 symbols"
+    ],
+    "correctAnswer": "4 and a half symbols",
+    "explanation": "27 / 6 = 4.5.",
+    "id": "2512b782-a517-49f9-98dd-1118e2037f36"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Ages of ten pupils: 11, 12, 11, 13, 12, 11, 14, 12, 11, 15. How many pupils are older than the mode?",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "11 appears 4 times, so the mode is 11. Ages above 11: 12, 13, 12, 14, 12, 15, which is 6 pupils.",
+    "id": "fe827d24-0c07-4a32-8176-5872ca2d5572"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A shop sold 12 bags on Monday, 18 on Tuesday and some on Wednesday. The total for the three days was 50. How many were sold on Wednesday?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "12 + 18 = 30, and 50 - 30 = 20.",
+    "id": "517c428b-889e-471a-a0dc-276ae26bb670"
+  }
+]

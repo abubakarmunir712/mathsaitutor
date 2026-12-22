@@ -1,0 +1,31 @@
+{
+  "title": "Volume and Surface Area of Prisms and Cylinders",
+  "contentMarkdown": "**Why this matters:** A water vendor in Abuja needs to know how many litres his rectangular tank can hold, and a paint seller needs to know how much surface a tin covers. Volume tells us how much space a solid takes up, and surface area tells us how much outside it has.\n\n## Key ideas\n\n- Volume is measured in cubic units such as $\\text{cm}^{3}$ or $\\text{m}^{3}$; surface area is measured in square units such as $\\text{cm}^{2}$.\n- Cuboid: $V = l \\times w \\times h$. Cube of side $a$: $V = a^{3}$.\n- Any prism: volume $=$ (area of the cross-section) $\\times$ (length). For a triangular prism, the cross-section is a triangle with area $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$.\n- Cylinder: $V = \\pi r^{2} h$, curved surface area $= 2\\pi r h$, and total surface area $= 2\\pi r h + 2\\pi r^{2} = 2\\pi r(r + h)$.\n- Capacity: $1000\\ \\text{cm}^{3} = 1$ litre and $1\\ \\text{m}^{3} = 1000$ litres.\n- Total surface area of a cuboid is $2(lw + lh + wh)$.\n\n## How to do it\n\n1. Read the question and note the shape, the measurements and the units. Write the value of $\\pi$ you are told to use (often $\\frac{22}{7}$ or 3.14).\n2. For a cuboid, multiply the three sides: $5 \\times 4 \\times 3 = 60\\ \\text{cm}^{3}$.\n3. For a triangular prism, first find the triangle area, for example base 6, height 4 gives $\\frac{1}{2} \\times 6 \\times 4 = 12$, then multiply by the length 10 to get $120\\ \\text{cm}^{3}$.\n4. For a cylinder, find the base area $\\pi r^{2}$ first, then multiply by the height: with $r = 7$, $h = 10$, $\\pi = \\frac{22}{7}$, $V = \\frac{22}{7} \\times 49 \\times 10 = 1540\\ \\text{cm}^{3}$.\n5. To change to litres, divide $\\text{cm}^{3}$ by 1000: $1540\\ \\text{cm}^{3} = 1.54$ litres.\n6. For surface area, add the areas of all the faces. A cuboid $5 \\times 4 \\times 3$ has $2(20 + 15 + 12) = 94\\ \\text{cm}^{2}$.\n\n## Common mistakes\n\n- **Using the diameter as the radius in $\\pi r^{2} h$.** — The radius is half the diameter. Halve it before you square.\n- **Writing volume in square units, or mixing units.** — Volume uses cubic units, and all lengths must be in the same unit before you multiply.\n- **Dividing by 100 instead of 1000 when changing $\\text{cm}^{3}$ to litres.** — One litre is $1000\\ \\text{cm}^{3}$, so divide by 1000.\n\n## Quick check\n\n1. Find the volume of a cuboid $10\\ \\text{cm}$ by $5\\ \\text{cm}$ by $2\\ \\text{cm}$. *(Answer: $100\\ \\text{cm}^{3}$)*\n2. Change $4000\\ \\text{cm}^{3}$ to litres. *(Answer: 4 litres)*\n3. Find the volume of a cylinder with $r = 7\\ \\text{cm}$ and $h = 2\\ \\text{cm}$, using $\\pi = \\frac{22}{7}$. *(Answer: $308\\ \\text{cm}^{3}$)*",
+  "workedExamples": [
+    {
+      "problem": "Find the volume of a cuboid of length 8 cm, width 5 cm and height 3 cm.",
+      "steps": [
+        "Use $V = l \\times w \\times h$.",
+        "$V = 8 \\times 5 \\times 3 = 120$."
+      ],
+      "answer": "$120\\ \\text{cm}^{3}$"
+    },
+    {
+      "problem": "A cylindrical tin has radius 7 cm and height 10 cm. Find its capacity in litres. (Use $\\pi = \\frac{22}{7}$.)",
+      "steps": [
+        "$V = \\pi r^{2} h = \\frac{22}{7} \\times 7 \\times 7 \\times 10 = 1540\\ \\text{cm}^{3}$.",
+        "Divide by 1000 to change to litres: $1540 \\div 1000 = 1.54$."
+      ],
+      "answer": "1.54 litres"
+    },
+    {
+      "problem": "A water tank is a cuboid 3 m long, 2 m wide and 1.5 m high. A tap fills it at 30 litres per minute. How long does it take to fill the tank?",
+      "steps": [
+        "Volume $= 3 \\times 2 \\times 1.5 = 9\\ \\text{m}^{3}$.",
+        "Convert: $9 \\times 1000 = 9000$ litres.",
+        "Time $= 9000 \\div 30 = 300$ minutes."
+      ],
+      "answer": "300 minutes (5 hours)"
+    }
+  ]
+}

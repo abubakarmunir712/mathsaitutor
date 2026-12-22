@@ -1,0 +1,362 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "1 kilometre is equal to how many metres?",
+    "options": [
+      "10",
+      "100",
+      "1000",
+      "10000"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "1 km = 1000 m.",
+    "id": "6cdf1fa4-50ee-433e-b63e-b51ed2f7a88d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Change 5 m to cm.",
+    "options": [
+      "500 cm",
+      "50 cm",
+      "5000 cm",
+      "0.5 cm"
+    ],
+    "correctAnswer": "500 cm",
+    "explanation": "5 x 100 = 500.",
+    "id": "0a69a42e-b91f-44d1-8b4b-e9bbb23689b9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "1 kilogram is equal to how many grams?",
+    "options": [
+      "100",
+      "1000",
+      "10",
+      "500"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "1 kg = 1000 g.",
+    "id": "681c230a-dc6c-48df-9ae7-932671a6f1ad"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Change 3 litres to ml. Give your answer in ml.",
+    "options": [],
+    "correctAnswer": "3000",
+    "explanation": "3 x 1000 = 3000.",
+    "id": "6f51b9c1-0684-471a-986f-540130486264"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many minutes are there in 2 hours?",
+    "options": [
+      "200 minutes",
+      "120 minutes",
+      "60 minutes",
+      "240 minutes"
+    ],
+    "correctAnswer": "120 minutes",
+    "explanation": "2 x 60 = 120.",
+    "id": "0575a8c9-7415-481d-9edc-cc2def7d7f90"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "3:00 pm written in 24-hour time is",
+    "options": [
+      "03:00",
+      "13:00",
+      "15:00",
+      "30:00"
+    ],
+    "correctAnswer": "15:00",
+    "explanation": "3 + 12 = 15, so 15:00.",
+    "id": "24596b9b-7c10-48a9-b87c-b1741d06e79b"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the perimeter of a square of side 6 cm. Give your answer in cm.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "4 x 6 = 24.",
+    "id": "75076bce-1ce0-484c-bf6f-0eae03e02de0"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "2500 g is the same as how many kg?",
+    "options": [
+      "25",
+      "0.25",
+      "250",
+      "2.5"
+    ],
+    "correctAnswer": "2.5",
+    "explanation": "2500 / 1000 = 2.5.",
+    "id": "9aa6ba77-6a29-428a-a252-c7e4c276af1e"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Change 4 cm to mm. Give your answer in mm.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "4 x 10 = 40.",
+    "id": "a3ec18e0-4829-4d1d-b63a-826ac28629f6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which unit is best for measuring the mass of a bag of rice?",
+    "options": [
+      "Millimetre",
+      "Kilogram",
+      "Kilometre",
+      "Millilitre"
+    ],
+    "correctAnswer": "Kilogram",
+    "explanation": "Mass is measured in grams or kilograms, and kilogram suits a bag of rice.",
+    "id": "439b41fa-d6bf-4987-a13c-c0653036810c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Change 2.5 km to metres.",
+    "options": [
+      "250 m",
+      "25 m",
+      "25000 m",
+      "2500 m"
+    ],
+    "correctAnswer": "2500 m",
+    "explanation": "2.5 x 1000 = 2500.",
+    "id": "653160f2-2303-4f51-954e-c3189ebd2460"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Change 750 cm to metres.",
+    "options": [
+      "75 m",
+      "0.75 m",
+      "7.5 m",
+      "7500 m"
+    ],
+    "correctAnswer": "7.5 m",
+    "explanation": "750 / 100 = 7.5.",
+    "id": "68963a1c-63bc-4345-867b-bce0f18e22d5"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "8:45 pm written in 24-hour time is",
+    "options": [
+      "08:45",
+      "18:45",
+      "20:45",
+      "22:45"
+    ],
+    "correctAnswer": "20:45",
+    "explanation": "8 + 12 = 20, so 20:45.",
+    "id": "71628718-adb8-49cc-9e74-aba105915d0d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "How many minutes are there from 9:15 am to 11:00 am?",
+    "options": [
+      "105 minutes",
+      "95 minutes",
+      "75 minutes",
+      "115 minutes"
+    ],
+    "correctAnswer": "105 minutes",
+    "explanation": "9:15 to 10:00 is 45 minutes, then 60 more minutes to 11:00. 45 + 60 = 105.",
+    "id": "8a9e7f36-7cb0-4949-95d7-2d9b69f8714c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the perimeter of a rectangle 12 m long and 8 m wide. Give your answer in m.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "2 x (12 + 8) = 2 x 20 = 40.",
+    "id": "7b3b01fc-b076-4364-9992-df328743ae5b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "0.75 litres is the same as",
+    "options": [
+      "75 ml",
+      "7.5 ml",
+      "750 ml",
+      "7500 ml"
+    ],
+    "correctAnswer": "750 ml",
+    "explanation": "0.75 x 1000 = 750 ml.",
+    "id": "009dc853-6adb-4f31-b632-a07dd6ea9e36"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Change 3 tonnes to kg.",
+    "options": [
+      "300 kg",
+      "3000 kg",
+      "30 kg",
+      "30000 kg"
+    ],
+    "correctAnswer": "3000 kg",
+    "explanation": "3 x 1000 = 3000.",
+    "id": "e8765bc6-5c24-48b3-8a06-9a30d4ae6549"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "18:30 written in 12-hour time is",
+    "options": [
+      "6:30 pm",
+      "8:30 pm",
+      "6:30 am",
+      "1:30 pm"
+    ],
+    "correctAnswer": "6:30 pm",
+    "explanation": "18 - 12 = 6, so 6:30 pm.",
+    "id": "0ab6a7aa-2cef-4af4-96e5-58fcc97acdb6"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A bag has mass 2 kg 300 g. Write its mass in grams.",
+    "options": [],
+    "correctAnswer": "2300",
+    "explanation": "2 kg = 2000 g, and 2000 + 300 = 2300.",
+    "id": "7150cbc0-008a-40ee-b649-052891a60c1c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "How many seconds are there in 5 minutes?",
+    "options": [
+      "500 seconds",
+      "50 seconds",
+      "300 seconds",
+      "360 seconds"
+    ],
+    "correctAnswer": "300 seconds",
+    "explanation": "5 x 60 = 300.",
+    "id": "fd6ee0b1-9723-4719-921a-562ab4f19532"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these is the longest?",
+    "options": [
+      "1.2 m",
+      "110 cm",
+      "1250 mm",
+      "0.0013 km"
+    ],
+    "correctAnswer": "0.0013 km",
+    "explanation": "In metres: 1.2, 1.1, 1.25 and 0.0013 km = 1.3 m. The longest is 0.0013 km.",
+    "id": "d7f8ae9e-a089-49d0-983b-e4ba77d2a3a6"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A bottle holds 500 ml. How many bottles can fill a 4 litre container exactly?",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "4 litres = 4000 ml, and 4000 / 500 = 8.",
+    "id": "215285a9-8331-4aac-afca-23d0b5626d59"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A rectangular field is 150 m long and 90 m wide. Find the distance round it in km.",
+    "options": [],
+    "correctAnswer": "0.48",
+    "explanation": "Perimeter = 2 x (150 + 90) = 480 m. 480 / 1000 = 0.48 km.",
+    "id": "73be13fa-f5df-403a-a52e-6c94188b20c5"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A bus leaves Lagos at 21:40 and reaches Ibadan at 00:25 the next day. How many minutes did the journey take?",
+    "options": [],
+    "correctAnswer": "165",
+    "explanation": "21:40 to 24:00 is 140 minutes, then 25 more minutes to 00:25. 140 + 25 = 165.",
+    "id": "5836ac1e-3c50-4087-9887-13f549c275a2"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A trader sells garri in cups of 250 g. How many cups can she fill from a 5 kg bag?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "5 kg = 5000 g, and 5000 / 250 = 20.",
+    "id": "a00511ab-b601-4b25-859c-b16d8f12b67a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A jug holds 1.5 litres. Six glasses of 200 ml each are poured out. How much is left in the jug?",
+    "options": [
+      "900 ml",
+      "300 ml",
+      "1200 ml",
+      "30 ml"
+    ],
+    "correctAnswer": "300 ml",
+    "explanation": "Poured out = 6 x 200 = 1200 ml. 1500 - 1200 = 300 ml.",
+    "id": "bd65300c-5c85-4960-9c8d-41fac1c8b8c4"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Each side of an equilateral triangle is 45 cm. Find the perimeter in metres.",
+    "options": [],
+    "correctAnswer": "1.35",
+    "explanation": "3 x 45 = 135 cm. 135 / 100 = 1.35 m.",
+    "id": "ec06aec7-c096-4d61-9f3a-508eb7d27180"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A film starts at 7:50 pm and lasts 2 hours 25 minutes. What time does it end?",
+    "options": [
+      "10:25 pm",
+      "10:05 pm",
+      "10:15 pm",
+      "9:75 pm"
+    ],
+    "correctAnswer": "10:15 pm",
+    "explanation": "7:50 pm + 2 h = 9:50 pm. 9:50 + 25 min = 10:15 pm.",
+    "id": "84e53c52-d1b4-48c7-9bb8-d11692b7dc93"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A rope 3.6 m long is cut into pieces of 30 cm each. How many pieces are made?",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "3.6 m = 360 cm. 360 / 30 = 12.",
+    "id": "f4646ab1-e68e-45a6-9cca-6fb6f0937799"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A rectangle has perimeter 36 cm and length 11 cm. Find its width in cm.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Half the perimeter = 18. Width = 18 - 11 = 7.",
+    "id": "597e1698-9463-49c6-86fc-768c4e286a68"
+  }
+]

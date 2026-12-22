@@ -1,0 +1,31 @@
+{
+  "title": "Compound Interest and Depreciation",
+  "contentMarkdown": "**Why this matters:** When you keep money in a cooperative society or a bank, the interest it earns also starts earning interest. A new okada or generator, on the other hand, is worth less every year you use it. Compound interest and depreciation use the same idea, repeated multiplication by a percentage, to measure both growth and loss.\n\n## Key ideas\n\n- Simple interest is $I=\\frac{PRT}{100}$. It is always calculated on the original principal $P$.\n- Compound interest is calculated on the principal plus the interest already earned: $A=P\\left(1+\\frac{r}{100}\\right)^{n}$.\n- Compound interest earned $=A-P$. Over more than one year it is bigger than simple interest.\n- Appreciation (growth) multiplies by $1+\\frac{r}{100}$. Depreciation (loss) multiplies by $1-\\frac{r}{100}$.\n- Hire purchase: total paid = deposit + all instalments. The extra over the cash price is the cost of paying in parts.\n\n## How to do it\n\n1. Identify $P$, the rate $r\\%$ and the number of years $n$. Example: ₦20,000 at 5% for 2 years has $P=20000$, $r=5$, $n=2$.\n2. Write the multiplier. For growth use $1+\\frac{r}{100}$, so 5% gives 1.05. For loss use $1-\\frac{r}{100}$, so 10% loss gives 0.9.\n3. Raise the multiplier to the power $n$ and multiply by $P$. Example: $20000\\times1.05^{2}=20000\\times1.1025=22050$.\n4. If the question asks for the interest, subtract: $22050-20000=2050$.\n5. To find the original value, divide by the multiplier. Example: $72600\\div1.21=60000$.\n6. For hire purchase, add the deposit to all the instalments, then compare with the cash price.\n\n## Common mistakes\n\n- **Multiplying the rate by the number of years inside the bracket for compound interest.** — That is simple interest. For compound interest, raise the whole multiplier to the power $n$.\n- **Giving the amount when the question asks for the interest.** — The amount includes the principal. Subtract $P$ to get the interest.\n- **Using 10% growth then 10% loss and expecting to return to the start.** — The second percentage is taken from a different value, so the answer is not the original value.\n\n## Quick check\n\n1. Find the amount on ₦10,000 at 10% compound interest for 2 years. *(Answer: ₦12,100)*\n2. A phone worth ₦50,000 depreciates by 20% in a year. What is it worth? *(Answer: ₦40,000)*\n3. Deposit ₦10,000 and 5 instalments of ₦6,000: what is the total paid? *(Answer: ₦40,000)*",
+  "workedExamples": [
+    {
+      "problem": "Find the simple interest on ₦15,000 at 4% per annum for 2 years.",
+      "steps": [
+        "Use $I=\\frac{PRT}{100}=\\frac{15000\\times4\\times2}{100}$.",
+        "$=\\frac{120000}{100}=1200$."
+      ],
+      "answer": "₦1,200"
+    },
+    {
+      "problem": "Find the compound interest on ₦20,000 at 5% per annum for 2 years.",
+      "steps": [
+        "Multiplier $=1.05$, so $A=20000\\times1.05^{2}=20000\\times1.1025=22050$.",
+        "Interest $=A-P=22050-20000=2050$."
+      ],
+      "answer": "₦2,050"
+    },
+    {
+      "problem": "A car costing ₦2,500,000 depreciates by 20% each year. Find its value after 2 years, and how much value it has lost.",
+      "steps": [
+        "Multiplier $=1-0.2=0.8$.",
+        "Value $=2500000\\times0.8^{2}=2500000\\times0.64=1600000$.",
+        "Loss $=2500000-1600000=900000$."
+      ],
+      "answer": "Value ₦1,600,000; loss ₦900,000"
+    }
+  ]
+}

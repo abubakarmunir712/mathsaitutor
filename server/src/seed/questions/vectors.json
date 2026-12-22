@@ -1,0 +1,366 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the magnitude of the vector $\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+    "options": [
+      "5",
+      "7",
+      "25",
+      "12"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$|\\mathbf{a}|=\\sqrt{3^{2}+4^{2}}=\\sqrt{25}=5$.",
+    "id": "93c59d64-6714-485b-bdf3-80b98fe81f2e"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the magnitude of the vector $\\begin{pmatrix}6\\\\8\\end{pmatrix}$.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$\\sqrt{36+64}=\\sqrt{100}=10$.",
+    "id": "df8ff5dc-b41b-458a-bb0e-227046c92050"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\begin{pmatrix}2\\\\3\\end{pmatrix}$ + $\\begin{pmatrix}4\\\\1\\end{pmatrix}$.",
+    "options": [
+      "$\\begin{pmatrix}8\\\\3\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\4\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\3\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}6\\\\4\\end{pmatrix}$",
+    "explanation": "Add corresponding components: $2+4=6$ and $3+1=4$.",
+    "id": "82bde5c0-2c6c-4615-9f67-52d895ef8da6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find $3\\begin{pmatrix}2\\\\-1\\end{pmatrix}$.",
+    "options": [
+      "$\\begin{pmatrix}5\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\-1\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\-3\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\-3\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}6\\\\-3\\end{pmatrix}$",
+    "explanation": "Multiply each component by 3: $3\\times2=6$ and $3\\times(-1)=-3$.",
+    "id": "d6c04bac-58b3-4491-949a-59ff841e20aa"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Point $A$ is $(1, 2)$ and point $B$ is $(4, 6)$. Find the $x$-component of $\\overrightarrow{AB}$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$\\overrightarrow{AB}=B-A=(4-1,\\,6-2)=(3,4)$, so the $x$-component is 3.",
+    "id": "f8677dd0-63f9-48b2-b9f0-c94829925e99"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\begin{pmatrix}5\\\\2\\end{pmatrix}$ $-$ $\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+    "options": [
+      "$\\begin{pmatrix}8\\\\6\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\-2\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}2\\\\-2\\end{pmatrix}$",
+    "explanation": "Subtract corresponding components: $5-3=2$ and $2-4=-2$.",
+    "id": "4c78c0d9-38dd-477d-8c2a-1cc116eb0f7e"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the magnitude of the vector $\\begin{pmatrix}5\\\\12\\end{pmatrix}$.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "$\\sqrt{25+144}=\\sqrt{169}=13$.",
+    "id": "f84a37d9-f92a-482b-8301-0d5b6931e7ee"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the position vector of the point $(-2, 5)$ relative to the origin?",
+    "options": [
+      "$\\begin{pmatrix}-2\\\\5\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\5\\end{pmatrix}$",
+      "$\\begin{pmatrix}5\\\\-2\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2\\\\-5\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}-2\\\\5\\end{pmatrix}$",
+    "explanation": "The position vector of $(x,y)$ is $\\overrightarrow{OP}=\\begin{pmatrix}x\\\\y\\end{pmatrix}$, so it is $(-2,5)$ written as a column.",
+    "id": "7e748c5b-9c2b-4a29-9b66-faefb0b4597b"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the $x$-coordinate of the midpoint of $A(2, 4)$ and $B(8, 10)$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$\\frac{2+8}{2}=5$.",
+    "id": "e2b49db9-b8d4-4da6-9a90-bf56df3a0f12"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these vectors is parallel to $\\begin{pmatrix}2\\\\3\\end{pmatrix}$?",
+    "options": [
+      "$\\begin{pmatrix}3\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\9\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\8\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\5\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}6\\\\9\\end{pmatrix}$",
+    "explanation": "$\\begin{pmatrix}6\\\\9\\end{pmatrix}=3\\begin{pmatrix}2\\\\3\\end{pmatrix}$, so it is a scalar multiple of the given vector.",
+    "id": "256ad40f-dcef-489f-ac0e-908c3ea92b27"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given $\\mathbf{a}=\\begin{pmatrix}1\\\\3\\end{pmatrix}$ and $\\mathbf{b}=\\begin{pmatrix}4\\\\-2\\end{pmatrix}$, find $2\\mathbf{a}-\\mathbf{b}$.",
+    "options": [
+      "$\\begin{pmatrix}6\\\\4\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2\\\\4\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2\\\\8\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\1\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}-2\\\\8\\end{pmatrix}$",
+    "explanation": "$2\\mathbf{a}=\\begin{pmatrix}2\\\\6\\end{pmatrix}$, then $\\begin{pmatrix}2\\\\6\\end{pmatrix}-\\begin{pmatrix}4\\\\-2\\end{pmatrix}=\\begin{pmatrix}-2\\\\8\\end{pmatrix}$.",
+    "id": "3310897d-7772-45a4-a5db-2eaad214be18"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the magnitude of the vector $\\begin{pmatrix}-8\\\\6\\end{pmatrix}$.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$\\sqrt{(-8)^{2}+6^{2}}=\\sqrt{64+36}=10$.",
+    "id": "e6b246f2-49d0-4091-b5c0-92248a659c8d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given $A(-1, 3)$ and $B(5, -2)$, find $\\overrightarrow{AB}$.",
+    "options": [
+      "$\\begin{pmatrix}-6\\\\5\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\1\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\5\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\-5\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}6\\\\-5\\end{pmatrix}$",
+    "explanation": "$\\overrightarrow{AB}=B-A=(5-(-1),\\,-2-3)=(6,-5)$.",
+    "id": "1d92a53b-2a01-4a97-a0a7-864bce8e0a69"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The vector $\\begin{pmatrix}k\\\\6\\end{pmatrix}$ is parallel to $\\begin{pmatrix}2\\\\3\\end{pmatrix}$. Find the value of $k$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Since $6=2\\times3$, the multiplier is 2, so $k=2\\times2=4$.",
+    "id": "60bf69c8-c948-4195-80ef-77ad66d68926"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the midpoint of the line joining $A(-2, 7)$ and $B(6, 1)$.",
+    "options": [
+      "$(2, 4)$",
+      "$(4, 8)$",
+      "$(4, -3)$",
+      "$(2, 3)$"
+    ],
+    "correctAnswer": "$(2, 4)$",
+    "explanation": "Midpoint $=\\left(\\frac{-2+6}{2},\\frac{7+1}{2}\\right)=(2,4)$.",
+    "id": "b59e2a5c-f62b-418d-a3d0-92492c20b25b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The position vectors of $A$ and $B$ are $\\overrightarrow{OA}=\\begin{pmatrix}2\\\\1\\end{pmatrix}$ and $\\overrightarrow{OB}=\\begin{pmatrix}8\\\\9\\end{pmatrix}$. Find $|\\overrightarrow{AB}|$.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=(6,8)$, so $|\\overrightarrow{AB}|=\\sqrt{36+64}=10$.",
+    "id": "be1a2e14-2e96-4e87-8ed6-63efcf2409ac"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given $\\mathbf{a}=\\begin{pmatrix}2\\\\1\\end{pmatrix}$ and $\\mathbf{b}=\\begin{pmatrix}-1\\\\4\\end{pmatrix}$, find $3\\mathbf{a}+2\\mathbf{b}$.",
+    "options": [
+      "$\\begin{pmatrix}8\\\\11\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\11\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\7\\end{pmatrix}$",
+      "$\\begin{pmatrix}1\\\\5\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}4\\\\11\\end{pmatrix}$",
+    "explanation": "$3\\mathbf{a}=\\begin{pmatrix}6\\\\3\\end{pmatrix}$ and $2\\mathbf{b}=\\begin{pmatrix}-2\\\\8\\end{pmatrix}$. Sum: $(4,11)$.",
+    "id": "148712d5-a67a-4a51-b21d-81333c3d5eff"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The vector $\\begin{pmatrix}x\\\\12\\end{pmatrix}$ has magnitude 13 and $x>0$. Find $x$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$x^{2}+144=169$, so $x^{2}=25$ and $x=5$.",
+    "id": "7156c706-a6ec-4dc2-8c53-c410202a3ba1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$M(4, 2)$ is the midpoint of $PQ$, where $P$ is $(1, -3)$. Find the coordinates of $Q$.",
+    "options": [
+      "$(2.5, -0.5)$",
+      "$(3, 5)$",
+      "$(7, 7)$",
+      "$(7, 1)$"
+    ],
+    "correctAnswer": "$(7, 7)$",
+    "explanation": "$\\frac{1+x}{2}=4\\Rightarrow x=7$ and $\\frac{-3+y}{2}=2\\Rightarrow y=7$.",
+    "id": "ffa72701-4f71-4c8c-96d2-27bfbabc0cf6"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "$ABCD$ is a parallelogram with $\\overrightarrow{AB}=\\begin{pmatrix}3\\\\2\\end{pmatrix}$ and $\\overrightarrow{AD}=\\begin{pmatrix}1\\\\4\\end{pmatrix}$. Find the $y$-component of $\\overrightarrow{AC}$.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}=(4,6)$, so the $y$-component is 6.",
+    "id": "d04f794f-7781-40e6-9e62-adebf097f705"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $\\overrightarrow{AB}=\\begin{pmatrix}2\\\\5\\end{pmatrix}$, what is $\\overrightarrow{BA}$?",
+    "options": [
+      "$\\begin{pmatrix}2\\\\5\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2\\\\5\\end{pmatrix}$",
+      "$\\begin{pmatrix}5\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2\\\\-5\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}-2\\\\-5\\end{pmatrix}$",
+    "explanation": "$\\overrightarrow{BA}=-\\overrightarrow{AB}$, so every sign changes.",
+    "id": "f6487579-303d-4267-9675-fcc49a413e35"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given $\\mathbf{a}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$, find $|2\\mathbf{a}|$.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$2\\mathbf{a}=(6,8)$ and $|2\\mathbf{a}|=\\sqrt{36+64}=10$.",
+    "id": "295981b4-ac2f-47cc-9b2a-ee9708a13b8a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Given $\\mathbf{a}=\\begin{pmatrix}4\\\\-1\\end{pmatrix}$ and $\\mathbf{b}=\\begin{pmatrix}2\\\\9\\end{pmatrix}$, find $|\\mathbf{a}+\\mathbf{b}|$.",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "100"
+    ],
+    "correctAnswer": "10",
+    "explanation": "$\\mathbf{a}+\\mathbf{b}=(6,8)$ and $\\sqrt{36+64}=10$.",
+    "id": "4aa672f7-01ad-4325-94e2-19bb1676b85f"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Given that $m\\begin{pmatrix}2\\\\1\\end{pmatrix}+n\\begin{pmatrix}1\\\\3\\end{pmatrix}=\\begin{pmatrix}7\\\\11\\end{pmatrix}$, find the value of $n$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$2m+n=7$ and $m+3n=11$. From the second, $m=11-3n$. Then $22-6n+n=7$, so $n=3$ (and $m=2$).",
+    "id": "cbab5271-9de8-4349-8ddc-977063abfaab"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "$A$ has position vector $\\begin{pmatrix}2\\\\3\\end{pmatrix}$ and $B$ has position vector $\\begin{pmatrix}6\\\\-1\\end{pmatrix}$. $M$ is the midpoint of $AB$. Find $\\overrightarrow{OM}$.",
+    "options": [
+      "$\\begin{pmatrix}8\\\\2\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\1\\end{pmatrix}$",
+      "$\\begin{pmatrix}2\\\\-2\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\2\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}4\\\\1\\end{pmatrix}$",
+    "explanation": "$\\overrightarrow{OM}=\\frac{1}{2}(\\overrightarrow{OA}+\\overrightarrow{OB})=\\frac{1}{2}(8,2)=(4,1)$.",
+    "id": "e57139b2-5467-424e-8e21-ef312afbbd8f"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "$A(1, 2)$, $B(4, 6)$ and $C(7, k)$ lie on one straight line. Find $k$.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$\\overrightarrow{AB}=(3,4)$ and $\\overrightarrow{AC}=(6,k-2)$. For collinear points, $\\overrightarrow{AC}=2\\overrightarrow{AB}$, so $k-2=8$ and $k=10$.",
+    "id": "72caabb9-8aeb-4ffa-92a7-eba818d3c4c9"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An okada rider travels 8 km due east and then 6 km due north. What is the magnitude of his displacement from the start, in km?",
+    "options": [
+      "14",
+      "48",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "10",
+    "explanation": "The displacement is $\\begin{pmatrix}8\\\\6\\end{pmatrix}$, with magnitude $\\sqrt{64+36}=10$ km.",
+    "id": "71a1b745-6839-44a2-b5dc-788503ec9687"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "$OABC$ is a parallelogram with $O$ at the origin, $A(5, 1)$ and $C(2, 4)$. Find the sum of the coordinates of $B$.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "$\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{OC}=(7,5)$, so $B(7,5)$ and $7+5=12$.",
+    "id": "94720e91-97d0-49ac-9395-bfbb6d930d27"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which vector is parallel to $\\begin{pmatrix}3\\\\-4\\end{pmatrix}$, in the same direction, and has magnitude 10?",
+    "options": [
+      "$\\begin{pmatrix}30\\\\-40\\end{pmatrix}$",
+      "$\\begin{pmatrix}-6\\\\8\\end{pmatrix}$",
+      "$\\begin{pmatrix}3\\\\-4\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\-8\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}6\\\\-8\\end{pmatrix}$",
+    "explanation": "$|(3,-4)|=5$, so double it: $2(3,-4)=(6,-8)$ with magnitude 10. $(-6,8)$ is in the opposite direction.",
+    "id": "33bed84f-6f31-418b-a272-49e0ec99a251"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the distance between $P(-3, -1)$ and $Q(2, 11)$.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "$\\overrightarrow{PQ}=(5,12)$ and $\\sqrt{25+144}=13$.",
+    "id": "3316e5dc-3296-4c23-ada4-a5fc0d353a57"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $2\\mathbf{x}+\\begin{pmatrix}1\\\\3\\end{pmatrix}=\\begin{pmatrix}7\\\\-1\\end{pmatrix}$, find $\\mathbf{x}$.",
+    "options": [
+      "$\\begin{pmatrix}3\\\\-2\\end{pmatrix}$",
+      "$\\begin{pmatrix}4\\\\-2\\end{pmatrix}$",
+      "$\\begin{pmatrix}6\\\\-4\\end{pmatrix}$",
+      "$\\begin{pmatrix}3\\\\1\\end{pmatrix}$"
+    ],
+    "correctAnswer": "$\\begin{pmatrix}3\\\\-2\\end{pmatrix}$",
+    "explanation": "$2\\mathbf{x}=(7-1,\\,-1-3)=(6,-4)$, so $\\mathbf{x}=(3,-2)$.",
+    "id": "7fc6f592-35ba-4e5c-be03-77872e9488f8"
+  }
+]

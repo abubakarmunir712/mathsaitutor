@@ -1,0 +1,357 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the place value of the digit 3 in 4.37?",
+    "options": [
+      "tenths",
+      "hundredths",
+      "tens",
+      "units"
+    ],
+    "correctAnswer": "tenths",
+    "explanation": "The first digit after the decimal point is the tenths place. So the 3 stands for 3 tenths.",
+    "id": "d7e7ee9c-fe7e-4b27-94e4-9e9f2cdb5aab"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Work out $0.5 + 0.25$.",
+    "options": [],
+    "correctAnswer": "0.75",
+    "explanation": "Line up the points: 0.50 + 0.25 = 0.75.",
+    "id": "ce49fb94-027d-4a95-a43d-de004fbe39e8"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write $\\frac{7}{10}$ as a decimal.",
+    "options": [
+      "0.07",
+      "0.7",
+      "7.10",
+      "70"
+    ],
+    "correctAnswer": "0.7",
+    "explanation": "Tenths means one place after the point, so seven tenths is 0.7.",
+    "id": "3ad10fe4-5118-4abf-b44c-6b7dcc7f775c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Work out $3.4 + 2.5$.",
+    "options": [
+      "5.9",
+      "5.6",
+      "6.9",
+      "5.1"
+    ],
+    "correctAnswer": "5.9",
+    "explanation": "Add tenths: 4 + 5 = 9. Add units: 3 + 2 = 5. So 5.9.",
+    "id": "3b4a654f-12bc-43ae-ba11-754be678cd1a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which is the largest of these decimals?",
+    "options": [
+      "0.45",
+      "0.054",
+      "0.5",
+      "0.405"
+    ],
+    "correctAnswer": "0.5",
+    "explanation": "Write them with three places: 0.500, 0.450, 0.054, 0.405. The biggest is 0.500, which is 0.5.",
+    "id": "b92462c6-0a71-4532-a10b-de918d72dddd"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Work out $8.9 - 3.4$.",
+    "options": [
+      "6.5",
+      "5.5",
+      "5.6",
+      "4.5"
+    ],
+    "correctAnswer": "5.5",
+    "explanation": "Tenths: 9 - 4 = 5. Units: 8 - 3 = 5. So 5.5.",
+    "id": "ff672440-c713-41f4-ae2f-0f4009af7d58"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write $\\frac{1}{2}$ as a decimal.",
+    "options": [
+      "0.12",
+      "2.1",
+      "0.2",
+      "0.5"
+    ],
+    "correctAnswer": "0.5",
+    "explanation": "$1 \\div 2 = 0.5$.",
+    "id": "f57a4507-5c55-42ef-81f6-72b347e22308"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Work out $0.3 \\times 10$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Multiplying by 10 moves the point one place to the right: 0.3 becomes 3.",
+    "id": "ade5980e-4bc4-4b91-8ba4-4f0db97f7fe1"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Work out $2.5 \\times 2$.",
+    "options": [
+      "5",
+      "4",
+      "0.5",
+      "50"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$2 \\times 2.5 = 5$ (two halves make one whole, so 2.5 twice is 5).",
+    "id": "bc591a89-1802-4b44-ba52-c830e0f33f05"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write 0.6 as a fraction in its lowest terms. Give the numerator only.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "0.6 = 6/10 = 3/5. The numerator is 3.",
+    "id": "9b4c6bfa-33a6-4f50-9423-24f4fcc9bf54"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Work out $12.5 + 7.75$.",
+    "options": [
+      "19.80",
+      "20.25",
+      "21.25",
+      "20.00"
+    ],
+    "correctAnswer": "20.25",
+    "explanation": "Write 12.50 + 7.75 and add: 12.50 + 7.75 = 20.25.",
+    "id": "3064ac96-d9d3-4711-8dd2-1549562efaaf"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Work out $15.6 - 8.75$.",
+    "options": [],
+    "correctAnswer": "6.85",
+    "explanation": "Write 15.60 - 8.75 = 6.85.",
+    "id": "6bf79743-22d2-4695-8833-fbba7ce4d289"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Work out $0.4 \\times 0.3$.",
+    "options": [],
+    "correctAnswer": "0.12",
+    "explanation": "$4 \\times 3 = 12$. There are two decimal places altogether, so 0.12.",
+    "id": "553016a2-9c64-4fd1-a5ab-92dab391c035"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Write $\\frac{3}{8}$ as a decimal.",
+    "options": [
+      "0.38",
+      "0.83",
+      "0.375",
+      "0.325"
+    ],
+    "correctAnswer": "0.375",
+    "explanation": "$3 \\div 8 = 0.375$.",
+    "id": "5c217048-220e-4b21-affc-d503ec236b41"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Work out $4.8 \\div 0.6$.",
+    "options": [
+      "0.8",
+      "80",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Multiply both numbers by 10: $48 \\div 6 = 8$.",
+    "id": "209b2e53-3ba0-4ec1-91e9-ca1520bbb7ba"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Write 0.07 as a fraction.",
+    "options": [
+      "$\\frac{7}{10}$",
+      "$\\frac{7}{1000}$",
+      "$\\frac{1}{7}$",
+      "$\\frac{7}{100}$"
+    ],
+    "correctAnswer": "$\\frac{7}{100}$",
+    "explanation": "0.07 has two decimal places, so it is seven hundredths.",
+    "id": "ea1f0af7-a270-444b-b794-605bd7edf90c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Garri costs ₦350.50 per kg. How much (in ₦) will 4 kg cost? Write the number only.",
+    "options": [],
+    "correctAnswer": "1402",
+    "explanation": "$350.5 \\times 4 = 1402$.",
+    "id": "6508995f-a76d-421a-9599-b44621b0daa5"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Work out $2.5 \\times 1.2$.",
+    "options": [
+      "30",
+      "3.6",
+      "0.3",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$25 \\times 12 = 300$. Two decimal places in total, so 3.00 = 3.",
+    "id": "b8273864-dab2-460a-af24-803968093aff"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Work out $0.36 \\div 0.4$.",
+    "options": [
+      "0.9",
+      "0.09",
+      "9",
+      "1.44"
+    ],
+    "correctAnswer": "0.9",
+    "explanation": "Multiply both by 10: $3.6 \\div 4 = 0.9$.",
+    "id": "329e6ee3-0b4d-4c39-b527-cb874a72fda2"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Work out $6.25 \\times 100$.",
+    "options": [],
+    "correctAnswer": "625",
+    "explanation": "Multiplying by 100 moves the point two places to the right.",
+    "id": "f4454ece-daf1-4358-a99b-4f6a37814893"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which list is in order from smallest to largest?",
+    "options": [
+      "0.6, 0.06, 0.66, 0.606",
+      "0.06, 0.6, 0.606, 0.66",
+      "0.66, 0.606, 0.6, 0.06",
+      "0.06, 0.606, 0.6, 0.66"
+    ],
+    "correctAnswer": "0.06, 0.6, 0.606, 0.66",
+    "explanation": "Write as 0.060, 0.600, 0.606, 0.660 and compare.",
+    "id": "e0b0a136-7f88-4802-9c35-cafffe33c3a1"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write $\\frac{7}{20}$ as a decimal.",
+    "options": [],
+    "correctAnswer": "0.35",
+    "explanation": "$\\frac{7}{20} = \\frac{35}{100} = 0.35$.",
+    "id": "0b31dd5d-917b-4a29-9032-1b0db40867e0"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Work out $12.6 \\div 0.45$.",
+    "options": [],
+    "correctAnswer": "28",
+    "explanation": "Multiply both by 100: $1260 \\div 45 = 28$.",
+    "id": "dc79e19e-14ff-4ea1-949b-706f6ebbc198"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Work out $0.2 + 0.35 \\times 2$.",
+    "options": [
+      "1.1",
+      "0.55",
+      "0.9",
+      "0.77"
+    ],
+    "correctAnswer": "0.9",
+    "explanation": "Multiply first: $0.35 \\times 2 = 0.7$. Then $0.2 + 0.7 = 0.9$.",
+    "id": "1582652a-3930-41ad-b411-93dafa64a840"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An okada trip costs ₦150.75. How much (in ₦) do 6 trips cost? Write the number only.",
+    "options": [],
+    "correctAnswer": "904.5",
+    "explanation": "$150.75 \\times 6 = 904.50$, which is 904.5.",
+    "id": "19c267aa-bf5e-4038-8d72-c5025a626be1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A rope 5.4 m long is cut into pieces of 0.45 m each. How many pieces are there?",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "$5.4 \\div 0.45 = 540 \\div 45 = 12$.",
+    "id": "c8c18fe1-6121-4f8e-bfe6-40c5b33b438f"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Write $2\\frac{3}{5}$ as a decimal.",
+    "options": [
+      "2.35",
+      "2.06",
+      "3.5",
+      "2.6"
+    ],
+    "correctAnswer": "2.6",
+    "explanation": "$\\frac{3}{5} = \\frac{6}{10} = 0.6$, so $2\\frac{3}{5} = 2.6$.",
+    "id": "6d0e1bdc-55dc-4a6c-9afc-2dd48fcaf32e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Work out $0.8 \\times 0.05$.",
+    "options": [],
+    "correctAnswer": "0.04",
+    "explanation": "$8 \\times 5 = 40$. Three decimal places in total, so 0.040 = 0.04.",
+    "id": "7089f947-4209-4934-afa8-c566fa1b0f96"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which fraction is equal to 0.125?",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{5}$"
+    ],
+    "correctAnswer": "$\\frac{1}{8}$",
+    "explanation": "$1 \\div 8 = 0.125$.",
+    "id": "5c02548a-23b2-4a22-a5db-bd302177cefc"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Tola buys 2.5 kg of rice at ₦1,200 per kg and pays with ₦5,000. How much change (in ₦) does she get? Write the number only.",
+    "options": [],
+    "correctAnswer": "2000",
+    "explanation": "Cost: $2.5 \\times 1200 = 3000$. Change: $5000 - 3000 = 2000$.",
+    "id": "c9e2b7ed-b697-42f5-b1a9-266aa3d5008b"
+  }
+]

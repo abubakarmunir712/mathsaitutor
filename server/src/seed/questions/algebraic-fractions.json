@@ -1,0 +1,380 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{6x}{9}$.",
+    "options": [
+      "$\\frac{3x}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{2x}{3}$",
+      "$\\frac{x}{3}$"
+    ],
+    "correctAnswer": "$\\frac{2x}{3}$",
+    "explanation": "Divide top and bottom by 3: $\\frac{6x}{9} = \\frac{2x}{3}$.",
+    "id": "219a0542-fb7f-4d87-b252-d7855d5e5f38"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{5y}{10y}$.",
+    "options": [
+      "$\\frac{y}{2}$",
+      "$\\frac{1}{2y}$",
+      "2",
+      "$\\frac{1}{2}$"
+    ],
+    "correctAnswer": "$\\frac{1}{2}$",
+    "explanation": "Divide top and bottom by $5y$: $\\frac{5y}{10y} = \\frac{1}{2}$.",
+    "id": "e829d458-732d-4a9d-bff5-e7112b27c7eb"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{x}{4} = 3$.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Multiply both sides by 4: $x = 12$.",
+    "id": "b75a6682-7868-416b-b216-6ab4065a313a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x}{5} + \\frac{2x}{5}$.",
+    "options": [
+      "$\\frac{3x}{10}$",
+      "$\\frac{2x^{2}}{5}$",
+      "$\\frac{3x}{5}$",
+      "$\\frac{2x}{5}$"
+    ],
+    "correctAnswer": "$\\frac{3x}{5}$",
+    "explanation": "Same denominator, so add the numerators: $\\frac{x + 2x}{5} = \\frac{3x}{5}$.",
+    "id": "d3c95a04-9a6e-4027-b8aa-7d95fa81a60a"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{y}{5} = 8$.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Multiply both sides by 5: $y = 40$.",
+    "id": "1f97cc22-986b-484a-a811-9ccc9ee991e6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{a}{2} \\times \\frac{3}{b}$.",
+    "options": [
+      "$\\frac{3b}{2a}$",
+      "$\\frac{3a}{2b}$",
+      "$\\frac{a+3}{2b}$",
+      "$\\frac{2b}{3a}$"
+    ],
+    "correctAnswer": "$\\frac{3a}{2b}$",
+    "explanation": "Multiply tops and bottoms: $\\frac{a \\times 3}{2 \\times b} = \\frac{3a}{2b}$.",
+    "id": "7798be65-3b3a-4be2-a909-b61e3734798c"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $\\frac{3x}{4}$ when $x = 8$.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$\\frac{3 \\times 8}{4} = \\frac{24}{4} = 6$.",
+    "id": "8a5d3659-a032-4c1c-8df8-b5be9cad4805"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x}{2} + \\frac{x}{3}$.",
+    "options": [
+      "$\\frac{2x}{5}$",
+      "$\\frac{x}{6}$",
+      "$\\frac{2x}{6}$",
+      "$\\frac{5x}{6}$"
+    ],
+    "correctAnswer": "$\\frac{5x}{6}$",
+    "explanation": "LCM is 6: $\\frac{3x}{6} + \\frac{2x}{6} = \\frac{5x}{6}$.",
+    "id": "084f4e9e-6975-4482-ab3c-e348ae7b3549"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{2x}{3} = 10$.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "Multiply by 3: $2x = 30$. Divide by 2: $x = 15$.",
+    "id": "40925eb2-bc7c-42a3-95e2-9749e47e375d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x^{2}}{x}$.",
+    "options": [
+      "$x^{2}$",
+      "1",
+      "$x$",
+      "$\\frac{1}{x}$"
+    ],
+    "correctAnswer": "$x$",
+    "explanation": "Divide top and bottom by $x$: $\\frac{x^{2}}{x} = x$.",
+    "id": "9559c377-6b81-476a-a84a-5b9ef829d9c8"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x^{2} + 3x}{x}$.",
+    "options": [
+      "$x^{2} + 3$",
+      "$x + 3$",
+      "3",
+      "$4x$"
+    ],
+    "correctAnswer": "$x + 3$",
+    "explanation": "Divide each term on top by $x$: $x + 3$.",
+    "id": "ea35cdd5-0ed7-47ab-b5eb-681a8289d3da"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express $\\frac{x}{2} + \\frac{x+1}{3}$ as a single fraction.",
+    "options": [
+      "$\\frac{5x+1}{6}$",
+      "$\\frac{2x+1}{5}$",
+      "$\\frac{5x+2}{6}$",
+      "$\\frac{5x+1}{5}$"
+    ],
+    "correctAnswer": "$\\frac{5x+2}{6}$",
+    "explanation": "Over 6: $\\frac{3x + 2(x+1)}{6} = \\frac{3x + 2x + 2}{6} = \\frac{5x+2}{6}$.",
+    "id": "ff540634-dce4-47ab-8d9b-eff3151e5089"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{x+3}{2} = 5$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Multiply by 2: $x + 3 = 10$, so $x = 7$.",
+    "id": "748680e6-1558-4138-94de-517ed3d2e285"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{a}{3} - \\frac{a}{4}$.",
+    "options": [
+      "$\\frac{7a}{12}$",
+      "$\\frac{a}{12}$",
+      "$\\frac{a}{7}$",
+      "$a$"
+    ],
+    "correctAnswer": "$\\frac{a}{12}$",
+    "explanation": "LCM 12: $\\frac{4a}{12} - \\frac{3a}{12} = \\frac{a}{12}$.",
+    "id": "2c5cebe8-a449-4c96-80e6-3729458129c2"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{x}{3} + \\frac{x}{2} = 10$.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Multiply by 6: $2x + 3x = 60$, so $5x = 60$ and $x = 12$.",
+    "id": "b736f2d1-db44-4f5a-b0ef-e955c891fbff"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{2}{x} + \\frac{3}{x}$.",
+    "options": [
+      "$\\frac{5}{2x}$",
+      "$\\frac{6}{x}$",
+      "$\\frac{5}{x^{2}}$",
+      "$\\frac{5}{x}$"
+    ],
+    "correctAnswer": "$\\frac{5}{x}$",
+    "explanation": "Same denominator: $\\frac{2+3}{x} = \\frac{5}{x}$.",
+    "id": "187ae931-9183-4a06-8772-a7b8332a9ffd"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{3x-1}{4} = 5$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Multiply by 4: $3x - 1 = 20$, so $3x = 21$ and $x = 7$.",
+    "id": "6fa97bb7-6a55-44c9-b492-af0bd0c7c568"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{4x^{2}}{6x}$.",
+    "options": [
+      "$\\frac{2x^{2}}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3x}{2}$",
+      "$\\frac{2x}{3}$"
+    ],
+    "correctAnswer": "$\\frac{2x}{3}$",
+    "explanation": "Divide top and bottom by $2x$: $\\frac{2x}{3}$.",
+    "id": "a9afc56a-6e3d-45da-8fff-10afd1665229"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{x}{5} - \\frac{x}{10} = 2$.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "Multiply by 10: $2x - x = 20$, so $x = 20$.",
+    "id": "cbba4654-793a-4655-84b8-aecd895fbd34"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x+2}{3} \\times \\frac{6}{x+2}$.",
+    "options": [
+      "$x + 2$",
+      "2",
+      "$\\frac{1}{2}$",
+      "18"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Cancel $(x+2)$ and simplify $\\frac{6}{3}$: the answer is 2.",
+    "id": "bfeeb5dd-7e60-4f46-96fe-64153e337c8c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $\\frac{x}{2} + \\frac{x}{5}$ when $x = 10$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$\\frac{10}{2} + \\frac{10}{5} = 5 + 2 = 7$.",
+    "id": "6b63ee32-d953-40f3-a288-1cb68933c082"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x}{3} \\div \\frac{2}{9}$.",
+    "options": [
+      "$\\frac{2x}{27}$",
+      "$\\frac{3x}{2}$",
+      "$\\frac{2x}{9}$",
+      "$\\frac{x}{6}$"
+    ],
+    "correctAnswer": "$\\frac{3x}{2}$",
+    "explanation": "Flip and multiply: $\\frac{x}{3} \\times \\frac{9}{2} = \\frac{9x}{6} = \\frac{3x}{2}$.",
+    "id": "133a6758-5155-4fdf-909f-e333ba3fb2d0"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Express $\\frac{2}{x} + \\frac{3}{2x}$ as a single fraction.",
+    "options": [
+      "$\\frac{5}{3x}$",
+      "$\\frac{5}{2x}$",
+      "$\\frac{7}{x}$",
+      "$\\frac{7}{2x}$"
+    ],
+    "correctAnswer": "$\\frac{7}{2x}$",
+    "explanation": "LCM is $2x$: $\\frac{4}{2x} + \\frac{3}{2x} = \\frac{7}{2x}$.",
+    "id": "a928a9f5-6a99-41c6-83fd-aea5603e7adf"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{x+1}{2} + \\frac{x-2}{3} = 4$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Multiply by 6: $3(x+1) + 2(x-2) = 24$, so $5x - 1 = 24$ and $x = 5$.",
+    "id": "fd33c735-ad0c-4dba-ba48-b1adae9912d4"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Express $\\frac{x}{2} - \\frac{x-1}{3}$ as a single fraction.",
+    "options": [
+      "$\\frac{x-2}{6}$",
+      "$\\frac{x-1}{6}$",
+      "$\\frac{x+2}{6}$",
+      "$\\frac{5x-2}{6}$"
+    ],
+    "correctAnswer": "$\\frac{x+2}{6}$",
+    "explanation": "Over 6: $\\frac{3x - 2(x-1)}{6} = \\frac{3x - 2x + 2}{6} = \\frac{x+2}{6}$.",
+    "id": "fe8fa1f4-0da9-4770-b486-8a62436ede71"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{4}{x-1} = 2$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Multiply by $(x-1)$: $4 = 2(x-1)$, so $x - 1 = 2$ and $x = 3$.",
+    "id": "6e2bf54f-8d00-41aa-b2cd-f505c5ba810e"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x^{2} - 9}{x + 3}$.",
+    "options": [
+      "$x + 3$",
+      "$x - 9$",
+      "$x - 3$",
+      "$x^{2} - 3$"
+    ],
+    "correctAnswer": "$x - 3$",
+    "explanation": "Factorise: $x^{2} - 9 = (x-3)(x+3)$. Cancel $(x+3)$ to leave $x - 3$.",
+    "id": "457caafb-a178-4956-ae72-95a2b63754f1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{2x+1}{3} - \\frac{x-1}{2} = 1$.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "Multiply by 6: $2(2x+1) - 3(x-1) = 6$, so $4x + 2 - 3x + 3 = 6$, giving $x + 5 = 6$ and $x = 1$.",
+    "id": "85030188-2515-479f-9cc6-fbc36aaf522f"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x}{x+1} \\times \\frac{x+1}{x^{2}}$.",
+    "options": [
+      "$x$",
+      "$\\frac{1}{x^{2}}$",
+      "$\\frac{1}{x}$",
+      "$\\frac{x+1}{x}$"
+    ],
+    "correctAnswer": "$\\frac{1}{x}$",
+    "explanation": "Cancel $(x+1)$ and one $x$: the result is $\\frac{1}{x}$.",
+    "id": "71c3d7a5-afa1-446c-96fd-7cb318edb23e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Ada gets $\\frac{x}{3}$ kg of garri and Bola gets $\\frac{x}{4}$ kg. Together they get 14 kg. Find $x$.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "$\\frac{x}{3} + \\frac{x}{4} = \\frac{7x}{12} = 14$, so $x = 14 \\times \\frac{12}{7} = 24$.",
+    "id": "5206cfa1-1596-4f5e-91a1-31920ebd87e0"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve $\\frac{x}{2} - 3 = \\frac{x}{4}$.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Multiply by 4: $2x - 12 = x$, so $x = 12$.",
+    "id": "ad70386a-f847-412d-9795-a5c1b0efbe59"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Express $\\frac{3}{x} - \\frac{1}{x+1}$ as a single fraction.",
+    "options": [
+      "$\\frac{2x-3}{x(x+1)}$",
+      "$\\frac{2}{x-1}$",
+      "$\\frac{2x+3}{x+1}$",
+      "$\\frac{2x+3}{x(x+1)}$"
+    ],
+    "correctAnswer": "$\\frac{2x+3}{x(x+1)}$",
+    "explanation": "Common denominator $x(x+1)$: $\\frac{3(x+1) - x}{x(x+1)} = \\frac{2x+3}{x(x+1)}$.",
+    "id": "41823892-34d1-44f9-a23e-657a94f2d47f"
+  }
+]

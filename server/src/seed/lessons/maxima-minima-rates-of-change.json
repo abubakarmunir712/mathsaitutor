@@ -1,0 +1,32 @@
+{
+  "title": "Maxima, Minima and Rates of Change",
+  "contentMarkdown": "**Why this matters:** A trader at Balogun market wants the price that gives the biggest profit, and a farmer in Kaduna wants the largest plot from a fixed length of wire. Calculus finds the best value exactly by locating the turning point of a function.\n\n## Key ideas\n\n- The derivative $\\frac{dy}{dx}$ is the rate of change of $y$ with respect to $x$ and the gradient of the curve.\n- Stationary points occur where $\\frac{dy}{dx} = 0$.\n- Second-derivative test: if $\\frac{d^{2}y}{dx^{2}} > 0$ the point is a minimum; if $\\frac{d^{2}y}{dx^{2}} < 0$ it is a maximum.\n- For word problems, write the quantity to optimise as a function of ONE variable, then differentiate.\n- For related rates use the chain rule, e.g. $\\frac{dA}{dt} = \\frac{dA}{dr}\\times\\frac{dr}{dt}$.\n\n## How to do it\n\n1. Write the function, e.g. $y = x^{3} - 3x$.\n2. Differentiate: $\\frac{dy}{dx} = 3x^{2} - 3$.\n3. Set it to zero and solve: $3x^{2} - 3 = 0$ gives $x = 1$ or $x = -1$.\n4. Differentiate again: $\\frac{d^{2}y}{dx^{2}} = 6x$. At $x = 1$ it is $6 > 0$ (minimum); at $x = -1$ it is $-6 < 0$ (maximum).\n5. Substitute back into $y$ to get the values: $y(1) = -2$, $y(-1) = 2$.\n6. For a word problem, form one-variable function first (e.g. sides $x$ and $20 - x$ so $A = 20x - x^{2}$).\n\n## Common mistakes\n\n- **Stopping after finding $x$.** — The question usually asks for the maximum or minimum VALUE, so substitute $x$ back into the original function.\n- **Mixing up the second-derivative test.** — Positive means minimum (like a smile), negative means maximum (like a frown).\n- **Differentiating with two variables still present.** — Use the given condition (perimeter, total, etc.) to eliminate one variable first.\n\n## Quick check\n\n1. Find the stationary point of $y = x^{2} - 6x$. *(Answer: $x = 3$)*\n2. Is $y = 5 - x^{2}$ at its stationary point a maximum or minimum? *(Answer: maximum)*\n3. Find $\\frac{dA}{dr}$ for $A = \\pi r^{2}$ at $r = 4$. *(Answer: $8\\pi$)*",
+  "workedExamples": [
+    {
+      "problem": "Find the minimum value of $y = x^{2} - 6x + 11$.",
+      "steps": [
+        "$\\frac{dy}{dx} = 2x - 6 = 0$ gives $x = 3$; $\\frac{d^{2}y}{dx^{2}} = 2 > 0$ so it is a minimum.",
+        "$y = 9 - 18 + 11 = 2$."
+      ],
+      "answer": "2"
+    },
+    {
+      "problem": "Find the stationary points of $y = x^{3} - 3x^{2} - 9x$ and their nature.",
+      "steps": [
+        "$y' = 3x^{2} - 6x - 9 = 3(x-3)(x+1) = 0$, so $x = 3$ or $x = -1$.",
+        "$y'' = 6x - 6$: at $x=3$, $12 > 0$ (minimum); at $x=-1$, $-12 < 0$ (maximum).",
+        "$y(3) = 27 - 27 - 27 = -27$ and $y(-1) = -1 - 3 + 9 = 5$."
+      ],
+      "answer": "Minimum $(3, -27)$, maximum $(-1, 5)$"
+    },
+    {
+      "problem": "A rectangle has a perimeter of 60 m. Find the dimensions giving the largest area and that area.",
+      "steps": [
+        "Sides $x$ and $30 - x$, so $A = 30x - x^{2}$.",
+        "$A' = 30 - 2x = 0$ gives $x = 15$; $A'' = -2 < 0$ so it is a maximum.",
+        "The shape is a 15 m by 15 m square with $A = 225$ m$^{2}$."
+      ],
+      "answer": "15 m by 15 m, area 225 m$^{2}$"
+    }
+  ]
+}

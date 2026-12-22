@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A triangle with all three sides equal is called",
+    "options": [
+      "isosceles",
+      "scalene",
+      "right-angled",
+      "equilateral"
+    ],
+    "correctAnswer": "equilateral",
+    "explanation": "Equilateral means all sides are equal.",
+    "id": "f42b7765-6afd-48fc-a890-26561786b44c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many sides does a quadrilateral have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Quad means four, so it has 4 sides.",
+    "id": "c33d5a57-ffc8-46d7-8124-e8fadf6a5ecc"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the sum of the angles in a triangle, in degrees?",
+    "options": [],
+    "correctAnswer": "180",
+    "explanation": "The angles in any triangle add up to 180 degrees.",
+    "id": "6331f75f-b732-430e-8eb9-dbc3eaf564f5"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A shape with 4 equal sides and 4 right angles is a",
+    "options": [
+      "rectangle",
+      "rhombus",
+      "square",
+      "kite"
+    ],
+    "correctAnswer": "square",
+    "explanation": "Only a square has 4 equal sides and 4 right angles.",
+    "id": "cf168dd2-dbfb-4dbe-a282-6d2ddf512f93"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "How many lines of symmetry does a square have?",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "A square has 2 lines through the middle of opposite sides and 2 diagonals, so 4.",
+    "id": "406a0782-cd06-4878-8286-6b0694ff03e2"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The distance from the centre of a circle to its edge is called the",
+    "options": [
+      "diameter",
+      "radius",
+      "arc",
+      "chord"
+    ],
+    "correctAnswer": "radius",
+    "explanation": "The radius runs from the centre to the edge.",
+    "id": "280cf91f-7607-49dc-ac4e-7d10909e91bc"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A circle has a radius of 7 cm. Find its diameter in cm.",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "Diameter = 2 x radius = 2 x 7 = 14 cm.",
+    "id": "8370adec-a243-461f-a417-7a3b6ce4661d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many lines of symmetry does an equilateral triangle have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "One line from each corner to the middle of the opposite side, so 3.",
+    "id": "03720a71-a561-482e-b8cf-ac334884bd2e"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "How many lines of symmetry does a rectangle (that is not a square) have?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "One line joins the middle of the long sides and one joins the middle of the short sides. The diagonals do not count.",
+    "id": "7a4b4dc5-c529-4276-bc98-8a05225c1f4c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which quadrilateral has exactly one pair of parallel sides?",
+    "options": [
+      "Square",
+      "Parallelogram",
+      "Rhombus",
+      "Trapezium"
+    ],
+    "correctAnswer": "Trapezium",
+    "explanation": "A trapezium has only one pair of parallel sides.",
+    "id": "ce324588-5f63-4a5c-96a8-c5a7a07de2fd"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two angles of a triangle are $50^\\circ$ and $60^\\circ$. Find the third angle in degrees.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "50 + 60 = 110, and 180 - 110 = 70.",
+    "id": "6ede7c1a-c748-4344-9c5e-65351f6262f1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the order of rotational symmetry of a square?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "4",
+    "explanation": "A square fits onto itself 4 times in one full turn, so the order is 4.",
+    "id": "3217b7fd-1dae-4648-a6d6-b1497510be1e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "What is the order of rotational symmetry of a rectangle that is not a square?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "A rectangle fits onto itself after a half turn and a full turn, so the order is 2.",
+    "id": "35e4987f-36e3-4d84-911d-4bafd71fea91"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which quadrilateral has opposite sides equal and parallel, and opposite angles equal, but no right angles in general?",
+    "options": [
+      "Parallelogram",
+      "Square",
+      "Kite",
+      "Trapezium"
+    ],
+    "correctAnswer": "Parallelogram",
+    "explanation": "This describes a parallelogram.",
+    "id": "5ad9f8bf-9ead-4fe3-819e-e298ac14b733"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An isosceles triangle has two equal base angles of $70^\\circ$ each. Find the angle at the top in degrees.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "70 + 70 = 140 and 180 - 140 = 40.",
+    "id": "53882e12-6329-4659-8c61-1a7558608ca6"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Three angles of a quadrilateral are $90^\\circ$, $110^\\circ$ and $80^\\circ$. Find the fourth angle in degrees.",
+    "options": [],
+    "correctAnswer": "80",
+    "explanation": "90 + 110 + 80 = 280, and 360 - 280 = 80.",
+    "id": "13332b9e-d9d9-4510-a593-26ef539ca0dc"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these shapes has no line of symmetry?",
+    "options": [
+      "Square",
+      "Rectangle",
+      "Scalene triangle",
+      "Equilateral triangle"
+    ],
+    "correctAnswer": "Scalene triangle",
+    "explanation": "A scalene triangle has no equal sides, so it cannot be folded to match.",
+    "id": "ed469e6f-fb61-444e-8d62-403418cb0256"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "At what angle (in degrees) do the diagonals of a rhombus meet?",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "The diagonals of a rhombus cross at right angles.",
+    "id": "71397495-0009-42f2-84ee-da74399f0b8c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the order of rotational symmetry of an equilateral triangle?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "It fits onto itself 3 times in one full turn.",
+    "id": "419a4327-2f00-418f-865e-23400f10f489"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "How many lines of symmetry does a regular pentagon have?",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "A regular shape with n sides has n lines of symmetry, so 5.",
+    "id": "a01be5eb-96a9-4c92-95c2-94b8bfd4feec"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these has rotational symmetry of order 1 only?",
+    "options": [
+      "Square",
+      "Rectangle",
+      "Rhombus",
+      "Isosceles triangle that is not equilateral"
+    ],
+    "correctAnswer": "Isosceles triangle that is not equilateral",
+    "explanation": "An isosceles triangle that is not equilateral only fits back on itself after a full turn.",
+    "id": "06f5dc1f-eaf1-4b61-aca6-60a35be26d59"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a right-angled triangle one of the other angles is $35^\\circ$. Find the remaining angle in degrees.",
+    "options": [],
+    "correctAnswer": "55",
+    "explanation": "90 + 35 = 125 and 180 - 125 = 55.",
+    "id": "d736c1d1-713a-485d-882e-c2200eaf5de7"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An isosceles triangle has a top angle of $80^\\circ$. Find each base angle in degrees.",
+    "options": [],
+    "correctAnswer": "50",
+    "explanation": "180 - 80 = 100, and the two equal base angles share it: 100 / 2 = 50.",
+    "id": "f2f7915f-9b95-407b-a71b-4f75cc7ead93"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a parallelogram one angle is $65^\\circ$. What is the angle next to it?",
+    "options": [
+      "$65^\\circ$",
+      "$115^\\circ$",
+      "$125^\\circ$",
+      "$295^\\circ$"
+    ],
+    "correctAnswer": "$115^\\circ$",
+    "explanation": "Angles next to each other in a parallelogram add to 180 degrees: 180 - 65 = 115.",
+    "id": "c4a275e2-06ab-42b6-9e83-e9e052b74d96"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "How many lines of symmetry does a regular hexagon have?",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "A regular hexagon has 6 sides, so 6 lines of symmetry.",
+    "id": "f1d57865-fc9f-441d-9640-2064392cec29"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the smallest angle, in degrees, through which a regular pentagon can be turned about its centre to fit onto itself.",
+    "options": [],
+    "correctAnswer": "72",
+    "explanation": "360 / 5 = 72.",
+    "id": "9344c593-724d-4a65-a2e8-584c8440c178"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a trapezium ABCD, AB is parallel to DC and angle A = $75^\\circ$. Find angle D in degrees.",
+    "options": [],
+    "correctAnswer": "105",
+    "explanation": "Angles A and D are on the same leg between parallel lines, so they add to 180. 180 - 75 = 105.",
+    "id": "5000dc3d-ffc0-4133-88d4-fe7533951532"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The angles of a quadrilateral are in the ratio 1 : 2 : 3 : 4. The largest angle is",
+    "options": [
+      "$144^\\circ$",
+      "$120^\\circ$",
+      "$108^\\circ$",
+      "$36^\\circ$"
+    ],
+    "correctAnswer": "$144^\\circ$",
+    "explanation": "1+2+3+4 = 10 parts. 360 / 10 = 36 per part. Largest = 4 x 36 = 144.",
+    "id": "67f583ad-ca94-4f52-ac9f-c00364e6fac6"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The angles of a triangle are $x$, $2x$ and $3x$. Find the largest angle in degrees.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "x + 2x + 3x = 6x = 180, so x = 30. The largest is 3 x 30 = 90.",
+    "id": "036f4a97-fda2-4c9a-8e00-27a998af8996"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which statement is true for every rectangle?",
+    "options": [
+      "All four sides are equal",
+      "The diagonals are equal in length",
+      "The diagonals meet at right angles",
+      "It has 4 lines of symmetry"
+    ],
+    "correctAnswer": "The diagonals are equal in length",
+    "explanation": "The diagonals of any rectangle are equal. The other statements only hold for a square or rhombus.",
+    "id": "8dc30f9d-aa21-4139-8383-22290d31de78"
+  }
+]

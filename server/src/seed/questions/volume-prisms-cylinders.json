@@ -1,0 +1,365 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the volume of a cuboid 5 cm long, 4 cm wide and 3 cm high, in $\\text{cm}^{3}$.",
+    "options": [
+      "12",
+      "47",
+      "120",
+      "60"
+    ],
+    "correctAnswer": "60",
+    "explanation": "$V = 5 \\times 4 \\times 3 = 60\\ \\text{cm}^{3}$.",
+    "id": "16149a35-d406-421d-b40b-3bae20390559"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the volume of a cube of side 4 cm, in $\\text{cm}^{3}$.",
+    "options": [],
+    "correctAnswer": "64",
+    "explanation": "$V = 4^{3} = 64$.",
+    "id": "ea5faf84-c088-4014-b8fd-0db846160570"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the volume of a cube of side 3 cm, in $\\text{cm}^{3}$.",
+    "options": [
+      "9",
+      "27",
+      "12",
+      "81"
+    ],
+    "correctAnswer": "27",
+    "explanation": "$V = 3^{3} = 27$.",
+    "id": "501471fa-0260-4aa3-88ff-de32a9ad8a2f"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A cuboid is 10 cm long, 6 cm wide and 2 cm high. Find its volume in $\\text{cm}^{3}$.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "$10 \\times 6 \\times 2 = 120$.",
+    "id": "4ad85f29-f21e-48d5-98cf-39fb138bb01e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many $\\text{cm}^{3}$ are in 2 litres?",
+    "options": [
+      "200",
+      "20",
+      "20000",
+      "2000"
+    ],
+    "correctAnswer": "2000",
+    "explanation": "1 litre $= 1000\\ \\text{cm}^{3}$, so 2 litres $= 2000\\ \\text{cm}^{3}$.",
+    "id": "58ea1317-e045-4869-91b9-8352804280fe"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Change $5000\\ \\text{cm}^{3}$ to litres.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$5000 \\div 1000 = 5$ litres.",
+    "id": "213bc6ef-35eb-4df2-a9c2-7d7a1734809e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the total surface area of a cube of side 2 cm, in $\\text{cm}^{2}$.",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "A cube has 6 faces, each $2 \\times 2 = 4$, so $6 \\times 4 = 24$.",
+    "id": "dcc866f4-4a79-4330-bda6-22e831701604"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A cuboid has a base area of $20\\ \\text{cm}^{2}$ and a height of 7 cm. Find its volume in $\\text{cm}^{3}$.",
+    "options": [],
+    "correctAnswer": "140",
+    "explanation": "$V = \\text{base area} \\times \\text{height} = 20 \\times 7 = 140$.",
+    "id": "92c598eb-d6c6-4c11-b60f-5e4f8aba6dd4"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which formula gives the volume of a cylinder with radius $r$ and height $h$?",
+    "options": [
+      "$\\pi r h$",
+      "$2\\pi r h$",
+      "$\\pi r^{2} h$",
+      "$\\frac{1}{3}\\pi r^{2} h$"
+    ],
+    "correctAnswer": "$\\pi r^{2} h$",
+    "explanation": "Volume is base area times height: $\\pi r^{2} \\times h$.",
+    "id": "2b3435be-a565-4a41-a5dd-846720ad075f"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A box is 8 cm long, 5 cm wide and 1 cm high. Find its volume in $\\text{cm}^{3}$.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "$8 \\times 5 \\times 1 = 40$.",
+    "id": "bad35e61-3974-4fb8-a737-d841587812e1"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A triangular prism has a triangular cross-section with base 6 cm and height 4 cm. The prism is 10 cm long. Find its volume in $\\text{cm}^{3}$.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "Triangle area $= \\frac{1}{2} \\times 6 \\times 4 = 12$. Volume $= 12 \\times 10 = 120$.",
+    "id": "4c39c47e-f42d-4b3a-ba77-075b369ff6c0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cylinder has radius 7 cm and height 10 cm. Using $\\pi = \\frac{22}{7}$, find its volume in $\\text{cm}^{3}$.",
+    "options": [
+      "154",
+      "3080",
+      "1540",
+      "440"
+    ],
+    "correctAnswer": "1540",
+    "explanation": "$V = \\frac{22}{7} \\times 49 \\times 10 = 22 \\times 7 \\times 10 = 1540$.",
+    "id": "33654bde-eeb7-4401-af10-77082429b0fb"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A cuboid tank measures 50 cm by 40 cm by 30 cm. Find its capacity in litres.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "$50 \\times 40 \\times 30 = 60000\\ \\text{cm}^{3}$, and $60000 \\div 1000 = 60$ litres.",
+    "id": "d417817d-44d1-4c4f-b04a-80cad6f4a4d1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cuboid has length 8 cm, width 5 cm and volume $200\\ \\text{cm}^{3}$. Find its height in cm.",
+    "options": [
+      "4",
+      "5",
+      "25",
+      "40"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$h = \\frac{200}{8 \\times 5} = \\frac{200}{40} = 5$.",
+    "id": "6eea3592-5a49-407d-9980-60caa7325957"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A cylinder has radius 3.5 cm and height 10 cm. Using $\\pi = \\frac{22}{7}$, find its volume in $\\text{cm}^{3}$.",
+    "options": [],
+    "correctAnswer": "385",
+    "explanation": "$V = \\frac{22}{7} \\times 3.5 \\times 3.5 \\times 10 = 22 \\times 0.5 \\times 3.5 \\times 10 = 385$.",
+    "id": "c309c5e2-f21c-4725-a677-1fa87b219f88"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the total surface area of a cuboid 5 cm by 4 cm by 3 cm, in $\\text{cm}^{2}$.",
+    "options": [
+      "60",
+      "47",
+      "188",
+      "94"
+    ],
+    "correctAnswer": "94",
+    "explanation": "$2(5 \\times 4 + 5 \\times 3 + 4 \\times 3) = 2(20 + 15 + 12) = 94$.",
+    "id": "4df36403-8108-4241-b79b-0e744f6773d5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A water tank is a cuboid 2 m long, 1.5 m wide and 1 m high. Given $1\\ \\text{m}^{3} = 1000$ litres, find its capacity in litres.",
+    "options": [],
+    "correctAnswer": "3000",
+    "explanation": "$V = 2 \\times 1.5 \\times 1 = 3\\ \\text{m}^{3} = 3000$ litres.",
+    "id": "e4cc2f30-0a6c-4aed-8407-f2a9bed9aabc"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cuboid has length 10 cm, width 6 cm and volume $240\\ \\text{cm}^{3}$. What is its height in cm?",
+    "options": [
+      "24",
+      "6",
+      "40",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "$h = \\frac{240}{10 \\times 6} = 4$.",
+    "id": "7c0adfab-3def-494c-828b-e2ee5d953be3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A cube has a volume of $125\\ \\text{cm}^{3}$. Find the length of one side in cm.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$5 \\times 5 \\times 5 = 125$, so the side is 5 cm.",
+    "id": "3b065a7e-7e63-4b3c-9a92-f664f5c62598"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A triangular prism has a right-angled triangle cross-section with perpendicular sides 3 cm and 4 cm. The prism is 8 cm long. Find its volume in $\\text{cm}^{3}$.",
+    "options": [
+      "24",
+      "96",
+      "56",
+      "48"
+    ],
+    "correctAnswer": "48",
+    "explanation": "Triangle area $= \\frac{1}{2} \\times 3 \\times 4 = 6$. Volume $= 6 \\times 8 = 48$.",
+    "id": "6ffb6934-bdbf-48f0-966f-35a40a9a0ef6"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the curved surface area of a cylinder of radius 7 cm and height 5 cm, in $\\text{cm}^{2}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [],
+    "correctAnswer": "220",
+    "explanation": "$2\\pi r h = 2 \\times \\frac{22}{7} \\times 7 \\times 5 = 220$.",
+    "id": "705e5b28-9c9b-4b0b-8823-240e8f49bb12"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cylindrical tin has radius 7 cm and height 10 cm. Using $\\pi = \\frac{22}{7}$, find its capacity in litres.",
+    "options": [
+      "15.4",
+      "154",
+      "0.154",
+      "1.54"
+    ],
+    "correctAnswer": "1.54",
+    "explanation": "$V = 1540\\ \\text{cm}^{3}$, and $1540 \\div 1000 = 1.54$ litres.",
+    "id": "36ec64cb-3127-4321-982b-9e54eb08eaef"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A cylinder has radius 7 cm and volume $462\\ \\text{cm}^{3}$. Using $\\pi = \\frac{22}{7}$, find its height in cm.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Base area $= \\frac{22}{7} \\times 49 = 154$. $h = \\frac{462}{154} = 3$.",
+    "id": "5dda8263-a234-465b-930a-1fe82b68fbbe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the total surface area of a closed cylinder of radius 7 cm and height 3 cm, in $\\text{cm}^{2}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "220",
+      "440",
+      "462",
+      "132"
+    ],
+    "correctAnswer": "440",
+    "explanation": "$2\\pi r(r + h) = 2 \\times \\frac{22}{7} \\times 7 \\times 10 = 440$.",
+    "id": "0608e42d-8b87-485f-a03c-b67529aa202b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A water tank is a cuboid 3 m by 2 m by 1.5 m. It is filled by a tap at 30 litres per minute. Given $1\\ \\text{m}^{3} = 1000$ litres, find the time in minutes to fill it.",
+    "options": [],
+    "correctAnswer": "300",
+    "explanation": "$V = 9\\ \\text{m}^{3} = 9000$ litres. Time $= 9000 \\div 30 = 300$ minutes.",
+    "id": "9137b3e9-e3db-4fb3-91a8-01cfdb3bf49a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The radius of a cylinder is doubled but its height stays the same. By what number is the volume multiplied?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "4",
+    "explanation": "$V = \\pi r^{2} h$. Doubling $r$ gives $(2r)^{2} = 4r^{2}$, so the volume is multiplied by 4.",
+    "id": "00b17ee1-d1c9-42fb-8519-6604980e5da4"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A triangular prism has a triangular cross-section with base 8 cm and height 5 cm. Its volume is $300\\ \\text{cm}^{3}$. Find its length in cm.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "Triangle area $= \\frac{1}{2} \\times 8 \\times 5 = 20$. Length $= \\frac{300}{20} = 15$.",
+    "id": "06e06095-29b3-4ec8-bfef-bc66b76e60f6"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A cuboid measures 16 cm by 2 cm by 2 cm. What is the side, in cm, of a cube with the same volume?",
+    "options": [
+      "8",
+      "16",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "$V = 16 \\times 2 \\times 2 = 64$. A cube of side 4 has volume $4^{3} = 64$.",
+    "id": "b9c743ba-7e0b-4a5b-81c6-b4c181316ad1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A cylindrical drum has radius 14 cm and height 50 cm. Using $\\pi = \\frac{22}{7}$, find its capacity in litres.",
+    "options": [],
+    "correctAnswer": "30.8",
+    "explanation": "$V = \\frac{22}{7} \\times 196 \\times 50 = 30800\\ \\text{cm}^{3} = 30.8$ litres.",
+    "id": "8ff69095-6916-4958-a43f-a927e5e122ec"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An open box (no lid) is a cuboid 10 cm by 6 cm by 4 cm. Find the area of material needed to make it, in $\\text{cm}^{2}$.",
+    "options": [
+      "248",
+      "208",
+      "128",
+      "188"
+    ],
+    "correctAnswer": "188",
+    "explanation": "Closed: $2(60 + 40 + 24) = 248$. Remove the lid $10 \\times 6 = 60$: $248 - 60 = 188$.",
+    "id": "d40222df-37e3-42f3-8f71-96b4470ce26f"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A cylinder has radius 5 cm and volume $785\\ \\text{cm}^{3}$. Using $\\pi = 3.14$, find its height in cm.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "$h = \\frac{785}{3.14 \\times 25} = \\frac{785}{78.5} = 10$.",
+    "id": "f011f962-5b73-4d22-aac3-a89bb92dcf8a"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A swimming pool is 25 m long, 10 m wide and 2 m deep. Given $1\\ \\text{m}^{3} = 1000$ litres, find the number of litres it holds when full.",
+    "options": [],
+    "correctAnswer": "500000",
+    "explanation": "$V = 25 \\times 10 \\times 2 = 500\\ \\text{m}^{3} = 500000$ litres.",
+    "id": "96fb2787-01eb-4679-8e84-dec3dc13d679"
+  }
+]

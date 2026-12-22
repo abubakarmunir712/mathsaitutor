@@ -1,0 +1,33 @@
+{
+  "title": "Deductive Geometry: Angle Properties",
+  "contentMarkdown": "**Why this matters:** A carpenter in Aba cutting a roof truss, or a surveyor marking out a plot of land in Abuja, must know the angles before a single cut is made. Deductive geometry lets you work out an unknown angle from the ones you are given, step by step, using rules you can trust.\n\n## Key ideas\n\n- Angles on a straight line add up to $180^\\circ$. Angles at a point add up to $360^\\circ$. Vertically opposite angles are equal.\n- Parallel lines cut by a transversal: corresponding angles are equal, alternate angles are equal, and co-interior angles add up to $180^\\circ$.\n- The angles of a triangle add up to $180^\\circ$. An exterior angle equals the sum of the two interior opposite angles.\n- An isosceles triangle has two equal sides and the angles opposite them are equal. An equilateral triangle has three angles of $60^\\circ$.\n- The interior angles of an $n$-sided polygon add up to $(n-2)\\times180^\\circ$. The exterior angles always add up to $360^\\circ$.\n\n## How to do it\n\n1. Read the question and mark all the given angles and equal sides on a quick sketch.\n2. Look for a rule that links the unknown angle to a known one. Example: angles on a straight line with $115^\\circ$ give $180-115=65^\\circ$.\n3. Write each step with its reason, such as \"alternate angles\" or \"angles in a triangle\". This is what makes it deductive.\n4. For algebraic angles, form an equation from the rule. Example: alternate angles $2x+10=70$ gives $x=30$.\n5. For a regular polygon, use exterior angle $=\\frac{360}{n}$ and interior angle $=180-$ exterior.\n6. Check your answer: angles in a triangle should add up to $180^\\circ$ and no angle should be negative.\n\n## Common mistakes\n\n- **Treating co-interior angles as equal.** — Co-interior (allied) angles between parallel lines add up to $180^\\circ$. Only corresponding and alternate angles are equal.\n- **Using $n\\times180^\\circ$ for the sum of polygon angles.** — The sum is $(n-2)\\times180^\\circ$. A pentagon gives $540^\\circ$, not $900^\\circ$.\n- **Forgetting that base angles of an isosceles triangle are equal.** — Always find the two equal angles, then subtract from $180^\\circ$ and divide by 2 for a base angle.\n\n## Quick check\n\n1. Two angles of a triangle are $75^\\circ$ and $40^\\circ$. Find the third. *(Answer: $65^\\circ$)*\n2. What is the exterior angle of a regular 10-sided polygon? *(Answer: $36^\\circ$)*\n3. Co-interior angles between parallel lines are $x$ and $2x$. Find $x$. *(Answer: $60^\\circ$)*",
+  "workedExamples": [
+    {
+      "problem": "In a triangle two angles are $48^\\circ$ and $67^\\circ$. Find the third angle and the exterior angle at the vertex of the $48^\\circ$ angle.",
+      "steps": [
+        "Third angle $=180-48-67=65^\\circ$.",
+        "The exterior angle at the $48^\\circ$ vertex lies on a straight line with it: $180-48=132^\\circ$.",
+        "Check: it equals the sum of the other two angles, $67+65=132^\\circ$."
+      ],
+      "answer": "$65^\\circ$ and $132^\\circ$"
+    },
+    {
+      "problem": "Parallel lines are cut by a transversal. Two co-interior angles are $(3x+10)^\\circ$ and $(2x+20)^\\circ$. Find $x$ and the two angles.",
+      "steps": [
+        "Co-interior angles add up to $180^\\circ$: $3x+10+2x+20=180$.",
+        "$5x+30=180$, so $x=30$.",
+        "The angles are $3(30)+10=100^\\circ$ and $2(30)+20=80^\\circ$."
+      ],
+      "answer": "$x=30$; angles $100^\\circ$ and $80^\\circ$"
+    },
+    {
+      "problem": "The interior angle of a regular polygon is $156^\\circ$. How many sides does it have, and what is the sum of its interior angles?",
+      "steps": [
+        "Exterior angle $=180-156=24^\\circ$.",
+        "Number of sides $=\\frac{360}{24}=15$.",
+        "Sum of interior angles $=(15-2)\\times180=13\\times180=2340^\\circ$."
+      ],
+      "answer": "15 sides; sum $2340^\\circ$"
+    }
+  ]
+}

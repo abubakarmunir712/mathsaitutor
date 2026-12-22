@@ -1,0 +1,33 @@
+{
+  "title": "Algebraic Fractions",
+  "contentMarkdown": "**Why this matters:** Suppose three friends at a Lagos suya joint share a bill, with one paying $\\frac{x}{2}$ and another $\\frac{x}{3}$ of the total $x$. To know how much is left for the third friend, you must add fractions with letters in them. Algebraic fractions follow the same rules as the fractions you already know.\n\n## Key ideas\n\n- An algebraic fraction is a fraction with letters in the numerator, the denominator or both, like $\\frac{3x}{4}$.\n- To simplify, divide the top and bottom by the same common factor, number or letter.\n- To add or subtract, first write all fractions over a common denominator (the LCM of the denominators), then combine the numerators.\n- To multiply, multiply the numerators and multiply the denominators. To divide, flip the second fraction and multiply.\n- To solve an equation with fractions, multiply every term by the LCM of the denominators to clear the fractions.\n\n## How to do it\n\n1. Simplify by cancelling common factors: $\\frac{6x}{9} = \\frac{2x}{3}$ (divide top and bottom by 3).\n2. To add, find the LCM of the denominators: for $\\frac{x}{2} + \\frac{x}{3}$ the LCM is 6.\n3. Rewrite each fraction over the LCM: $\\frac{3x}{6} + \\frac{2x}{6}$.\n4. Add or subtract the numerators and keep the denominator: $\\frac{3x + 2x}{6} = \\frac{5x}{6}$.\n5. For an equation like $\\frac{x}{2} + \\frac{x}{3} = 10$, multiply every term by 6: $3x + 2x = 60$.\n6. Solve the resulting equation: $5x = 60$, so $x = 12$.\n7. Check by substituting back: $\\frac{12}{2} + \\frac{12}{3} = 6 + 4 = 10$.\n\n## Common mistakes\n\n- **Adding the denominators, e.g. $\\frac{x}{2} + \\frac{x}{3} = \\frac{2x}{5}$.** — The denominators show the size of the pieces and are never added. Use a common denominator: the answer is $\\frac{5x}{6}$.\n- **Cancelling terms that are added, e.g. $\\frac{x+3}{3} = x$.** — You can only cancel factors that multiply the whole top and the whole bottom. Here $\\frac{x+3}{3}$ cannot be cancelled further.\n- **Multiplying only one term by the LCM when clearing fractions.** — Every term on both sides, including whole numbers, must be multiplied by the LCM.\n\n## Quick check\n\n1. Simplify $\\frac{8y}{12}$. *(Answer: $\\frac{2y}{3}$)*\n2. Simplify $\\frac{x}{4} + \\frac{x}{4}$. *(Answer: $\\frac{x}{2}$)*\n3. Solve $\\frac{x}{3} = 5$. *(Answer: $x = 15$)*",
+  "workedExamples": [
+    {
+      "problem": "Simplify $\\frac{x}{2} + \\frac{x}{3}$.",
+      "steps": [
+        "The LCM of 2 and 3 is 6.",
+        "Rewrite: $\\frac{3x}{6} + \\frac{2x}{6}$.",
+        "Add the numerators: $\\frac{5x}{6}$."
+      ],
+      "answer": "$\\frac{5x}{6}$"
+    },
+    {
+      "problem": "Solve $\\frac{x+3}{2} = 5$.",
+      "steps": [
+        "Multiply both sides by 2: $x + 3 = 10$.",
+        "Subtract 3 from both sides: $x = 7$."
+      ],
+      "answer": "$x = 7$"
+    },
+    {
+      "problem": "Solve $\\frac{x+1}{2} + \\frac{x-2}{3} = 4$.",
+      "steps": [
+        "The LCM of 2 and 3 is 6. Multiply every term by 6: $3(x+1) + 2(x-2) = 24$.",
+        "Expand: $3x + 3 + 2x - 4 = 24$.",
+        "Collect terms: $5x - 1 = 24$, so $5x = 25$.",
+        "Divide by 5: $x = 5$."
+      ],
+      "answer": "$x = 5$"
+    }
+  ]
+}

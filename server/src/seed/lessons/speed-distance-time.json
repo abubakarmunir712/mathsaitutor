@@ -1,0 +1,31 @@
+{
+  "title": "Speed, Distance and Time",
+  "contentMarkdown": "**Why this matters:** A bus from Lagos to Ibadan, an okada weaving through Kano traffic, or an athlete at the National Stadium all travel at a speed. Knowing the link between speed, distance and time lets you plan how long a trip will take.\n\n## Key ideas\n\n- Speed $= \\frac{\\text{distance}}{\\text{time}}$, Distance $=$ speed $\\times$ time, Time $= \\frac{\\text{distance}}{\\text{speed}}$.\n- Units must match: km with hours gives km/h; metres with seconds gives m/s.\n- To change km/h to m/s, multiply by $\\frac{1000}{3600} = \\frac{5}{18}$; to change m/s to km/h, multiply by $\\frac{18}{5}$.\n- Average speed $= \\frac{\\text{total distance}}{\\text{total time}}$. It is not the average of the two speeds.\n- When two bodies move towards each other, their speeds add; when they move in the same direction, subtract the speeds.\n\n## How to do it\n\n1. List what you know: distance, speed, time. Decide which one is missing.\n2. Make the units agree. Example: 45 minutes $= 0.75$ hours.\n3. Use the correct formula. Example: distance $= 80 \\times 0.75 = 60$ km.\n4. For two-part journeys, find the distance and time of each part, then add them. Example: 60 km at 30 km/h takes 2 h; 60 km at 60 km/h takes 1 h.\n5. Average speed $=$ total distance $\\div$ total time $= \\frac{120}{3} = 40$ km/h.\n6. For meeting problems, add speeds and divide the gap by the combined speed. Example: 300 km apart at 60 and 40 km/h: $\\frac{300}{100} = 3$ hours.\n\n## Common mistakes\n\n- **Averaging the two speeds for a two-part journey.** — 30 and 60 do not give 45 km/h when the times are different. Use total distance divided by total time.\n- **Using minutes with km/h.** — Convert time to hours first, e.g. 30 minutes is $0.5$ hours.\n- **Adding speeds when two vehicles move in the same direction.** — Subtract them to get how fast the gap changes.\n\n## Quick check\n\n1. A car covers 120 km in 2 hours. Find its speed. *(Answer: 60 km/h)*\n2. Convert 18 km/h to m/s. *(Answer: 5 m/s)*\n3. How far does a bus travel in 45 minutes at 80 km/h? *(Answer: 60 km)*",
+  "workedExamples": [
+    {
+      "problem": "A bus travels from Lagos to Ibadan, 130 km, at 65 km/h. How long does the journey take?",
+      "steps": [
+        "Time $= \\frac{\\text{distance}}{\\text{speed}}$.",
+        "Time $= \\frac{130}{65} = 2$ hours."
+      ],
+      "answer": "2 hours"
+    },
+    {
+      "problem": "Convert 72 km/h to m/s.",
+      "steps": [
+        "Multiply by $\\frac{5}{18}$.",
+        "$72 \\times \\frac{5}{18} = 4 \\times 5 = 20$."
+      ],
+      "answer": "20 m/s"
+    },
+    {
+      "problem": "A car travels at 40 km/h for 2 hours and then at 60 km/h for 3 hours. Find its average speed.",
+      "steps": [
+        "Distance 1 $= 40 \\times 2 = 80$ km; distance 2 $= 60 \\times 3 = 180$ km.",
+        "Total distance $= 260$ km; total time $= 5$ hours.",
+        "Average speed $= \\frac{260}{5} = 52$ km/h."
+      ],
+      "answer": "52 km/h"
+    }
+  ]
+}

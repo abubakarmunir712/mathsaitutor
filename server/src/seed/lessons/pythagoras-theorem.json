@@ -1,0 +1,33 @@
+{
+  "title": "Pythagoras' Theorem",
+  "contentMarkdown": "**Why this matters:** A carpenter in Lagos fixing a ladder against a wall, or a tailor checking that a corner is truly square, uses the same idea. Pythagoras' theorem lets you find a length you cannot easily measure, as long as the triangle has a right angle.\n\n## Key ideas\n\n- The **hypotenuse** is the longest side of a right-angled triangle, and it is opposite the right angle.\n- Pythagoras' theorem says $a^{2}+b^{2}=c^{2}$, where $c$ is the hypotenuse and $a$ and $b$ are the two shorter sides.\n- To find the hypotenuse, ADD the squares of the shorter sides, then take the square root.\n- To find a shorter side, SUBTRACT the square of the known shorter side from the square of the hypotenuse, then take the square root.\n- A set of three whole numbers that fits the theorem is a Pythagorean triple, for example 3, 4, 5 and 5, 12, 13 and 8, 15, 17.\n- If $a^{2}+b^{2}=c^{2}$ is true for the three sides of a triangle, then the triangle is right-angled.\n\n## How to do it\n\n1. Sketch the triangle in your head or on paper and mark the right angle. The side opposite it is the hypotenuse $c$.\n2. Write the formula $a^{2}+b^{2}=c^{2}$ with the known numbers put in.\n3. Finding the hypotenuse: add. For sides 6 and 8, $c^{2}=36+64=100$.\n4. Finding a shorter side: subtract. For $c=10$ and $a=6$, $b^{2}=100-36=64$.\n5. Take the square root of your answer: $\\sqrt{100}=10$ and $\\sqrt{64}=8$.\n6. For ladder or diagonal problems, the ladder or diagonal is the hypotenuse; the wall and the ground (or the length and width) are the shorter sides.\n7. Add the units and check that the hypotenuse is the longest side.\n\n## Common mistakes\n\n- **Adding the squares when you are looking for a shorter side.** — The hypotenuse is the biggest, so its square is the sum. When a shorter side is missing, subtract: $c^{2}-a^{2}=b^{2}$.\n- **Forgetting the square root at the end.** — $6^{2}+8^{2}=100$ is $c^{2}$, not $c$. The hypotenuse is $\\sqrt{100}=10$.\n- **Using the theorem on a triangle with no right angle.** — Pythagoras works only for right-angled triangles.\n\n## Quick check\n\n1. Shorter sides 9 cm and 12 cm. Find the hypotenuse. *(Answer: 15 cm)*\n2. Hypotenuse 13 cm and one shorter side 5 cm. Find the other side. *(Answer: 12 cm)*\n3. Is 6, 8, 11 a Pythagorean triple? *(Answer: No, because $36+64=100$ but $11^{2}=121$)*",
+  "workedExamples": [
+    {
+      "problem": "Find the hypotenuse of a right-angled triangle with shorter sides 5 cm and 12 cm.",
+      "steps": [
+        "Write $c^{2}=5^{2}+12^{2}$.",
+        "$c^{2}=25+144=169$.",
+        "$c=\\sqrt{169}=13$."
+      ],
+      "answer": "13 cm"
+    },
+    {
+      "problem": "A ladder 10 m long leans against a wall. Its foot is 6 m from the wall. How high does it reach?",
+      "steps": [
+        "The ladder is the hypotenuse, so $10^{2}=6^{2}+h^{2}$.",
+        "$h^{2}=100-36=64$.",
+        "$h=\\sqrt{64}=8$."
+      ],
+      "answer": "8 m"
+    },
+    {
+      "problem": "A rectangular field is 40 m by 30 m. A boy walks from one corner to the opposite corner along the diagonal and then back along the 30 m side. How far does he walk in total?",
+      "steps": [
+        "Diagonal $=\\sqrt{40^{2}+30^{2}}=\\sqrt{2500}=50$ m.",
+        "Walk back along the 30 m side.",
+        "Total $=50+30=80$ m."
+      ],
+      "answer": "80 m"
+    }
+  ]
+}

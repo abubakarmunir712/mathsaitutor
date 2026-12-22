@@ -1,0 +1,360 @@
+[
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The marks of 8 pupils are 5, 6, 6, 7, 6, 5, 8, 6. What is the frequency of the mark 6?",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "The mark 6 appears four times.",
+    "id": "d775663c-01af-4442-b635-d00eee061458"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A table shows the scores 1, 2, 3, 4 with frequencies 2, 5, 6, 2 respectively. What is the total frequency?",
+    "options": [
+      "4",
+      "15",
+      "10",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "$2+5+6+2=15$.",
+    "id": "e6fc8479-c5ab-4d9b-904d-f34d2e819e84"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the mode of 2, 3, 3, 4, 3, 5, 2.",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "3 appears three times, more than any other value.",
+    "id": "f021c6d4-453d-4cf2-863a-2f51db60ba67"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the lower class boundary of the class interval 10 - 19?",
+    "options": [],
+    "correctAnswer": "9.5",
+    "explanation": "The boundary is halfway between 9 (end of the previous class) and 10, so it is 9.5.",
+    "id": "912015bd-1548-4af9-a26c-6394bc7f138f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The class interval 20 - 29 has class boundaries 19.5 and 29.5. What is its class width?",
+    "options": [
+      "10",
+      "9",
+      "29",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Class width $=29.5-19.5=10$.",
+    "id": "53807293-1556-4654-8f88-bc9ddeea0924"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the median of 3, 5, 7, 9, 11.",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "35"
+    ],
+    "correctAnswer": "7",
+    "explanation": "The data is already in order, and the middle (third) value is 7.",
+    "id": "8dc09bfe-0020-4950-8993-e27337d69923"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the mean of 2, 4, 6, 8.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$\\frac{2+4+6+8}{4}=\\frac{20}{4}=5$.",
+    "id": "f15cc831-fa0c-4880-86be-3ee81a5a0c08"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The frequencies of four classes are 3, 5, 4 and 6. What is the cumulative frequency at the last class?",
+    "options": [],
+    "correctAnswer": "18",
+    "explanation": "$3+5=8$, $8+4=12$, $12+6=18$.",
+    "id": "4a37ff01-3f86-4059-9556-df852ec56159"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In a histogram with equal class widths, the height of each bar represents",
+    "options": [
+      "the frequency of the class",
+      "the class width",
+      "the class mark",
+      "the mean of the class"
+    ],
+    "correctAnswer": "the frequency of the class",
+    "explanation": "With equal widths the bar height is the frequency, and the bars touch because boundaries are used.",
+    "id": "815251b0-3942-405c-8e13-2bd17ea55399"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The classes 0 - 9, 10 - 19 and 20 - 29 have frequencies 4, 9 and 6. Which is the modal class?",
+    "options": [
+      "0 - 9",
+      "10 - 19",
+      "20 - 29",
+      "9"
+    ],
+    "correctAnswer": "10 - 19",
+    "explanation": "The modal class has the highest frequency, 9, which belongs to 10 - 19.",
+    "id": "25f66172-879d-4225-a922-eb6923a86709"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the mean of the data: score 1 occurs 2 times, score 2 occurs 3 times, score 3 occurs 4 times and score 4 occurs once. Answer as a decimal.",
+    "options": [],
+    "correctAnswer": "2.4",
+    "explanation": "$\\sum f=10$. $\\sum fx=2+6+12+4=24$. Mean $=\\frac{24}{10}=2.4$.",
+    "id": "367c6c92-7738-40d9-b0c3-f5ada77bb7ee"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Scores 5, 6, 7, 8 have frequencies 1, 4, 3, 2 respectively. Find the mean.",
+    "options": [
+      "6.5",
+      "6.0",
+      "66",
+      "6.6"
+    ],
+    "correctAnswer": "6.6",
+    "explanation": "$\\sum fx=5+24+21+16=66$ and $\\sum f=10$. Mean $=6.6$.",
+    "id": "87ea3b04-9b44-4e19-84db-1c9a66e3fd46"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Scores 1, 2, 3, 4, 5 have frequencies 3, 4, 6, 4, 3. Find the median.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$\\sum f=20$. The median lies between the 10th and 11th values. Cumulative frequencies are 3, 7, 13, so both are in the score 3. Median $=3$.",
+    "id": "ed28ba5d-6636-4163-9c18-22f209c279e3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the upper class boundary of the class 30 - 39?",
+    "options": [
+      "39",
+      "39.5",
+      "40",
+      "40.5"
+    ],
+    "correctAnswer": "39.5",
+    "explanation": "The boundary is halfway between 39 and 40, which is 39.5.",
+    "id": "d291095e-2ff1-4298-9749-f3a55ba20ed5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the class mark (midpoint) of the class 20 - 29. Answer as a decimal.",
+    "options": [],
+    "correctAnswer": "24.5",
+    "explanation": "$\\frac{20+29}{2}=24.5$.",
+    "id": "b19befba-0775-4989-ada0-57b7474ad4cb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Classes 1 - 5, 6 - 10 and 11 - 15 have frequencies 2, 5 and 3. Using class marks, estimate the mean.",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "8.5"
+    ],
+    "correctAnswer": "8.5",
+    "explanation": "Class marks are 3, 8, 13. $\\sum fx=6+40+39=85$, $\\sum f=10$. Mean $=8.5$.",
+    "id": "199dec50-9d87-4ced-99af-40402e13c44c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Classes 0 - 9, 10 - 19, 20 - 29 and 30 - 39 have frequencies 5, 8, 12 and 5. How many students scored 29 or less?",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "$5+8+12=25$. This is the cumulative frequency up to the class 20 - 29.",
+    "id": "0e202578-ed02-4d15-9797-52aae2bfb451"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The frequencies of four classes are 4, $x$, 7 and 5, and the total frequency is 25. Find $x$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "$4+x+7+5=25$, so $x+16=25$ and $x=9$.",
+    "id": "b0f7d965-e265-4100-a403-2a99feaf5c02"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Scores 10, 11, 12, 13 have frequencies 4, 9, 6, 3. What is the mode?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "13"
+    ],
+    "correctAnswer": "11",
+    "explanation": "The highest frequency is 9, which belongs to the score 11. The mode is the score, not the frequency.",
+    "id": "84a32452-f961-4fab-ac8c-a734162955cb"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Scores 0, 1, 2, 3 have frequencies 5, 6, 4, 5. Find the mean as a decimal.",
+    "options": [],
+    "correctAnswer": "1.45",
+    "explanation": "$\\sum f=20$. $\\sum fx=0+6+8+15=29$. Mean $=\\frac{29}{20}=1.45$.",
+    "id": "e9911e25-e2f0-4c5e-8730-984876957cf9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Classes 1 - 10, 11 - 20, 21 - 30 and 31 - 40 have frequencies 4, 9, 12 and 5. Which class contains the median?",
+    "options": [
+      "21 - 30",
+      "11 - 20",
+      "1 - 10",
+      "31 - 40"
+    ],
+    "correctAnswer": "21 - 30",
+    "explanation": "$\\sum f=30$, so the median is between the 15th and 16th values. Cumulative frequencies: 4, 13, 25. Both lie in 21 - 30.",
+    "id": "5718ecbe-dd13-4580-8457-bd34d75e1155"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Scores 4, 5, 6, 7, 8 have frequencies 2, 5, 8, 4, 1. What is the median?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "6.5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "$\\sum f=20$, so use the 10th and 11th values. Cumulative frequencies: 2, 7, 15. Both are 6.",
+    "id": "a7b09f1b-5c66-4968-aa70-3e4e3ecd46f3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Classes 1 - 10, 11 - 20, 21 - 30 and 31 - 40 have frequencies 4, 9, 12 and 5. What percentage of the students are in the modal class?",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Total $=30$. Modal class frequency $=12$. $\\frac{12}{30}\\times100=40\\%$.",
+    "id": "ed3fac3f-64bd-413b-ac57-776d15ebdd50"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Classes 0 - 9, 10 - 19, 20 - 29 and 30 - 39 have frequencies 8, 16, 10 and 6. How many students scored 20 or more?",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "$10+6=16$.",
+    "id": "97b45f56-eb24-42c4-af35-396a9dad8cfd"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A histogram has unequal class widths. The class 20 - 40 (width 20) has frequency 30. Find the height (frequency density) of its bar. Answer as a decimal.",
+    "options": [],
+    "correctAnswer": "1.5",
+    "explanation": "Frequency density $=\\frac{\\text{frequency}}{\\text{class width}}=\\frac{30}{20}=1.5$.",
+    "id": "2ddfdfd9-4fc7-42d8-aae0-dd1de1b36819"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a histogram with unequal widths, the class 60 - 70 has frequency 25. Find the height (frequency density) of its bar. Answer as a decimal.",
+    "options": [],
+    "correctAnswer": "2.5",
+    "explanation": "Class width $=10$. Frequency density $=\\frac{25}{10}=2.5$.",
+    "id": "e4e1ff29-7265-4790-bc1e-48079b28f30c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "20 students have a mean score of 6.5 and 30 other students have a mean score of 7. What is the mean score of all 50 students?",
+    "options": [
+      "6.75",
+      "7.5",
+      "6.8",
+      "6.9"
+    ],
+    "correctAnswer": "6.8",
+    "explanation": "Total of first group $=130$, second $=210$. Combined $=\\frac{340}{50}=6.8$. It is not $\\frac{6.5+7}{2}$ because the groups differ in size.",
+    "id": "f39f9f55-e0f8-4332-9f81-c80d4e7e816f"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Classes 0 - 9, 10 - 19, 20 - 29 and 30 - 39 have frequencies 8, 16, 10 and 6. Estimate the median using $L+\\frac{\\frac{n}{2}-F}{f}\\times c$ with class boundaries.",
+    "options": [],
+    "correctAnswer": "17",
+    "explanation": "$n=40$, so $\\frac{n}{2}=20$. Median class 10 - 19: $L=9.5$, $F=8$, $f=16$, $c=10$. Median $=9.5+\\frac{12}{16}\\times10=9.5+7.5=17$.",
+    "id": "226f6e8a-d8b5-4acc-943b-aa35d41e92a6"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Scores 1, 2, 3, 4 have frequencies 3, $k$, 5, 2 and the mean is 2.5. Find $k$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$\\sum f=10+k$, $\\sum fx=3+2k+15+8=26+2k$. $26+2k=2.5(10+k)=25+2.5k$, so $1=0.5k$ and $k=2$.",
+    "id": "be37a46e-c58b-4300-bf7e-523a9f076954"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A bar in a histogram has class width 4 and height (frequency density) 6.5. What is the frequency of that class?",
+    "options": [],
+    "correctAnswer": "26",
+    "explanation": "Frequency $=$ frequency density $\\times$ class width $=6.5\\times4=26$.",
+    "id": "7e56fdd5-5b2b-4095-aa03-eff882c4e9a1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Scores 4, 5, 6, 7, 8 have frequencies 2, 5, 8, 4, 1. Find the mean.",
+    "options": [
+      "6",
+      "5.5",
+      "5.85",
+      "117"
+    ],
+    "correctAnswer": "5.85",
+    "explanation": "$\\sum fx=8+25+48+28+8=117$ and $\\sum f=20$. Mean $=\\frac{117}{20}=5.85$.",
+    "id": "9782c03e-518d-42a8-ba63-73e2bc603ddc"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The mean of five numbers is 8. A sixth number, 14, is added. Find the new mean.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "The first total is $5\\times8=40$. New total $=54$. New mean $=\\frac{54}{6}=9$.",
+    "id": "a3f831fb-ab61-4ed8-b66c-68eab9ec849f"
+  }
+]

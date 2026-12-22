@@ -1,0 +1,33 @@
+{
+  "title": "Squares and Square Roots",
+  "contentMarkdown": "**Why this matters:** A tiler in Ibadan needs to know how many tiles cover a square floor, and a farmer in Kano needs the side of a square farm from its area. Squares and square roots help with exactly these jobs.\n\n## Key ideas\n\n- The square of a number is the number multiplied by itself: $6^{2} = 6 \\times 6 = 36$.\n- A perfect square is the square of a whole number: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, ...\n- A square root undoes squaring. $\\sqrt{36} = 6$ because $6 \\times 6 = 36$.\n- The area of a square with side $s$ is $s^{2}$, so the side of a square is the square root of its area.\n- To find a square root by factorisation, write the number as a product of prime factors and take one from each pair.\n\n## How to do it\n\n1. To square a number, multiply it by itself. For example $12^{2} = 12 \\times 12 = 144$.\n2. To find a square root of a small number, think of which number times itself gives it. $\\sqrt{49} = 7$.\n3. To use factorisation, divide the number by primes until you reach 1. For 144: $144 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3$.\n4. Group the factors in pairs: $(2 \\times 2)(2 \\times 2)(3 \\times 3)$.\n5. Take one number from each pair and multiply: $2 \\times 2 \\times 3 = 12$. So $\\sqrt{144} = 12$.\n6. For word problems, find the area or side with the square rule, then check your units (m, cm, m$^{2}$).\n\n## Common mistakes\n\n- **Working out $5^{2}$ as $5 \\times 2 = 10$.** — Squaring means multiplying the number by itself: $5 \\times 5 = 25$.\n- **Saying $\\sqrt{9 + 16} = 3 + 4 = 7$.** — You cannot split a root over addition. Add first: $\\sqrt{25} = 5$.\n- **Taking both factors from a pair when using factorisation.** — Only one number from each pair goes into the root.\n\n## Quick check\n\n1. What is $9^{2}$? *(Answer: 81)*\n2. What is $\\sqrt{121}$? *(Answer: 11)*\n3. A square has an area of 64 cm$^{2}$. What is its side? *(Answer: 8 cm)*",
+  "workedExamples": [
+    {
+      "problem": "Find $13^{2}$ and $\\sqrt{169}$.",
+      "steps": [
+        "$13^{2} = 13 \\times 13 = 169$.",
+        "Squaring and square root undo each other.",
+        "So $\\sqrt{169} = 13$."
+      ],
+      "answer": "169 and 13"
+    },
+    {
+      "problem": "Find $\\sqrt{196}$ by factorisation.",
+      "steps": [
+        "$196 = 2 \\times 98 = 2 \\times 2 \\times 49 = 2 \\times 2 \\times 7 \\times 7$.",
+        "Make pairs: $(2 \\times 2)(7 \\times 7)$.",
+        "Take one from each pair: $2 \\times 7 = 14$."
+      ],
+      "answer": "14"
+    },
+    {
+      "problem": "A square compound in Abuja has an area of 900 m$^{2}$. A wall is built around it. How long is the wall?",
+      "steps": [
+        "Side = $\\sqrt{900} = 30$ m.",
+        "The wall goes around all four sides.",
+        "Perimeter = $4 \\times 30 = 120$ m."
+      ],
+      "answer": "120 m"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $\\sin 30^\\circ$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$1$",
+      "$\\frac{\\sqrt{2}}{2}$"
+    ],
+    "correctAnswer": "$\\frac{1}{2}$",
+    "explanation": "From the exact-value table, $\\sin 30^\\circ = \\frac{1}{2}$.",
+    "id": "1e061833-11bd-45c9-8379-5fd302855d60"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $\\tan 45^\\circ$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\sqrt{3}$",
+      "$0$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "In a right-angled isosceles triangle opposite and adjacent are equal, so $\\tan 45^\\circ = 1$.",
+    "id": "e1505bca-29b1-4587-a69d-3e80baec4cd4"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which identity is true for every angle $\\theta$?",
+    "options": [
+      "$\\sin\\theta + \\cos\\theta = 1$",
+      "$\\sin^{2}\\theta - \\cos^{2}\\theta = 1$",
+      "$\\sin^{2}\\theta + \\cos^{2}\\theta = 1$",
+      "$\\sin\\theta\\cos\\theta = 1$"
+    ],
+    "correctAnswer": "$\\sin^{2}\\theta + \\cos^{2}\\theta = 1$",
+    "explanation": "The Pythagorean identity is $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$.",
+    "id": "fe59e897-7105-4d45-83ff-736ee908e593"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $\\sin\\theta = \\frac{3}{5}$ and $\\cos\\theta = \\frac{4}{5}$, what is $\\tan\\theta$?",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{12}{25}$",
+      "$\\frac{3}{4}$"
+    ],
+    "correctAnswer": "$\\frac{3}{4}$",
+    "explanation": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{3/5}{4/5} = \\frac{3}{4}$.",
+    "id": "ab8edee2-20a5-4a8d-9188-f100d99f6142"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the amplitude of $y = 3\\sin x$?",
+    "options": [
+      "3",
+      "1",
+      "6",
+      "$360^\\circ$"
+    ],
+    "correctAnswer": "3",
+    "explanation": "The amplitude is the number multiplying sin x, which is 3.",
+    "id": "20acc743-2cf4-4e24-ba9c-ebca3719edaf"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In which quadrant is sine positive but cosine negative?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ],
+    "correctAnswer": "Second quadrant",
+    "explanation": "Angles between $90^\\circ$ and $180^\\circ$ (second quadrant) have positive sine and negative cosine.",
+    "id": "2eecd852-1cc4-4855-8989-33a1fb65f457"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $\\sin^{2}\\theta = 0.36$, find $\\cos^{2}\\theta$. Answer as a decimal.",
+    "options": [],
+    "correctAnswer": "0.64",
+    "explanation": "$\\cos^{2}\\theta = 1 - \\sin^{2}\\theta = 1 - 0.36 = 0.64$.",
+    "id": "03227be1-0e55-4156-aff3-c2eceab585d9"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\sin 30^\\circ + \\cos 60^\\circ$.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "$\\frac{1}{2} + \\frac{1}{2} = 1$.",
+    "id": "b099bf87-b69b-45d0-b2f6-c3fdb072d026"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the period of $y = \\sin x$ in degrees? Give the number only.",
+    "options": [],
+    "correctAnswer": "360",
+    "explanation": "The sine graph repeats every $360^\\circ$.",
+    "id": "54587969-219b-4ec5-b351-a8c81b7deb68"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\sin 90^\\circ + \\cos 0^\\circ$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$\\sin 90^\\circ = 1$ and $\\cos 0^\\circ = 1$, so the sum is 2.",
+    "id": "6246490f-acd6-4219-a85d-c4b4f263f9d6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the sign of $\\tan 210^\\circ$?",
+    "options": [
+      "Negative",
+      "Zero",
+      "Positive",
+      "Undefined"
+    ],
+    "correctAnswer": "Positive",
+    "explanation": "$210^\\circ$ is in the third quadrant where only tan (and cot) is positive; indeed $\\tan 210^\\circ = \\tan 30^\\circ > 0$.",
+    "id": "abefde89-4acf-4f7d-aadc-76c69994189b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $\\cos 120^\\circ$.",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$-\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$-\\frac{1}{2}$"
+    ],
+    "correctAnswer": "$-\\frac{1}{2}$",
+    "explanation": "$120^\\circ$ is in the second quadrant so cosine is negative: $\\cos 120^\\circ = -\\cos 60^\\circ = -\\frac{1}{2}$.",
+    "id": "a24e03bb-752f-45d9-95c5-0c9a76d9efbc"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the period of $y = \\sin 2x$?",
+    "options": [
+      "$180^\\circ$",
+      "$360^\\circ$",
+      "$720^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$180^\\circ$",
+    "explanation": "Period $= \\frac{360^\\circ}{2} = 180^\\circ$.",
+    "id": "effa75da-5584-43d5-b394-17b4a4456992"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the amplitude of $y = 2\\cos x + 1$?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctAnswer": "2",
+    "explanation": "The amplitude is the coefficient of cos x, which is 2. The +1 only shifts the graph up.",
+    "id": "2f371ea0-6d20-4244-a636-78547dc8e687"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $\\sin x = \\frac{1}{2}$ for $0^\\circ \\le x \\le 180^\\circ$.",
+    "options": [
+      "$30^\\circ$ and $330^\\circ$",
+      "$60^\\circ$ and $120^\\circ$",
+      "$30^\\circ$ and $150^\\circ$",
+      "$30^\\circ$ and $210^\\circ$"
+    ],
+    "correctAnswer": "$30^\\circ$ and $150^\\circ$",
+    "explanation": "Principal value $30^\\circ$; sine is also positive in quadrant 2: $180^\\circ - 30^\\circ = 150^\\circ$.",
+    "id": "bcd08741-911c-4c48-aa24-f202b4d2a63c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $2\\cos x = 1$ for $0^\\circ \\le x \\le 360^\\circ$.",
+    "options": [
+      "$60^\\circ$ and $120^\\circ$",
+      "$30^\\circ$ and $330^\\circ$",
+      "$60^\\circ$ and $240^\\circ$",
+      "$60^\\circ$ and $300^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$ and $300^\\circ$",
+    "explanation": "$\\cos x = \\frac{1}{2}$ gives $60^\\circ$; cosine is also positive in quadrant 4: $360^\\circ - 60^\\circ = 300^\\circ$.",
+    "id": "c6e148b3-b713-4c86-9ad9-3927d4dbbdbb"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $\\tan x = 1$ for $0^\\circ < x < 90^\\circ$. Give $x$ in degrees.",
+    "options": [],
+    "correctAnswer": "45",
+    "explanation": "$\\tan 45^\\circ = 1$.",
+    "id": "19ca6e1c-ddf8-4d88-801c-1c33801eb1ab"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "$\\theta$ is acute and $\\sin\\theta = \\frac{5}{13}$. Find $\\cos\\theta$ as a fraction.",
+    "options": [],
+    "correctAnswer": "12/13",
+    "explanation": "$\\cos^{2}\\theta = 1 - \\frac{25}{169} = \\frac{144}{169}$, so $\\cos\\theta = \\frac{12}{13}$ (positive since acute).",
+    "id": "76fd3110-1d66-4d21-9926-febaea02296b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $2\\sin 30^\\circ + 4\\cos 60^\\circ$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$2\\times\\frac{1}{2} + 4\\times\\frac{1}{2} = 1 + 2 = 3$.",
+    "id": "0b712e8c-77fe-4703-ab6d-c9e402f4d03a"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $\\tan 30^\\circ \\times \\tan 60^\\circ$.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "$\\frac{1}{\\sqrt{3}}\\times\\sqrt{3} = 1$.",
+    "id": "731e7086-5811-463f-9eec-7bbd4f086e14"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $2\\sin x = \\sqrt{3}$ for $0^\\circ < x < 90^\\circ$. Give $x$ in degrees.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "$\\sin x = \\frac{\\sqrt{3}}{2}$, so $x = 60^\\circ$.",
+    "id": "9f58cbb5-9b41-42e6-8337-a2e1dd1b4e7a"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the minimum value of $y = 3\\cos x - 1$.",
+    "options": [],
+    "correctAnswer": "-4",
+    "explanation": "The cosine ranges from $-1$ to $1$, so the minimum is $3(-1) - 1 = -4$.",
+    "id": "7f5410eb-9dce-454a-9fda-8382039f3cec"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{1-\\cos^{2}\\theta}{\\sin\\theta}$.",
+    "options": [
+      "cos θ",
+      "tan θ",
+      "sin θ",
+      "1"
+    ],
+    "correctAnswer": "sin θ",
+    "explanation": "$1-\\cos^{2}\\theta = \\sin^{2}\\theta$, so the expression is $\\frac{\\sin^{2}\\theta}{\\sin\\theta} = \\sin\\theta$.",
+    "id": "debfa4ea-a6e6-45ad-a5c5-986dd4265de5"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $2\\sin x = -1$ for $0^\\circ \\le x \\le 360^\\circ$.",
+    "options": [
+      "$150^\\circ$ and $210^\\circ$",
+      "$30^\\circ$ and $150^\\circ$",
+      "$120^\\circ$ and $240^\\circ$",
+      "$210^\\circ$ and $330^\\circ$"
+    ],
+    "correctAnswer": "$210^\\circ$ and $330^\\circ$",
+    "explanation": "$\\sin x = -\\frac{1}{2}$; sine is negative in quadrants 3 and 4. Reference angle $30^\\circ$: $180^\\circ+30^\\circ=210^\\circ$ and $360^\\circ-30^\\circ=330^\\circ$.",
+    "id": "45a0b0a6-0c9c-49a7-af3d-7664e252ffa8"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "$\\theta$ is obtuse and $\\sin\\theta = \\frac{3}{5}$. Find $\\tan\\theta$.",
+    "options": [
+      "$-\\frac{3}{4}$",
+      "$\\frac{3}{4}$",
+      "$-\\frac{4}{3}$",
+      "$-\\frac{3}{5}$"
+    ],
+    "correctAnswer": "$-\\frac{3}{4}$",
+    "explanation": "$\\cos^{2}\\theta = 1-\\frac{9}{25}=\\frac{16}{25}$; obtuse means cosine is negative, so $\\cos\\theta=-\\frac{4}{5}$ and $\\tan\\theta = \\frac{3/5}{-4/5} = -\\frac{3}{4}$.",
+    "id": "e02bf49f-80e3-482d-a2e1-f5fb21a97547"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $\\tan x = -1$ for $0^\\circ \\le x \\le 360^\\circ$.",
+    "options": [
+      "$45^\\circ$ and $225^\\circ$",
+      "$135^\\circ$ and $315^\\circ$",
+      "$45^\\circ$ and $315^\\circ$",
+      "$135^\\circ$ and $225^\\circ$"
+    ],
+    "correctAnswer": "$135^\\circ$ and $315^\\circ$",
+    "explanation": "Tan is negative in quadrants 2 and 4. Reference angle $45^\\circ$: $180^\\circ-45^\\circ=135^\\circ$ and $360^\\circ-45^\\circ=315^\\circ$.",
+    "id": "d024388e-a845-43dd-a292-6e9daabc5a9b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Evaluate $\\tan 60^\\circ \\times \\cos 30^\\circ$.",
+    "options": [
+      "$\\frac{\\sqrt{3}}{4}$",
+      "$\\sqrt{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctAnswer": "$\\frac{3}{2}$",
+    "explanation": "$\\sqrt{3}\\times\\frac{\\sqrt{3}}{2} = \\frac{3}{2}$.",
+    "id": "542faac5-3e9f-47e1-99b0-9b8134c95ae1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve $\\cos x = -\\frac{1}{2}$ for $90^\\circ < x < 180^\\circ$. Give $x$ in degrees.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "Reference angle $60^\\circ$; in quadrant 2, $x = 180^\\circ - 60^\\circ = 120^\\circ$.",
+    "id": "5fa6952e-ed0a-4ac8-83fe-a48032d42bff"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the larger value of $x$ between $0^\\circ$ and $360^\\circ$ satisfying $\\sin x = -\\frac{\\sqrt{3}}{2}$. Give $x$ in degrees.",
+    "options": [],
+    "correctAnswer": "300",
+    "explanation": "Reference angle $60^\\circ$; sine is negative in quadrants 3 and 4: $240^\\circ$ and $360^\\circ-60^\\circ=300^\\circ$. The larger is $300^\\circ$.",
+    "id": "e84fcbc1-7f71-4d47-8f73-31f82c50e6f1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "$\\theta$ is acute and $\\cos\\theta = 0.6$. Find $\\tan\\theta$ as a fraction.",
+    "options": [],
+    "correctAnswer": "4/3",
+    "explanation": "$\\sin^{2}\\theta = 1-0.36=0.64$, so $\\sin\\theta=0.8$. $\\tan\\theta = \\frac{0.8}{0.6}=\\frac{4}{3}$.",
+    "id": "c364bd65-4525-49f0-83f0-778a6d0809cc"
+  }
+]

@@ -1,0 +1,375 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $x + a = b$.",
+    "options": [
+      "$x = a - b$",
+      "$x = b - a$",
+      "$x = a + b$",
+      "$x = ab$"
+    ],
+    "correctAnswer": "$x = b - a$",
+    "explanation": "Subtract $a$ from both sides: $x = b - a$.",
+    "id": "33658150-8e2f-4da7-a8e1-78d801fbe699"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Make $y$ the subject of $y - c = d$.",
+    "options": [
+      "$y = d - c$",
+      "$y = c - d$",
+      "$y = cd$",
+      "$y = d + c$"
+    ],
+    "correctAnswer": "$y = d + c$",
+    "explanation": "Add $c$ to both sides: $y = d + c$.",
+    "id": "261edc7f-dbee-4613-b519-eefec9cd901b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Make $q$ the subject of $p = 4q$.",
+    "options": [
+      "$q = 4p$",
+      "$q = p - 4$",
+      "$q = \\frac{p}{4}$",
+      "$q = p + 4$"
+    ],
+    "correctAnswer": "$q = \\frac{p}{4}$",
+    "explanation": "Divide both sides by 4: $q = \\frac{p}{4}$.",
+    "id": "a491f2d9-b4c7-4c65-8719-f16048f31fd1"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Given $v = u + 5$, find $u$ when $v = 12$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$u = v - 5 = 12 - 5 = 7$.",
+    "id": "be990058-0287-41b2-bf6b-c83c7192f42d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Make $n$ the subject of $m = \\frac{n}{3}$.",
+    "options": [
+      "$n = \\frac{m}{3}$",
+      "$n = 3m$",
+      "$n = m + 3$",
+      "$n = m - 3$"
+    ],
+    "correctAnswer": "$n = 3m$",
+    "explanation": "Multiply both sides by 3: $n = 3m$.",
+    "id": "0d03999f-4e2e-4e5a-ac96-fa42b4f88bb8"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The area of a rectangle is $A = lb$. Find $l$ when $A = 24$ and $b = 6$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$l = \\frac{A}{b} = \\frac{24}{6} = 4$.",
+    "id": "e88017e6-9a81-4a73-a389-a501a5b9b253"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Given $y = x + 9$, find $x$ when $y = 20$.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "$x = y - 9 = 20 - 9 = 11$.",
+    "id": "d5b421b1-1e32-4437-85e7-f30d34946310"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Make $d$ the subject of $s = \\frac{d}{t}$.",
+    "options": [
+      "$d = s - t$",
+      "$d = \\frac{t}{s}$",
+      "$d = s + t$",
+      "$d = st$"
+    ],
+    "correctAnswer": "$d = st$",
+    "explanation": "Multiply both sides by $t$: $d = st$.",
+    "id": "822b3d04-b607-44b2-a61d-348e1b8030f0"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A trader's total cost in naira is $C = 50n$, where $n$ is the number of bags bought. Find $n$ when $C = 350$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$n = \\frac{C}{50} = \\frac{350}{50} = 7$.",
+    "id": "31d4f2bb-2847-49b4-878a-c387d6f9e248"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Make $a$ the subject of $a - b = c$.",
+    "options": [
+      "$a = c - b$",
+      "$a = b - c$",
+      "$a = c + b$",
+      "$a = bc$"
+    ],
+    "correctAnswer": "$a = c + b$",
+    "explanation": "Add $b$ to both sides: $a = c + b$.",
+    "id": "2d88de90-61df-43fe-8280-e4fcda97e60b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $y = 3x + 2$.",
+    "options": [
+      "$x = \\frac{y+2}{3}$",
+      "$x = y - 2/3$",
+      "$x = 3(y-2)$",
+      "$x = \\frac{y-2}{3}$"
+    ],
+    "correctAnswer": "$x = \\frac{y-2}{3}$",
+    "explanation": "Subtract 2: $y - 2 = 3x$. Then divide by 3: $x = \\frac{y-2}{3}$.",
+    "id": "5333d4cf-5fcc-4296-b0b4-cc2791e8cbb4"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The perimeter of a rectangle is $P = 2(l + w)$. Find $l$ when $P = 30$ and $w = 6$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "$l + w = \\frac{P}{2} = 15$, so $l = 15 - 6 = 9$.",
+    "id": "c206a36e-9497-4c26-a231-3fec2e8057dc"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $k$ the subject of $T = 5k - 3$.",
+    "options": [
+      "$k = \\frac{T-3}{5}$",
+      "$k = \\frac{T+3}{5}$",
+      "$k = T + 3/5$",
+      "$k = 5(T+3)$"
+    ],
+    "correctAnswer": "$k = \\frac{T+3}{5}$",
+    "explanation": "Add 3: $T + 3 = 5k$. Divide by 5: $k = \\frac{T+3}{5}$.",
+    "id": "dee7bfcf-b694-49dc-87e4-e84b10747677"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The circumference of a circle is $C = 2\\pi r$. Using $\\pi = \\frac{22}{7}$, find $r$ when $C = 44$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$r = \\frac{C}{2\\pi} = 44 \\div \\frac{44}{7} = 44 \\times \\frac{7}{44} = 7$.",
+    "id": "4cd2c2fa-6bc2-44ed-90ee-1f86af16326a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $h$ the subject of $A = \\frac{1}{2}bh$.",
+    "options": [
+      "$h = \\frac{A}{2b}$",
+      "$h = \\frac{b}{2A}$",
+      "$h = \\frac{2A}{b}$",
+      "$h = \\frac{Ab}{2}$"
+    ],
+    "correctAnswer": "$h = \\frac{2A}{b}$",
+    "explanation": "Multiply by 2: $2A = bh$. Divide by $b$: $h = \\frac{2A}{b}$.",
+    "id": "f53b539a-152c-4b35-9c94-cc4d4a980022"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given $v = u + at$, find $t$ when $u = 3$, $a = 2$ and $v = 15$.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$t = \\frac{v-u}{a} = \\frac{15-3}{2} = 6$.",
+    "id": "7a063c20-1812-4671-9980-721ac3b3d6e4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $y = \\frac{x}{2} + 1$.",
+    "options": [
+      "$x = 2y + 2$",
+      "$x = \\frac{y-1}{2}$",
+      "$x = \\frac{y}{2} - 1$",
+      "$x = 2y - 2$"
+    ],
+    "correctAnswer": "$x = 2y - 2$",
+    "explanation": "Subtract 1: $y - 1 = \\frac{x}{2}$. Multiply by 2: $x = 2(y-1) = 2y - 2$.",
+    "id": "9880bb50-bd78-43e7-b6a3-d6f0adeb8998"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An okada travels a distance $d = st$ where $s$ is speed in km/h and $t$ is time in hours. Find $t$ when $d = 120$ km and $s = 40$ km/h. Give your answer in hours.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$t = \\frac{d}{s} = \\frac{120}{40} = 3$.",
+    "id": "56a0f442-4591-4987-980e-50f09b30df1a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $ax + b = c$.",
+    "options": [
+      "$x = \\frac{c+b}{a}$",
+      "$x = c - b/a$",
+      "$x = a(c-b)$",
+      "$x = \\frac{c-b}{a}$"
+    ],
+    "correctAnswer": "$x = \\frac{c-b}{a}$",
+    "explanation": "Subtract $b$: $ax = c - b$. Divide by $a$: $x = \\frac{c-b}{a}$.",
+    "id": "aa1c2239-6e97-4ea2-9c62-6d5c0f3b4fb7"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given $y = 4x - 7$, find $x$ when $y = 13$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$x = \\frac{y+7}{4} = \\frac{13+7}{4} = 5$.",
+    "id": "fb500d2c-a4bd-43d7-a4de-2e9ce2acdc8b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $r$ the subject of $p = q - r$.",
+    "options": [
+      "$r = p - q$",
+      "$r = p + q$",
+      "$r = q - p$",
+      "$r = \\frac{q}{p}$"
+    ],
+    "correctAnswer": "$r = q - p$",
+    "explanation": "Add $r$ and subtract $p$ from both sides: $r = q - p$.",
+    "id": "8d6f1678-222f-486d-a69f-99d110b3ded5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Given $T = 3(a - 2)$, find $a$ when $T = 15$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$\\frac{T}{3} = a - 2$, so $a = \\frac{T}{3} + 2 = 5 + 2 = 7$.",
+    "id": "cc8989bd-d815-46a8-8c17-27647252f514"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $r$ the subject of $A = \\pi r^{2}$ (take $r$ positive).",
+    "options": [
+      "$r = A/\\pi$",
+      "$r = \\sqrt{\\frac{A}{\\pi}}$",
+      "$r = \\pi/A$",
+      "$r = A - \\pi$"
+    ],
+    "correctAnswer": "$r = \\sqrt{\\frac{A}{\\pi}}$",
+    "explanation": "Divide by $\\pi$: $r^{2} = \\frac{A}{\\pi}$. Take the square root: $r = \\sqrt{\\frac{A}{\\pi}}$.",
+    "id": "bf36a272-205d-4a80-bf50-db64af570c23"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Given $A = \\pi r^{2}$ and $\\pi = \\frac{22}{7}$, find $r$ when $A = 154$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$r^{2} = 154 \\times \\frac{7}{22} = 49$, so $r = 7$.",
+    "id": "0e46b5cb-c925-476e-9dad-69e52eaa3efd"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $v$ the subject of $E = \\frac{1}{2}mv^{2}$ (take $v$ positive).",
+    "options": [
+      "$v = \\sqrt{\\frac{E}{2m}}$",
+      "$v = 2E/m$",
+      "$v = \\sqrt{\\frac{E}{m}}$",
+      "$v = \\sqrt{\\frac{2E}{m}}$"
+    ],
+    "correctAnswer": "$v = \\sqrt{\\frac{2E}{m}}$",
+    "explanation": "Multiply by 2: $2E = mv^{2}$. Divide by $m$: $v^{2} = \\frac{2E}{m}$. Square root: $v = \\sqrt{\\frac{2E}{m}}$.",
+    "id": "0b20df4d-d7d7-40e2-a2ef-17a381d244a1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Given $a^{2} = b^{2} + c^{2}$, find $c$ (positive) when $a = 13$ and $b = 5$.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "$c^{2} = a^{2} - b^{2} = 169 - 25 = 144$, so $c = 12$.",
+    "id": "b8e36de6-28f7-4f3d-8c11-af5cb739062c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $y = x^{2} - 5$ (take $x$ positive).",
+    "options": [
+      "$x = \\sqrt{y-5}$",
+      "$x = 5 + \\sqrt{y}$",
+      "$x = \\sqrt{y+5}$",
+      "$x = (y+5)^{2}$"
+    ],
+    "correctAnswer": "$x = \\sqrt{y+5}$",
+    "explanation": "Add 5: $x^{2} = y + 5$. Square root: $x = \\sqrt{y+5}$.",
+    "id": "4a17d5ce-d7fa-4e87-bf46-bbaa31b37e75"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The time for a pendulum to swing is $T = 2\\sqrt{L}$. Find $L$ when $T = 10$.",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "$\\sqrt{L} = \\frac{T}{2} = 5$, so $L = 5^{2} = 25$.",
+    "id": "88b2fc68-b15d-42bc-8c17-6daf1a221540"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $n$ the subject of $m = \\frac{n + k}{p}$.",
+    "options": [
+      "$n = mp + k$",
+      "$n = m/p - k$",
+      "$n = mp - k$",
+      "$n = \\frac{m-k}{p}$"
+    ],
+    "correctAnswer": "$n = mp - k$",
+    "explanation": "Multiply by $p$: $mp = n + k$. Subtract $k$: $n = mp - k$.",
+    "id": "9dfdb0e4-27d7-4e72-ab05-ca4d4c0c943e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Given $y = \\frac{3x+1}{2}$, find $x$ when $y = 8$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$2y = 3x + 1$, so $x = \\frac{2y-1}{3} = \\frac{16-1}{3} = 5$.",
+    "id": "47b68472-45dc-4d26-abd7-f94e743d2f39"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The area of a trapezium is $A = \\frac{1}{2}h(a + b)$. Find $b$ when $A = 40$, $h = 5$ and $a = 3$.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "$a + b = \\frac{2A}{h} = \\frac{80}{5} = 16$, so $b = 16 - 3 = 13$.",
+    "id": "31e6d7d4-4298-4f80-ae3a-7fdc03db515d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $s$ the subject of $v^{2} = u^{2} + 2as$.",
+    "options": [
+      "$s = \\frac{v^{2}+u^{2}}{2a}$",
+      "$s = \\frac{v^{2}-u^{2}}{a}$",
+      "$s = \\frac{2a}{v^{2}-u^{2}}$",
+      "$s = \\frac{v^{2}-u^{2}}{2a}$"
+    ],
+    "correctAnswer": "$s = \\frac{v^{2}-u^{2}}{2a}$",
+    "explanation": "Subtract $u^{2}$: $v^{2} - u^{2} = 2as$. Divide by $2a$: $s = \\frac{v^{2}-u^{2}}{2a}$.",
+    "id": "89b63c5b-6dce-4c36-b08b-5b5f82f56087"
+  }
+]

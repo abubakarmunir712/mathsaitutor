@@ -1,0 +1,31 @@
+{
+  "title": "Measurement and Units",
+  "contentMarkdown": "**Why this matters:** When you buy 2 litres of groundnut oil, measure cloth for a uniform, or check when the bus leaves at 14:30, you are using units of measurement. Changing between units correctly stops you from being cheated and helps you plan your day.\n\n## Key ideas\n\n- Length: $1\\text{ km} = 1000\\text{ m}$, $1\\text{ m} = 100\\text{ cm}$ and $1\\text{ cm} = 10\\text{ mm}$.\n- Mass: $1\\text{ kg} = 1000\\text{ g}$ and $1\\text{ tonne} = 1000\\text{ kg}$.\n- Capacity: $1\\text{ litre} = 1000\\text{ ml}$.\n- Time: $1\\text{ hour} = 60\\text{ minutes}$ and $1\\text{ minute} = 60\\text{ seconds}$. In 24-hour time, 1:00 pm is 13:00.\n- Perimeter is the distance all the way round a shape. For a rectangle it is $2 \\times (\\text{length} + \\text{width})$.\n\n## How to do it\n\n1. To change a big unit to a smaller unit, multiply. Example: $3\\text{ m} = 3 \\times 100 = 300\\text{ cm}$.\n2. To change a small unit to a bigger unit, divide. Example: $4500\\text{ g} = 4500 \\div 1000 = 4.5\\text{ kg}$.\n3. Before adding or comparing, put all the measurements in the same unit.\n4. For time after 12 noon, add 12 to the hour to get 24-hour time: 3:15 pm is 15:15. For 12-hour time, subtract 12: 20:45 is 8:45 pm.\n5. To find how long something takes, count up to the next full hour, then add the rest. From 9:40 to 11:15 is $20 + 60 + 15 = 95$ minutes.\n6. For perimeter, add up the length of every side. A square of side 5 cm has perimeter $4 \\times 5 = 20\\text{ cm}$.\n\n## Common mistakes\n\n- **Multiplying when you should divide (or the other way round).** — Going to a smaller unit gives a bigger number, so multiply. Going to a bigger unit gives a smaller number, so divide.\n- **Treating time like it has 100 minutes in an hour.** — An hour has 60 minutes, so 1 h 30 min is not 1.30 hours. It is 1.5 hours.\n- **Adding measurements in different units.** — Change them to the same unit first, such as $2\\text{ m} + 50\\text{ cm} = 200\\text{ cm} + 50\\text{ cm} = 250\\text{ cm}$.\n\n## Quick check\n\n1. Change 3 kg to grams. *(Answer: 3000 g)*\n2. Write 6:30 pm in 24-hour time. *(Answer: 18:30)*\n3. Find the perimeter of a rectangle 8 m long and 5 m wide. *(Answer: 26 m)*",
+  "workedExamples": [
+    {
+      "problem": "Change 2.5 km to metres.",
+      "steps": [
+        "1 km = 1000 m, and we are going to a smaller unit, so multiply.",
+        "$2.5 \\times 1000 = 2500$."
+      ],
+      "answer": "2500 m"
+    },
+    {
+      "problem": "A lesson starts at 8:50 am and ends at 10:20 am. How many minutes is the lesson?",
+      "steps": [
+        "From 8:50 to 9:00 is 10 minutes.",
+        "From 9:00 to 10:00 is 60 minutes, then 20 more minutes to 10:20.",
+        "Total: $10 + 60 + 20 = 90$."
+      ],
+      "answer": "90 minutes"
+    },
+    {
+      "problem": "A rectangular farm is 250 m long and 150 m wide. Find the distance round it in km.",
+      "steps": [
+        "Perimeter $= 2 \\times (250 + 150) = 2 \\times 400 = 800$ m.",
+        "Change to km: $800 \\div 1000 = 0.8$."
+      ],
+      "answer": "0.8 km"
+    }
+  ]
+}

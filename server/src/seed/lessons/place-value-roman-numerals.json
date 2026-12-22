@@ -1,0 +1,33 @@
+{
+  "title": "Place Value and Roman Numerals",
+  "contentMarkdown": "**Why this matters:** When you read the price of a bus in Lagos as ₦1,500 or see the year 2024 carved in Roman numerals on an old building in Abuja, you are using place value. Knowing what each digit is worth helps you read big numbers, count money and never get cheated at the market.\n\n## Key ideas\n\n- In a number, every digit has a place value. From the right the places are units, tens, hundreds, thousands, ten-thousands, hundred-thousands and millions.\n- The value of a digit is the digit multiplied by its place. In 4,732 the 7 is worth $7 \\times 100 = 700$.\n- Expanded form breaks a number into the value of each digit. For example $5{,}046 = 5000 + 40 + 6$.\n- Roman numerals use letters: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.\n- A smaller letter before a bigger letter is subtracted (IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900). A smaller letter after is added (VI = 6).\n\n## How to do it\n\n1. To find a place value, count the position of the digit from the right. In 25,306 the 5 is the 4th digit from the right, the thousands place, so it is worth 5,000.\n2. To write expanded form, write each non-zero digit with its place value and add them: $3{,}405 = 3000 + 400 + 5$.\n3. To read a big number, group the digits in threes from the right with commas: 2,503,000 is two million, five hundred and three thousand.\n4. To change a Roman numeral to a number, read from the left and add each part. For example XLIV is XL (40) plus IV (4), which is 44.\n5. To change a number to a Roman numeral, split it into thousands, hundreds, tens and units, then write each part. For example $2024 = 2000 + 20 + 4 = $ MM + XX + IV = MMXXIV.\n6. Never write the same letter more than three times in a row. Use 4 = IV, not IIII.\n\n## Common mistakes\n\n- **Saying the value of 7 in 4,732 is 7.** — That is the digit, not its value. The 7 is in the hundreds place, so its value is 700.\n- **Writing 9 as VIIII or 40 as XXXX.** — A letter is not repeated more than three times. Use subtraction: 9 = IX and 40 = XL.\n- **Writing 5 less than 10 as VX.** — V, L and D are never subtracted. Only I, X and C can go before a bigger letter.\n\n## Quick check\n\n1. What is the value of 3 in 53,421? *(Answer: 3,000)*\n2. Write XXIX as a number. *(Answer: 29)*\n3. Write 1,000,000 + 20,000 + 5 in words. *(Answer: one million, twenty thousand and five)*",
+  "workedExamples": [
+    {
+      "problem": "Write the value of the digit 8 in 38,415.",
+      "steps": [
+        "Count from the right: 5 units, 1 tens, 4 hundreds, 8 thousands.",
+        "The 8 is in the thousands place.",
+        "Multiply: $8 \\times 1000 = 8000$."
+      ],
+      "answer": "8,000"
+    },
+    {
+      "problem": "Write 2,603,451 in expanded form.",
+      "steps": [
+        "The digits are 2 millions, 6 hundred-thousands, 0 ten-thousands, 3 thousands, 4 hundreds, 5 tens, 1 unit.",
+        "Leave out the zero place.",
+        "Write each part and add."
+      ],
+      "answer": "2,000,000 + 600,000 + 3,000 + 400 + 50 + 1"
+    },
+    {
+      "problem": "Change MCMXCIV to an ordinary number.",
+      "steps": [
+        "Split it: M, CM, XC, IV.",
+        "M = 1000, CM = 900, XC = 90, IV = 4.",
+        "Add: $1000 + 900 + 90 + 4 = 1994$."
+      ],
+      "answer": "1,994"
+    }
+  ]
+}

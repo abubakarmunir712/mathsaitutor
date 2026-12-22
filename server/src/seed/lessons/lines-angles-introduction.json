@@ -1,0 +1,32 @@
+{
+  "title": "Lines and Angles",
+  "contentMarkdown": "**Why this matters:** The corner of a classroom wall, the open blades of a fan and the hands of a clock all make angles. Carpenters in Aba, tailors in Kano and builders in Lagos use angles and lines every day to get things straight and fitting.\n\n## Key ideas\n\n- A line goes on forever in both directions. A line segment has two ends and a ray has one end. Parallel lines never meet and perpendicular lines meet at a right angle.\n- Angle types: acute (less than $90^\\circ$), right ($90^\\circ$), obtuse (between $90^\\circ$ and $180^\\circ$), straight ($180^\\circ$), reflex (between $180^\\circ$ and $360^\\circ$).\n- Angles on a straight line add up to $180^\\circ$. Angles at a point add up to $360^\\circ$.\n- When two straight lines cross, the angles opposite each other (vertically opposite angles) are equal.\n- Complementary angles add up to $90^\\circ$. Supplementary angles add up to $180^\\circ$.\n\n## How to do it\n\n1. Name the angle type by comparing it with $90^\\circ$ and $180^\\circ$. For example $120^\\circ$ is obtuse.\n2. For angles on a straight line, add the known angles and subtract from $180^\\circ$. If two angles are $50^\\circ$ and $85^\\circ$, the third is $180 - 135 = 45^\\circ$.\n3. For angles at a point, subtract the known angles from $360^\\circ$.\n4. For vertically opposite angles, write the opposite angle with the same size. If one is $65^\\circ$, the opposite one is also $65^\\circ$.\n5. For a complement, subtract the angle from $90^\\circ$. For a supplement, subtract from $180^\\circ$. The complement of $35^\\circ$ is $55^\\circ$ and its supplement is $145^\\circ$.\n6. When letters are used, form an equation. For $2x + 3x = 180$ we get $5x = 180$ and $x = 36$.\n\n## Common mistakes\n\n- **Saying angles on a straight line add up to $360^\\circ$.** — A straight line is half a turn, so they add up to $180^\\circ$. The $360^\\circ$ is for angles around a point.\n- **Mixing up complementary and supplementary.** — Remember: C comes before S, and 90 comes before 180. Complementary is $90^\\circ$ and supplementary is $180^\\circ$.\n- **Thinking vertically opposite angles add to $180^\\circ$.** — They are equal. It is the angles next to each other on a line that add to $180^\\circ$.\n\n## Quick check\n\n1. What is the complement of $50^\\circ$? *(Answer: $40^\\circ$)*\n2. Angles at a point are $100^\\circ$, $120^\\circ$ and $x$. Find $x$. *(Answer: $140^\\circ$)*\n3. What is the supplement of $65^\\circ$? *(Answer: $115^\\circ$)*",
+  "workedExamples": [
+    {
+      "problem": "Find the complement and supplement of $40^\\circ$.",
+      "steps": [
+        "Complement: $90 - 40 = 50$.",
+        "Supplement: $180 - 40 = 140$."
+      ],
+      "answer": "Complement $50^\\circ$, supplement $140^\\circ$"
+    },
+    {
+      "problem": "Angles on a straight line are $x$, $60^\\circ$ and $75^\\circ$. Find $x$.",
+      "steps": [
+        "Angles on a straight line add up to $180^\\circ$.",
+        "$x + 60 + 75 = 180$, so $x + 135 = 180$.",
+        "$x = 180 - 135 = 45$."
+      ],
+      "answer": "$45^\\circ$"
+    },
+    {
+      "problem": "Two straight lines cross. One angle is $(3x + 10)^\\circ$ and the angle opposite it is $70^\\circ$. Find $x$ and the angle next to $70^\\circ$.",
+      "steps": [
+        "Vertically opposite angles are equal: $3x + 10 = 70$.",
+        "$3x = 60$, so $x = 20$.",
+        "The angle next to $70^\\circ$ is on a straight line: $180 - 70 = 110$."
+      ],
+      "answer": "$x = 20$ and the adjacent angle is $110^\\circ$"
+    }
+  ]
+}

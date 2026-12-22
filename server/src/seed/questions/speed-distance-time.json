@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A car covers 120 km in 2 hours. Find its speed in km/h.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Speed = 120/2 = 60 km/h.",
+    "id": "13ab0bd7-92b0-44a1-883b-63ef52146827"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which formula gives distance?",
+    "options": [
+      "Distance = speed × time",
+      "Distance = speed ÷ time",
+      "Distance = time ÷ speed",
+      "Distance = speed + time"
+    ],
+    "correctAnswer": "Distance = speed × time",
+    "explanation": "Since speed = distance/time, distance = speed × time.",
+    "id": "61bf7bc1-2ded-429c-ba4f-9ed74207967d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A bus travels at 50 km/h for 3 hours. How far does it go?",
+    "options": [
+      "53 km",
+      "16.7 km",
+      "150 km",
+      "47 km"
+    ],
+    "correctAnswer": "150 km",
+    "explanation": "Distance = 50 × 3 = 150 km.",
+    "id": "92db2a25-0ca6-4d8f-86a4-01882c3d93fc"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A train travels 200 km at 40 km/h. How many hours does it take?",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Time = 200/40 = 5 hours.",
+    "id": "201dad7b-215d-457b-8727-f9fd03aeeaff"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If distance is measured in metres and time in seconds, speed is measured in:",
+    "options": [
+      "km/h",
+      "m/s",
+      "m/h",
+      "s/m"
+    ],
+    "correctAnswer": "m/s",
+    "explanation": "Metres per second is written m/s.",
+    "id": "8c99d550-ff74-4a2a-8a4d-8b219015d1b6"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A man covers 90 km in 1.5 hours. Find his speed in km/h.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "90 ÷ 1.5 = 60.",
+    "id": "291a3c2c-af48-4776-85ed-9b5c5fece7ff"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "An okada man travels 30 km in 1 hour. What is his speed?",
+    "options": [
+      "1 km/h",
+      "30 km/h",
+      "31 km/h",
+      "3 km/h"
+    ],
+    "correctAnswer": "30 km/h",
+    "explanation": "Speed = 30/1 = 30 km/h.",
+    "id": "f4588458-f7e3-40e7-83a2-1cfa1c62688b"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A boy runs at 15 m/s for 10 seconds. How far does he run in metres?",
+    "options": [],
+    "correctAnswer": "150",
+    "explanation": "Distance = 15 × 10 = 150 m.",
+    "id": "d2cf0f98-d8ef-47b4-9101-43a3e8e4c391"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many seconds are there in one hour?",
+    "options": [
+      "360",
+      "60",
+      "6000",
+      "3600"
+    ],
+    "correctAnswer": "3600",
+    "explanation": "60 × 60 = 3600.",
+    "id": "24d149ce-d2c6-4223-9769-d16f114b2cb9"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Convert 18 km/h to m/s.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "18 × 1000 / 3600 = 5 m/s.",
+    "id": "08382fac-d318-42bf-ad96-ba71a997ef37"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Convert 72 km/h to m/s.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "72 × 5/18 = 20 m/s.",
+    "id": "2f16cde5-bfea-4452-ac11-04685e1899b9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Convert 25 m/s to km/h.",
+    "options": [
+      "90 km/h",
+      "45 km/h",
+      "75 km/h",
+      "100 km/h"
+    ],
+    "correctAnswer": "90 km/h",
+    "explanation": "25 × 18/5 = 90 km/h.",
+    "id": "e7486457-4acf-4230-a5e5-f77eb2157fe1"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A bus travels from Lagos to Ibadan, 130 km, at 65 km/h. How many hours does it take?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "130/65 = 2 hours.",
+    "id": "2f24c83d-e9c9-4339-be87-22096b0c3f40"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "How far does a car travel in 45 minutes at 80 km/h?",
+    "options": [
+      "3,600 km",
+      "80 km",
+      "60 km",
+      "45 km"
+    ],
+    "correctAnswer": "60 km",
+    "explanation": "45 minutes = 0.75 hour. 80 × 0.75 = 60 km.",
+    "id": "6c31c550-5bb0-4411-8b8b-b93ac5081c8b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A car covers 150 km in 2 hours 30 minutes. Find its speed in km/h.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "2 h 30 min = 2.5 h. 150/2.5 = 60.",
+    "id": "09273fd9-d24b-4ddb-8aa9-7bb34ed7406c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A car goes 60 km at 30 km/h and then another 60 km at 60 km/h. Find the average speed.",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "40 km/h",
+      "30 km/h"
+    ],
+    "correctAnswer": "40 km/h",
+    "explanation": "Times: 2 h and 1 h. Total distance 120 km in 3 h gives 40 km/h.",
+    "id": "9f895196-9ac4-47cc-8db4-d60446864c1c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A car travels at 40 km/h for 2 hours then at 60 km/h for 3 hours. Find the average speed in km/h.",
+    "options": [],
+    "correctAnswer": "52",
+    "explanation": "Distance = 80 + 180 = 260 km. Time = 5 h. 260/5 = 52.",
+    "id": "fb0ff1d4-0b5c-4f4a-be2f-ad9dc2e75304"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A boy walks 6 km in 90 minutes. Find his speed.",
+    "options": [
+      "4 km/h",
+      "6 km/h",
+      "3 km/h",
+      "0.07 km/h"
+    ],
+    "correctAnswer": "4 km/h",
+    "explanation": "90 min = 1.5 h. Speed = 6/1.5 = 4 km/h.",
+    "id": "b06c7e8b-40d4-44ae-90da-9aac3e1a75f8"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two towns are 300 km apart. Two buses leave at the same time travelling towards each other at 60 km/h and 40 km/h. After how many hours do they meet?",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Combined speed = 100 km/h. Time = 300/100 = 3 hours.",
+    "id": "aef09934-8188-4b31-9112-f6c07a5aa0a0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A sprinter runs 100 m in 12.5 seconds. Find his speed.",
+    "options": [
+      "12.5 m/s",
+      "7.5 m/s",
+      "10 m/s",
+      "8 m/s"
+    ],
+    "correctAnswer": "8 m/s",
+    "explanation": "Speed = 100/12.5 = 8 m/s.",
+    "id": "935db01b-8e71-4f1f-a3d8-c13c50f2b679"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A train travels at 90 km/h for 20 minutes. How far does it go in km?",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "20 min = 1/3 h. 90 × 1/3 = 30 km.",
+    "id": "c561e37f-88c2-437b-86f8-0e717aaf67d4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A bicycle at 20 km/h and a car at 50 km/h leave the same point in the same direction at the same time. How many km apart are they after 2 hours?",
+    "options": [
+      "140 km",
+      "60 km",
+      "30 km",
+      "70 km"
+    ],
+    "correctAnswer": "60 km",
+    "explanation": "Gap grows at 50 - 20 = 30 km/h. After 2 hours: 60 km.",
+    "id": "ed3f9d2a-b01a-47c6-96fd-e78b16c1e373"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Bus A leaves a station at 50 km/h. One hour later bus B leaves the same station in the same direction at 70 km/h. How many hours after B leaves does it catch up with A?",
+    "options": [],
+    "correctAnswer": "2.5",
+    "explanation": "A leads by 50 km. B gains 70 - 50 = 20 km each hour. Time = 50/20 = 2.5 hours.",
+    "id": "99478a80-1f17-4642-a7ba-e0969525ea43"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A van goes to a town at 60 km/h and returns along the same road at 40 km/h. Find the average speed for the whole trip in km/h.",
+    "options": [],
+    "correctAnswer": "48",
+    "explanation": "Take 120 km each way: times 2 h and 3 h. Total 240 km in 5 h gives 48 km/h.",
+    "id": "2d05239d-e234-408c-8b4e-8f90053a1670"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A train 200 m long passes a pole at 20 m/s. How many seconds does it take to pass the pole?",
+    "options": [
+      "20",
+      "10",
+      "4,000",
+      "0.1"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Time = 200/20 = 10 seconds.",
+    "id": "7271d2ce-16e8-44b2-ad87-c6a2a032399e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Kano and Katsina are 240 km apart. Two cars leave at the same time towards each other from the two towns at 50 km/h and 70 km/h. How far from Kano, in km, is the car that left Kano when they meet?",
+    "options": [],
+    "correctAnswer": "100",
+    "explanation": "Combined speed = 120 km/h so they meet after 2 h. The Kano car travels 50 × 2 = 100 km.",
+    "id": "0dff3b88-6e4a-4a2e-aa03-d7f539930b17"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A car travels 3 hours at 60 km/h and 2 hours at $x$ km/h. The average speed for the 5 hours is 72 km/h. Find $x$.",
+    "options": [
+      "84",
+      "80",
+      "100",
+      "90"
+    ],
+    "correctAnswer": "90",
+    "explanation": "Total distance = 72 × 5 = 360. 180 + 2x = 360, so x = 90.",
+    "id": "0e6e102f-cfbc-4feb-aafb-15261c2d474c"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A train moves at 54 km/h. How many seconds does it take to cover 300 m?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "54 km/h = 15 m/s. Time = 300/15 = 20 s.",
+    "id": "0b07cdc1-de1e-4a45-be38-d0634731d8da"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Ade drives 120 km at 80 km/h. How much longer would the trip take at 60 km/h?",
+    "options": [
+      "30 minutes",
+      "20 minutes",
+      "45 minutes",
+      "15 minutes"
+    ],
+    "correctAnswer": "30 minutes",
+    "explanation": "At 80 km/h: 1.5 h. At 60 km/h: 2 h. Difference = 0.5 h = 30 minutes.",
+    "id": "7f18d626-5575-4c2a-a2ef-a62951354a54"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A driver spends 2 hours at 90 km/h. The whole journey takes 6 hours and the average speed is 70 km/h. Find his speed in km/h for the remaining 4 hours.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Total distance = 70 × 6 = 420 km. First part = 180 km. Remaining 240 km in 4 h gives 60 km/h.",
+    "id": "78c61f79-b04f-4d79-b952-5d87dfdf189d"
+  }
+]

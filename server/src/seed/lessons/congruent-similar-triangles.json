@@ -1,0 +1,32 @@
+{
+  "title": "Congruent and Similar Triangles",
+  "contentMarkdown": "**Why this matters:** When a printer in Abuja enlarges a photograph, or an architect draws a house plan to a smaller scale, the shapes stay the same while the sizes change. That is similarity. Tiles cut from one mould, all identical, show congruence.\n\n## Key ideas\n\n- **Congruent** triangles have exactly the same shape and size, so corresponding sides and angles are equal.\n- Two triangles are congruent if they satisfy one of the conditions: SSS (three sides), SAS (two sides and the angle between them), ASA (two angles and a side) or RHS (right angle, hypotenuse and one side).\n- **Similar** triangles have the same shape but not always the same size. Their angles are equal and their corresponding sides are in the same ratio.\n- The **scale factor** is a side of the new triangle divided by the matching side of the original triangle.\n- If lengths are multiplied by the scale factor $k$, then areas are multiplied by $k^{2}$.\n- Equal angles alone (AAA) prove similarity, but they do not prove congruence.\n\n## How to do it\n\n1. Match the corresponding sides: the shortest with the shortest, the longest with the longest.\n2. Find the scale factor from a pair of sides where both lengths are known: for 4 cm and 10 cm, $k=10\\div 4=2.5$.\n3. To find an unknown side in the larger triangle, multiply the matching side by $k$: $6\\times 2.5=15$.\n4. To find an unknown side in the smaller triangle, divide by $k$.\n5. For areas, square the scale factor first: if $k=3$ then area is multiplied by 9.\n6. For shadow and pole problems, treat the pole and shadow as one triangle and the building and its shadow as a similar triangle.\n7. To test congruence, check that one of SSS, SAS, ASA or RHS is satisfied.\n\n## Common mistakes\n\n- **Multiplying the area by the scale factor instead of its square.** — If lengths double, areas become four times bigger, so use $k^{2}$.\n- **Matching sides in the wrong order.** — Always pair the sides that sit opposite equal angles, short with short and long with long.\n- **Thinking three equal angles make triangles congruent.** — They only make them similar. A big and a small triangle can have the same angles.\n\n## Quick check\n\n1. Two similar triangles have scale factor 4. A side of the small one is 3 cm. Find the matching side of the big one. *(Answer: 12 cm)*\n2. Which congruence condition uses two angles and a side? *(Answer: ASA)*\n3. Lengths are tripled. By what number is the area multiplied? *(Answer: 9)*",
+  "workedExamples": [
+    {
+      "problem": "Triangles ABC and PQR are similar. AB = 4 cm, BC = 6 cm and PQ = 10 cm. Find QR.",
+      "steps": [
+        "Scale factor $=\\frac{PQ}{AB}=\\frac{10}{4}=2.5$.",
+        "$QR=BC\\times 2.5$.",
+        "$QR=6\\times 2.5=15$."
+      ],
+      "answer": "15 cm"
+    },
+    {
+      "problem": "A 2 m stick casts a shadow of 3 m. A tree casts a shadow of 15 m at the same time. Find the height of the tree.",
+      "steps": [
+        "The stick and tree triangles are similar.",
+        "$\\frac{h}{15}=\\frac{2}{3}$.",
+        "$h=15\\times\\frac{2}{3}=10$."
+      ],
+      "answer": "10 m"
+    },
+    {
+      "problem": "Two similar triangles have scale factor 3. The smaller has area 8 cm$^{2}$ and perimeter 12 cm. Find the area and perimeter of the larger.",
+      "steps": [
+        "Area is multiplied by $3^{2}=9$, giving $8\\times 9=72$.",
+        "Perimeter is multiplied by 3, giving $12\\times 3=36$."
+      ],
+      "answer": "Area 72 cm$^{2}$, perimeter 36 cm"
+    }
+  ]
+}

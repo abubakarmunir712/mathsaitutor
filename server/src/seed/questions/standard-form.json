@@ -1,0 +1,370 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 4500 in standard form.",
+    "options": [
+      "$45 \\times 10^{2}$",
+      "$4.5 \\times 10^{3}$",
+      "$4.5 \\times 10^{4}$",
+      "$0.45 \\times 10^{4}$"
+    ],
+    "correctAnswer": "$4.5 \\times 10^{3}$",
+    "explanation": "Place the point after 4: 4.5. It moved 3 places, so $4500 = 4.5 \\times 10^{3}$.",
+    "id": "c04a8aed-0a46-41a4-9bb9-0a0dcdc6421f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 0.0003 in standard form.",
+    "options": [
+      "$3 \\times 10^{-3}$",
+      "$3 \\times 10^{4}$",
+      "$0.3 \\times 10^{-3}$",
+      "$3 \\times 10^{-4}$"
+    ],
+    "correctAnswer": "$3 \\times 10^{-4}$",
+    "explanation": "The point moves 4 places right to get 3, so $0.0003 = 3 \\times 10^{-4}$.",
+    "id": "d9e8cb9b-f036-4acc-812c-2239f171ba04"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write $6.2 \\times 10^{4}$ as an ordinary number.",
+    "options": [],
+    "correctAnswer": "62000",
+    "explanation": "Move the point 4 places to the right: 62000.",
+    "id": "e5a5e9db-040d-4f13-899a-9623a2e2a0a2"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write $7 \\times 10^{-2}$ as a decimal.",
+    "options": [],
+    "correctAnswer": "0.07",
+    "explanation": "Move the point 2 places to the left: 0.07.",
+    "id": "fa6b5d76-e10e-4d30-b857-51e30f64f7af"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 52000 in standard form.",
+    "options": [
+      "$5.2 \\times 10^{3}$",
+      "$5.2 \\times 10^{5}$",
+      "$5.2 \\times 10^{4}$",
+      "$52 \\times 10^{3}$"
+    ],
+    "correctAnswer": "$5.2 \\times 10^{4}$",
+    "explanation": "The point moves 4 places: $5.2 \\times 10^{4}$.",
+    "id": "f6630779-4ad3-437e-87bb-e7010c94ce3f"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Written in standard form, $800000 = 8 \\times 10^{n}$. Find $n$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "800000 has 5 zeros after the 8, so the point moves 5 places and $n = 5$.",
+    "id": "6d75b0e8-3b8d-45cf-9a2b-ea97bb8d3bb9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these is written in standard form?",
+    "options": [
+      "$35 \\times 10^{1}$",
+      "$0.35 \\times 10^{3}$",
+      "$350 \\times 10^{0}$",
+      "$3.5 \\times 10^{2}$"
+    ],
+    "correctAnswer": "$3.5 \\times 10^{2}$",
+    "explanation": "Only $3.5 \\times 10^{2}$ has $A$ between 1 and 10.",
+    "id": "afb38b8a-b332-4a85-80b6-30aaf7f18779"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write $3.4 \\times 10^{2}$ as an ordinary number.",
+    "options": [],
+    "correctAnswer": "340",
+    "explanation": "Move the point 2 places right: 340.",
+    "id": "4cb59278-922c-4e19-b1ba-2ed7d8dc768a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 0.0072 in standard form.",
+    "options": [
+      "$7.2 \\times 10^{3}$",
+      "$7.2 \\times 10^{-3}$",
+      "$72 \\times 10^{-4}$",
+      "$7.2 \\times 10^{-2}$"
+    ],
+    "correctAnswer": "$7.2 \\times 10^{-3}$",
+    "explanation": "The point moves 3 places right: $7.2 \\times 10^{-3}$.",
+    "id": "87c64aec-a22c-440d-9ea0-1c3fca2065ea"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write $2.5 \\times 10^{-3}$ as a decimal.",
+    "options": [],
+    "correctAnswer": "0.0025",
+    "explanation": "Move the point 3 places left: 0.0025.",
+    "id": "7d7895fe-bafc-4fb0-97e6-48e510ff6af6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(2 \\times 10^{3}) \\times (3 \\times 10^{4})$ in standard form.",
+    "options": [
+      "$6 \\times 10^{12}$",
+      "$5 \\times 10^{7}$",
+      "$6 \\times 10^{7}$",
+      "$6 \\times 10^{1}$"
+    ],
+    "correctAnswer": "$6 \\times 10^{7}$",
+    "explanation": "$2 \\times 3 = 6$ and $3 + 4 = 7$, so $6 \\times 10^{7}$.",
+    "id": "4c4f8d75-1e02-485f-8d60-58c232b031a4"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "$(4 \\times 10^{5}) \\times (2 \\times 10^{3}) = 8 \\times 10^{n}$. Find $n$.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Add the powers: $5 + 3 = 8$.",
+    "id": "4c6f80b8-015b-49b7-9113-46e7b139c12d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(8 \\times 10^{6}) \\div (2 \\times 10^{2})$ in standard form.",
+    "options": [
+      "$4 \\times 10^{3}$",
+      "$4 \\times 10^{4}$",
+      "$4 \\times 10^{8}$",
+      "$6 \\times 10^{4}$"
+    ],
+    "correctAnswer": "$4 \\times 10^{4}$",
+    "explanation": "$8 \\div 2 = 4$ and $6 - 2 = 4$, so $4 \\times 10^{4}$.",
+    "id": "f4941bcf-f857-4308-bb5d-ec3ec8119016"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Written in standard form, $0.00056 = 5.6 \\times 10^{n}$. Find $n$.",
+    "options": [],
+    "correctAnswer": "-4",
+    "explanation": "The point moves 4 places to the right, so $n = -4$.",
+    "id": "8ad6390f-da3a-4caf-99a9-7307b0aff273"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Nigeria's population is about 220,000,000. Write this in standard form.",
+    "options": [
+      "$2.2 \\times 10^{7}$",
+      "$2.2 \\times 10^{9}$",
+      "$22 \\times 10^{7}$",
+      "$2.2 \\times 10^{8}$"
+    ],
+    "correctAnswer": "$2.2 \\times 10^{8}$",
+    "explanation": "The point moves 8 places to the left: $2.2 \\times 10^{8}$.",
+    "id": "744839f5-b650-4305-84fe-d150e31804e0"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Light travels about 300000 km in one second. Written in standard form this is $3 \\times 10^{n}$. Find $n$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "300000 has 5 zeros after the 3, so $n = 5$.",
+    "id": "653076e2-5528-4291-a335-ca6783bb4250"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(3 \\times 10^{4}) \\times (5 \\times 10^{2})$ in standard form.",
+    "options": [
+      "$1.5 \\times 10^{6}$",
+      "$1.5 \\times 10^{7}$",
+      "$1.5 \\times 10^{8}$",
+      "$8 \\times 10^{6}$"
+    ],
+    "correctAnswer": "$1.5 \\times 10^{7}$",
+    "explanation": "$3 \\times 5 = 15$ and $4 + 2 = 6$, giving $15 \\times 10^{6} = 1.5 \\times 10^{7}$.",
+    "id": "0f72241f-7396-40c2-88ad-4f789a9a9413"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write $6.3 \\times 10^{-3}$ as a decimal.",
+    "options": [],
+    "correctAnswer": "0.0063",
+    "explanation": "Move the point 3 places left: 0.0063.",
+    "id": "1ed931a7-a51b-4039-9af3-c7083e065092"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A farmer in Kano sold yams for $\\text{₦}4.2 \\times 10^{5}$. Write the amount in naira as an ordinary number.",
+    "options": [],
+    "correctAnswer": "420000",
+    "explanation": "Move the point 5 places right: 420000.",
+    "id": "e89ef9b6-87f8-47d5-ba3d-5562ccd1a159"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Write 0.000085 in standard form.",
+    "options": [
+      "$8.5 \\times 10^{-4}$",
+      "$8.5 \\times 10^{5}$",
+      "$8.5 \\times 10^{-6}$",
+      "$8.5 \\times 10^{-5}$"
+    ],
+    "correctAnswer": "$8.5 \\times 10^{-5}$",
+    "explanation": "The point moves 5 places right: $8.5 \\times 10^{-5}$.",
+    "id": "837e9d5b-b631-4d8f-87ad-22107e10de3e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Calculate $(1.5 \\times 10^{4}) + (2.5 \\times 10^{4})$ and give the answer as an ordinary number.",
+    "options": [],
+    "correctAnswer": "40000",
+    "explanation": "$1.5 + 2.5 = 4$, so the sum is $4 \\times 10^{4} = 40000$.",
+    "id": "06656c0e-40cd-4095-bd33-5d07883e3d42"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(9 \\times 10^{8}) \\div (3 \\times 10^{5})$ in standard form.",
+    "options": [
+      "$3 \\times 10^{13}$",
+      "$3 \\times 10^{4}$",
+      "$6 \\times 10^{3}$",
+      "$3 \\times 10^{3}$"
+    ],
+    "correctAnswer": "$3 \\times 10^{3}$",
+    "explanation": "$9 \\div 3 = 3$ and $8 - 5 = 3$, so $3 \\times 10^{3}$.",
+    "id": "3e48d748-eb38-47e2-a235-cb9f4f878c86"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Calculate $(6 \\times 10^{-3}) \\times (2 \\times 10^{-2})$ in standard form.",
+    "options": [
+      "$1.2 \\times 10^{-5}$",
+      "$1.2 \\times 10^{-4}$",
+      "$1.2 \\times 10^{-6}$",
+      "$1.2 \\times 10^{-1}$"
+    ],
+    "correctAnswer": "$1.2 \\times 10^{-4}$",
+    "explanation": "$6 \\times 2 = 12$ and $-3 + (-2) = -5$, giving $12 \\times 10^{-5} = 1.2 \\times 10^{-4}$.",
+    "id": "349b2639-36b3-4c72-be2c-e3b90874747c"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "$(2.5 \\times 10^{4}) \\times (4 \\times 10^{3}) = 1 \\times 10^{n}$ in standard form. Find $n$.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "$2.5 \\times 4 = 10$ and $4 + 3 = 7$, so $10 \\times 10^{7} = 1 \\times 10^{8}$. Hence $n = 8$.",
+    "id": "863bc732-1a8c-4e5d-a52a-8896526c1ec0"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Calculate $(4 \\times 10^{-3}) \\div (8 \\times 10^{-5})$ in standard form.",
+    "options": [
+      "$5 \\times 10^{-2}$",
+      "$5 \\times 10^{2}$",
+      "$5 \\times 10^{1}$",
+      "$5 \\times 10^{-8}$"
+    ],
+    "correctAnswer": "$5 \\times 10^{1}$",
+    "explanation": "$4 \\div 8 = 0.5$ and $-3 - (-5) = 2$, so $0.5 \\times 10^{2} = 5 \\times 10^{1}$.",
+    "id": "2b359ebe-0f04-473e-9e0f-e8462b82fb36"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "$(2 \\times 10^{3})^{3} = 8 \\times 10^{n}$. Find $n$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "$(2 \\times 10^{3})^{3} = 2^{3} \\times 10^{9} = 8 \\times 10^{9}$.",
+    "id": "9d5b5865-1168-4017-8a75-ade99ef2bd75"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Write $0.5 \\times 10^{-3}$ in standard form.",
+    "options": [
+      "$5 \\times 10^{-3}$",
+      "$5 \\times 10^{-2}$",
+      "$5 \\times 10^{-4}$",
+      "$5 \\times 10^{4}$"
+    ],
+    "correctAnswer": "$5 \\times 10^{-4}$",
+    "explanation": "$0.5 = 5 \\times 10^{-1}$, so $0.5 \\times 10^{-3} = 5 \\times 10^{-4}$.",
+    "id": "a961408f-e837-49e1-a39f-c39ef3b5ce5b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The distance from Lagos to Kano is about $1.2 \\times 10^{3}$ km. Convert this to metres (1 km = 1000 m) and write it as an ordinary number.",
+    "options": [],
+    "correctAnswer": "1200000",
+    "explanation": "$1200 \\times 1000 = 1200000$ m.",
+    "id": "c4e87403-68e1-4d24-bc17-a1506ea08dcf"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "One grain of sand has mass $3 \\times 10^{-4}$ g. Find the mass of 5000 grains in standard form (in grams).",
+    "options": [
+      "$1.5 \\times 10^{-1}$",
+      "$1.5 \\times 10^{1}$",
+      "$1.5 \\times 10^{0}$",
+      "$1.5 \\times 10^{-7}$"
+    ],
+    "correctAnswer": "$1.5 \\times 10^{0}$",
+    "explanation": "$5000 = 5 \\times 10^{3}$. Then $3 \\times 5 = 15$ and $-4 + 3 = -1$, giving $15 \\times 10^{-1} = 1.5 \\times 10^{0}$ g.",
+    "id": "0cc42767-6f53-43f7-b474-13d70c613e42"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Calculate $(6 \\times 10^{5}) \\div (3 \\times 10^{-2})$ and write it as $2 \\times 10^{n}$. Find $n$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$6 \\div 3 = 2$ and $5 - (-2) = 7$, so $n = 7$.",
+    "id": "4d8f422a-9c05-4e65-8ebf-aa021d75051a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which of these numbers is the smallest?",
+    "options": [
+      "$4 \\times 10^{-3}$",
+      "$5 \\times 10^{-4}$",
+      "$9 \\times 10^{-5}$",
+      "$1 \\times 10^{-2}$"
+    ],
+    "correctAnswer": "$9 \\times 10^{-5}$",
+    "explanation": "The values are 0.004, 0.0005, 0.00009 and 0.01. The smallest is 0.00009 $= 9 \\times 10^{-5}$.",
+    "id": "6548062c-bd9e-4dda-900d-e038d8170d98"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Calculate $(7.2 \\times 10^{-6}) \\times (5 \\times 10^{4})$ and give the answer as a decimal.",
+    "options": [],
+    "correctAnswer": "0.36",
+    "explanation": "$7.2 \\times 5 = 36$ and $-6 + 4 = -2$, so $36 \\times 10^{-2} = 0.36$.",
+    "id": "fdb56eb5-67f3-46c2-b609-72888246c5cb"
+  }
+]

@@ -1,0 +1,351 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The distance across a circle passing through its centre is called the",
+    "options": [
+      "diameter",
+      "radius",
+      "chord",
+      "arc"
+    ],
+    "correctAnswer": "diameter",
+    "explanation": "A line across a circle through the centre is the diameter, twice the radius.",
+    "id": "7c597b57-acff-4575-9db8-628c99f2b6c5"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The diameter of a circle is 14 cm. Its radius is",
+    "options": [
+      "28 cm",
+      "7 cm",
+      "14 cm",
+      "3.5 cm"
+    ],
+    "correctAnswer": "7 cm",
+    "explanation": "Radius $=14\\div 2=7$ cm.",
+    "id": "e335e2c2-3f52-402f-85f9-27724392b3db"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the circumference of a circle of radius 7 cm. Use $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "22 cm",
+      "154 cm",
+      "44 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "explanation": "$C=2\\pi r=2\\times\\frac{22}{7}\\times 7=44$ cm.",
+    "id": "6872c086-67a6-4649-a444-c49596591417"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the area of a circle of radius 7 cm. Use $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "44 cm$^{{2}}$",
+      "308 cm$^{{2}}$",
+      "22 cm$^{{2}}$",
+      "154 cm$^{{2}}$"
+    ],
+    "correctAnswer": "154 cm$^{{2}}$",
+    "explanation": "$A=\\pi r^{2}=\\frac{22}{7}\\times 49=154$.",
+    "id": "8552f6aa-eaaf-46ba-b746-c8a679ab3c5b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A part of the circumference of a circle is called",
+    "options": [
+      "an arc",
+      "a radius",
+      "a diameter",
+      "a tangent"
+    ],
+    "correctAnswer": "an arc",
+    "explanation": "An arc is a portion of the circumference.",
+    "id": "a6b9c103-3c7f-40ae-88ff-8249bdc55a13"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the circumference of a circle of diameter 10 cm. Use $\\pi=3.14$. Give your answer in cm.",
+    "options": [],
+    "correctAnswer": "31.4",
+    "explanation": "$C=\\pi d=3.14\\times 10=31.4$ cm.",
+    "id": "04cb70ef-a2cc-40ed-8481-2bd218cf4305"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The formula for the area of a circle of radius $r$ is",
+    "options": [
+      "$2\\pi r$",
+      "$\\pi r^{2}$",
+      "$\\pi r$",
+      "$2\\pi r^{2}$"
+    ],
+    "correctAnswer": "$\\pi r^{2}$",
+    "explanation": "Area $=\\pi r^{2}$; $2\\pi r$ is the circumference.",
+    "id": "0a7605f9-9507-4caa-b02d-13adcbc2eb5a"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the area of a circle of radius 10 cm. Use $\\pi=3.14$. Give your answer in cm$^{2}$.",
+    "options": [],
+    "correctAnswer": "314",
+    "explanation": "$A=3.14\\times 100=314$.",
+    "id": "9dec02d5-022a-43fb-9432-bee5e56f2815"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The line from the centre of a circle to its circumference is the",
+    "options": [
+      "diameter",
+      "sector",
+      "radius",
+      "arc"
+    ],
+    "correctAnswer": "radius",
+    "explanation": "The radius joins the centre to any point on the circle.",
+    "id": "9d4e0f4e-a592-4eda-bcc1-bfa1296029e4"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the circumference of a circle of radius 3.5 cm. Use $\\pi=\\frac{22}{7}$. Give your answer in cm.",
+    "options": [],
+    "correctAnswer": "22",
+    "explanation": "$C=2\\times\\frac{22}{7}\\times 3.5=22$ cm.",
+    "id": "24428fd4-7f07-4c4c-a6a5-ad2192ca88e4"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The circumference of a circle is 88 cm. Use $\\pi=\\frac{22}{7}$. Find the radius in cm.",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "$2\\times\\frac{22}{7}\\times r=88$, so $r=88\\times\\frac{7}{44}=14$.",
+    "id": "2b57ea81-369c-4032-83ed-91a8a30aa6e5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The area of a circle is 1386 cm$^{2}$. Use $\\pi=\\frac{22}{7}$. Find the radius in cm.",
+    "options": [],
+    "correctAnswer": "21",
+    "explanation": "$\\frac{22}{7}r^{2}=1386$, so $r^{2}=1386\\times\\frac{7}{22}=441$ and $r=21$.",
+    "id": "84b19fd5-7578-4ecf-ac95-f83426cae480"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A bicycle wheel has a diameter of 70 cm. Use $\\pi=\\frac{22}{7}$. How far does it travel in one complete turn?",
+    "options": [
+      "110 cm",
+      "440 cm",
+      "3850 cm",
+      "220 cm"
+    ],
+    "correctAnswer": "220 cm",
+    "explanation": "Distance $=\\pi d=\\frac{22}{7}\\times 70=220$ cm.",
+    "id": "53a7a3a6-a592-447f-be29-717f9d19a267"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A sector of a circle has radius 14 cm and angle 90 degrees. Use $\\pi=\\frac{22}{7}$. Find the arc length in cm.",
+    "options": [],
+    "correctAnswer": "22",
+    "explanation": "Arc $=\\frac{90}{360}\\times 2\\times\\frac{22}{7}\\times 14=\\frac{1}{4}\\times 88=22$.",
+    "id": "11fa2a34-e8a3-4ef7-b0ef-96a6b549cdfe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A sector has radius 21 cm and angle 60 degrees. Use $\\pi=\\frac{22}{7}$. Its arc length is",
+    "options": [
+      "22 cm",
+      "132 cm",
+      "66 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "22 cm",
+    "explanation": "Circumference $=2\\times\\frac{22}{7}\\times 21=132$. Arc $=\\frac{60}{360}\\times 132=22$ cm.",
+    "id": "454242e9-816f-400f-a8b1-1b53420a4a7c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A sector has radius 14 cm and angle 90 degrees. Use $\\pi=\\frac{22}{7}$. Find its area in cm$^{2}$.",
+    "options": [],
+    "correctAnswer": "154",
+    "explanation": "Full area $=\\frac{22}{7}\\times 196=616$. Sector $=\\frac{1}{4}\\times 616=154$.",
+    "id": "d21565a7-2804-40db-9645-005e6277d2d2"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A wheel has radius 35 cm. How many complete turns does it make in travelling 1.1 km? Use $\\pi=\\frac{22}{7}$.",
+    "options": [],
+    "correctAnswer": "500",
+    "explanation": "$C=2\\times\\frac{22}{7}\\times 35=220$ cm. $1.1\\text{ km}=110000$ cm and $110000\\div 220=500$.",
+    "id": "1ef3ec89-3df0-450d-800c-f320c0dab7cd"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A circular table has diameter 2 m. Use $\\pi=3.14$. Its area is",
+    "options": [
+      "6.28 m$^{2}$",
+      "3.14 m$^{2}$",
+      "12.56 m$^{2}$",
+      "9.42 m$^{2}$"
+    ],
+    "correctAnswer": "3.14 m$^{2}$",
+    "explanation": "Radius $=1$ m, so $A=3.14\\times 1^{2}=3.14$ m$^{2}$. 6.28 is the circumference.",
+    "id": "dcf26bed-6399-494d-ad5b-4b83b6d7735f"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A circular garden has radius 20 m. It is fenced all round at ₦200 per metre. Use $\\pi=3.14$. Find the total cost of the fencing in ₦.",
+    "options": [],
+    "correctAnswer": "25120",
+    "explanation": "$C=2\\times 3.14\\times 20=125.6$ m. Cost $=125.6\\times 200=25120$.",
+    "id": "0d76e588-2085-4fda-b4ee-545d578a5e9c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The circumference of a circle is 44 cm. Use $\\pi=\\frac{22}{7}$. Its diameter is",
+    "options": [
+      "7 cm",
+      "28 cm",
+      "14 cm",
+      "22 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "$\\pi d=44$, so $d=44\\times\\frac{7}{22}=14$ cm.",
+    "id": "b3f2ab0a-dc8b-4a79-8270-893e6c6a0ae7"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A semicircle has diameter 14 cm. Use $\\pi=\\frac{22}{7}$. Find its perimeter (curved part and the straight edge) in cm.",
+    "options": [],
+    "correctAnswer": "36",
+    "explanation": "Curved part $=\\frac{1}{2}\\times\\frac{22}{7}\\times 14=22$. Perimeter $=22+14=36$ cm.",
+    "id": "c4467a24-a47a-43a8-b9d6-8598c63c6ee9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The radius of a circle is doubled. The area of the circle becomes",
+    "options": [
+      "2 times as large",
+      "6 times as large",
+      "8 times as large",
+      "4 times as large"
+    ],
+    "correctAnswer": "4 times as large",
+    "explanation": "Area $=\\pi r^{2}$, so doubling $r$ multiplies the area by $2^{2}=4$.",
+    "id": "727c3b95-cb9a-478e-9a0e-4ddaac31a92d"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A circular track has an outer radius of 14 m and an inner radius of 7 m. Use $\\pi=\\frac{22}{7}$. Find the area between the two circles in m$^{2}$.",
+    "options": [],
+    "correctAnswer": "462",
+    "explanation": "$\\frac{22}{7}(14^{2}-7^{2})=\\frac{22}{7}\\times 147=462$.",
+    "id": "2e8aa118-ba55-4992-90fb-2642a35b2ab7"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An arc of a circle of radius 7 cm has length 11 cm. Use $\\pi=\\frac{22}{7}$. Find the angle of the sector in degrees.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "Circumference $=44$ cm. $\\frac{\\theta}{360}\\times 44=11$, so $\\theta=90$.",
+    "id": "bfa46fb3-8037-462f-9a0e-52400cf2fa68"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A sector of a circle of radius 7 cm has an area of 77 cm$^{2}$. Use $\\pi=\\frac{22}{7}$. Find the angle of the sector in degrees.",
+    "options": [],
+    "correctAnswer": "180",
+    "explanation": "Full area $=154$. $\\frac{\\theta}{360}\\times 154=77$, so $\\theta=180$.",
+    "id": "3a2f67e3-d7aa-494e-8b14-4d87fa0836c1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A sector has radius 14 cm and angle 90 degrees. Use $\\pi=\\frac{22}{7}$. The perimeter of the sector, including both radii, is",
+    "options": [
+      "50 cm",
+      "22 cm",
+      "36 cm",
+      "72 cm"
+    ],
+    "correctAnswer": "50 cm",
+    "explanation": "Arc $=22$ cm. Perimeter $=22+14+14=50$ cm.",
+    "id": "49c5da4c-4883-4add-8a01-0b126c873814"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A circle of radius 7 cm is cut out from a square card of side 14 cm. Use $\\pi=\\frac{22}{7}$. Find the area of card left in cm$^{2}$.",
+    "options": [],
+    "correctAnswer": "42",
+    "explanation": "Square $=196$. Circle $=\\frac{22}{7}\\times 49=154$. Left $=196-154=42$.",
+    "id": "d82bad8b-2c75-4e49-b4e0-5ae1798539b0"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A circular pond has radius 7 m. A path 3.5 m wide goes all around it. Use $\\pi=\\frac{22}{7}$. Find the area of the path in m$^{2}$.",
+    "options": [],
+    "correctAnswer": "192.5",
+    "explanation": "Outer radius $=10.5$ m. Path $=\\frac{22}{7}(10.5^{2}-7^{2})=\\frac{22}{7}\\times 61.25=192.5$.",
+    "id": "9e962182-b244-419b-aed9-1c8b42d2f18b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A wheel of radius 21 cm covers a distance of 66 m. Use $\\pi=\\frac{22}{7}$. How many complete turns does it make?",
+    "options": [],
+    "correctAnswer": "50",
+    "explanation": "$C=2\\times\\frac{22}{7}\\times 21=132$ cm. $66\\text{ m}=6600$ cm and $6600\\div 132=50$.",
+    "id": "4a33706f-f355-4df1-a285-7166b1f3e384"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The radius of a circle increases from 7 cm to 14 cm. Use $\\pi=\\frac{22}{7}$. The circumference increases by",
+    "options": [
+      "88 cm",
+      "44 cm",
+      "22 cm",
+      "7 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "explanation": "Old $C=44$ cm, new $C=88$ cm. Increase $=88-44=44$ cm.",
+    "id": "97ea0753-581f-4c57-92e5-c4016b7f305b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the area of a semicircle of diameter 28 cm. Use $\\pi=\\frac{22}{7}$. Give your answer in cm$^{2}$.",
+    "options": [],
+    "correctAnswer": "308",
+    "explanation": "Radius 14. Full area $=\\frac{22}{7}\\times 196=616$. Half $=308$.",
+    "id": "51fdfe46-a0ce-4a0a-96da-7adf3d738abd"
+  }
+]

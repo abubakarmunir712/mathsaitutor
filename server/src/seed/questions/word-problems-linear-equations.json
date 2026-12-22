@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A number added to 7 gives 19. What is the number?",
+    "options": [
+      "26",
+      "7",
+      "19",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "x + 7 = 19, so x = 19 - 7 = 12.",
+    "id": "83d97e7b-953b-4682-844f-e0d91f76e606"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Twice a number is 18. Find the number.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "2x = 18, so x = 9.",
+    "id": "386979dc-6795-4cb5-80cc-c99600a34358"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which equation represents \"5 more than 3 times n is 20\"?",
+    "options": [
+      "$5n + 3 = 20$",
+      "$3n + 5 = 20$",
+      "$3(n + 5) = 20$",
+      "$3n - 5 = 20$"
+    ],
+    "correctAnswer": "$3n + 5 = 20$",
+    "explanation": "3 times n is 3n; 5 more gives 3n + 5; this equals 20.",
+    "id": "8fa170bf-cf3b-49d0-a50f-5e987f6f1241"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Solve $3n + 5 = 20$ for $n$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "3n = 15, so n = 5.",
+    "id": "b6b4fdfc-1e6d-41d7-bb25-4fb7b2fbed4c"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A number minus 8 equals 15. Find the number.",
+    "options": [],
+    "correctAnswer": "23",
+    "explanation": "x - 8 = 15, so x = 23.",
+    "id": "b0a6e108-9a96-4ada-9ca1-48f33ee7cb1b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Tolu is 4 years older than Ade. If Ade is $x$ years old, how old is Tolu?",
+    "options": [
+      "$x - 4$",
+      "$x + 4$",
+      "$4x$",
+      "$x \\div 4$"
+    ],
+    "correctAnswer": "$x + 4$",
+    "explanation": "Older by 4 means add 4: x + 4.",
+    "id": "a9fa972d-2400-425d-8a4a-480d290defa7"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The sum of two consecutive numbers is 25. Find the smaller number.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "x + (x + 1) = 25, so 2x = 24 and x = 12.",
+    "id": "e4dd508c-32b5-407f-abf0-80445f712074"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The perimeter of a rectangle with length $l$ and width $w$ is:",
+    "options": [
+      "$l + w$",
+      "$lw$",
+      "$2lw$",
+      "$2(l + w)$"
+    ],
+    "correctAnswer": "$2(l + w)$",
+    "explanation": "A rectangle has two lengths and two widths, so the perimeter is 2(l + w).",
+    "id": "23061da7-7e06-4297-9616-72ff06e52b90"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Half of a number is 14. What is the number?",
+    "options": [
+      "28",
+      "7",
+      "14",
+      "16"
+    ],
+    "correctAnswer": "28",
+    "explanation": "x/2 = 14, so x = 28.",
+    "id": "66b3c3b5-6a28-400a-9df0-6528eff71783"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A number is multiplied by 3 and then 4 is subtracted to give 11. Find the number.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "3x - 4 = 11, so 3x = 15 and x = 5.",
+    "id": "d155fe09-781d-438e-b97d-2c34cfd52185"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Ade is 3 times as old as his brother. The sum of their ages is 24. How old is the brother?",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "x + 3x = 24, so 4x = 24 and x = 6.",
+    "id": "e25505f3-0e51-4e22-b57d-51582ff49375"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The sum of three consecutive numbers is 51. What is the largest?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "correctAnswer": "18",
+    "explanation": "3x + 3 = 51, x = 16. The numbers are 16, 17, 18; the largest is 18.",
+    "id": "0e5ba8ea-c0b6-4cb4-b697-601c3f1a2fa7"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The sum of two consecutive even numbers is 46. Find the smaller number.",
+    "options": [],
+    "correctAnswer": "22",
+    "explanation": "x + (x + 2) = 46, so 2x = 44 and x = 22.",
+    "id": "7b7b1c65-50e9-41d7-b715-08335b5d7a20"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bola has ₦x and Chidi has ₦200 more. Together they have ₦1,000. How much does Bola have?",
+    "options": [
+      "₦600",
+      "₦500",
+      "₦400",
+      "₦800"
+    ],
+    "correctAnswer": "₦400",
+    "explanation": "x + x + 200 = 1000, 2x = 800, x = 400.",
+    "id": "e8cd3c30-76f1-4da0-acfc-2daba54a81c5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The length of a rectangle is 3 cm more than its width. The perimeter is 34 cm. Find the width in cm.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "2(w + w + 3) = 34, so 2w + 3 = 17, 2w = 14, w = 7.",
+    "id": "50570390-a631-46bb-8175-8cc1afd7e35f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A father is 4 times as old as his son. The difference in their ages is 27. How old is the father?",
+    "options": [
+      "36",
+      "9",
+      "27",
+      "45"
+    ],
+    "correctAnswer": "36",
+    "explanation": "4x - x = 27, so x = 9. Father = 4 × 9 = 36.",
+    "id": "b1944ec2-50cd-4977-b2a3-b12f26d79f94"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Mother buys 4 kg of rice and pays ₦300 for a bag. The total is ₦2,300. Find the price of 1 kg of rice in naira.",
+    "options": [],
+    "correctAnswer": "500",
+    "explanation": "4x + 300 = 2300, so 4x = 2000 and x = 500.",
+    "id": "6c94cedb-0c88-4c4a-9656-670255ccb63f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The sum of three consecutive odd numbers is 39. Find the smallest.",
+    "options": [
+      "9",
+      "13",
+      "15",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "x + (x + 2) + (x + 4) = 39, 3x + 6 = 39, x = 11 (numbers 11, 13, 15).",
+    "id": "40d41589-c700-4af6-a010-c81145ee7687"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Five times a number reduced by 7 equals three times the number plus 9. Find the number.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "5x - 7 = 3x + 9, so 2x = 16 and x = 8.",
+    "id": "fe16d752-3b49-449f-8ba1-9b0b1e6e9568"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The sides of a triangle are $x$, $x + 2$ and $x + 4$ cm and its perimeter is 21 cm. Find the shortest side in cm.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "3x + 6 = 21, so x = 5.",
+    "id": "40dd559b-4b6a-46da-8cc1-836edfce0b6b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Amina's age is 2 less than twice Bayo's age. The sum of their ages is 25. How old is Amina?",
+    "options": [
+      "9",
+      "16",
+      "18",
+      "14"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Bayo = x, Amina = 2x - 2. 3x - 2 = 25, x = 9. Amina = 16.",
+    "id": "fe79ecbc-e592-4048-b560-f5fe45b46efb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A number divided by 4 and then increased by 6 gives 11. Find the number.",
+    "options": [
+      "5",
+      "20",
+      "44",
+      "68"
+    ],
+    "correctAnswer": "20",
+    "explanation": "x/4 + 6 = 11, so x/4 = 5 and x = 20.",
+    "id": "9297fbce-1e51-4fce-bb4b-638ad4e6b32e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A mother is 4 times as old as her daughter. In 5 years she will be 3 times as old. Find the daughter's present age.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "4x + 5 = 3(x + 5), so x = 10.",
+    "id": "c03c1f11-d778-45e7-85ca-d208ec63f698"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The length of a rectangle is twice its width and its perimeter is 54 cm. Find the length in cm.",
+    "options": [],
+    "correctAnswer": "18",
+    "explanation": "2(w + 2w) = 54, so 6w = 54, w = 9. Length = 18.",
+    "id": "73f5f34b-c92f-4885-9a40-793b3aa831bb"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The sum of four consecutive numbers is 90. Find the largest.",
+    "options": [
+      "21",
+      "22",
+      "24",
+      "25"
+    ],
+    "correctAnswer": "24",
+    "explanation": "4x + 6 = 90, so x = 21 and the numbers are 21, 22, 23, 24; the largest is 24.",
+    "id": "20e1f93f-a754-4b92-b31b-12928ae9c526"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Mama Ife has 20 notes made up of ₦50 and ₦100 notes, worth ₦1,500 altogether. How many ₦100 notes does she have?",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "100x + 50(20 - x) = 1500, so 50x + 1000 = 1500, x = 10.",
+    "id": "52a8ce46-c60a-420a-a32c-834406c8c56d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Tickets cost ₦500 for adults and ₦200 for children. 12 tickets were sold for ₦4,800. How many adult tickets were sold?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "500x + 200(12 - x) = 4800, so 300x = 2400 and x = 8.",
+    "id": "dc5a8bbb-7a2f-44e9-8abe-872922e1c30c"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two numbers differ by 7 and their sum is 41. Find the larger number.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "x + (x + 7) = 41, so x = 17. Larger = 24.",
+    "id": "35118c4c-bad7-442b-99f9-2f932ca64c55"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An isosceles triangle has two equal sides of $x$ cm and a base of $(x + 3)$ cm. Its perimeter is 33 cm. Find the base.",
+    "options": [
+      "10 cm",
+      "11 cm",
+      "13 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "13 cm",
+    "explanation": "3x + 3 = 33, so x = 10. Base = 13 cm.",
+    "id": "99384775-08dc-4016-b840-5be1f70c7443"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Five years ago Femi's age was one third of his age in 7 years' time. Find his present age.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "x - 5 = (x + 7)/3, so 3x - 15 = x + 7, 2x = 22, x = 11.",
+    "id": "133680fb-124a-4aba-b6a2-2c87fedab7b9"
+  }
+]

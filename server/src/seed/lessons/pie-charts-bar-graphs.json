@@ -1,0 +1,31 @@
+{
+  "title": "Pie Charts and Bar Graphs",
+  "contentMarkdown": "**Why this matters:** Your school may show how many students chose football, athletics or table tennis in a chart on the notice board. Newspapers in Lagos show election results and prices in bar graphs and pie charts, and reading them correctly is a skill for life and for BECE.\n\n## Key ideas\n\n- A bar graph uses bars whose heights show the size of each quantity, so the tallest bar is the largest value.\n- A pie chart is a circle divided into sectors; the whole circle is $360^\\circ$ and represents the total.\n- Angle of a sector $= \\frac{\\text{item}}{\\text{total}} \\times 360^\\circ$.\n- Percentage of an item $= \\frac{\\text{item}}{\\text{total}} \\times 100\\%$.\n- All sector angles must add up to $360^\\circ$ and all percentages to $100\\%$, which is a good check.\n\n## How to do it\n\n1. Add all the frequencies to get the total. Example: 20 + 10 + 6 + 4 = 40.\n2. Divide each frequency by the total. Example: jollof $\\frac{20}{40}$.\n3. Multiply by $360^\\circ$ to get the angle. Example: $\\frac{20}{40} \\times 360 = 180^\\circ$.\n4. Check that the angles add up to $360^\\circ$ before drawing with a protractor.\n5. To find a number from an angle, use $\\frac{\\text{angle}}{360} \\times \\text{total}$. Example: $90^\\circ$ out of 120 pupils is $30$ pupils.\n6. For bar graphs, read the values from the question, then compare, find differences, totals or the mean.\n\n## Common mistakes\n\n- **Dividing by 100 instead of by the total.** — The angle depends on the fraction of the total, so always divide by the sum of all frequencies.\n- **Forgetting that the angles must total $360^\\circ$.** — If your angles add to something else, you have made a mistake. Recheck the total.\n- **Reading the bar from the wrong day or item.** — Match each label with its own value carefully, especially when comparing two bars.\n\n## Quick check\n\n1. A class of 40 students has 10 who prefer football. Find the sector angle for football. *(Answer: $90^\\circ$)*\n2. Sector angles are $120^\\circ$, $90^\\circ$ and $60^\\circ$. Find the missing fourth angle. *(Answer: $90^\\circ$)*\n3. What percentage is a $54^\\circ$ sector? *(Answer: 15%)*",
+  "workedExamples": [
+    {
+      "problem": "In a class of 40, 20 like jollof rice, 10 like fried rice, 6 like eba and 4 like beans. Find the sector angle for fried rice.",
+      "steps": [
+        "Fraction $= \\frac{10}{40}$.",
+        "Angle $= \\frac{10}{40} \\times 360 = 90^\\circ$."
+      ],
+      "answer": "$90^\\circ$"
+    },
+    {
+      "problem": "A pie chart shows 120 pupils. The sector for football is $60^\\circ$. How many pupils chose football?",
+      "steps": [
+        "Fraction of circle $= \\frac{60}{360} = \\frac{1}{6}$.",
+        "Number $= \\frac{1}{6} \\times 120 = 20$."
+      ],
+      "answer": "20 pupils"
+    },
+    {
+      "problem": "Ade spends ₦108,000 per month. The sector for food is $150^\\circ$. How much is spent on food?",
+      "steps": [
+        "Fraction $= \\frac{150}{360} = \\frac{5}{12}$.",
+        "Food $= \\frac{5}{12} \\times 108000 = 5 \\times 9000$.",
+        "$= ₦45000$."
+      ],
+      "answer": "₦45,000"
+    }
+  ]
+}

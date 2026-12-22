@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two triangles have all three pairs of corresponding sides equal. Which condition proves they are congruent?",
+    "options": [
+      "SSS",
+      "SAS",
+      "ASA",
+      "RHS"
+    ],
+    "correctAnswer": "SSS",
+    "explanation": "Three pairs of equal sides is the SSS (side, side, side) condition.",
+    "id": "e2d1b0d4-3fba-41d5-a9d7-dbe85421ecbb"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In the condition RHS, the letters stand for",
+    "options": [
+      "ratio, height, side",
+      "right angle, hypotenuse, side",
+      "radius, height, side",
+      "right angle, height, sum"
+    ],
+    "correctAnswer": "right angle, hypotenuse, side",
+    "explanation": "RHS means a right angle, the hypotenuse and one other side are equal in both right-angled triangles.",
+    "id": "4ebc4c97-7275-4208-804b-0403a6ecd247"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Congruent triangles have",
+    "options": [
+      "the same shape but different sizes",
+      "the same size but different shapes",
+      "the same shape and the same size",
+      "the same perimeter only"
+    ],
+    "correctAnswer": "the same shape and the same size",
+    "explanation": "Congruent means identical in shape and size; one fits exactly on the other.",
+    "id": "98553b26-07b8-4fc1-a39f-d3f9ddee1f57"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Similar triangles have",
+    "options": [
+      "the same size and the same shape",
+      "the same perimeter",
+      "the same area",
+      "the same shape, with corresponding sides in the same ratio"
+    ],
+    "correctAnswer": "the same shape, with corresponding sides in the same ratio",
+    "explanation": "Similar figures are enlargements of each other: equal angles and sides in proportion.",
+    "id": "c2e6ce15-495a-439c-8a51-c8559137c827"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two triangles are similar with scale factor 2. A side of the smaller triangle is 5 cm. The corresponding side of the larger triangle is",
+    "options": [
+      "10 cm",
+      "7 cm",
+      "2.5 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "$5\\times 2=10$ cm.",
+    "id": "e8242e44-0656-4aee-956b-25e7b3d25ba0"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Two triangles are similar with scale factor 3. A side of the smaller triangle is 4 cm. Find the corresponding side of the larger triangle in cm.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "$4\\times 3=12$ cm.",
+    "id": "f513acbb-82ee-40e7-9526-ace58a7f4445"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these is NOT enough to prove two triangles congruent?",
+    "options": [
+      "SSS",
+      "AAA (three equal angles)",
+      "SAS",
+      "RHS"
+    ],
+    "correctAnswer": "AAA (three equal angles)",
+    "explanation": "Equal angles only give the same shape (similar), not the same size. SSS, SAS and RHS do prove congruence.",
+    "id": "4b9f92bc-a493-49ef-a66b-1137dc44a05a"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Triangle ABC is similar to triangle DEF. AB = 6 cm and the corresponding side DE = 9 cm. Find the scale factor from ABC to DEF as a decimal.",
+    "options": [],
+    "correctAnswer": "1.5",
+    "explanation": "Scale factor $=\\frac{9}{6}=1.5$.",
+    "id": "097e29ad-5923-42bf-a48c-b6f0eb6dee49"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Two triangles are congruent. One side of the first is 7 cm. How long, in cm, is the corresponding side of the second?",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Congruent triangles are identical, so corresponding sides are equal.",
+    "id": "1ba24691-7d32-4a2e-a7b5-60e419b1ec47"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A side of 4 cm in one triangle corresponds to a side of 20 cm in a similar triangle. The scale factor is",
+    "options": [
+      "16",
+      "80",
+      "5",
+      "$\\frac{1}{5}$"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Scale factor $=\\frac{20}{4}=5$.",
+    "id": "ac6ae213-52ef-42cf-bc86-7512be51308b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A triangle has sides 4 cm, 6 cm and 8 cm. A similar triangle has a shortest side of 6 cm. Find its longest side in cm.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Scale factor $=\\frac{6}{4}=1.5$. Longest side $=8\\times 1.5=12$ cm.",
+    "id": "a7d2d4a1-878a-4c95-ac82-ffb74a22c13e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Triangles ABC and PQR are similar with AB corresponding to PQ and BC to QR. AB = 8 cm, BC = 12 cm and PQ = 10 cm. Find QR in cm.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "Scale factor $=\\frac{10}{8}=1.25$. $QR=12\\times 1.25=15$ cm.",
+    "id": "0b14c7f1-0059-47af-bbcc-9b5f3ed50220"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A stick 2 m tall casts a shadow 3 m long. At the same time a tree casts a shadow 12 m long. The height of the tree is",
+    "options": [
+      "18 m",
+      "6 m",
+      "10 m",
+      "8 m"
+    ],
+    "correctAnswer": "8 m",
+    "explanation": "The triangles are similar: $\\frac{h}{12}=\\frac{2}{3}$, so $h=8$ m.",
+    "id": "c8b2bef8-3158-4c1d-b885-5158907ebd77"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two similar triangles have a scale factor of 3. The smaller has an area of 5 cm$^{2}$. Find the area of the larger in cm$^{2}$.",
+    "options": [],
+    "correctAnswer": "45",
+    "explanation": "Areas change by the square of the scale factor: $3^{2}=9$. $5\\times 9=45$.",
+    "id": "5fb4bdde-bb25-4349-ab69-10ff84376c8d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If the lengths of two similar shapes are in the ratio 2 : 1, the areas are in the ratio",
+    "options": [
+      "4 : 1",
+      "2 : 1",
+      "6 : 1",
+      "8 : 1"
+    ],
+    "correctAnswer": "4 : 1",
+    "explanation": "Area ratio is the square of the length ratio: $2^{2}=4$.",
+    "id": "39a910d2-9969-43f7-99b6-5917649e37b3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two similar triangles have sides in the ratio 3 : 4. A side of the smaller triangle is 6 cm. Find the corresponding side of the larger in cm.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "$6\\times\\frac{4}{3}=8$ cm.",
+    "id": "65ea661a-771a-4f5f-9c2a-eea4c8b9b061"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which pair of shapes is ALWAYS similar?",
+    "options": [
+      "Any two rectangles",
+      "Any two squares",
+      "Any two rhombuses",
+      "Any two isosceles triangles"
+    ],
+    "correctAnswer": "Any two squares",
+    "explanation": "All squares have 90 degree angles and sides in the same ratio. Rectangles, rhombuses and isosceles triangles can have different shapes.",
+    "id": "0acc6c56-7866-46c0-89d7-2ad88a10365f"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Triangles ABC and DEF are congruent by SAS, with B corresponding to E. Angle B is 40 degrees. Find angle E in degrees.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Corresponding angles of congruent triangles are equal.",
+    "id": "d9fa636c-17bf-45cc-95c1-a2b868456f7b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A pole 1.5 m tall casts a shadow 2.4 m long. At the same time a building casts a shadow 40 m long. Find the height of the building in metres.",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "$\\frac{h}{40}=\\frac{1.5}{2.4}$, so $h=40\\times 0.625=25$ m.",
+    "id": "0e195054-84f1-4123-a356-6df48bce8c79"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A triangle has sides 5 cm, 12 cm and 13 cm. A similar triangle has two sides 10 cm and 24 cm. Its third side is",
+    "options": [
+      "23 cm",
+      "25 cm",
+      "26 cm",
+      "52 cm"
+    ],
+    "correctAnswer": "26 cm",
+    "explanation": "Scale factor is 2, so $13\\times 2=26$ cm.",
+    "id": "71ffbfdb-84be-4f37-af2a-6abbe699f073"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two similar triangles have a scale factor of 2.5. The perimeter of the smaller is 24 cm. Find the perimeter of the larger in cm.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Perimeters scale by the scale factor: $24\\times 2.5=60$.",
+    "id": "7c31471d-eca4-41d8-ad07-1db0ca75582c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Triangle X has sides 3 cm, 4 cm, 5 cm and triangle Y has sides 6 cm, 8 cm, 10 cm. They are",
+    "options": [
+      "congruent",
+      "neither similar nor congruent",
+      "congruent but not similar",
+      "similar but not congruent"
+    ],
+    "correctAnswer": "similar but not congruent",
+    "explanation": "Y is X enlarged by 2: same shape, different size, so similar but not congruent.",
+    "id": "2267cb02-fa65-4793-8bdb-5667eb216704"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two similar triangles have areas in the ratio 4 : 25. A side of the smaller triangle is 6 cm. Find the corresponding side of the larger in cm.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "Side ratio is $\\sqrt{4}:\\sqrt{25}=2:5$. $6\\times\\frac{5}{2}=15$ cm.",
+    "id": "2b2ddb36-dbc7-4ca5-ae27-6cea4743dac7"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A triangle has area 20 cm$^{2}$. A similar triangle has all its sides 3 times as long. Find its area in cm$^{2}$.",
+    "options": [],
+    "correctAnswer": "180",
+    "explanation": "Area scale factor $=3^{2}=9$. $20\\times 9=180$.",
+    "id": "e16eb851-b497-462f-b16a-5c9353ca6818"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two similar triangles have areas 18 cm$^{2}$ and 50 cm$^{2}$. A side of the smaller is 6 cm. Find the corresponding side of the larger in cm.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Side ratio $=\\sqrt{\\frac{50}{18}}=\\sqrt{\\frac{25}{9}}=\\frac{5}{3}$. $6\\times\\frac{5}{3}=10$ cm.",
+    "id": "9454cbb7-b539-4443-a2bf-90a91d4c0388"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In triangle ABC, D lies on AB and E lies on AC with DE parallel to BC. AD = 4 cm, DB = 2 cm and DE = 6 cm. The length of BC is",
+    "options": [
+      "9 cm",
+      "12 cm",
+      "8 cm",
+      "3 cm"
+    ],
+    "correctAnswer": "9 cm",
+    "explanation": "Triangles ADE and ABC are similar. $AB=6$, scale factor $=\\frac{6}{4}=1.5$, so $BC=6\\times 1.5=9$ cm.",
+    "id": "43134309-7bc5-48c9-80b9-1b26810473e2"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In triangle ABC, D lies on AB and E on AC with DE parallel to BC. AD = 6 cm, AB = 15 cm and BC = 20 cm. Find DE in cm.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Triangles ADE and ABC are similar: $\\frac{DE}{20}=\\frac{6}{15}$, so $DE=8$ cm.",
+    "id": "679d8f18-9059-42d5-891b-a96c215bd155"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A map has a scale of 1 : 50 000. Two towns are 4 cm apart on the map. Find the real distance in km.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$4\\times 50000=200000$ cm $=2000$ m $=2$ km.",
+    "id": "92e3cb93-ac37-4ab2-85ff-dd41d831dfda"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A model plane is made to a scale of 1 : 40. The real wingspan is 12 m. The wingspan of the model is",
+    "options": [
+      "300 cm",
+      "30 cm",
+      "3 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "$12\\text{ m}=1200$ cm and $1200\\div 40=30$ cm.",
+    "id": "1fdedfc4-85ec-4f7e-b9aa-8c76877d68ec"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two similar rectangles: the first is 6 cm by 4 cm. The longer side of the second is 15 cm. Find its shorter side in cm.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Scale factor $=\\frac{15}{6}=2.5$. Shorter side $=4\\times 2.5=10$ cm.",
+    "id": "399324b9-e0a3-4b4e-b4d2-fd741c338916"
+  }
+]

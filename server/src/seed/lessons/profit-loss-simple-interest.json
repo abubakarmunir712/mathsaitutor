@@ -1,0 +1,31 @@
+{
+  "title": "Profit, Loss and Simple Interest",
+  "contentMarkdown": "**Why this matters:** When Mama Nkechi buys a bag of rice at the market and sells it in small cups, she must know whether she is gaining or losing. Banks and cooperative societies in Nigeria also pay or charge interest on money, so you need these skills for real life and for BECE.\n\n## Key ideas\n\n- Cost price (CP) is what the seller pays for an item; selling price (SP) is what the buyer pays.\n- Profit $= SP - CP$ when SP is bigger; Loss $= CP - SP$ when CP is bigger.\n- Percentage profit $= \\frac{\\text{profit}}{CP} \\times 100\\%$ and percentage loss $= \\frac{\\text{loss}}{CP} \\times 100\\%$. Always divide by the cost price.\n- Discount is the amount taken off the marked price: Selling price $=$ marked price $-$ discount.\n- Simple interest is $I = \\frac{PRT}{100}$, where $P$ is the principal, $R$ the yearly rate in percent and $T$ the time in years.\n- The amount is $A = P + I$, the principal plus the interest.\n\n## How to do it\n\n1. Compare SP and CP. If SP is bigger, work out profit; if CP is bigger, work out loss. Example: CP ₦400, SP ₦500 gives profit ₦100.\n2. For a percentage, divide the profit or loss by the CP and multiply by 100. Example: $\\frac{100}{400} \\times 100 = 25\\%$.\n3. To find SP from a percentage, add (profit) or subtract (loss) that percentage of CP. Example: 10% profit on ₦200 gives $200 + 20 = ₦220$.\n4. For a discount, find the discount amount first, then subtract it from the marked price.\n5. For simple interest, write down $P$, $R$, $T$ and put them into $I = \\frac{PRT}{100}$. Example: ₦2,000 at 5% for 3 years gives $\\frac{2000 \\times 5 \\times 3}{100} = ₦300$.\n6. To find $R$, $T$ or $P$, rearrange the formula, e.g. $P = \\frac{100I}{RT}$. Example: $I = 300$, $R = 5$, $T = 3$ gives $P = 2000$.\n\n## Common mistakes\n\n- **Dividing the profit by the selling price.** — The percentage is always based on the cost price, so divide by CP.\n- **Forgetting that T must be in years.** — If the time is in months, divide by 12 first, e.g. 6 months is $0.5$ years.\n- **Giving the interest when the question asks for the amount.** — Amount $=$ principal $+$ interest, so add $P$ at the end.\n\n## Quick check\n\n1. A trader buys a bag for ₦500 and sells it for ₦600. Find the percentage profit. *(Answer: 20%)*\n2. Find the simple interest on ₦4,000 at 5% for 2 years. *(Answer: ₦400)*\n3. A shirt marked ₦2,500 is sold at a 10% discount. What is the selling price? *(Answer: ₦2,250)*",
+  "workedExamples": [
+    {
+      "problem": "A trader buys a bag of beans for ₦20,000 and sells it for ₦24,000. Find his percentage profit.",
+      "steps": [
+        "Profit $= 24000 - 20000 = ₦4000$.",
+        "Percentage profit $= \\frac{4000}{20000} \\times 100 = 20\\%$."
+      ],
+      "answer": "20%"
+    },
+    {
+      "problem": "A radio marked at ₦6,000 is sold at a discount of 15%. Find the selling price.",
+      "steps": [
+        "Discount $= \\frac{15}{100} \\times 6000 = ₦900$.",
+        "Selling price $= 6000 - 900 = ₦5100$."
+      ],
+      "answer": "₦5,100"
+    },
+    {
+      "problem": "Find the rate per annum if ₦25,000 earns ₦3,000 simple interest in 3 years.",
+      "steps": [
+        "Use $R = \\frac{100I}{PT}$.",
+        "$R = \\frac{100 \\times 3000}{25000 \\times 3} = \\frac{300000}{75000}$.",
+        "$R = 4$."
+      ],
+      "answer": "4% per annum"
+    }
+  ]
+}

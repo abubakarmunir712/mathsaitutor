@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "How many degrees are there in the whole circle of a pie chart?",
+    "options": [],
+    "correctAnswer": "360",
+    "explanation": "A full turn is 360 degrees.",
+    "id": "f3dbce22-2ab0-428b-9c8e-30a8e9ec2564"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A bar graph shows books sold: Monday 12, Tuesday 15, Wednesday 9, Thursday 20. On which day were the most books sold?",
+    "options": [
+      "Monday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "correctAnswer": "Thursday",
+    "explanation": "The largest value, 20, is on Thursday.",
+    "id": "a4b6b284-ae12-4dc0-9039-47fec47692f0"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Books sold were: Monday 12, Tuesday 15, Wednesday 9, Thursday 20. Find the total number of books sold.",
+    "options": [],
+    "correctAnswer": "56",
+    "explanation": "12 + 15 + 9 + 20 = 56.",
+    "id": "ed08a31d-6ec8-4fc9-bd8d-f4585818cba0"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What fraction of a pie chart is a $90^\\circ$ sector?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{90}$",
+      "$\\frac{1}{4}$"
+    ],
+    "correctAnswer": "$\\frac{1}{4}$",
+    "explanation": "90/360 = 1/4.",
+    "id": "7f6a8f42-9e3f-4be0-9325-803cd8c5f541"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A sector represents half of the data. Its angle is:",
+    "options": [
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$360^\\circ$"
+    ],
+    "correctAnswer": "$180^\\circ$",
+    "explanation": "Half of 360 is 180.",
+    "id": "d138e449-7be3-4d94-ae63-51a98abe9504"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A class has 40 students and 10 prefer football. Find the angle of the football sector in degrees.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "10/40 × 360 = 90.",
+    "id": "a1914723-9bcf-4c2d-857d-25ce29ca2a39"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which instrument is used to draw the sectors of a pie chart accurately?",
+    "options": [
+      "Set square",
+      "Ruler only",
+      "Protractor",
+      "Calculator"
+    ],
+    "correctAnswer": "Protractor",
+    "explanation": "A protractor measures and draws angles, so it is used for sectors.",
+    "id": "0334249d-d5c7-4d35-a3fe-ba43c5e73fc4"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A bar graph shows garri sold: January 30 bags and February 45 bags. How many more bags were sold in February?",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "45 - 30 = 15.",
+    "id": "643375ec-6225-4374-b6c4-10c731a2dfa7"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Daily temperatures are 8, 14, 6 and 11 degrees. Find the range.",
+    "options": [
+      "14",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Range = highest - lowest = 14 - 6 = 8.",
+    "id": "614ebd7f-410a-4cb0-8f34-568c4ecdb738"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "25 out of 100 students walk to school. What percentage walk to school?",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "25/100 × 100 = 25%.",
+    "id": "e532f801-c823-469d-abd0-e94893a3ef4f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Favourite foods in a class of 40: jollof 20, fried rice 10, eba 6, beans 4. Find the angle for fried rice.",
+    "options": [
+      "$90^\\circ$",
+      "$10^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "correctAnswer": "$90^\\circ$",
+    "explanation": "10/40 × 360 = 90.",
+    "id": "ab284241-be82-4cb5-8e0c-7a102cf23900"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Favourite foods in a class of 40: jollof 20, fried rice 10, eba 6, beans 4. Find the angle in degrees for eba.",
+    "options": [],
+    "correctAnswer": "54",
+    "explanation": "6/40 × 360 = 54.",
+    "id": "6264c5d4-7e37-4bd5-ba8c-0c0e8446f5c8"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A pie chart represents 120 pupils. One sector is $60^\\circ$. How many pupils does it represent?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "60/360 × 120 = 20.",
+    "id": "e553d680-c29f-466c-b698-04aeb1abd66a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A sector of $54^\\circ$ is what percentage of the pie chart?",
+    "options": [
+      "54%",
+      "10%",
+      "20%",
+      "15%"
+    ],
+    "correctAnswer": "15%",
+    "explanation": "54/360 × 100 = 15%.",
+    "id": "f8489c1a-c4ce-4515-8a38-e94e3cc494e2"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Ngozi spends ₦60,000 a month, and ₦24,000 goes on food. Find the angle in degrees for food in a pie chart.",
+    "options": [],
+    "correctAnswer": "144",
+    "explanation": "24000/60000 × 360 = 0.4 × 360 = 144.",
+    "id": "58d382ae-1806-4173-9a11-9686cbb41227"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a class of 60, subjects liked best: Maths 18, English 12, Science 6, Others 24. Find the angle for Others.",
+    "options": [
+      "$120^\\circ$",
+      "$144^\\circ$",
+      "$24^\\circ$",
+      "$72^\\circ$"
+    ],
+    "correctAnswer": "$144^\\circ$",
+    "explanation": "24/60 × 360 = 144.",
+    "id": "1e95540b-c7db-4410-bde0-1c16b1d35c79"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "In a class of 60, subjects liked best: Maths 18, English 12, Science 6, Others 24. What percentage like English?",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "12/60 × 100 = 20%.",
+    "id": "fbccf6ca-15fe-49f8-bbc7-b51d52e24358"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Tomatoes sold (baskets): Mon 40, Tue 55, Wed 35, Thu 70, Fri 50. Find the mean number sold per day.",
+    "options": [
+      "70",
+      "50",
+      "55",
+      "45"
+    ],
+    "correctAnswer": "50",
+    "explanation": "Total = 250. Mean = 250/5 = 50.",
+    "id": "534e35b0-f64f-457a-98a3-57c14c71706e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Tomatoes sold (baskets): Mon 40, Tue 55, Wed 35, Thu 70, Fri 50. How many more baskets were sold on Thursday than on Wednesday?",
+    "options": [],
+    "correctAnswer": "35",
+    "explanation": "70 - 35 = 35.",
+    "id": "f1eaf0fa-db0f-49af-bab7-619ea22e946e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Three sectors of a pie chart have angles $120^\\circ$, $90^\\circ$ and $60^\\circ$. What is the angle of the remaining sector, which is the only other one?",
+    "options": [
+      "$150^\\circ$",
+      "$270^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$90^\\circ$",
+    "explanation": "120 + 90 + 60 = 270. Remaining = 360 - 270 = 90.",
+    "id": "ca39fbc2-7077-4328-97fc-4f0a66493327"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A sector of $72^\\circ$ represents 18 pupils. Find the total number of pupils in the pie chart.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "72/360 = 1/5, so total = 18 × 5 = 90.",
+    "id": "b04e5353-9485-4c99-83a6-c00d513895fe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A farmer harvested yam 45, maize 30, cassava 15 and rice 10 (100 bags in all). Find the angle for yam.",
+    "options": [
+      "$162^\\circ$",
+      "$45^\\circ$",
+      "$135^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctAnswer": "$162^\\circ$",
+    "explanation": "45/100 × 360 = 162.",
+    "id": "98eeaa53-e3bf-4ae2-8aad-76fe17c9e354"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A family's budget is ₦300,000. On a pie chart, rent has a sector of $120^\\circ$. Find the rent in naira.",
+    "options": [],
+    "correctAnswer": "100000",
+    "explanation": "120/360 × 300000 = 100000.",
+    "id": "3443e53f-8c75-4e4d-87b1-0f0e739427f7"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Attendance in a school on Monday to Thursday was 90, 85, 95 and 80. How many must attend on Friday so that the mean for the five days is 90?",
+    "options": [],
+    "correctAnswer": "100",
+    "explanation": "Required total = 5 × 90 = 450. Monday to Thursday total = 350. Friday = 450 - 350 = 100.",
+    "id": "e8130045-d9fe-41c7-8eca-26503cf83f3a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Five sectors of a pie chart have angles $90^\\circ$, $72^\\circ$, $108^\\circ$, $x$ and $2x$. Find $x$.",
+    "options": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctAnswer": "$30^\\circ$",
+    "explanation": "90 + 72 + 108 = 270. So 3x = 90 and x = 30.",
+    "id": "8216c02b-d0d2-48c2-9f7f-a4097c6c80c6"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "150 students travel to school: walk 60, bus 45, bicycle 30, car 15. Find the pie chart angle for bicycle in degrees.",
+    "options": [],
+    "correctAnswer": "72",
+    "explanation": "30/150 × 360 = 72.",
+    "id": "bb9c6731-226a-45f4-baf8-b33fbf21a942"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A pie chart has a $45^\\circ$ sector for a total of 160 people. How many people is that?",
+    "options": [
+      "45",
+      "40",
+      "20",
+      "8"
+    ],
+    "correctAnswer": "20",
+    "explanation": "45/360 = 1/8. 160 ÷ 8 = 20.",
+    "id": "93d94ba8-9979-44b9-a4c0-c64b7dc31bc3"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a pie chart the food sector is $150^\\circ$ and food costs ₦45,000. Find the total expenditure in naira.",
+    "options": [],
+    "correctAnswer": "108000",
+    "explanation": "150/360 = 5/12. Total = 45000 × 12/5 = 108000.",
+    "id": "ed71a9a5-f156-4ca5-aae9-b3d93e8dbb2d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A bar graph shows pupils in four schools: A 120, B 180, C 100, D 100. What percentage of all the pupils are in school B?",
+    "options": [
+      "36%",
+      "18%",
+      "30%",
+      "45%"
+    ],
+    "correctAnswer": "36%",
+    "explanation": "Total = 500. 180/500 × 100 = 36%.",
+    "id": "5d2825e8-3bf5-4a35-8b3b-e21ec724f84d"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a pie chart of 40 students, the sector for Mathematics is $126^\\circ$. How many students chose Mathematics?",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "126/360 × 40 = 14.",
+    "id": "56fe639b-5729-457c-ad3a-4027e2296fe6"
+  }
+]

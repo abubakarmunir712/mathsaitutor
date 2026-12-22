@@ -1,0 +1,32 @@
+{
+  "title": "Bearings",
+  "contentMarkdown": "**Why this matters:** A pilot flying from Lagos to Kano, a sailor leaving Port Harcourt, or a hunter finding the way back to camp all need direction. Bearings give a clear way to say exactly which direction to go, using angles instead of words.\n\n## Key ideas\n\n- A **bearing** is an angle measured **clockwise from North** and written with three figures, for example 045° or 270°.\n- The main directions are North 000°, East 090°, South 180° and West 270°.\n- The in-between directions are North-East 045°, South-East 135°, South-West 225° and North-West 315°.\n- The **back bearing** is the bearing of the start point as seen from the end point. If the bearing is less than 180°, add 180°. If it is more than 180°, subtract 180°.\n- North lines at different points are parallel, which lets us use angle facts such as allied (co-interior) angles adding up to 180°.\n- When a journey has two legs at right angles, such as East then North, use Pythagoras to find the distance from the start.\n\n## How to do it\n\n1. Always start from the North line at the point you are travelling FROM.\n2. Turn clockwise by the given angle. Write it with three figures, adding a zero in front if needed (65° becomes 065°).\n3. For a back bearing, add or subtract 180°: the back bearing of 040° is $40+180=220°$.\n4. For bearings like S30°E, start at the main direction (South, 180°) and turn 30° towards East: $180-30=150°$.\n5. To find an angle between two directions from the same point, subtract the bearings: $140-75=65°$.\n6. For a path with two legs at right angles, draw a quick sketch and apply $c^{2}=a^{2}+b^{2}$.\n7. Write the final answer with three figures and the degree sign.\n\n## Common mistakes\n\n- **Measuring the angle anticlockwise or from East.** — Bearings are always measured clockwise from North.\n- **Writing 45° instead of 045°.** — A bearing has three figures, so put a zero in front.\n- **Adding 180° when the bearing is already over 180°.** — That would give a number over 360°. Subtract 180° instead.\n\n## Quick check\n\n1. Write the bearing of South-West. *(Answer: 225°)*\n2. Find the back bearing of 110°. *(Answer: 290°)*\n3. A man walks 3 km East then 4 km North. How far from the start? *(Answer: 5 km)*",
+  "workedExamples": [
+    {
+      "problem": "The bearing of B from A is 125°. Find the bearing of A from B.",
+      "steps": [
+        "125° is less than 180°, so add 180°.",
+        "$125+180=305$."
+      ],
+      "answer": "305°"
+    },
+    {
+      "problem": "A boat sails 9 km due East and then 12 km due North. How far is it from its starting point?",
+      "steps": [
+        "East and North meet at a right angle.",
+        "$d^{2}=9^{2}+12^{2}=81+144=225$.",
+        "$d=\\sqrt{225}=15$."
+      ],
+      "answer": "15 km"
+    },
+    {
+      "problem": "From a point O, the bearing of P is 050° and the bearing of Q is 140°. Q is 8 km from O and P is 6 km from O. Find angle POQ and the distance PQ.",
+      "steps": [
+        "Angle POQ $=140-50=90°$.",
+        "Since the angle at O is a right angle, $PQ^{2}=6^{2}+8^{2}=100$.",
+        "$PQ=\\sqrt{100}=10$."
+      ],
+      "answer": "Angle POQ is 90°, PQ is 10 km"
+    }
+  ]
+}

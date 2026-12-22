@@ -1,0 +1,30 @@
+{
+  "title": "Functions and Relations",
+  "contentMarkdown": "**Why this matters:** When a mobile-money agent in Abuja charges a fixed fee plus a percentage, every amount you send gives exactly one charge. That rule, one input giving exactly one output, is what a function is.\n\n## Key ideas\n\n- A **relation** pairs elements of the **domain** (inputs) with elements of the **range** (outputs); it is a **function** if each input has exactly one output.\n- In a mapping diagram, a function has exactly one arrow leaving each element of the domain.\n- To evaluate $f(a)$, replace every $x$ in the rule with $a$.\n- The **composite function** $fg(x)=f(g(x))$ means do $g$ first, then $f$.\n- The **inverse** $f^{-1}$ undoes $f$: if $f(a)=b$ then $f^{-1}(b)=a$.\n- To find $f^{-1}$ for a linear function, write $y=f(x)$, make $x$ the subject, then swap $y$ for $x$.\n\n## How to do it\n\n1. To find an output, substitute the input into the rule. If $f(x)=3x+2$, then $f(4)=3(4)+2=14$.\n2. To find the range from a given domain, work out $f$ for each domain element and list the distinct answers.\n3. To find $fg(x)$, put the whole expression $g(x)$ in place of $x$ inside $f$. With $f(x)=2x+1$ and $g(x)=x-3$: $fg(x)=2(x-3)+1=2x-5$.\n4. For $gf(x)$ do it the other way round; the answer is usually different.\n5. For an inverse, start with $y=2x+6$.\n6. Make $x$ the subject: $x=\\frac{y-6}{2}$.\n7. Swap $y$ for $x$: $f^{-1}(x)=\\frac{x-6}{2}$. To find $f^{-1}(b)$ for a number $b$, you can also solve $f(x)=b$.\n\n## Common mistakes\n\n- **Reading $fg$ as \"$f$ first, then $g$\".** — $fg(x)=f(g(x))$, so $g$ acts first; the order matters.\n- **Writing $f^{-1}(x)=\\frac{1}{f(x)}$.** — The inverse is not the reciprocal; it is the function that undoes $f$.\n- **Forgetting that a function cannot have two outputs for one input.** — If an input appears twice with different outputs, the relation is not a function.\n\n## Quick check\n\n1. If $f(x)=2x-5$, find $f(6)$. *(Answer: 7)*\n2. If $f(x)=x+1$ and $g(x)=2x$, find $fg(3)$. *(Answer: 7)*\n3. Find $f^{-1}(x)$ if $f(x)=x-4$. *(Answer: $x+4$)*",
+  "workedExamples": [
+    {
+      "problem": "If $f(x)=x^{2}+2$, find $f(-3)$.",
+      "steps": [
+        "Replace $x$ by $-3$: $(-3)^{2}+2$.",
+        "$9+2=11$."
+      ],
+      "answer": "11"
+    },
+    {
+      "problem": "If $f(x)=2x+1$ and $g(x)=x-3$, find $fg(x)$.",
+      "steps": [
+        "$fg(x)=f(x-3)$.",
+        "$=2(x-3)+1=2x-5$."
+      ],
+      "answer": "$2x-5$"
+    },
+    {
+      "problem": "Find the inverse of $f(x)=\\frac{x+2}{3}$.",
+      "steps": [
+        "Let $y=\\frac{x+2}{3}$, so $3y=x+2$.",
+        "Then $x=3y-2$, so $f^{-1}(x)=3x-2$."
+      ],
+      "answer": "$f^{-1}(x)=3x-2$"
+    }
+  ]
+}

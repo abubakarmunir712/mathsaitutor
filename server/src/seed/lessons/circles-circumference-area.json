@@ -1,0 +1,33 @@
+{
+  "title": "Circles: Circumference and Area",
+  "contentMarkdown": "**Why this matters:** Think of the wheel of an okada, a round tray of puff-puff or a circular roundabout in Abuja. To know how far a wheel rolls, or how much paint a round signboard needs, we use the circumference and the area of a circle.\n\n## Key ideas\n\n- The **radius** $r$ goes from the centre to the circle. The **diameter** $d$ goes across through the centre, so $d=2r$.\n- The **circumference** is the distance around the circle: $C=2\\pi r$ or $C=\\pi d$.\n- The **area** is the space inside: $A=\\pi r^{2}$.\n- Use $\\pi=\\frac{22}{7}$ when the radius is a multiple of 7, or $\\pi=3.14$ when the question says so.\n- An **arc** is part of the circumference. A **sector** is a slice of the circle between two radii and an arc.\n- For a sector with angle $\\theta$: arc length $=\\frac{\\theta}{360}\\times 2\\pi r$ and sector area $=\\frac{\\theta}{360}\\times\\pi r^{2}$.\n\n## How to do it\n\n1. Find the radius first. If you are given the diameter, divide it by 2.\n2. For circumference, use $C=2\\pi r$. Example: $r=7$, $C=2\\times\\frac{22}{7}\\times 7=44$.\n3. For area, square the radius first, then multiply by $\\pi$. Example: $r=7$, $A=\\frac{22}{7}\\times 49=154$.\n4. For a sector, write the fraction $\\frac{\\theta}{360}$. For $90^\\circ$ it is $\\frac{1}{4}$.\n5. Multiply that fraction by the full circumference (for an arc) or the full area (for a sector).\n6. To find a missing radius, work backwards: $r=\\frac{C}{2\\pi}$, or $r^{2}=\\frac{A}{\\pi}$ and then take the square root.\n7. Add units: cm or m for lengths, cm$^{2}$ or m$^{2}$ for areas.\n\n## Common mistakes\n\n- **Using the diameter in $\\pi r^{2}$.** — The formula needs the radius. Halve the diameter first.\n- **Mixing up circumference and area.** — Circumference is a length (no square), area is a surface (square the radius).\n- **Forgetting to add the two radii to the arc when finding the perimeter of a sector.** — The boundary of a sector is the arc plus two radii.\n\n## Quick check\n\n1. Circumference of a circle of radius 14 cm, $\\pi=\\frac{22}{7}$. *(Answer: 88 cm)*\n2. Area of a circle of radius 10 cm, $\\pi=3.14$. *(Answer: 314 cm$^{2}$)*\n3. Arc length of a $90^\\circ$ sector of radius 14 cm, $\\pi=\\frac{22}{7}$. *(Answer: 22 cm)*",
+  "workedExamples": [
+    {
+      "problem": "Find the circumference of a circle of diameter 21 cm. Use $\\pi=\\frac{22}{7}$.",
+      "steps": [
+        "$C=\\pi d$.",
+        "$C=\\frac{22}{7}\\times 21$.",
+        "$C=22\\times 3=66$."
+      ],
+      "answer": "66 cm"
+    },
+    {
+      "problem": "A circular farm has radius 14 m. Find its area. Use $\\pi=\\frac{22}{7}$.",
+      "steps": [
+        "$A=\\pi r^{2}=\\frac{22}{7}\\times 14^{2}$.",
+        "$14^{2}=196$ and $196\\div 7=28$.",
+        "$A=22\\times 28=616$."
+      ],
+      "answer": "616 m$^{2}$"
+    },
+    {
+      "problem": "A sector has radius 21 cm and angle $60^\\circ$. Find its arc length and its area. Use $\\pi=\\frac{22}{7}$.",
+      "steps": [
+        "Fraction of circle $=\\frac{60}{360}=\\frac{1}{6}$.",
+        "Arc $=\\frac{1}{6}\\times 2\\times\\frac{22}{7}\\times 21=\\frac{1}{6}\\times 132=22$.",
+        "Area $=\\frac{1}{6}\\times\\frac{22}{7}\\times 441=\\frac{1}{6}\\times 1386=231$."
+      ],
+      "answer": "Arc 22 cm, area 231 cm$^{2}$"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the image of the point $(3, 2)$ after reflection in the $x$-axis?",
+    "options": [
+      "$(3, -2)$",
+      "$(-3, 2)$",
+      "$(-3, -2)$",
+      "$(2, 3)$"
+    ],
+    "correctAnswer": "$(3, -2)$",
+    "explanation": "Reflection in the $x$-axis changes the sign of the $y$-coordinate only: $(3,2)\\to(3,-2)$.",
+    "id": "bf6f63f4-c8dd-4e30-ab5f-1619c58ce33b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the image of $(4, -1)$ after reflection in the $y$-axis?",
+    "options": [
+      "$(4, 1)$",
+      "$(-4, -1)$",
+      "$(4, -1)$",
+      "$(-4, 1)$"
+    ],
+    "correctAnswer": "$(-4, -1)$",
+    "explanation": "Reflection in the $y$-axis changes the sign of the $x$-coordinate only: $(4,-1)\\to(-4,-1)$.",
+    "id": "df3bfe95-0ead-459e-97c6-a88adb65ec1d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The point $(2, 3)$ is translated by the vector $\\begin{pmatrix}4\\\\1\\end{pmatrix}$. Find its image.",
+    "options": [
+      "$(-2, 2)$",
+      "$(8, 3)$",
+      "$(6, 4)$",
+      "$(4, 6)$"
+    ],
+    "correctAnswer": "$(6, 4)$",
+    "explanation": "Add the vector: $(2+4,\\,3+1)=(6,4)$.",
+    "id": "544e29e5-fc2c-4bd9-b4d3-1c38d822e467"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The point $(2, 3)$ is enlarged with scale factor 2 and centre at the origin. Find its image.",
+    "options": [
+      "$(4, 5)$",
+      "$(2, 6)$",
+      "$(1, 1.5)$",
+      "$(4, 6)$"
+    ],
+    "correctAnswer": "$(4, 6)$",
+    "explanation": "Multiply both coordinates by 2: $(4,6)$.",
+    "id": "53a681a5-d059-4ac9-b24d-8988334113dd"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the image of $(2, 5)$ after a rotation of $180^\\circ$ about the origin?",
+    "options": [
+      "$(-2, -5)$",
+      "$(-2, 5)$",
+      "$(2, -5)$",
+      "$(5, 2)$"
+    ],
+    "correctAnswer": "$(-2, -5)$",
+    "explanation": "A $180^\\circ$ rotation about the origin changes the sign of both coordinates: $(-2,-5)$.",
+    "id": "996ee4e5-9679-4fec-9118-61dd29a46ca5"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The point $(5, 7)$ is reflected in the $x$-axis. What is the $y$-coordinate of its image?",
+    "options": [],
+    "correctAnswer": "-7",
+    "explanation": "Reflection in the $x$-axis keeps $x$ and changes the sign of $y$. The image is $(5,-7)$.",
+    "id": "c498f50d-45ca-4552-a962-59a1f8fe1565"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A translation moves the point $(1, 1)$ to $(4, 5)$. Write the $x$-component of the translation vector.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$x$-component $=4-1=3$. (The $y$-component is $5-1=4$.)",
+    "id": "0e3148f3-5efe-45b9-8665-3342ea6b183b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these transformations changes the size of a shape?",
+    "options": [
+      "Reflection",
+      "Rotation",
+      "Translation",
+      "Enlargement"
+    ],
+    "correctAnswer": "Enlargement",
+    "explanation": "Reflection, rotation and translation keep lengths and angles the same (congruent images). Only enlargement changes the size.",
+    "id": "caa5a60c-827c-4634-9ef4-1d86e363502e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the image of $(2, 5)$ after reflection in the line $y=x$?",
+    "options": [
+      "$(5, 2)$",
+      "$(-2, 5)$",
+      "$(2, -5)$",
+      "$(-5, -2)$"
+    ],
+    "correctAnswer": "$(5, 2)$",
+    "explanation": "Reflection in $y=x$ swaps the coordinates: $(2,5)\\to(5,2)$.",
+    "id": "c650fcab-3e5c-4b25-b1aa-406732af976f"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A line segment 4 cm long is enlarged with scale factor 3. How long is the image in cm?",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "$4\\times3=12$ cm.",
+    "id": "de10c3d4-34a9-40ab-8546-dcda677a78c6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(2, 3)$ after a rotation of $90^\\circ$ anticlockwise about the origin.",
+    "options": [
+      "$(3, -2)$",
+      "$(-2, -3)$",
+      "$(-3, 2)$",
+      "$(3, 2)$"
+    ],
+    "correctAnswer": "$(-3, 2)$",
+    "explanation": "A $90^\\circ$ anticlockwise rotation about the origin maps $(x,y)\\to(-y,x)$, so $(2,3)\\to(-3,2)$.",
+    "id": "62f4e3bf-5a64-4f33-8381-1967fb40c51d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(4, 1)$ after a rotation of $90^\\circ$ clockwise about the origin.",
+    "options": [
+      "$(-1, 4)$",
+      "$(-4, -1)$",
+      "$(-1, -4)$",
+      "$(1, -4)$"
+    ],
+    "correctAnswer": "$(1, -4)$",
+    "explanation": "A $90^\\circ$ clockwise rotation about the origin maps $(x,y)\\to(y,-x)$, so $(4,1)\\to(1,-4)$.",
+    "id": "c50a46cb-a618-42bc-a9fb-ac61cdc3d90b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(3, -2)$ after reflection in the line $y=x$.",
+    "options": [
+      "$(-2, 3)$",
+      "$(2, -3)$",
+      "$(-3, 2)$",
+      "$(3, 2)$"
+    ],
+    "correctAnswer": "$(-2, 3)$",
+    "explanation": "Swap the coordinates: $(3,-2)\\to(-2,3)$.",
+    "id": "38d59193-a539-4570-af73-a6c5e1d1f0a7"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(5, 2)$ after reflection in the line $x=1$.",
+    "options": [
+      "$(-5, 2)$",
+      "$(-3, 2)$",
+      "$(-4, 2)$",
+      "$(5, 0)$"
+    ],
+    "correctAnswer": "$(-3, 2)$",
+    "explanation": "The point is 4 units to the right of the line $x=1$, so the image is 4 units to the left: $x=1-4=-3$. The $y$-coordinate stays 2.",
+    "id": "da5fc4ab-7ae6-470e-a59a-a67fd35ebf75"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The point $(2, 6)$ is reflected in the line $y=3$. What is the $y$-coordinate of the image?",
+    "options": [],
+    "correctAnswer": "0",
+    "explanation": "$(2,6)$ is 3 units above the line $y=3$, so the image is 3 units below: $y=3-3=0$.",
+    "id": "3d047030-02f1-43d2-814b-37d8d97962d8"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The point $(1, 1)$ is translated by the vector $\\begin{pmatrix}-3\\\\2\\end{pmatrix}$. What is the $x$-coordinate of the image?",
+    "options": [],
+    "correctAnswer": "-2",
+    "explanation": "$x=1+(-3)=-2$. The image is $(-2,3)$.",
+    "id": "a2af3e56-cab7-4f2c-a277-8f74ac432d18"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A translation maps $A(2, 5)$ onto $A'(-1, 9)$. Write the $y$-component of the translation vector.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$y$-component $=9-5=4$. (The vector is $\\begin{pmatrix}-3\\\\4\\end{pmatrix}$.)",
+    "id": "f69a3888-aa47-4182-9aa7-cb9974788f67"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(2, -4)$ under an enlargement with centre the origin and scale factor 3.",
+    "options": [
+      "$(6, 12)$",
+      "$(6, -12)$",
+      "$(5, -1)$",
+      "$(-6, 12)$"
+    ],
+    "correctAnswer": "$(6, -12)$",
+    "explanation": "Multiply both coordinates by 3: $(6,-12)$.",
+    "id": "0778418f-824c-4d42-ba04-20d219295919"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(8, 6)$ under an enlargement with centre the origin and scale factor $\\frac{1}{2}$.",
+    "options": [
+      "$(16, 12)$",
+      "$(8, 3)$",
+      "$(4, 3)$",
+      "$(4, 6)$"
+    ],
+    "correctAnswer": "$(4, 3)$",
+    "explanation": "Multiply both coordinates by $\\frac{1}{2}$: $(4,3)$. A fraction scale factor shrinks the shape.",
+    "id": "c8615056-cbd6-4c83-b3ef-5c1a85a87a06"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A triangle of area 6 cm$^2$ is enlarged with scale factor 2. Find the area of the image in cm$^2$.",
+    "options": [],
+    "correctAnswer": "24",
+    "explanation": "Areas are multiplied by $k^{2}=2^{2}=4$. Area $=6\\times4=24$ cm$^2$.",
+    "id": "6842ec5e-f341-43b4-b103-17ca43d8184b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the image of $(3, 2)$ under an enlargement with centre $(1, 1)$ and scale factor 2.",
+    "options": [
+      "$(5, 3)$",
+      "$(6, 4)$",
+      "$(4, 3)$",
+      "$(2, 1.5)$"
+    ],
+    "correctAnswer": "$(5, 3)$",
+    "explanation": "Vector from centre to point $=(2,1)$. Double it: $(4,2)$. Add to the centre: $(1+4,\\,1+2)=(5,3)$.",
+    "id": "0b8a087e-a2d2-4a1c-8730-ed0d60df8925"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The point $(-2, -5)$ is rotated through $180^\\circ$ about the origin. What is the $x$-coordinate of the image?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "The image is $(2,5)$, so the $x$-coordinate is 2.",
+    "id": "037e154d-0b74-42e2-a27f-04af6c15807f"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The point $(3, 4)$ is reflected in the $x$-axis. What is the distance between the point and its image? Give your answer in units.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "The image is $(3,-4)$. The points are on the same vertical line, $4+4=8$ units apart.",
+    "id": "f17cf692-ff83-4757-9c70-0f80acc0a6e7"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the image of $(3, 1)$ under a rotation of $90^\\circ$ anticlockwise about the point $(1, 1)$.",
+    "options": [
+      "$(-1, 3)$",
+      "$(1, -1)$",
+      "$(0, 2)$",
+      "$(1, 3)$"
+    ],
+    "correctAnswer": "$(1, 3)$",
+    "explanation": "Vector from centre to the point $=(2,0)$. Rotate $90^\\circ$ anticlockwise: $(0,2)$. Add the centre: $(1+0,\\,1+2)=(1,3)$.",
+    "id": "47572cf5-e17e-408c-9f83-a92b60ae886a"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The point $(2, 3)$ is translated by $\\begin{pmatrix}1\\\\-4\\end{pmatrix}$ and the image is then reflected in the $x$-axis. What is the $y$-coordinate of the final image?",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "After translation: $(3,-1)$. After reflection in the $x$-axis: $(3,1)$. The $y$-coordinate is 1.",
+    "id": "4cddc63d-1875-4547-9585-a67404945a37"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the $x$-coordinate of the image of $(4, 2)$ under an enlargement with centre $(2, 1)$ and scale factor 3.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Vector from centre $=(2,1)$. Multiply by 3: $(6,3)$. Add the centre: $(8,4)$. So $x=8$.",
+    "id": "3c7946ec-c8e5-48c5-b0ca-effc8528f6aa"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the image of $(3, -1)$ under an enlargement with centre the origin and scale factor $-2$.",
+    "options": [
+      "$(6, -2)$",
+      "$(-6, -2)$",
+      "$(-6, 2)$",
+      "$(-1, 2)$"
+    ],
+    "correctAnswer": "$(-6, 2)$",
+    "explanation": "A negative scale factor multiplies the coordinates by $-2$ and puts the image on the opposite side of the centre: $(-6,2)$.",
+    "id": "0f7cf96d-5458-41d9-88b2-38f983aeae8d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The point $(4, 7)$ is reflected in the $x$-axis and the image is rotated $90^\\circ$ anticlockwise about the origin. Find the final image.",
+    "options": [
+      "$(-7, 4)$",
+      "$(-4, -7)$",
+      "$(4, -7)$",
+      "$(7, 4)$"
+    ],
+    "correctAnswer": "$(7, 4)$",
+    "explanation": "Reflection: $(4,7)\\to(4,-7)$. Rotation $(x,y)\\to(-y,x)$: $(4,-7)\\to(7,4)$.",
+    "id": "23e248b8-4f26-49c5-90d2-5d2a02ac3331"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An enlargement with centre the origin maps $A(1, 2)$ to $A'(4, 8)$. Find the scale factor.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Scale factor $=\\frac{4}{1}=4$ (and $\\frac{8}{2}=4$).",
+    "id": "fa2e5e7a-f8e3-49ca-9d47-ea5409bb0ee1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An enlargement with centre $(1, 2)$ maps $P(3, 4)$ onto $P'(5, 6)$. Find the scale factor.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Vector centre to $P$ is $(2,2)$ and centre to $P'$ is $(4,4)$. Scale factor $=\\frac{4}{2}=2$.",
+    "id": "70a058bd-4958-4fde-802c-ab7c12c176d7"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The point $(5, -2)$ is rotated $90^\\circ$ anticlockwise about the origin twice in a row. What is the $x$-coordinate of the final image?",
+    "options": [],
+    "correctAnswer": "-5",
+    "explanation": "First: $(x,y)\\to(-y,x)$ gives $(2,5)$. Second: $(2,5)\\to(-5,2)$. The $x$-coordinate is $-5$. (Two quarter-turns equal one half-turn.)",
+    "id": "baa004fd-b879-408e-bb6f-e3ff816d9345"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The point $(4, 5)$ is translated by $\\begin{pmatrix}2\\\\-3\\end{pmatrix}$ and the image is reflected in the $y$-axis. Find the final image.",
+    "options": [
+      "$(6, 2)$",
+      "$(-2, 8)$",
+      "$(-6, -2)$",
+      "$(-6, 2)$"
+    ],
+    "correctAnswer": "$(-6, 2)$",
+    "explanation": "Translation: $(4+2,\\,5-3)=(6,2)$. Reflection in the $y$-axis: $(-6,2)$.",
+    "id": "07a87d2a-a4a1-4059-a2b0-9f474c055ff6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The point $A(6, -2)$ is reflected in the line $y=x$ and the image is then translated by $\\begin{pmatrix}1\\\\1\\end{pmatrix}$. Find the final image.",
+    "options": [
+      "$(-1, 7)$",
+      "$(7, -1)$",
+      "$(-2, 6)$",
+      "$(-1, 5)$"
+    ],
+    "correctAnswer": "$(-1, 7)$",
+    "explanation": "Reflection in $y=x$: $(6,-2)\\to(-2,6)$. Translation: $(-2+1,\\,6+1)=(-1,7)$.",
+    "id": "2e6048b2-5776-40dc-b408-074525ea629f"
+  }
+]

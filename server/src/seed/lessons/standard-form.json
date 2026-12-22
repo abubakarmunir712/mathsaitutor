@@ -1,0 +1,32 @@
+{
+  "title": "Standard Form",
+  "contentMarkdown": "**Why this matters:** Nigeria has about 220,000,000 people, and a grain of sand is about 0.0003 g. Writing all those zeros is slow and easy to get wrong, so scientists, engineers and even phone calculators use standard form to write very big and very small numbers neatly.\n\n## Key ideas\n\n- A number is in standard form when it is written as $A \\times 10^{n}$, where $1 \\le A < 10$ and $n$ is a whole number.\n- A large number has a positive power of 10, for example $4500 = 4.5 \\times 10^{3}$.\n- A small number between 0 and 1 has a negative power of 10, for example $0.003 = 3 \\times 10^{-3}$.\n- The power $n$ tells you how many places the decimal point moved.\n- To multiply, multiply the $A$ parts and add the powers. To divide, divide the $A$ parts and subtract the powers.\n- After calculating, check that $A$ is still between 1 and 10, and adjust if it is not.\n\n## How to do it\n\n1. To write a large number in standard form, place the decimal point after the first non-zero digit: $52000 \\to 5.2$.\n2. Count how many places the point moved to the left: 4 places, so $52000 = 5.2 \\times 10^{4}$.\n3. For a small number, move the point to the right until it is after the first non-zero digit and count: $0.0072 \\to 7.2$ after 3 places, so $0.0072 = 7.2 \\times 10^{-3}$.\n4. To change back to an ordinary number, move the point $n$ places right if $n$ is positive, or left if $n$ is negative: $6.2 \\times 10^{4} = 62000$.\n5. To multiply, do $(2 \\times 10^{3}) \\times (3 \\times 10^{4}) = (2 \\times 3) \\times 10^{3+4} = 6 \\times 10^{7}$.\n6. To divide, do $(8 \\times 10^{6}) \\div (2 \\times 10^{2}) = (8 \\div 2) \\times 10^{6-2} = 4 \\times 10^{4}$.\n7. If $A$ ends up as 10 or more, adjust: $15 \\times 10^{6} = 1.5 \\times 10^{7}$.\n\n## Common mistakes\n\n- **Writing $45 \\times 10^{2}$ for 4500 and calling it standard form.** — The number in front must be at least 1 and less than 10. Write $4.5 \\times 10^{3}$.\n- **Using a positive power for a small number, e.g. $0.0003 = 3 \\times 10^{4}$.** — Numbers smaller than 1 need a negative power: $3 \\times 10^{-4}$.\n- **Multiplying the powers instead of adding them.** — When multiplying $10^{3} \\times 10^{4}$, you add the powers to get $10^{7}$, not $10^{12}$.\n\n## Quick check\n\n1. Write 3800 in standard form. *(Answer: $3.8 \\times 10^{3}$)*\n2. Write 0.05 in standard form. *(Answer: $5 \\times 10^{-2}$)*\n3. Calculate $(2 \\times 10^{3}) \\times (4 \\times 10^{2})$ in standard form. *(Answer: $8 \\times 10^{5}$)*",
+  "workedExamples": [
+    {
+      "problem": "Write 450000 in standard form.",
+      "steps": [
+        "Place the decimal point after the first digit: 4.5.",
+        "The point moved 5 places to the left, so the power is 5."
+      ],
+      "answer": "$4.5 \\times 10^{5}$"
+    },
+    {
+      "problem": "Write $8.5 \\times 10^{-5}$ as an ordinary number.",
+      "steps": [
+        "The power is $-5$, so move the decimal point 5 places to the left.",
+        "$8.5 \\to 0.000085$ (add zeros as needed)."
+      ],
+      "answer": "0.000085"
+    },
+    {
+      "problem": "Calculate $(3 \\times 10^{4}) \\times (5 \\times 10^{2})$, giving your answer in standard form.",
+      "steps": [
+        "Multiply the numbers: $3 \\times 5 = 15$.",
+        "Add the powers: $4 + 2 = 6$, giving $15 \\times 10^{6}$.",
+        "15 is not between 1 and 10, so write $15 = 1.5 \\times 10^{1}$.",
+        "Then $1.5 \\times 10^{1} \\times 10^{6} = 1.5 \\times 10^{7}$."
+      ],
+      "answer": "$1.5 \\times 10^{7}$"
+    }
+  ]
+}

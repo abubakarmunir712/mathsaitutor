@@ -1,0 +1,362 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "At a stationary point of a curve $y = f(x)$, which condition holds?",
+    "options": [
+      "$\\frac{dy}{dx} = 0$",
+      "The curve crosses the x-axis",
+      "The second derivative is always zero",
+      "The curve crosses the y-axis"
+    ],
+    "correctAnswer": "$\\frac{dy}{dx} = 0$",
+    "explanation": "Stationary points are where the gradient is zero.",
+    "id": "b239f8ec-74f3-4e8f-b901-05f63de5236e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ at the stationary point of $y = x^{2} - 4x$.",
+    "options": [
+      "4",
+      "2",
+      "-2",
+      "0"
+    ],
+    "correctAnswer": "2",
+    "explanation": "$\\frac{dy}{dx} = 2x - 4 = 0$, so $x = 2$.",
+    "id": "61a7f796-5e42-49b5-ae29-1f0ff7800c2f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "At a stationary point, $\\frac{d^{2}y}{dx^{2}} > 0$. What kind of point is it?",
+    "options": [
+      "Maximum",
+      "Point of inflexion only",
+      "Minimum",
+      "No conclusion can be drawn about it"
+    ],
+    "correctAnswer": "Minimum",
+    "explanation": "A positive second derivative means the curve bends upwards, so it is a minimum.",
+    "id": "6e14cd69-d351-47e6-8012-0f6f2e251018"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the rate of change of $y = 3x^{2}$ with respect to $x$ when $x = 2$.",
+    "options": [
+      "6",
+      "3",
+      "24",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "explanation": "$\\frac{dy}{dx} = 6x = 12$ at $x=2$.",
+    "id": "cb73954c-ac1d-4e1c-a7dc-c84dcdaaac7a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the stationary point (value of $x$) of $y = x^{2} - 6x + 5$.",
+    "options": [
+      "3",
+      "6",
+      "-3",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$\\frac{dy}{dx} = 2x - 6 = 0$, so $x = 3$.",
+    "id": "05109a50-a725-49fd-84db-44fda298685f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Differentiate $y = 5x^{2} - 10x$.",
+    "options": [
+      "$5x - 10$",
+      "$10x - 10$",
+      "$10x^{2} - 10$",
+      "$10x$"
+    ],
+    "correctAnswer": "$10x - 10$",
+    "explanation": "$\\frac{dy}{dx} = 10x - 10$.",
+    "id": "d174b140-80be-408b-966f-bc2ac95640ec"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ at the stationary point of $y = x^{2} - 8x$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$2x - 8 = 0$, so $x = 4$.",
+    "id": "c3f47a19-d559-4201-b51d-1d9579800d4a"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the minimum value of $y = x^{2} + 3$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$y' = 2x = 0$ gives $x = 0$, so $y = 3$ (a minimum).",
+    "id": "471a12f0-c14f-4b4a-a169-1e5e90d38c51"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $y = 2x^{2} - 8x$, find $\\frac{dy}{dx}$ when $x = 3$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$\\frac{dy}{dx} = 4x - 8 = 12 - 8 = 4$.",
+    "id": "9c0e2ef2-acc9-43a9-9008-dcabc7b2f465"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The area of a square of side $x$ cm is $A = x^{2}$. Find $\\frac{dA}{dx}$ when $x = 7$.",
+    "options": [],
+    "correctAnswer": "14",
+    "explanation": "$\\frac{dA}{dx} = 2x = 14$.",
+    "id": "457d46cc-ba4c-4e84-9421-4f3078d5c6e4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the stationary points of $y = x^{3} - 3x$.",
+    "options": [
+      "$x = 3$ and $x = -3$",
+      "$x = 0$ and $x = 1$",
+      "$x = 1$ and $x = -1$",
+      "$x = 1$ only"
+    ],
+    "correctAnswer": "$x = 1$ and $x = -1$",
+    "explanation": "$3x^{2} - 3 = 0$, so $x^{2} = 1$ and $x = \\pm 1$.",
+    "id": "35407b63-4e24-4e83-99b9-ac7e6ccde0b0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the minimum value of $y = x^{2} - 4x + 7$.",
+    "options": [
+      "2",
+      "7",
+      "-3",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$y' = 2x - 4 = 0$, so $x = 2$; $y = 4 - 8 + 7 = 3$. Since $y'' = 2 > 0$ it is a minimum.",
+    "id": "6dd79362-cd4c-41ed-9e2a-c9a7c5248b3e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For $y = x^{3} - 12x$, what is the nature of the stationary point at $x = 2$?",
+    "options": [
+      "Minimum",
+      "Maximum",
+      "Point of inflexion",
+      "Neither maximum nor minimum"
+    ],
+    "correctAnswer": "Minimum",
+    "explanation": "$y'' = 6x = 12 > 0$ at $x=2$, so it is a minimum.",
+    "id": "0e433f81-b1c0-48b4-8d21-de21012d36e6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A rectangular plot has a perimeter of 40 m. What is the greatest possible area?",
+    "options": [
+      "80 m$^{2}$",
+      "100 m$^{2}$",
+      "400 m$^{2}$",
+      "200 m$^{2}$"
+    ],
+    "correctAnswer": "100 m$^{2}$",
+    "explanation": "Sides $x$ and $20-x$: $A = 20x - x^{2}$, $A' = 20 - 2x = 0$ gives $x=10$, so $A = 10\\times10 = 100$ m$^{2}$.",
+    "id": "475de455-bc01-4ac6-be28-07c7fc6fc788"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The area of a circle is $A = \\pi r^{2}$. Find the rate of change of $A$ with respect to $r$ when $r = 3$.",
+    "options": [
+      "$9\\pi$",
+      "$3\\pi$",
+      "$6\\pi$",
+      "$18\\pi$"
+    ],
+    "correctAnswer": "$6\\pi$",
+    "explanation": "$\\frac{dA}{dr} = 2\\pi r = 6\\pi$.",
+    "id": "64309579-e4e1-4237-9f48-0a113e6b0558"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader's profit is $P = -x^{2} + 10x - 9$ (in thousands of naira) for $x$ bags sold. Find the maximum profit in thousands of naira.",
+    "options": [
+      "25",
+      "9",
+      "5",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "explanation": "$P' = -2x + 10 = 0$ gives $x = 5$; $P = -25 + 50 - 9 = 16$.",
+    "id": "ad1749c6-5394-4e88-a66a-cf00d796f690"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the minimum value of $y = x^{3} - 3x^{2}$.",
+    "options": [
+      "-4",
+      "0",
+      "4",
+      "-2"
+    ],
+    "correctAnswer": "-4",
+    "explanation": "$y' = 3x^{2} - 6x = 3x(x-2)$, so $x=0$ or $2$. $y'' = 6x - 6$ is positive at $x=2$ (minimum): $y = 8 - 12 = -4$.",
+    "id": "e0d2bc41-c4ec-49e0-a9e2-93324a82d874"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the minimum value of $y = x^{2} - 10x + 3$.",
+    "options": [],
+    "correctAnswer": "-22",
+    "explanation": "$y' = 2x - 10 = 0$, $x = 5$; $y = 25 - 50 + 3 = -22$.",
+    "id": "be94f51a-c713-4b4a-8c00-0cbb925b21c3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A rectangle has sides $x$ and $(30 - x)$ metres. Find its greatest possible area in m$^{2}$.",
+    "options": [],
+    "correctAnswer": "225",
+    "explanation": "$A = 30x - x^{2}$, $A' = 30 - 2x = 0$ gives $x = 15$; $A = 15\\times15 = 225$.",
+    "id": "fa22a2e6-3a82-41a8-92f4-fc98cda99596"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The volume of a cube of side $x$ is $V = x^{3}$. Find $\\frac{dV}{dx}$ when $x = 4$.",
+    "options": [],
+    "correctAnswer": "48",
+    "explanation": "$\\frac{dV}{dx} = 3x^{2} = 3(16) = 48$.",
+    "id": "b8cc5f1b-f9f1-4a29-813d-6ba1924fa955"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the value of $x$ at which $y = 2x^{2} - 12x + 5$ is a minimum.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$y' = 4x - 12 = 0$, so $x = 3$.",
+    "id": "b4998111-6b69-477b-be35-a53c65917137"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the maximum value of $y = x^{3} - 12x$.",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "$y' = 3x^{2} - 12 = 0$, $x = \\pm2$. $y'' = 6x$ is negative at $x=-2$, so the maximum is $(-8) - 12(-2) = -8 + 24 = 16$.",
+    "id": "7c69ec5f-902a-43d7-b92d-0a00f660c26b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the local maximum value of $y = x^{3} - 6x^{2} + 9x + 1$.",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$y' = 3(x-1)(x-3)$; $y'' = 6x - 12$ is negative at $x=1$, so a maximum there: $y = 1 - 6 + 9 + 1 = 5$.",
+    "id": "da56e8c1-8568-443c-8a35-ec9316b609fa"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A farmer fences three sides of a rectangular plot using 100 m of wire, the fourth side being a wall. What is the greatest area?",
+    "options": [
+      "2500 m$^{2}$",
+      "1000 m$^{2}$",
+      "625 m$^{2}$",
+      "1250 m$^{2}$"
+    ],
+    "correctAnswer": "1250 m$^{2}$",
+    "explanation": "Width $x$, length $100-2x$: $A = 100x - 2x^{2}$, $A' = 100 - 4x = 0$ gives $x=25$; $A = 25\\times50 = 1250$ m$^{2}$.",
+    "id": "5190d339-8079-42a6-b4d7-919dc05e7e55"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A company's profit is $P = 60x - x^{2} - 400$ thousand naira when it produces $x$ units. Find the maximum profit.",
+    "options": [
+      "₦500 000",
+      "₦900 000",
+      "₦1 800 000",
+      "₦30 000"
+    ],
+    "correctAnswer": "₦500 000",
+    "explanation": "$P' = 60 - 2x = 0$ gives $x = 30$; $P = 1800 - 900 - 400 = 500$ thousand naira, i.e. ₦500 000.",
+    "id": "774cd3a7-9f24-4e9d-a93c-36db54107cdf"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two numbers add up to 12. What is the least possible value of the sum of their squares?",
+    "options": [
+      "144",
+      "72",
+      "36",
+      "60"
+    ],
+    "correctAnswer": "72",
+    "explanation": "Let the numbers be $x$ and $12-x$: $S = x^{2} + (12-x)^{2} = 2x^{2} - 24x + 144$, $S' = 4x - 24 = 0$ gives $x = 6$; $S = 36 + 36 = 72$.",
+    "id": "6677ab24-e396-4a46-9ee1-5bcf610e6266"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The volume of a sphere is $V = \\frac{4}{3}\\pi r^{3}$. Find $\\frac{dV}{dr}$ when $r = 2$.",
+    "options": [
+      "$32\\pi$",
+      "$8\\pi$",
+      "$16\\pi$",
+      "$\\frac{32}{3}\\pi$"
+    ],
+    "correctAnswer": "$16\\pi$",
+    "explanation": "$\\frac{dV}{dr} = 4\\pi r^{2} = 4\\pi(4) = 16\\pi$.",
+    "id": "6c95bd5d-61ea-4693-9d5c-6e124c75f719"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The radius of a circular oil spill increases at 2 cm/s. Using $A = \\pi r^{2}$ and $\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt}$, find $\\frac{dA}{dt}$ when $r = 5$ cm. Write the coefficient of $\\pi$ only.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "$\\frac{dA}{dt} = 2\\pi(5)(2) = 20\\pi$ cm$^{2}$/s, so the coefficient is 20.",
+    "id": "519a4f03-68e8-4a97-adb5-be1bdfc2bf45"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the maximum value of $y = x^{3} - 3x^{2} - 9x + 2$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$y' = 3(x-3)(x+1)$, $y'' = 6x - 6$ is negative at $x=-1$ (maximum): $y = -1 - 3 + 9 + 2 = 7$.",
+    "id": "427b7135-ed2a-4f1b-90db-b1f2fd91f4f7"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two positive numbers have sum 16. Find the greatest possible value of their product.",
+    "options": [],
+    "correctAnswer": "64",
+    "explanation": "$P = x(16-x) = 16x - x^{2}$, $P' = 16 - 2x = 0$ gives $x = 8$; $P = 64$.",
+    "id": "859733aa-0081-4c80-ba32-05da80168874"
+  }
+]

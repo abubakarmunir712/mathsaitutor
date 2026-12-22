@@ -1,0 +1,393 @@
+[
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Angles on a straight line are $115^\\circ$ and $x$. Find $x$ in degrees.",
+    "options": [],
+    "correctAnswer": "65",
+    "explanation": "Angles on a straight line add up to $180^\\circ$: $x=180-115=65$.",
+    "id": "7740b3fd-7631-4dda-91e4-69b9cd17cae3"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The sum of angles at a point is",
+    "options": [
+      "$180^\\circ$",
+      "$360^\\circ$",
+      "$90^\\circ$",
+      "$270^\\circ$"
+    ],
+    "correctAnswer": "$360^\\circ$",
+    "explanation": "A full turn is $360^\\circ$, so angles at a point add up to $360^\\circ$.",
+    "id": "e878e18f-14dd-46cf-90a6-64a60d0274a1"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two straight roads cross at a junction. One angle formed is $70^\\circ$. What is the angle vertically opposite to it?",
+    "options": [
+      "$110^\\circ$",
+      "$20^\\circ$",
+      "$70^\\circ$",
+      "$290^\\circ$"
+    ],
+    "correctAnswer": "$70^\\circ$",
+    "explanation": "Vertically opposite angles are equal, so the angle is $70^\\circ$.",
+    "id": "d27c9424-1f2e-44f4-aa28-c2c26536d16c"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Two angles of a triangle are $50^\\circ$ and $60^\\circ$. Find the third angle in degrees.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "$180-50-60=70$.",
+    "id": "ee2e9fee-e173-4bd7-be35-cb3326003753"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Each angle of an equilateral triangle is",
+    "options": [
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "The three equal angles add to $180^\\circ$, so each is $180\\div3=60^\\circ$.",
+    "id": "04a765bf-0ee7-4b57-a613-155cabc2f0f6"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The apex (top) angle of an isosceles triangle is $40^\\circ$. Find each base angle in degrees.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "The base angles are equal: $\\frac{180-40}{2}=70$.",
+    "id": "27d7a724-2699-495d-81fc-b306d114f0be"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The sum of the interior angles of a quadrilateral is",
+    "options": [
+      "$180^\\circ$",
+      "$540^\\circ$",
+      "$360^\\circ$",
+      "$720^\\circ$"
+    ],
+    "correctAnswer": "$360^\\circ$",
+    "explanation": "A quadrilateral splits into 2 triangles: $2\\times180=360^\\circ$.",
+    "id": "0c59cb4b-f7fb-45d8-9dd0-74ad3be18d3a"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Two angles are complementary (add up to $90^\\circ$). One of them is $35^\\circ$. Find the other in degrees.",
+    "options": [],
+    "correctAnswer": "55",
+    "explanation": "$90-35=55$.",
+    "id": "c64db7ac-01f1-4a69-bb14-80ce00e92d32"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. One angle is $110^\\circ$. What is the corresponding angle?",
+    "options": [
+      "$110^\\circ$",
+      "$70^\\circ$",
+      "$180^\\circ$",
+      "$250^\\circ$"
+    ],
+    "correctAnswer": "$110^\\circ$",
+    "explanation": "Corresponding angles between parallel lines are equal.",
+    "id": "fbff2446-a1c8-46ff-9a16-9bc1686df797"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the sum of the interior angles of a pentagon in degrees.",
+    "options": [],
+    "correctAnswer": "540",
+    "explanation": "$(n-2)\\times180=3\\times180=540$.",
+    "id": "afeb405e-c64e-460b-a5bb-2ac3b89192a6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. Two co-interior (allied) angles are $65^\\circ$ and $x$. Find $x$.",
+    "options": [
+      "$65^\\circ$",
+      "$25^\\circ$",
+      "$115^\\circ$",
+      "$295^\\circ$"
+    ],
+    "correctAnswer": "$115^\\circ$",
+    "explanation": "Co-interior angles add up to $180^\\circ$: $x=180-65=115^\\circ$.",
+    "id": "4bf7456f-72c6-437f-a8d8-35604292138c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two alternate angles between parallel lines are $(2x+10)^\\circ$ and $70^\\circ$. Find $x$.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "Alternate angles are equal: $2x+10=70$, so $2x=60$ and $x=30$.",
+    "id": "a22a338c-588c-4b6e-ab5a-9a5c4186c5a9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In a triangle, the interior opposite angles are $45^\\circ$ and $62^\\circ$. Find the exterior angle at the third vertex.",
+    "options": [
+      "$107^\\circ$",
+      "$73^\\circ$",
+      "$118^\\circ$",
+      "$135^\\circ$"
+    ],
+    "correctAnswer": "$107^\\circ$",
+    "explanation": "An exterior angle equals the sum of the two interior opposite angles: $45+62=107^\\circ$.",
+    "id": "6a6e9944-1e0a-40b9-9537-5e5fb723011f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the size of each interior angle of a regular hexagon?",
+    "options": [
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$108^\\circ$",
+      "$135^\\circ$"
+    ],
+    "correctAnswer": "$120^\\circ$",
+    "explanation": "Sum $=(6-2)\\times180=720$. Each angle $=720\\div6=120^\\circ$.",
+    "id": "bef9b9e4-f3b2-4bbc-b9e4-9925354b8438"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the size of each exterior angle of a regular polygon with 12 sides, in degrees.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "Exterior angles add to $360^\\circ$: $\\frac{360}{12}=30$.",
+    "id": "80319120-2821-493a-9f6c-886edacf66f4"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Each exterior angle of a regular polygon is $40^\\circ$. How many sides does it have?",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "$n=\\frac{360}{40}=9$.",
+    "id": "f7547a79-5ab6-4602-8777-880de422ea13"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A base angle of an isosceles triangle is $35^\\circ$. Find the apex angle.",
+    "options": [
+      "$110^\\circ$",
+      "$35^\\circ$",
+      "$145^\\circ$",
+      "$70^\\circ$"
+    ],
+    "correctAnswer": "$110^\\circ$",
+    "explanation": "Both base angles are $35^\\circ$, so apex $=180-35-35=110^\\circ$.",
+    "id": "b67f3d93-5a3d-4fb4-9012-32e9cc7c31e1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the sum of the interior angles of a regular octagon.",
+    "options": [
+      "$900^\\circ$",
+      "$1080^\\circ$",
+      "$1260^\\circ$",
+      "$1440^\\circ$"
+    ],
+    "correctAnswer": "$1080^\\circ$",
+    "explanation": "$(8-2)\\times180=6\\times180=1080^\\circ$.",
+    "id": "35924470-ef99-4fe7-a7d6-b830d23d28c0"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The angles of a triangle are in the ratio 2 : 3 : 4. Find the smallest angle in degrees.",
+    "options": [],
+    "correctAnswer": "40",
+    "explanation": "Total parts $=9$, one part $=\\frac{180}{9}=20$. Smallest $=2\\times20=40$.",
+    "id": "1edfd64a-6017-49f3-a119-b57f531f6ad8"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Three angles $x$, $2x$ and $3x$ lie on a straight line. Find the largest angle in degrees.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "$6x=180$, so $x=30$. The largest angle is $3x=90$.",
+    "id": "2a43f63f-72fe-4291-adfb-b567f96c30f5"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Each interior angle of a regular polygon is $144^\\circ$. How many sides does it have?",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "Exterior angle $=180-144=36^\\circ$, so $n=\\frac{360}{36}=10$.",
+    "id": "d8fa9dc6-0d75-483d-b478-334665186bd6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. A corresponding pair of angles are $(3x-20)^\\circ$ and $100^\\circ$. Find $x$.",
+    "options": [
+      "20",
+      "40",
+      "80",
+      "60"
+    ],
+    "correctAnswer": "40",
+    "explanation": "Corresponding angles are equal: $3x-20=100$, so $3x=120$ and $x=40$.",
+    "id": "e9bcbbb0-82cc-4bbe-b13c-a7c4652952d8"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Four angles of a pentagon are $100^\\circ$, $110^\\circ$, $120^\\circ$ and $90^\\circ$. Find the fifth angle in degrees.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "Sum $=540$. Four angles total $420$. Fifth $=540-420=120$.",
+    "id": "19d18999-f07c-40fa-b9ab-d81316c47a47"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "One angle of an isosceles triangle is $100^\\circ$. What is the size of each of the other two angles?",
+    "options": [
+      "$80^\\circ$",
+      "$100^\\circ$",
+      "$50^\\circ$",
+      "$40^\\circ$"
+    ],
+    "correctAnswer": "$40^\\circ$",
+    "explanation": "A $100^\\circ$ angle must be the apex (two such angles would exceed $180^\\circ$). The others are $\\frac{180-100}{2}=40^\\circ$.",
+    "id": "08f52747-a1f0-430e-8d68-4ca2904c4cde"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In an isosceles triangle, the exterior angle at one base vertex is $130^\\circ$. Find the apex angle.",
+    "options": [
+      "$80^\\circ$",
+      "$50^\\circ$",
+      "$100^\\circ$",
+      "$65^\\circ$"
+    ],
+    "correctAnswer": "$80^\\circ$",
+    "explanation": "Interior base angle $=180-130=50^\\circ$. The other base angle is also $50^\\circ$. Apex $=180-50-50=80^\\circ$.",
+    "id": "670af6de-106a-42ee-a57f-cd00217b8d6e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In an isosceles triangle each base angle is $(2x+5)^\\circ$ and the apex angle is $x^\\circ$. Find $x$.",
+    "options": [],
+    "correctAnswer": "34",
+    "explanation": "$2(2x+5)+x=180$, so $5x+10=180$ and $x=34$. Check: base angles $73^\\circ$, apex $34^\\circ$, total $180^\\circ$.",
+    "id": "56d14e7d-4dc3-456f-8b2e-0b05b6be4b4d"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The sum of the interior angles of a polygon is $1980^\\circ$. How many sides does it have?",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "$(n-2)\\times180=1980$, so $n-2=11$ and $n=13$.",
+    "id": "e63b51b0-9805-4027-acc0-82c798ab22c9"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a triangle, the exterior angle at one vertex is $(5x)^\\circ$ and the two interior opposite angles are $(x+20)^\\circ$ and $(2x+10)^\\circ$. Find $x$.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "Exterior $=$ sum of interior opposite: $5x=3x+30$, so $x=15$. Check: $75=35+40$.",
+    "id": "33695ba1-51c1-4dc4-9c9d-ddbeae5ac69c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two co-interior angles between parallel lines are $(2x+30)^\\circ$ and $(x+60)^\\circ$. Find $x$.",
+    "options": [
+      "30",
+      "60",
+      "90",
+      "20"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Co-interior angles add to $180$: $3x+90=180$, so $x=30$. The angles are $90^\\circ$ and $90^\\circ$.",
+    "id": "22e1e2d6-9fa2-4ab9-b20e-65ad07ac4fd9"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Each interior angle of a regular polygon is three times its exterior angle. How many sides does the polygon have?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Interior $+$ exterior $=180$, so $4\\times\\text{exterior}=180$ and exterior $=45^\\circ$. $n=\\frac{360}{45}=8$.",
+    "id": "dc3c3561-0489-46ce-9fbf-72cf836cae13"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The sum of the interior angles of a polygon is 5 times the sum of its exterior angles. How many sides does it have?",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Exterior sum $=360$, so interior sum $=1800$. $(n-2)\\times180=1800$ gives $n-2=10$ and $n=12$.",
+    "id": "ca073ccb-b215-4f56-8f09-0b312389e9b0"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In triangle ABC, angle $B=70^\\circ$ and angle $C=50^\\circ$. The bisector of angle $A$ meets $BC$ at $D$. Find angle $ADC$ in degrees.",
+    "options": [],
+    "correctAnswer": "100",
+    "explanation": "Angle $A=180-70-50=60^\\circ$. Half of it, $\\angle DAC=30^\\circ$. In triangle $ADC$: $\\angle ADC=180-30-50=100^\\circ$.",
+    "id": "def090e8-3559-46be-bdcd-06a321886581"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A regular pentagon has each interior angle equal to",
+    "options": [
+      "$108^\\circ$",
+      "$72^\\circ$",
+      "$120^\\circ$",
+      "$100^\\circ$"
+    ],
+    "correctAnswer": "$108^\\circ$",
+    "explanation": "Sum $=540^\\circ$, so each angle $=540\\div5=108^\\circ$. (Exterior angle $=72^\\circ$.)",
+    "id": "4ff64605-8ba7-4b00-a0e9-bbf54757c489"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A triangle PQR has PQ = PR and angle $QPR=50^\\circ$. The side QR is extended to S beyond R. Find angle PRS.",
+    "options": [
+      "$65^\\circ$",
+      "$115^\\circ$",
+      "$130^\\circ$",
+      "$50^\\circ$"
+    ],
+    "correctAnswer": "$115^\\circ$",
+    "explanation": "Base angles: $\\frac{180-50}{2}=65^\\circ$, so angle $PRQ=65^\\circ$. Angle PRS is on a straight line with PRQ: $180-65=115^\\circ$.",
+    "id": "a22dd716-9ffd-47e4-99a5-f5df46668ca4"
+  }
+]

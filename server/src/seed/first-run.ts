@@ -5,14 +5,21 @@
 import bcrypt from 'bcryptjs';
 import { config } from '../config.js';
 import { createPrismaClient } from '../prisma/prisma.service.js';
-import { importContent, seedPackages, seedTopics } from './data.js';
+import { importContent, loadTopics, seedPackages, seedTopics } from './data.js';
 
 const prisma = createPrismaClient();
 try {
-  if ((await prisma.topic.count()) === 0) {
+  // Loads everything into an empty database, and later adds topics that shipped in a newer version.
+  const have = new Set((await prisma.topic.findMany({ select: { slug: true } })).map((t) => t.slug));
+  const missing = loadTopics().filter((t) => !have.has(t.slug));
+  if (missing.length > 0) {
     const topics = await seedTopics(prisma);
     const { lessons, questions } = await importContent(prisma);
-    console.log(`First run: loaded ${topics} topics, ${lessons} lessons and ${questions} questions.`);
+    console.log(
+      have.size === 0
+        ? `First run: loaded ${topics} topics, ${lessons} lessons and ${questions} questions.`
+        : `Added ${missing.length} new topics (${lessons} lessons and ${questions} questions are now up to date).`,
+    );
   }
   if ((await prisma.creditPackage.count()) === 0) {
     await seedPackages(prisma);

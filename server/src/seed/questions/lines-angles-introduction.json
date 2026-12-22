@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is an angle of $90^\\circ$ called?",
+    "options": [
+      "a right angle",
+      "an acute angle",
+      "an obtuse angle",
+      "a reflex angle"
+    ],
+    "correctAnswer": "a right angle",
+    "explanation": "An angle of exactly $90^\\circ$ is a right angle (like the corner of a book).",
+    "id": "af88827d-9f40-4790-ad25-826ac3107a08"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What type of angle is $120^\\circ$?",
+    "options": [
+      "acute",
+      "obtuse",
+      "right",
+      "reflex"
+    ],
+    "correctAnswer": "obtuse",
+    "explanation": "Obtuse angles are bigger than $90^\\circ$ but smaller than $180^\\circ$.",
+    "id": "bdf99654-a454-4735-b239-671d0b995424"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the sum of angles on a straight line, in degrees? Write the number only.",
+    "options": [],
+    "correctAnswer": "180",
+    "explanation": "Angles on a straight line add up to $180^\\circ$.",
+    "id": "24e3cc45-7526-458d-b438-dee6f89f5e3d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What type of angle is $45^\\circ$?",
+    "options": [
+      "right",
+      "obtuse",
+      "acute",
+      "reflex"
+    ],
+    "correctAnswer": "acute",
+    "explanation": "Acute angles are smaller than $90^\\circ$.",
+    "id": "fcc6ed3e-6bd3-4658-adbb-5d3e3a6dd848"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the complement of $30^\\circ$. Give your answer in degrees (number only).",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Complementary angles add to $90^\\circ$. $90 - 30 = 60$.",
+    "id": "fb984057-17f4-430b-92ca-0fb5b7c85ddc"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two straight lines on a flat surface that stay the same distance apart and never meet are called",
+    "options": [
+      "perpendicular lines",
+      "intersecting lines",
+      "curved lines",
+      "parallel lines"
+    ],
+    "correctAnswer": "parallel lines",
+    "explanation": "Parallel lines never meet, like the two rails of a railway.",
+    "id": "3fecd63a-9c67-4def-adcc-5a72c57b9e67"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the sum of angles at a point, in degrees? Write the number only.",
+    "options": [],
+    "correctAnswer": "360",
+    "explanation": "Angles around a point make a full turn of $360^\\circ$.",
+    "id": "40ddc07d-5e04-44be-9cee-332769b0a9b2"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "An angle of $180^\\circ$ is called",
+    "options": [
+      "a straight angle",
+      "a right angle",
+      "an obtuse angle",
+      "an acute angle"
+    ],
+    "correctAnswer": "a straight angle",
+    "explanation": "An angle of $180^\\circ$ forms a straight line.",
+    "id": "53a828f1-997a-4c0d-85fb-3a57be1b3e9d"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the supplement of $100^\\circ$. Give your answer in degrees (number only).",
+    "options": [],
+    "correctAnswer": "80",
+    "explanation": "Supplementary angles add to $180^\\circ$. $180 - 100 = 80$.",
+    "id": "1bfdb15f-2903-49ab-b865-686da1bb9fa6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What type of angle is $200^\\circ$?",
+    "options": [
+      "acute",
+      "reflex",
+      "obtuse",
+      "right"
+    ],
+    "correctAnswer": "reflex",
+    "explanation": "Reflex angles are bigger than $180^\\circ$ but smaller than $360^\\circ$.",
+    "id": "21764a9a-be2c-425a-aeac-eb0958928d52"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two angles on a straight line are $110^\\circ$ and $x$. Find $x$ in degrees (number only).",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "$110 + x = 180$, so $x = 70$.",
+    "id": "4b64bd7d-2cb1-4226-8bc8-62bcf9e33384"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the complement of $35^\\circ$. Give your answer in degrees (number only).",
+    "options": [],
+    "correctAnswer": "55",
+    "explanation": "$90 - 35 = 55$.",
+    "id": "f4af6f21-a828-4240-8959-ac4f61784a1c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two straight lines cross. One of the angles is $65^\\circ$. What is the vertically opposite angle?",
+    "options": [
+      "$115^\\circ$",
+      "$25^\\circ$",
+      "$65^\\circ$",
+      "$295^\\circ$"
+    ],
+    "correctAnswer": "$65^\\circ$",
+    "explanation": "Vertically opposite angles are equal, so the answer is $65^\\circ$.",
+    "id": "76369e11-2fbb-440e-a2fe-882e2292be57"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Angles at a point are $90^\\circ$, $100^\\circ$, $120^\\circ$ and $x$. Find $x$ in degrees (number only).",
+    "options": [],
+    "correctAnswer": "50",
+    "explanation": "$90 + 100 + 120 = 310$. $x = 360 - 310 = 50$.",
+    "id": "806d288e-fb8f-42c8-aacf-0f7c0a619a88"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the supplement of $72^\\circ$?",
+    "options": [
+      "$18^\\circ$",
+      "$288^\\circ$",
+      "$98^\\circ$",
+      "$108^\\circ$"
+    ],
+    "correctAnswer": "$108^\\circ$",
+    "explanation": "$180 - 72 = 108$.",
+    "id": "50704ac7-e1fe-45ba-a4af-dc02242aeaed"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two angles are complementary, and one is twice the other. What is the size of the smaller angle in degrees (number only)?",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "Let the smaller be $x$. $x + 2x = 90$, so $3x = 90$ and $x = 30$.",
+    "id": "1a3b4b1a-aaf1-4577-9cab-8b0e94cd7bb4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which pair of angles is supplementary?",
+    "options": [
+      "$70^\\circ$ and $110^\\circ$",
+      "$60^\\circ$ and $40^\\circ$",
+      "$45^\\circ$ and $45^\\circ$",
+      "$80^\\circ$ and $90^\\circ$"
+    ],
+    "correctAnswer": "$70^\\circ$ and $110^\\circ$",
+    "explanation": "Supplementary angles add to $180^\\circ$. Only $70 + 110 = 180$.",
+    "id": "2bb47254-e685-4dc7-8efb-f6138f0dbd79"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two straight lines cross. One angle is $125^\\circ$. Find the angle next to it (adjacent) in degrees (number only).",
+    "options": [],
+    "correctAnswer": "55",
+    "explanation": "Adjacent angles on a straight line add to $180^\\circ$. $180 - 125 = 55$.",
+    "id": "7b07843b-86e4-4ce2-8761-e77f7ec01e29"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these is an acute angle?",
+    "options": [
+      "$90^\\circ$",
+      "$89^\\circ$",
+      "$91^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctAnswer": "$89^\\circ$",
+    "explanation": "Acute angles are less than $90^\\circ$, so only $89^\\circ$.",
+    "id": "9ac5dd29-5afd-4934-91ca-b7b24bf555db"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Two angles on a straight line are $2x$ and $3x$. Find $x$ in degrees (number only).",
+    "options": [],
+    "correctAnswer": "36",
+    "explanation": "$2x + 3x = 180$, $5x = 180$, $x = 36$.",
+    "id": "f29f4bd9-3eaa-4e44-afbe-5aa65d8845f4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A part of a line with one fixed end point that goes on forever in one direction is called",
+    "options": [
+      "a line segment",
+      "a parallel line",
+      "a ray",
+      "an angle"
+    ],
+    "correctAnswer": "a ray",
+    "explanation": "A ray starts at a point and goes on forever in one direction.",
+    "id": "5dabcbe8-9ade-4852-a9c3-bdb9efa2788b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An angle is $40^\\circ$. Find the sum of its complement and its supplement (number only).",
+    "options": [],
+    "correctAnswer": "190",
+    "explanation": "Complement: $90 - 40 = 50$. Supplement: $180 - 40 = 140$. Sum: $50 + 140 = 190$.",
+    "id": "f22f368c-6317-416d-8df5-df369113ce04"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Four angles at a point are $x$, $2x$, $3x$ and $4x$. Find the largest angle in degrees (number only).",
+    "options": [],
+    "correctAnswer": "144",
+    "explanation": "$10x = 360$, so $x = 36$. The largest is $4 \\times 36 = 144$.",
+    "id": "8a1329f0-0361-4615-928a-7c056fe5ef54"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two angles are supplementary and one is 20 degrees bigger than the other. Find the larger angle in degrees (number only).",
+    "options": [],
+    "correctAnswer": "100",
+    "explanation": "Let the smaller be $x$. $x + (x + 20) = 180$, so $2x = 160$ and $x = 80$. The larger is $100$.",
+    "id": "b1727bee-7950-4dbc-86ca-6749112a92ac"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two lines cross. One angle is $(3x + 10)^\\circ$ and the angle opposite it is $(2x + 30)^\\circ$. Find $x$.",
+    "options": [
+      "10",
+      "40",
+      "5",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Vertically opposite angles are equal: $3x + 10 = 2x + 30$, so $x = 20$.",
+    "id": "f556ca5a-6176-4dda-ac83-f2db480dda5b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two angles are complementary. They are $(x + 10)^\\circ$ and $(2x - 10)^\\circ$. Find $x$ (number only).",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "$x + 10 + 2x - 10 = 90$, so $3x = 90$ and $x = 30$.",
+    "id": "7fffcc92-4c79-4a82-ab77-2d72a461d6e8"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Angles on a straight line are $50^\\circ$, $85^\\circ$ and $x$. Find $x$.",
+    "options": [
+      "$45^\\circ$",
+      "$35^\\circ$",
+      "$135^\\circ$",
+      "$55^\\circ$"
+    ],
+    "correctAnswer": "$45^\\circ$",
+    "explanation": "$50 + 85 = 135$. $x = 180 - 135 = 45$.",
+    "id": "20674c73-9294-4167-be2f-b495858d1802"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "An angle's supplement is 4 times its complement. Find the angle in degrees (number only).",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "Let the angle be $x$. $180 - x = 4(90 - x)$, so $180 - x = 360 - 4x$, $3x = 180$, $x = 60$. Check: supplement 120 = 4 x 30.",
+    "id": "2e77ae54-eaee-4d74-a8e4-b3a7d2ea2886"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is the angle between the hands of a clock at 4 o'clock?",
+    "options": [
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$100^\\circ$",
+      "$150^\\circ$"
+    ],
+    "correctAnswer": "$120^\\circ$",
+    "explanation": "The clock has 12 hours in $360^\\circ$, so each hour is $30^\\circ$. At 4 o'clock the gap is 4 hours: $4 \\times 30 = 120$.",
+    "id": "178e49c6-7c87-4b7f-83d9-9ad3dc86c344"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two angles on a straight line are in the ratio 2 : 7. Find the larger angle in degrees (number only).",
+    "options": [],
+    "correctAnswer": "140",
+    "explanation": "Total parts = 9. One part = $180 \\div 9 = 20$. Larger = $7 \\times 20 = 140$.",
+    "id": "cf395826-aeae-4391-b9ff-b7bbf259294f"
+  }
+]

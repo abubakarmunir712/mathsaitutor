@@ -1,0 +1,30 @@
+{
+  "title": "Loci",
+  "contentMarkdown": "**Why this matters:** A watchman's dog in a Port Harcourt compound is tied to a post with a 5 m rope: wherever the dog runs, it stays the same distance from the post. The path of all possible positions is a locus, and loci help us plan fences, wells and phone masts.\n\n## Key ideas\n\n- A **locus** is the set of all points that satisfy a given condition.\n- Points at a fixed distance $r$ from a fixed point $O$ form a **circle** with centre $O$ and radius $r$.\n- Points equidistant from two fixed points $A$ and $B$ form the **perpendicular bisector** of $AB$.\n- Points equidistant from two intersecting lines form the **angle bisectors** (two lines, perpendicular to each other).\n- Points a fixed distance from a straight line form **two parallel lines**, one on each side.\n- Where two loci meet, we get the points that satisfy both conditions; count the intersections carefully.\n\n## How to do it\n\n1. Read the condition and name the fixed points or lines.\n2. Decide the shape of each locus: circle, perpendicular bisector, angle bisector or parallel lines.\n3. Draw or picture each locus. For \"5 cm from $A$\" draw a circle of radius 5 cm about $A$.\n4. Find where the loci cross. Two circles of radii 5 cm and 5 cm with centres 6 cm apart cut at 2 points.\n5. Use the circle test: if the distance between centres is more than the sum of the radii there is 0 points; if equal there is 1; if less, there are 2 (provided one circle is not inside the other).\n6. To find a length, join the points to form a right-angled triangle and use Pythagoras. A point 13 cm from $A$ on the bisector of $AB=10$ cm is $\\sqrt{169-25}=12$ cm from the midpoint.\n\n## Common mistakes\n\n- **Treating a fixed-distance locus as a filled disc.** — \"Exactly $r$ cm from $O$\" is only the circle itself, not the inside.\n- **Forgetting the second side.** — Points 3 cm from a line lie on both sides of it, so there are two parallel lines, not one.\n- **Confusing the perpendicular bisector with the line $AB$.** — Equidistant points lie on the line that cuts $AB$ at its midpoint at right angles.\n\n## Quick check\n\n1. A point stays 9 cm from $O$. What is the radius of its locus? *(Answer: 9 cm)*\n2. $A$ and $B$ are 8 cm apart. How far is the midpoint from $A$? *(Answer: 4 cm)*\n3. How many points are 3 cm from $A$ and 3 cm from $B$ if $AB=6$ cm? *(Answer: 1)*",
+  "workedExamples": [
+    {
+      "problem": "A point is always 5 cm from $O$. What is the diameter of its locus?",
+      "steps": [
+        "The locus is a circle of radius 5 cm.",
+        "Diameter $=2\\times5=10$ cm."
+      ],
+      "answer": "10 cm"
+    },
+    {
+      "problem": "$A$ and $B$ are 10 cm apart. How many points are 4 cm from $A$ and 4 cm from $B$?",
+      "steps": [
+        "The circles have radii 4 cm each, so $4+4=8$ cm.",
+        "$8<10$, so the circles do not meet."
+      ],
+      "answer": "0"
+    },
+    {
+      "problem": "A point $P$ lies on the perpendicular bisector of $AB$ with $AB=16$ cm and is 6 cm from the midpoint. Find $PA$.",
+      "steps": [
+        "Half of $AB$ is 8 cm, so the triangle has legs 8 cm and 6 cm.",
+        "$PA=\\sqrt{64+36}=10$ cm."
+      ],
+      "answer": "10 cm"
+    }
+  ]
+}

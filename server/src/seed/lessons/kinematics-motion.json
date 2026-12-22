@@ -1,0 +1,30 @@
+{
+  "title": "Kinematics: Velocity and Acceleration",
+  "contentMarkdown": "**Why this matters:** When an okada rider speeds away from a junction in Kano or a driver brakes at a Lagos toll gate, the speed keeps changing. Calculus gives a precise way to describe the speed and the change in speed at every instant.\n\n## Key ideas\n\n- If displacement is $s(t)$, then velocity is $v = \\frac{ds}{dt}$ and acceleration is $a = \\frac{dv}{dt} = \\frac{d^{2}s}{dt^{2}}$.\n- The particle is momentarily at rest when $v = 0$.\n- A negative acceleration (deceleration) means the velocity is decreasing.\n- For constant acceleration: $v = u + at$, $s = ut + \\frac{1}{2}at^{2}$, and $v^{2} = u^{2} + 2as$.\n- Here $u$ is initial velocity, $v$ final velocity, $a$ acceleration, $t$ time and $s$ displacement.\n\n## How to do it\n\n1. Write down the given function, e.g. $s = t^{3} - 6t^{2}$.\n2. Differentiate once to get $v = 3t^{2} - 12t$.\n3. Differentiate again to get $a = 6t - 12$.\n4. Substitute the given time, e.g. $t = 2$: $v = 12 - 24 = -12$ and $a = 0$.\n5. For \"at rest\", solve $v = 0$: $3t(t - 4) = 0$, so $t = 0$ or $4$.\n6. For constant acceleration, list $u, v, a, t, s$, mark what is known and pick the formula without the unknown you do not need.\n\n## Common mistakes\n\n- **Substituting $t$ into $s$ when asked for velocity.** — Velocity is the derivative; differentiate first, then substitute.\n- **Using $v = u + at$ when acceleration is not constant.** — These formulas only work for constant acceleration; for a polynomial $s(t)$ differentiate instead.\n- **Ignoring the sign of deceleration.** — A car slowing down has negative $a$, e.g. $a = -3$ m/s$^{2}$.\n\n## Quick check\n\n1. If $s = 4t^{2}$, find $v$ at $t = 3$. *(Answer: 24)*\n2. A car starts from rest with $a = 2$ m/s$^{2}$. Find $v$ after 7 s. *(Answer: 14 m/s)*\n3. If $v = t^{2} + 2t$, find $a$ at $t = 2$. *(Answer: 6)*",
+  "workedExamples": [
+    {
+      "problem": "A particle moves with $s = t^{3} - 3t^{2} + 4$. Find $v$ and $a$ at $t = 2$.",
+      "steps": [
+        "$v = 3t^{2} - 6t$, so at $t=2$: $12 - 12 = 0$.",
+        "$a = 6t - 6$, so at $t=2$: $12 - 6 = 6$."
+      ],
+      "answer": "$v = 0$, $a = 6$"
+    },
+    {
+      "problem": "A bus has $u = 8$ m/s and $a = 1.5$ m/s$^{2}$. Find its speed and distance after 10 s.",
+      "steps": [
+        "$v = u + at = 8 + 15 = 23$ m/s.",
+        "$s = ut + \\frac{1}{2}at^{2} = 80 + \\frac{1}{2}(1.5)(100) = 80 + 75 = 155$ m."
+      ],
+      "answer": "23 m/s and 155 m"
+    },
+    {
+      "problem": "A car travelling at 20 m/s brakes uniformly and stops in 50 m. Find the deceleration and the time to stop.",
+      "steps": [
+        "$v^{2} = u^{2} + 2as$: $0 = 400 + 100a$, so $a = -4$ m/s$^{2}$.",
+        "$v = u + at$: $0 = 20 - 4t$, so $t = 5$ s."
+      ],
+      "answer": "Deceleration 4 m/s$^{2}$, time 5 s"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Data, Tally Charts and Bar Charts",
+  "contentMarkdown": "**Why this matters:** A class captain counts how many pupils walk, take the bus or ride an okada to school. A shop owner checks which drink sells most. Collecting and showing data neatly helps people make good choices.\n\n## Key ideas\n\n- Data is information we collect, such as the number of pupils in each class or the colours of cars passing the school gate.\n- A tally mark is a quick stroke used to count. We count in groups of five: four strokes with a fifth stroke across them.\n- Frequency is how many times a value appears. A frequency table lists each value with its frequency.\n- A bar chart uses bars whose heights show the frequency. A pictogram uses small pictures, where each picture stands for a set number of items.\n- The mode is the value that appears most often. The range is the highest value minus the lowest value.\n\n## How to do it\n\n1. To collect data, list the choices, then make one tally mark each time you see or hear a choice.\n2. To make a frequency table, count the tally marks for each choice and write the total next to it. Check that the total equals the number of items you counted.\n3. To read a bar chart, look at the top of the bar and read its height on the scale. If each square is worth 2, a bar 5 squares high is $5 \\times 2 = 10$.\n4. To read a pictogram, count the pictures and multiply by the key. If one picture is 10 pupils, 3 pictures and half a picture is $3.5 \\times 10 = 35$ pupils.\n5. To find the mode, find the value with the highest frequency. In 2, 4, 4, 5, 7 the mode is 4.\n6. To find the range, subtract the smallest value from the largest. In 3, 8, 5, 12 the range is $12 - 3 = 9$.\n\n## Common mistakes\n\n- **Counting each tally mark in a bundle of five as 1 group.** — A bundle with a cross stroke is worth 5, not 1.\n- **Giving the highest frequency as the mode.** — The mode is the value that has the highest frequency, not the frequency itself. If red has frequency 9, the mode is red (or the number), and 9 is how many times it occurs.\n- **Ignoring the scale or key.** — Always check what one square or one picture stands for before you read the answer.\n\n## Quick check\n\n1. Find the mode of 3, 5, 5, 6, 8. *(Answer: 5)*\n2. Find the range of 4, 10, 7, 15. *(Answer: 11)*\n3. In a pictogram one symbol means 5 bags. How many bags do 6 symbols show? *(Answer: 30)*",
+  "workedExamples": [
+    {
+      "problem": "Find the mode and the range of 4, 6, 4, 9, 7, 4, 2.",
+      "steps": [
+        "4 appears 3 times, which is more than any other value, so the mode is 4.",
+        "Highest is 9 and lowest is 2, so range $= 9 - 2 = 7$."
+      ],
+      "answer": "Mode 4; range 7"
+    },
+    {
+      "problem": "In a pictogram one symbol stands for 20 bags of cement. Monday shows 3 and a half symbols. How many bags is this?",
+      "steps": [
+        "3 and a half symbols is 3.5.",
+        "$3.5 \\times 20 = 70$."
+      ],
+      "answer": "70 bags"
+    },
+    {
+      "problem": "In a frequency table of shoe sizes: size 38 has 4 pupils, 39 has 7, 40 has 10, 41 has 5 and 42 has 2. How many pupils wear size 40 or bigger?",
+      "steps": [
+        "Sizes 40 or bigger are 40, 41 and 42.",
+        "Add their frequencies: $10 + 5 + 2 = 17$."
+      ],
+      "answer": "17 pupils"
+    }
+  ]
+}

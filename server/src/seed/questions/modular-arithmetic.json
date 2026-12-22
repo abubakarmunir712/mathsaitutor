@@ -1,0 +1,384 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is $17 \\bmod 5$ (the remainder when 17 is divided by 5)?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "$17 = 3\\times5 + 2$, so the remainder is 2.",
+    "id": "b9491df4-671f-499e-8a3e-4521df3d3dfd"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the remainder when 29 is divided by 6.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$29 = 4\\times6 + 5$, so the remainder is 5.",
+    "id": "519ee052-cb59-481c-982f-e227b7e51560"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "On a 12-hour clock it is 9 o'clock. What time will it be 5 hours later?",
+    "options": [
+      "14 o'clock",
+      "4 o'clock",
+      "2 o'clock",
+      "3 o'clock"
+    ],
+    "correctAnswer": "2 o'clock",
+    "explanation": "$9+5=14$ and $14 \\bmod 12 = 2$, so it is 2 o'clock.",
+    "id": "129f4130-1e29-465d-87a3-5b562da2fdda"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Write $23$ as a number between 0 and 6 in modulo 7, that is $23 \\equiv ? \\pmod 7$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$23 = 3\\times7+2$, so $23\\equiv2 \\pmod 7$.",
+    "id": "40c516cb-f489-42db-9190-68a0d73cf3c7"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Today is Monday. What day will it be 3 days from today?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Friday",
+      "Tuesday"
+    ],
+    "correctAnswer": "Thursday",
+    "explanation": "Monday plus 3 days is Tuesday, Wednesday, Thursday.",
+    "id": "30ad2d86-4c03-44c4-b24b-c598a0e12579"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $8\\times3$ in modulo 5.",
+    "options": [
+      "24",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "$8\\times3=24$ and $24=4\\times5+4$, so the answer is 4.",
+    "id": "7263c7be-f058-4a78-8cd1-03d5dd74771f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is $40 \\bmod 8$?",
+    "options": [
+      "8",
+      "5",
+      "0",
+      "1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "40 is exactly $5\\times8$, so the remainder is 0.",
+    "id": "b03c939e-1fe8-4e01-b093-b743af03dbc3"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $15+9$ in modulo 7.",
+    "options": [
+      "24",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$15+9=24=3\\times7+3$, so the answer is 3.",
+    "id": "52a1d951-5f29-43f1-a2c6-b2e50f04af6c"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A 12-hour clock shows 10 o'clock. What hour will it show 5 hours later? Give the hour number only.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$10+5=15$ and $15-12=3$.",
+    "id": "caaf0fb9-f970-4a3e-a4ff-cd7f1cdd4151"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the remainder when 100 is divided by 9?",
+    "options": [
+      "11",
+      "1",
+      "9",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "$100=11\\times9+1$, so the remainder is 1.",
+    "id": "24670b83-0e8b-4687-b7ac-83c88ba69d08"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $7\\times8$ in modulo 5.",
+    "options": [
+      "56",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "$7\\times8=56=11\\times5+1$, so the answer is 1.",
+    "id": "77e9493b-5763-46f7-99e4-943bcb75d168"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find $x$ in $53\\equiv x \\pmod{12}$, where $0\\le x<12$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$53=4\\times12+5$, so $x=5$.",
+    "id": "0a3faa21-4eb9-4ff4-91db-b40abf5e7b01"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $6+7+8$ in modulo 9.",
+    "options": [
+      "3",
+      "21",
+      "2",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$6+7+8=21=2\\times9+3$, so the answer is 3.",
+    "id": "65bc5be8-8272-41a2-bdb5-b1b2c97f1b46"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Today is Wednesday. What day will it be 100 days from today?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Wednesday"
+    ],
+    "correctAnswer": "Friday",
+    "explanation": "$100=14\\times7+2$, so the day moves forward by 2 days: Wednesday gives Friday.",
+    "id": "a393cb50-2a87-4f4f-be2a-10a380b50128"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Evaluate $9-14$ in modulo 6, giving an answer from 0 to 5.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "$9-14=-5$ and $-5+6=1$, so the answer is 1.",
+    "id": "b264652e-2046-4774-a4d6-3b27eb2c35c7"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $x+3\\equiv1 \\pmod 5$ for the smallest value $x\\ge0$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$x\\equiv1-3=-2\\equiv3 \\pmod5$. Check: $3+3=6\\equiv1$. So $x=3$.",
+    "id": "43938110-4afe-4ab5-a7c4-fe17c45caee3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Solve $2x\\equiv4 \\pmod 7$ for the smallest value $x\\ge0$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$2\\times2=4$, so $x=2$ works. It is the smallest non-negative solution.",
+    "id": "93c2e28e-1298-44ae-83cf-50b8e172c7d6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $3x\\equiv1 \\pmod 7$ for $0\\le x<7$.",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "$3\\times5=15=2\\times7+1$, so $x=5$. Testing 2, 3, 4 gives 6, 2, 5 modulo 7, not 1.",
+    "id": "573c02fb-498e-4545-9b2f-8ff28509183c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the remainder when $2^5$ is divided by 7.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$2^5=32=4\\times7+4$, so the remainder is 4.",
+    "id": "6c6d63c1-2be6-4fbc-a220-6755a3684568"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these numbers is congruent to 4 modulo 9?",
+    "options": [
+      "25",
+      "28",
+      "30",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "$22=2\\times9+4$. The others leave remainders 7, 1 and 3.",
+    "id": "1fea9475-fe47-4b12-ae4d-fb27d23ce890"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A trader in Ibadan packs eggs in crates of 12 and has 150 eggs. How many eggs are left over after filling as many crates as possible?",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$150=12\\times12+6$, so 6 eggs are left.",
+    "id": "489d0a67-ac6a-4c27-97b1-714f46cf0154"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $4\\times9+3$ in modulo 6.",
+    "options": [
+      "39",
+      "3",
+      "0",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "$4\\times9+3=39=6\\times6+3$, so the answer is 3.",
+    "id": "1b6133cc-4bbb-4ed5-944b-580f649c677f"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A 12-hour clock shows 9 o'clock. What hour will it show 50 hours later? Give the hour number only.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "$9+50=59=4\\times12+11$, so it shows 11 o'clock.",
+    "id": "dc5a1b54-5693-401e-9490-6c22bd954633"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Solve $5x\\equiv3 \\pmod 8$ for $0\\le x<8$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$5\\times7=35=4\\times8+3$, so $x=7$. Testing $x=0$ to 6 gives 0, 5, 2, 7, 4, 1, 6 modulo 8, none equal to 3.",
+    "id": "caa0eaa3-e1dc-4e92-ae12-3667ea7ac967"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the smallest positive integer $x$ such that $4x\\equiv6 \\pmod{10}$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$x=1,2,3$ give 4, 8, 12 which leave 4, 8, 2. $x=4$ gives 16, which leaves 6.",
+    "id": "eaa0a423-9253-473b-9a53-eaf9ab1362a9"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Today is Saturday. What day will it be 365 days from today?",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Friday"
+    ],
+    "correctAnswer": "Sunday",
+    "explanation": "$365=52\\times7+1$, so move forward 1 day: Saturday gives Sunday.",
+    "id": "a6302c90-4197-4136-ad7b-39b4dc286c8d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "1 October is a Thursday. What day of the week is 31 October of the same year?",
+    "options": [
+      "Friday",
+      "Sunday",
+      "Saturday",
+      "Thursday"
+    ],
+    "correctAnswer": "Saturday",
+    "explanation": "31 October is 30 days after 1 October. $30=4\\times7+2$, so move forward 2 days from Thursday to Saturday.",
+    "id": "a2ca70b6-d191-4ccf-8b95-0fd5cfdbd112"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the remainder when $7^3\\times5$ is divided by 6.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$7\\equiv1 \\pmod 6$, so $7^3\\equiv1$ and $7^3\\times5\\equiv5$. Check: $343\\times5=1715=285\\times6+5$.",
+    "id": "19b0d4fa-a3ee-4a7e-b6b6-548e5efb9564"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "What is the last digit of $7^3$? (Work modulo 10.)",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "$7^3=343$ and $343\\bmod10=3$.",
+    "id": "4074294e-d179-426d-8790-5190043e2241"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In modulo 7, which value of $x$ satisfies $3+x\\equiv0 \\pmod 7$?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "We need $3+x$ to be a multiple of 7, so $x=4$ since $3+4=7\\equiv0$.",
+    "id": "402c689f-a8e6-4a07-9219-87c9062a08ff"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $2x+1\\equiv4 \\pmod 5$ for $0\\le x<5$.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "$2x\\equiv3 \\pmod5$. $x=4$ gives $8\\equiv3$. Check: $2(4)+1=9\\equiv4$.",
+    "id": "0b6cf31d-b7b5-4813-b307-329065ed7926"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the smallest positive integer $n$ such that $n\\equiv3 \\pmod4$ and $n\\equiv2 \\pmod5$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Numbers that leave 3 on division by 4: 3, 7, 11... Only 7 also leaves 2 on division by 5 ($7=5+2$). Check 3: leaves 3, not 2.",
+    "id": "9e7eb14a-e98a-46f7-92c5-88b1c1335468"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find $(13\\times17)\\bmod 10$.",
+    "options": [],
+    "correctAnswer": "1",
+    "explanation": "$13\\equiv3$ and $17\\equiv7$ modulo 10, so $3\\times7=21\\equiv1$. Check: $13\\times17=221$, last digit 1.",
+    "id": "024d7658-8916-414f-a3de-f6212ab1e44d"
+  }
+]

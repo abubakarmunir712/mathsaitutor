@@ -1,0 +1,31 @@
+{
+  "title": "Plane Shapes and Symmetry",
+  "contentMarkdown": "**Why this matters:** Look at a football pitch, a school gate, a plate or the Nigerian flag. All of them are made from simple shapes, and many look the same on both sides. Knowing shapes and symmetry helps tailors, carpenters and builders get things right.\n\n## Key ideas\n\n- A triangle has 3 sides and its angles add up to $180^\\circ$. An equilateral triangle has 3 equal sides, an isosceles triangle has 2 equal sides, and a scalene triangle has no equal sides.\n- A quadrilateral has 4 sides and its angles add up to $360^\\circ$. Examples are the square, rectangle, parallelogram, rhombus, kite and trapezium.\n- A circle has a centre, a radius (centre to edge) and a diameter (all the way across). The diameter is twice the radius.\n- A line of symmetry cuts a shape into two halves that are mirror images of each other.\n- The order of rotational symmetry is the number of times a shape fits onto itself in one full turn of $360^\\circ$.\n\n## How to do it\n\n1. To find a missing angle in a triangle, add the angles you know and subtract from $180^\\circ$. Example: $50^\\circ + 60^\\circ = 110^\\circ$, so the third angle is $180^\\circ - 110^\\circ = 70^\\circ$.\n2. To find a missing angle in a quadrilateral, subtract the known angles from $360^\\circ$.\n3. To find lines of symmetry, imagine folding the shape so that both halves match exactly. A rectangle has 2 lines of symmetry.\n4. To find the order of rotational symmetry, turn the shape slowly and count how many times it looks the same before you return to the start. A square has order 4.\n5. For a regular shape with $n$ sides, the number of lines of symmetry is $n$ and the order of rotational symmetry is also $n$. A regular pentagon has 5 and 5.\n6. The smallest turn that fits a regular shape onto itself is $360^\\circ \\div n$. For a square it is $360^\\circ \\div 4 = 90^\\circ$.\n\n## Common mistakes\n\n- **Saying a rectangle has 4 lines of symmetry.** — The diagonals of a rectangle are not lines of symmetry. A rectangle that is not a square has only 2 lines of symmetry.\n- **Forgetting that every shape has rotational symmetry of order at least 1.** — A shape that only fits back on itself after a full turn has order 1, which means no real rotational symmetry.\n- **Using $360^\\circ$ for the angles in a triangle.** — Triangle angles add to $180^\\circ$. Only quadrilaterals add to $360^\\circ$.\n\n## Quick check\n\n1. Two angles of a triangle are $90^\\circ$ and $30^\\circ$. Find the third angle. *(Answer: $60^\\circ$)*\n2. How many lines of symmetry does an equilateral triangle have? *(Answer: 3)*\n3. What is the order of rotational symmetry of a square? *(Answer: 4)*",
+  "workedExamples": [
+    {
+      "problem": "Find the missing angle in a triangle with angles $45^\\circ$ and $75^\\circ$.",
+      "steps": [
+        "Add the known angles: $45^\\circ + 75^\\circ = 120^\\circ$.",
+        "Subtract from $180^\\circ$: $180^\\circ - 120^\\circ = 60^\\circ$."
+      ],
+      "answer": "$60^\\circ$"
+    },
+    {
+      "problem": "Three angles of a quadrilateral are $100^\\circ$, $85^\\circ$ and $90^\\circ$. Find the fourth angle.",
+      "steps": [
+        "Add the known angles: $100 + 85 + 90 = 275$.",
+        "Subtract from $360$: $360 - 275 = 85$."
+      ],
+      "answer": "$85^\\circ$"
+    },
+    {
+      "problem": "A regular hexagon is turned about its centre. Find its order of rotational symmetry and the smallest angle of turn that fits it onto itself.",
+      "steps": [
+        "A regular hexagon has 6 equal sides, so its order is 6.",
+        "Smallest turn $= 360^\\circ \\div 6$.",
+        "$360 \\div 6 = 60$."
+      ],
+      "answer": "Order 6; smallest turn $60^\\circ$"
+    }
+  ]
+}

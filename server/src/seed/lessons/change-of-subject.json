@@ -1,0 +1,33 @@
+{
+  "title": "Changing the Subject of a Formula",
+  "contentMarkdown": "**Why this matters:** A mobile-money agent in Kano uses a formula to work out her total earnings, but today she knows the total and wants to find how many transactions she made. To answer, she must turn the formula around so the unknown stands alone. That is exactly what changing the subject does!\n\n## Key ideas\n\n- The subject of a formula is the letter on its own on one side, like $A$ in $A = lb$.\n- Changing the subject means rearranging the formula so a different letter stands alone.\n- Whatever you do to one side of the formula, you must do to the other side to keep it balanced.\n- Use opposite (inverse) operations: addition and subtraction undo each other, multiplication and division undo each other, and squaring and square root undo each other.\n- After rearranging, you can substitute numbers to find the value of the new subject.\n\n## How to do it\n\n1. Circle the letter you want as the new subject, for example $x$ in $y = 3x + 2$.\n2. Remove anything added or subtracted from the term containing $x$: subtract 2 from both sides to get $y - 2 = 3x$.\n3. Remove anything multiplying or dividing that term: divide both sides by 3 to get $\\frac{y-2}{3} = x$.\n4. If the letter is squared, take the square root of both sides at the end: from $A = \\pi r^{2}$, divide by $\\pi$ first, then write $r = \\sqrt{\\frac{A}{\\pi}}$.\n5. Write the answer with the new subject on the left: $x = \\frac{y-2}{3}$.\n6. To find a value, substitute the given numbers into your new formula: if $y = 11$, then $x = \\frac{11-2}{3} = 3$.\n\n## Common mistakes\n\n- **Subtracting from only part of the formula, e.g. turning $y = 3x + 2$ into $x = \\frac{y}{3} - 2$.** — The whole of $y - 2$ must be divided by 3, so the answer is $x = \\frac{y-2}{3}$. Always divide the entire side.\n- **Using the wrong inverse operation, e.g. adding when you should subtract.** — Do the opposite: if $a$ is being added to $x$, subtract $a$ from both sides.\n- **Forgetting the square root sign, giving $r = \\frac{A}{\\pi}$ instead of $r = \\sqrt{\\frac{A}{\\pi}}$.** — If $r$ is squared in the formula, you must take the square root of the whole other side.\n\n## Quick check\n\n1. Make $x$ the subject of $y = x + 6$. *(Answer: $x = y - 6$)*\n2. Make $n$ the subject of $m = 4n$. *(Answer: $n = \\frac{m}{4}$)*\n3. Make $a$ the subject of $s = a^{2}$ (take $a$ positive). *(Answer: $a = \\sqrt{s}$)*",
+  "workedExamples": [
+    {
+      "problem": "Make $x$ the subject of $y = x - 5$.",
+      "steps": [
+        "The letter $x$ has 5 subtracted from it.",
+        "Add 5 to both sides: $y + 5 = x$."
+      ],
+      "answer": "$x = y + 5$"
+    },
+    {
+      "problem": "Make $x$ the subject of $P = 2x + 3$, then find $x$ when $P = 15$.",
+      "steps": [
+        "Subtract 3 from both sides: $P - 3 = 2x$.",
+        "Divide both sides by 2: $x = \\frac{P-3}{2}$.",
+        "Substitute $P = 15$: $x = \\frac{15-3}{2} = \\frac{12}{2}$."
+      ],
+      "answer": "$x = \\frac{P-3}{2}$ and $x = 6$"
+    },
+    {
+      "problem": "Make $r$ the subject of $A = \\pi r^{2}$, then find $r$ when $A = 154$ and $\\pi = \\frac{22}{7}$.",
+      "steps": [
+        "Divide both sides by $\\pi$: $\\frac{A}{\\pi} = r^{2}$.",
+        "Take the square root: $r = \\sqrt{\\frac{A}{\\pi}}$.",
+        "Substitute: $\\frac{154}{22/7} = 154 \\times \\frac{7}{22} = 49$.",
+        "$r = \\sqrt{49} = 7$."
+      ],
+      "answer": "$r = \\sqrt{\\frac{A}{\\pi}}$ and $r = 7$"
+    }
+  ]
+}

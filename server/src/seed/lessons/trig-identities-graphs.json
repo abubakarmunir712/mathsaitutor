@@ -1,0 +1,32 @@
+{
+  "title": "Trigonometric Identities and Graphs",
+  "contentMarkdown": "**Why this matters:** A surveyor in Abuja measuring the height of a building from the ground, or an engineer designing the swing of a generator's alternating current, both use sine and cosine. Knowing exact values and the shape of the graphs lets you solve such problems quickly in WAEC without a calculator.\n\n## Key ideas\n\n- The basic identity is $\\sin^{2}\\theta + \\cos^{2}\\theta = 1$, and $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$.\n- Exact values: $\\sin 30^\\circ = \\frac{1}{2}$, $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$, $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$; cosine reverses these, and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$, $\\tan 60^\\circ = \\sqrt{3}$.\n- In the four quadrants (ASTC): All positive in Q1, Sine in Q2, Tan in Q3, Cosine in Q4.\n- For $y = a\\sin bx$ or $y = a\\cos bx$, the amplitude is $a$ and the period is $\\frac{360^\\circ}{b}$.\n- A trig equation usually has two answers between $0^\\circ$ and $360^\\circ$, found from the reference angle.\n\n## How to do it\n\n1. Isolate the ratio, e.g. $2\\sin x = 1$ becomes $\\sin x = \\frac{1}{2}$.\n2. Ignore the sign and find the reference (acute) angle from the exact-value table: $\\sin^{-1}\\frac{1}{2} = 30^\\circ$.\n3. Use the sign of the ratio to choose the quadrants (sine positive: Q1 and Q2).\n4. Q1: $x = $ reference angle. Q2: $180^\\circ - $ ref. Q3: $180^\\circ + $ ref. Q4: $360^\\circ - $ ref.\n5. So $x = 30^\\circ$ and $x = 180^\\circ - 30^\\circ = 150^\\circ$.\n6. To use the identity, replace $\\sin^{2}\\theta$ by $1 - \\cos^{2}\\theta$ (or the reverse) and simplify.\n\n## Common mistakes\n\n- **Giving only one solution to a trig equation.** — Between $0^\\circ$ and $360^\\circ$ there are usually two angles; always use ASTC to find the second.\n- **Forgetting the sign in the second, third or fourth quadrant.** — $\\cos 120^\\circ = -\\frac{1}{2}$, not $+\\frac{1}{2}$; check the quadrant first.\n- **Reading the period of $\\sin 2x$ as $360^\\circ$.** — The period is $\\frac{360^\\circ}{2} = 180^\\circ$.\n\n## Quick check\n\n1. Find $\\cos^{2}\\theta$ if $\\sin^{2}\\theta = 0.19$. *(Answer: 0.81)*\n2. State the amplitude and period of $y = 4\\sin 3x$. *(Answer: amplitude 4, period $120^\\circ$)*\n3. Solve $\\tan x = \\sqrt{3}$ for $0^\\circ < x < 360^\\circ$. *(Answer: $60^\\circ$ and $240^\\circ$)*",
+  "workedExamples": [
+    {
+      "problem": "Evaluate $\\sin 60^\\circ \\cos 30^\\circ - \\cos 60^\\circ \\sin 30^\\circ$.",
+      "steps": [
+        "Substitute: $\\frac{\\sqrt{3}}{2}\\times\\frac{\\sqrt{3}}{2} - \\frac{1}{2}\\times\\frac{1}{2}$.",
+        "$= \\frac{3}{4} - \\frac{1}{4} = \\frac{1}{2}$."
+      ],
+      "answer": "$\\frac{1}{2}$"
+    },
+    {
+      "problem": "Solve $2\\cos x = -1$ for $0^\\circ \\le x \\le 360^\\circ$.",
+      "steps": [
+        "$\\cos x = -\\frac{1}{2}$; reference angle $60^\\circ$.",
+        "Cosine is negative in Q2 and Q3.",
+        "$x = 180^\\circ - 60^\\circ = 120^\\circ$ and $x = 180^\\circ + 60^\\circ = 240^\\circ$."
+      ],
+      "answer": "$120^\\circ$ and $240^\\circ$"
+    },
+    {
+      "problem": "$\\theta$ is acute and $\\tan\\theta = \\frac{3}{4}$. Find $\\sin\\theta$ and $\\cos\\theta$.",
+      "steps": [
+        "Build a right triangle with opposite 3, adjacent 4; hypotenuse $=\\sqrt{9+16}=5$.",
+        "$\\sin\\theta = \\frac{3}{5}$ and $\\cos\\theta = \\frac{4}{5}$.",
+        "Check: $\\frac{9}{25}+\\frac{16}{25}=1$."
+      ],
+      "answer": "$\\sin\\theta = \\frac{3}{5}$, $\\cos\\theta = \\frac{4}{5}$"
+    }
+  ]
+}

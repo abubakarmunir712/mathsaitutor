@@ -1,0 +1,32 @@
+{
+  "title": "Modular Arithmetic",
+  "contentMarkdown": "**Why this matters:** Have you ever wondered why the days of the week repeat, or how a clock goes back to 1 after 12? When you board a bus at 10 o'clock and travel for 5 hours, you do not arrive at 15 o'clock on a wall clock. Modular arithmetic is the maths of these repeating cycles, and it is a favourite in WAEC and NECO.\n\n## Key ideas\n\n- $a \\bmod n$ means the remainder when $a$ is divided by $n$. For example, $17 \\bmod 5 = 2$.\n- We write $a \\equiv b \\pmod n$ when $a$ and $b$ leave the same remainder on division by $n$. For example, $23 \\equiv 2 \\pmod 7$.\n- In modulo $n$ the only numbers used are $0, 1, 2, \\ldots, n-1$, just like the hours on a clock face.\n- Addition, subtraction and multiplication can be done first and then reduced: $(a+b) \\bmod n$ and $(a\\times b) \\bmod n$.\n- Days of the week work in modulo 7: move forward by the remainder after dividing the number of days by 7.\n\n## How to do it\n\n1. To reduce a number, divide it by $n$ and keep the remainder. Example: $53 \\div 12 = 4$ remainder 5, so $53\\equiv5 \\pmod{12}$.\n2. To add or multiply in modulo $n$, do the ordinary sum first, then reduce. Example: $7\\times8=56$ and $56\\equiv1 \\pmod5$.\n3. For subtraction, if the answer is negative, add $n$ until it is between 0 and $n-1$. Example: $9-14=-5$, and $-5+6=1 \\pmod 6$.\n4. To solve a simple congruence such as $3x\\equiv1 \\pmod 7$, test $x=0,1,2,\\ldots$ until one works. Here $x=5$ since $15\\equiv1$.\n5. For days of the week, divide the number of days by 7 and use the remainder. Example: 100 days after Wednesday: $100 \\bmod 7=2$, so it is Friday.\n6. Always check your answer by substituting it back into the congruence.\n\n## Common mistakes\n\n- **Giving the quotient instead of the remainder.** — $17 \\bmod 5$ is 2, not 3. The question asks what is left over after the division.\n- **Leaving a negative answer.** — In modulo $n$, answers lie from 0 to $n-1$. Add $n$ to a negative result to bring it back into range.\n- **Moving the wrong number of days.** — Reduce the number of days modulo 7 first. Moving 365 days is the same as moving only 1 day.\n\n## Quick check\n\n1. What is $38 \\bmod 7$? *(Answer: 3)*\n2. Evaluate $6\\times5$ in modulo 4. *(Answer: 2)*\n3. Today is Friday. What day is it 10 days later? *(Answer: Monday)*",
+  "workedExamples": [
+    {
+      "problem": "Find $45\\bmod 8$.",
+      "steps": [
+        "Divide 45 by 8: $8\\times5=40$.",
+        "The remainder is $45-40=5$."
+      ],
+      "answer": "5"
+    },
+    {
+      "problem": "Evaluate $(8+9)\\times 4$ in modulo 6.",
+      "steps": [
+        "Add first: $8+9=17$, and $17\\equiv5 \\pmod6$.",
+        "Multiply: $5\\times4=20$.",
+        "Reduce: $20=3\\times6+2$."
+      ],
+      "answer": "2"
+    },
+    {
+      "problem": "Solve $4x\\equiv3 \\pmod 7$ for $0\\le x<7$.",
+      "steps": [
+        "Test values: $x=1$ gives 4, $x=2$ gives 8, which is 1, $x=3$ gives 12, which is 5.",
+        "$x=4$ gives 16, which is 2, and $x=5$ gives 20, which is 6.",
+        "$x=6$ gives 24, and $24=3\\times7+3$, so it works."
+      ],
+      "answer": "$x=6$"
+    }
+  ]
+}

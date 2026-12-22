@@ -1,0 +1,365 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $f(x)=3x+2$, find $f(4)$.",
+    "options": [
+      "14",
+      "12",
+      "11",
+      "18"
+    ],
+    "correctAnswer": "14",
+    "explanation": "$f(4)=3(4)+2=14$.",
+    "id": "5a792e3c-3836-4b3c-aa03-1d7fcabbbd61"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $f(x)=x^{2}-1$, find $f(3)$.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "$f(3)=9-1=8$.",
+    "id": "308c0af5-c102-498d-93c3-111bfe24762f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A mapping sends $1\\to2$, $2\\to4$, $3\\to6$. What is the range?",
+    "options": [
+      "$\\{1, 2, 3\\}$",
+      "$\\{2, 4, 6\\}$",
+      "$\\{1, 2, 3, 4, 6\\}$",
+      "$\\{2, 4\\}$"
+    ],
+    "correctAnswer": "$\\{2, 4, 6\\}$",
+    "explanation": "The range is the set of output (image) values: $2,4,6$.",
+    "id": "f9025bfd-d4d3-4d92-84c9-23eff65a5047"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $f(x)=5-2x$, find $f(-1)$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$f(-1)=5-2(-1)=5+2=7$.",
+    "id": "cc293898-e414-4bd3-aa06-1fcb5215cc81"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=x+5$.",
+    "options": [
+      "$f^{-1}(x)=x+5$",
+      "$f^{-1}(x)=5-x$",
+      "$f^{-1}(x)=x-5$",
+      "$f^{-1}(x)=\\frac{1}{x+5}$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=x-5$",
+    "explanation": "Undo adding 5 by subtracting 5.",
+    "id": "fe5ab3c7-2e70-4195-9607-87397166cbad"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $f(x)=\\frac{x}{2}+1$, find $f(8)$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$f(8)=4+1=5$.",
+    "id": "9a2fa0ac-3813-4c4b-bff2-d9d3cb6c0dd9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these relations is a function?",
+    "options": [
+      "$\\{(1,5),(1,6),(2,7)\\}$",
+      "$\\{(2,1),(2,3),(3,4)\\}$",
+      "$\\{(4,1),(5,2),(4,3)\\}$",
+      "$\\{(1,5),(2,5),(3,6)\\}$"
+    ],
+    "correctAnswer": "$\\{(1,5),(2,5),(3,6)\\}$",
+    "explanation": "A function gives exactly one output for each input. Only the set whose first elements 1, 2, 3 are all different qualifies.",
+    "id": "06cb4545-13b1-4a06-a06c-405daf427463"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $f(x)=x+4$ and $f(x)=10$, find $x$.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "$x+4=10$, so $x=6$.",
+    "id": "7dec2a02-e708-42c6-a293-23ee2ee0a15d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "For which value of $x$ is $f(x)=\\frac{1}{x-3}$ not defined?",
+    "options": [
+      "$x=3$",
+      "$x=0$",
+      "$x=-3$",
+      "$x=\\frac{1}{3}$"
+    ],
+    "correctAnswer": "$x=3$",
+    "explanation": "The denominator $x-3$ is zero when $x=3$, and we cannot divide by zero.",
+    "id": "97de68f6-35c3-4736-a4b6-24e8941b6767"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "If $f(x)=4x$, find $f(0.5)$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$f(0.5)=4\\times0.5=2$.",
+    "id": "66888164-87ac-4638-b6c3-f271acf1385c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=2x+1$ and $g(x)=x-3$, find $fg(x)$.",
+    "options": [
+      "$2x-2$",
+      "$2x-5$",
+      "$2x-3$",
+      "$2x+4$"
+    ],
+    "correctAnswer": "$2x-5$",
+    "explanation": "$fg(x)=f(g(x))=2(x-3)+1=2x-6+1=2x-5$.",
+    "id": "20da8a84-6a1a-4301-a96f-3b8e663446f6"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $f(x)=2x+1$ and $g(x)=x-3$, find $gf(2)$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$f(2)=5$, then $g(5)=5-3=2$.",
+    "id": "3b21577b-c2dc-41ea-976f-3dca44f7bbf8"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=2x+6$.",
+    "options": [
+      "$f^{-1}(x)=\\frac{x+6}{2}$",
+      "$f^{-1}(x)=\\frac{x}{2}-6$",
+      "$f^{-1}(x)=\\frac{x-6}{2}$",
+      "$f^{-1}(x)=2x-6$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=\\frac{x-6}{2}$",
+    "explanation": "Let $y=2x+6$. Then $x=\\frac{y-6}{2}$, so $f^{-1}(x)=\\frac{x-6}{2}$.",
+    "id": "69f95da1-1140-479d-81f2-e776e0111bd7"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $f(x)=3x-4$, find $f^{-1}(5)$.",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Solve $3x-4=5$: $3x=9$, so $x=3$. Hence $f^{-1}(5)=3$.",
+    "id": "e814fb5c-c1d9-466e-910e-0b9709804a6f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=x^{2}$ and $g(x)=x+1$, find $fg(x)$.",
+    "options": [
+      "$x^{2}+1$",
+      "$x^{2}+x$",
+      "$x+1$",
+      "$(x+1)^{2}$"
+    ],
+    "correctAnswer": "$(x+1)^{2}$",
+    "explanation": "$fg(x)=f(x+1)=(x+1)^{2}$.",
+    "id": "c42a9061-89f5-45c7-b8ea-bb46afe42f86"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $f(x)=x^{2}+2$, find $f(-3)$.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "$f(-3)=(-3)^{2}+2=9+2=11$.",
+    "id": "36c7e9a6-fc68-4be1-89ee-c1d6dcbe3351"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The function $f:x\\to3x-2$ has domain $\\{0,1,2,3\\}$. Find its range.",
+    "options": [
+      "$\\{-2,1,4,7\\}$",
+      "$\\{0,1,2,3\\}$",
+      "$\\{-2,1,4,6\\}$",
+      "$\\{1,4,7,10\\}$"
+    ],
+    "correctAnswer": "$\\{-2,1,4,7\\}$",
+    "explanation": "$f(0)=-2$, $f(1)=1$, $f(2)=4$, $f(3)=7$.",
+    "id": "8aabae2a-2fb2-434f-9208-ea6facffa731"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $f(x)=4x-3$ and $f(a)=13$, find $a$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$4a-3=13$, so $4a=16$ and $a=4$.",
+    "id": "20fb87b5-df70-42d0-b76c-5d9e3ed66ca1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=\\frac{x+2}{3}$.",
+    "options": [
+      "$f^{-1}(x)=3x+2$",
+      "$f^{-1}(x)=3x-2$",
+      "$f^{-1}(x)=2-3x$",
+      "$f^{-1}(x)=\\frac{x-2}{3}$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=3x-2$",
+    "explanation": "Let $y=\\frac{x+2}{3}$. Then $3y=x+2$ and $x=3y-2$.",
+    "id": "8a3d2676-6c01-4553-960f-a67a1eb89c2e"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "If $f(x)=x+3$ and $g(x)=2x$, find $fg(4)$.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "$g(4)=8$, then $f(8)=8+3=11$.",
+    "id": "f37c13fa-1307-4bf8-89a1-426afaa472c6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The function $x\\to x^{2}$ has domain $\\{-2,-1,0,1,2\\}$. Find its range.",
+    "options": [
+      "$\\{-4,-1,0,1,4\\}$",
+      "$\\{0,1,2\\}$",
+      "$\\{0,1,4\\}$",
+      "$\\{-2,-1,0,1,2\\}$"
+    ],
+    "correctAnswer": "$\\{0,1,4\\}$",
+    "explanation": "$(-2)^{2}=4$, $(-1)^{2}=1$, $0^{2}=0$, $1^{2}=1$, $2^{2}=4$; the distinct images are $0,1,4$.",
+    "id": "3e6750ed-976d-4e69-8829-59f4f25c445c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The function $x\\to x^{2}$ has domain $\\{-3,-2,-1,0,1,2,3\\}$. How many different elements are in its range?",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "The images are $9,4,1,0,1,4,9$, so the distinct values are $0,1,4,9$: four elements.",
+    "id": "eb3c35a0-c363-478d-9d89-46d53783798c"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $f(x)=2x-3$ and $g(x)=x^{2}$, find $fg(3)$.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "$g(3)=9$, then $f(9)=2(9)-3=15$.",
+    "id": "e1d78494-4f04-4848-800a-3b9c7f500a03"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=\\frac{2x-1}{3}$.",
+    "options": [
+      "$f^{-1}(x)=\\frac{3x-1}{2}$",
+      "$f^{-1}(x)=\\frac{2x+1}{3}$",
+      "$f^{-1}(x)=3x+1$",
+      "$f^{-1}(x)=\\frac{3x+1}{2}$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=\\frac{3x+1}{2}$",
+    "explanation": "Let $y=\\frac{2x-1}{3}$. Then $3y=2x-1$, so $x=\\frac{3y+1}{2}$.",
+    "id": "a93fcd0b-cfe0-4af5-a2e7-24c0d7495308"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $f(x)=x+2$ and $g(x)=3x-1$, find the value of $x$ for which $fg(x)=13$.",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "$fg(x)=3x-1+2=3x+1$. Then $3x+1=13$ gives $x=4$.",
+    "id": "907fc619-ac06-4a28-a59a-b982550d9309"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=2x+1$ and $g(x)=x^{2}$, find $gf(x)$.",
+    "options": [
+      "$4x^{2}+4x+1$",
+      "$2x^{2}+1$",
+      "$4x^{2}+1$",
+      "$2x^{2}+4x+1$"
+    ],
+    "correctAnswer": "$4x^{2}+4x+1$",
+    "explanation": "$gf(x)=g(2x+1)=(2x+1)^{2}=4x^{2}+4x+1$.",
+    "id": "34367cd3-2761-4e19-86e2-1a31b7ec5041"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $f(x)=5x-2$, find $f^{-1}(8)$.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Solve $5x-2=8$: $5x=10$, so $x=2$.",
+    "id": "d4d68ae3-d722-4c68-9640-32c6e930dcdc"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=3x-1$, for which value of $x$ is $f(x)=f^{-1}(x)$?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$\\frac{1}{4}$"
+    ],
+    "correctAnswer": "$\\frac{1}{2}$",
+    "explanation": "$f^{-1}(x)=\\frac{x+1}{3}$. Set $3x-1=\\frac{x+1}{3}$: $9x-3=x+1$, so $8x=4$ and $x=\\frac{1}{2}$.",
+    "id": "fafabd17-bebc-4cf2-aad5-b5ec6e67a745"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $f(x)=x^{2}-4x+1$, find $f(-2)$.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "$f(-2)=4+8+1=13$.",
+    "id": "44e9201b-8db4-4bb8-8e9d-31e286b70d4a"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $f(x)=2x+k$ and $f(3)=11$, find $k$.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "$6+k=11$, so $k=5$.",
+    "id": "2ddbf038-987f-4834-ad52-de689495e2e7"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=x+3$ and $g(x)=x^{2}-1$, find $fg(2)$.",
+    "options": [
+      "24",
+      "15",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "$g(2)=4-1=3$, then $f(3)=3+3=6$. ($24$ is $gf(2)$.)",
+    "id": "91fb2e5d-240d-490a-b49c-cdae0a1b3477"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "If $f(x)=2x-3$ and $g(x)=x+4$, find the value of $x$ for which $gf(x)=15$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "$gf(x)=2x-3+4=2x+1$. Then $2x+1=15$ gives $x=7$.",
+    "id": "d56f7b77-dce4-436f-92d2-e9fa83044afc"
+  }
+]

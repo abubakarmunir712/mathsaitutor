@@ -1,0 +1,32 @@
+{
+  "title": "Frequency Distributions and Histograms",
+  "contentMarkdown": "**Why this matters:** A teacher in Kano has the scores of 60 pupils and cannot read them one by one. A frequency table groups the scores, and a histogram turns them into a picture, just like sorting tomatoes in a market into small, medium and big heaps and counting each heap.\n\n## Key ideas\n\n- A frequency table shows each value (or class interval) and how many times it occurs. The total frequency is $\\sum f$.\n- For grouped data, class boundaries lie halfway between classes. The class 10 - 19 has boundaries 9.5 and 19.5, and class width 10.\n- The mean from a table is $\\bar{x}=\\frac{\\sum fx}{\\sum f}$, where $x$ is the value or the class mark (midpoint).\n- The mode is the value (or class) with the highest frequency. The median is the middle value, found from the cumulative frequency (running total).\n- In a histogram the bars touch and use boundaries. With equal widths the height is the frequency. With unequal widths the height is the frequency density, $\\frac{f}{\\text{class width}}$.\n\n## How to do it\n\n1. Add up the frequencies to find $\\sum f$. Example: frequencies 2, 5, 3 give $\\sum f=10$.\n2. Multiply each value (or class mark) by its frequency to get $fx$, then add to get $\\sum fx$.\n3. Divide: mean $=\\frac{\\sum fx}{\\sum f}$. Example: $\\frac{85}{10}=8.5$.\n4. For the median, find the position $\\frac{\\sum f}{2}$, build the cumulative frequency, and see which value or class it falls in.\n5. For the mode, choose the value or class with the biggest frequency.\n6. For a histogram bar with unequal widths, divide the frequency by the class width. Example: frequency 30, width 20 gives height 1.5.\n\n## Common mistakes\n\n- **Dividing $\\sum fx$ by the number of classes.** — Divide by the total frequency $\\sum f$, since each value counts as many times as its frequency.\n- **Giving the frequency as the mode.** — The mode is the value (or class) that occurs most often, not how many times it occurs.\n- **Using class limits for the width of a histogram bar.** — Use boundaries. The class 10 - 19 has width $19.5-9.5=10$, not 9.\n\n## Quick check\n\n1. Values 1, 2, 3 have frequencies 2, 3, 5. Find the mean. *(Answer: 2.3)*\n2. What are the class boundaries of 40 - 49? *(Answer: 39.5 and 49.5)*\n3. A class of width 5 has frequency 20. What is the frequency density? *(Answer: 4)*",
+  "workedExamples": [
+    {
+      "problem": "Find the mode and the total frequency: score 2 occurs 3 times, score 3 occurs 7 times, score 4 occurs 5 times.",
+      "steps": [
+        "The highest frequency is 7, which belongs to score 3, so the mode is 3.",
+        "Total frequency $=3+7+5=15$."
+      ],
+      "answer": "Mode = 3, total frequency = 15"
+    },
+    {
+      "problem": "Estimate the mean of classes 1 - 5, 6 - 10, 11 - 15 with frequencies 4, 10, 6.",
+      "steps": [
+        "Class marks: 3, 8, 13.",
+        "$\\sum fx=4(3)+10(8)+6(13)=12+80+78=170$.",
+        "$\\sum f=20$, so mean $=\\frac{170}{20}=8.5$."
+      ],
+      "answer": "8.5"
+    },
+    {
+      "problem": "Classes 0 - 9, 10 - 19, 20 - 29, 30 - 39 have frequencies 6, 12, 14, 8. Find the median class and the number of students scoring below 20.",
+      "steps": [
+        "$\\sum f=40$, so the median lies between the 20th and 21st values.",
+        "Cumulative frequencies: 6, 18, 32, 40. Both the 20th and 21st values lie in 20 - 29.",
+        "Students scoring below 20 $=6+12=18$."
+      ],
+      "answer": "Median class 20 - 29; 18 students scored below 20"
+    }
+  ]
+}

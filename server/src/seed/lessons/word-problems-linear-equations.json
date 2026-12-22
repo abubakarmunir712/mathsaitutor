@@ -1,0 +1,32 @@
+{
+  "title": "Word Problems and Linear Equations",
+  "contentMarkdown": "**Why this matters:** Imagine your mother says she bought 3 kg of rice and some salt for ₦2,300 and wants you to find the price of one kg. You are using a word problem and a linear equation without knowing it. Translating words into equations is a big part of BECE algebra.\n\n## Key ideas\n\n- A word problem is turned into an equation by letting a letter, such as $x$, stand for the unknown number.\n- Key words: \"sum\" means add, \"difference\" means subtract, \"product\" means multiply, \"is\" means equals, \"twice\" means $2 \\times$.\n- Consecutive numbers are $x$, $x + 1$, $x + 2$; consecutive even or odd numbers are $x$, $x + 2$, $x + 4$.\n- Age problems: if Ade is $x$ now, he was $x - 5$ five years ago and will be $x + 5$ in five years.\n- Perimeter of a rectangle is $2(l + w)$ and of a triangle is the sum of its three sides.\n- After solving, always check your answer in the story, not just in the equation.\n\n## How to do it\n\n1. Read the problem carefully and decide what you are asked to find. Let this be $x$.\n2. Write the other quantities using $x$. Example: Tolu is 4 years older than Ade, so Ade $= x$ and Tolu $= x + 4$.\n3. Form the equation from the sentence that gives the total or equality. Example: their ages add to 20, so $x + x + 4 = 20$.\n4. Simplify and solve: $2x + 4 = 20$, so $2x = 16$ and $x = 8$.\n5. Answer the question that was asked, using the correct unit. Ade is 8 and Tolu is 12.\n6. Check by substituting back into the story: $8 + 12 = 20$, which is correct.\n\n## Common mistakes\n\n- **Stopping at the value of $x$.** — The question may ask for a different quantity, such as the larger number or Tolu's age, so reread the question.\n- **Writing consecutive even numbers as $x$, $x + 1$.** — Even numbers are 2 apart, so use $x$ and $x + 2$.\n- **Wrong order for \"less than\".** — \"5 less than $x$\" is $x - 5$, not $5 - x$.\n\n## Quick check\n\n1. The sum of two consecutive numbers is 25. Find the smaller one. *(Answer: 12)*\n2. Twice a number plus 5 equals 21. Find the number. *(Answer: 8)*\n3. The length of a rectangle is 3 cm more than its width and the perimeter is 34 cm. Find the width. *(Answer: 7 cm)*",
+  "workedExamples": [
+    {
+      "problem": "Three times a number, increased by 5, equals 20. Find the number.",
+      "steps": [
+        "Let the number be $x$. Then $3x + 5 = 20$.",
+        "$3x = 15$, so $x = 5$."
+      ],
+      "answer": "5"
+    },
+    {
+      "problem": "The sum of three consecutive numbers is 51. Find the numbers.",
+      "steps": [
+        "Let them be $x$, $x + 1$, $x + 2$. Then $3x + 3 = 51$.",
+        "$3x = 48$, so $x = 16$.",
+        "The numbers are 16, 17 and 18."
+      ],
+      "answer": "16, 17, 18"
+    },
+    {
+      "problem": "A mother is 4 times as old as her daughter. In 5 years she will be 3 times as old. Find the daughter's present age.",
+      "steps": [
+        "Daughter $= x$, mother $= 4x$. In 5 years: $4x + 5 = 3(x + 5)$.",
+        "$4x + 5 = 3x + 15$, so $x = 10$.",
+        "Check: 40 and 10 now; 45 and 15 later, and $45 = 3 \\times 15$."
+      ],
+      "answer": "10 years"
+    }
+  ]
+}

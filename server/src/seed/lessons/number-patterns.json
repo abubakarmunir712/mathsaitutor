@@ -1,0 +1,32 @@
+{
+  "title": "Number Patterns and Sequences",
+  "contentMarkdown": "**Why this matters:** Bus fares that go up by ₦50 every stage, chairs arranged in rows at a school hall and stairs in a building all follow patterns. If you can spot the pattern, you can say what comes next without counting everything.\n\n## Key ideas\n\n- A sequence is a list of numbers that follow a rule. Each number is called a term.\n- Even numbers are 2, 4, 6, 8, ... and odd numbers are 1, 3, 5, 7, ... Both go up by 2.\n- Square numbers are 1, 4, 9, 16, 25, ... (1x1, 2x2, 3x3, ...).\n- Triangular numbers are 1, 3, 6, 10, 15, ... The gaps grow by 1 each time: 2, 3, 4, 5, ...\n- The nth term is a rule that gives any term from its position $n$. For $3n + 1$, the 5th term is $3 \\times 5 + 1 = 16$.\n\n## How to do it\n\n1. Look at the difference between each term and the next one. Example: 3, 7, 11, 15 has a difference of 4.\n2. If the difference is always the same, add (or subtract) that number to find the next term: $15 + 4 = 19$.\n3. If each term is the one before multiplied or divided by the same number, use that rule: 2, 4, 8, 16 doubles each time.\n4. If the differences themselves change in steps, you may have squares or triangular numbers. Check the gaps: 1, 3, 6, 10 has gaps 2, 3, 4.\n5. State the rule in words, such as \"add 4 each time\".\n6. To find the nth term when the difference is $d$, start with $dn$ and then adjust. For 5, 8, 11: $d = 3$, so $3n + 2$.\n\n## Common mistakes\n\n- **Using only the first two terms to decide the rule.** — Always check all the gaps. 1, 2, 4, 7 starts with a gap of 1 but the gaps then grow.\n- **Mixing up add and multiply, e.g. saying 2, 4, 8 adds 2 each time.** — 2 to 4 is +2 but 4 to 8 is +4. The rule is to multiply by 2.\n- **Putting the wrong number in the nth term rule.** — Check your rule with $n = 1$ and $n = 2$ before using it.\n\n## Quick check\n\n1. What is the next term in 7, 14, 21, 28, ...? *(Answer: 35)*\n2. What is the 7th square number? *(Answer: 49)*\n3. The nth term is $2n + 3$. What is the 4th term? *(Answer: 11)*",
+  "workedExamples": [
+    {
+      "problem": "Find the next two terms of 6, 11, 16, 21, ...",
+      "steps": [
+        "Find the gaps: $11 - 6 = 5$, $16 - 11 = 5$, $21 - 16 = 5$.",
+        "The rule is add 5 each time.",
+        "$21 + 5 = 26$ and $26 + 5 = 31$."
+      ],
+      "answer": "26 and 31"
+    },
+    {
+      "problem": "The nth term of a sequence is $2n + 5$. Write the first three terms and find the 10th term.",
+      "steps": [
+        "For $n = 1$: $2 \\times 1 + 5 = 7$. For $n = 2$: $9$. For $n = 3$: $11$.",
+        "For $n = 10$: $2 \\times 10 + 5 = 25$."
+      ],
+      "answer": "7, 9, 11 and the 10th term is 25"
+    },
+    {
+      "problem": "A trader stacks tins: 1 on top, 3 in the next layer, 6 in the next, 10 in the next. How many tins are in the 6th layer?",
+      "steps": [
+        "The gaps are 2, 3, 4, so the layers are triangular numbers.",
+        "Layer 5 is $10 + 5 = 15$.",
+        "Layer 6 is $15 + 6 = 21$."
+      ],
+      "answer": "21 tins"
+    }
+  ]
+}

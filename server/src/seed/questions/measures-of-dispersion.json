@@ -1,0 +1,356 @@
+[
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the range of the data: $4, 9, 12, 7, 15$.",
+    "options": [],
+    "correctAnswer": "11",
+    "explanation": "Range $=15-4=11$.",
+    "id": "ba84d6bd-3a81-4ea9-b85b-12b9b4190a01"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The ages of five footballers are $12, 15, 14, 18, 11$. Find the range.",
+    "options": [
+      "18",
+      "7",
+      "6",
+      "14"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Range $=$ highest $-$ lowest $=18-11=7$.",
+    "id": "9924ccf6-d152-401c-81e7-233c4250be19"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The mean of a set of scores is 6. By how much does the score 9 deviate from the mean?",
+    "options": [],
+    "correctAnswer": "3",
+    "explanation": "Deviation $=9-6=3$.",
+    "id": "d0708a61-c8e2-4b79-b881-902f1a5fbf57"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the standard deviation of the data $5, 5, 5, 5$.",
+    "options": [
+      "5",
+      "1",
+      "0",
+      "25"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Every value equals the mean, so every deviation is 0 and the standard deviation is 0.",
+    "id": "1fddda74-d068-4b8d-99d0-aad83b194ef5"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The variance of a set of data is 9. What is the standard deviation?",
+    "options": [
+      "81",
+      "4.5",
+      "9",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Standard deviation $=\\sqrt{\\text{variance}}=\\sqrt{9}=3$.",
+    "id": "ff112883-a592-4832-8eda-7e0684b7f3af"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "The standard deviation of a set of marks is 4. Find the variance.",
+    "options": [],
+    "correctAnswer": "16",
+    "explanation": "Variance $=(\\text{SD})^{2}=4^{2}=16$.",
+    "id": "e43af720-ab46-4f10-b2a1-8ec31d61f968"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The lower quartile $Q_{1}$ is the value below which what percentage of the data lies?",
+    "options": [
+      "25%",
+      "50%",
+      "75%",
+      "10%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "$Q_{1}$ marks the first quarter, so 25% of the data lie below it.",
+    "id": "6c6a74a4-7bd8-4490-aadc-46d8357837d4"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "For a set of data, $Q_{1}=12$ and $Q_{3}=20$. Find the inter-quartile range.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "IQR $=Q_{3}-Q_{1}=20-12=8$.",
+    "id": "35137730-dd58-462c-a605-86587e577e9e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the range of the prices (in ₦): $3.5, 8.0, 6.5$.",
+    "options": [
+      "8.0",
+      "4.5",
+      "11.5",
+      "5"
+    ],
+    "correctAnswer": "4.5",
+    "explanation": "Range $=8.0-3.5=4.5$.",
+    "id": "4165ccbe-4ad8-49b9-a2d7-d4328c40129c"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the mean of $4, 6, 8, 10, 12$.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "$\\frac{4+6+8+10+12}{5}=\\frac{40}{5}=8$.",
+    "id": "4b6727ab-c1cc-4014-bd80-e8e997b3c3ba"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the variance of $2, 4, 6, 8, 10$.",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Mean $=6$. Squared deviations: $16,4,0,4,16$, sum $=40$. Variance $=\\frac{40}{5}=8$.",
+    "id": "15906cbc-bfb1-43f0-91da-d1227b0ce8e3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the standard deviation of $2, 4, 4, 4, 5, 5, 7, 9$.",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "1.5"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Mean $=5$. Squared deviations: $9,1,1,1,0,0,4,16$, sum $=32$. Variance $=\\frac{32}{8}=4$, so SD $=2$.",
+    "id": "96867bed-78d9-4c44-bcee-71585f411a02"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the variance of $2, 3, 5, 6, 9$.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "Mean $=5$. Squared deviations: $9,4,0,1,16$, sum $=30$. Variance $=\\frac{30}{5}=6$.",
+    "id": "7cecdc6f-392b-46c8-9582-067983442ed0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For 5 values, $\\sum x^{2}=250$ and the mean is 6. Find the variance.",
+    "options": [
+      "44",
+      "50",
+      "8",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Variance $=\\frac{\\sum x^{2}}{n}-\\bar{x}^{2}=\\frac{250}{5}-36=50-36=14$.",
+    "id": "b28cda70-5ed8-48b0-ae6a-f7dbdc92986f"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "For 8 values, $\\sum x=40$ and $\\sum x^{2}=240$. Find the variance.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "Mean $=5$. Variance $=\\frac{240}{8}-5^{2}=30-25=5$.",
+    "id": "84c94d32-4b21-4b12-93a0-8a41d8f63bc7"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the inter-quartile range of $2, 4, 6, 8, 10, 12, 14, 16$.",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Lower half $2,4,6,8$ gives $Q_{1}=5$. Upper half $10,12,14,16$ gives $Q_{3}=13$. IQR $=13-5=8$.",
+    "id": "44ea2909-0376-4a3c-a44d-e852387ad1f2"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Find the inter-quartile range of $2, 3, 5, 8, 9, 12, 14$.",
+    "options": [],
+    "correctAnswer": "9",
+    "explanation": "The median is 8. Lower half $2,3,5$ gives $Q_{1}=3$. Upper half $9,12,14$ gives $Q_{3}=12$. IQR $=12-3=9$.",
+    "id": "36dc5621-9d2d-4da0-9e12-5a3b612e0ea4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Each value in a data set is increased by 5. What happens to the standard deviation?",
+    "options": [
+      "It increases by 5",
+      "It stays the same",
+      "It increases by 25",
+      "It doubles"
+    ],
+    "correctAnswer": "It stays the same",
+    "explanation": "Adding a constant moves every value and the mean by the same amount, so the deviations, and hence the spread, do not change.",
+    "id": "ee74f482-227f-4766-b9a9-b56432880a47"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The standard deviation of a set of data is 4. Each value is multiplied by 3. Find the new standard deviation.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "Multiplying every value by 3 multiplies the spread by 3: $4\\times3=12$.",
+    "id": "6bc57600-8286-4132-950f-e14002567fd6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Class A and Class B both have a mean mark of 60. Class A has standard deviation 2 and Class B has standard deviation 6. Which class has the more consistent marks?",
+    "options": [
+      "Class B",
+      "Both are equally consistent",
+      "Class A",
+      "It cannot be decided"
+    ],
+    "correctAnswer": "Class A",
+    "explanation": "A smaller standard deviation means the marks are closer to the mean, so Class A is more consistent.",
+    "id": "1b772c91-aa9c-4105-ba18-ab5c61b46ae3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The quartiles of a set of data are $Q_{1}=10$ and $Q_{3}=26$. Find the quartile deviation (semi-inter-quartile range).",
+    "options": [],
+    "correctAnswer": "8",
+    "explanation": "Quartile deviation $=\\frac{Q_{3}-Q_{1}}{2}=\\frac{16}{2}=8$.",
+    "id": "3053aa49-01e6-47a0-95f0-e39e33c2cb1b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For 9 values, $\\sum(x-\\bar{x})^{2}=72$. Find the variance.",
+    "options": [
+      "9",
+      "63",
+      "648",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Variance $=\\frac{72}{9}=8$.",
+    "id": "6715493b-0b1a-4043-befd-ea3d333c1188"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The table gives values $x=1,2,3,4,5$ with frequencies $f=1,2,4,2,1$ respectively. Find the variance.",
+    "options": [],
+    "correctAnswer": "1.2",
+    "explanation": "$\\sum f=10$, $\\sum fx=30$, mean $=3$. $\\sum f(x-3)^{2}=4+2+0+2+4=12$. Variance $=\\frac{12}{10}=1.2$.",
+    "id": "29e13f77-9f05-42c4-b80b-81a8db13a0f1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The values $x=2,4,6$ occur with frequencies $3,4,3$ respectively. Find the variance.",
+    "options": [
+      "2.4",
+      "18.4",
+      "1.4",
+      "4"
+    ],
+    "correctAnswer": "2.4",
+    "explanation": "$\\sum f=10$, $\\sum fx=40$, mean $=4$. $\\sum fx^{2}=12+64+108=184$. Variance $=18.4-16=2.4$.",
+    "id": "388107a9-cc52-4910-bd51-b9f62569e55d"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "For 10 values, the mean is 5 and $\\sum x^{2}=290$. Find the standard deviation.",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "Variance $=\\frac{290}{10}-25=4$, so SD $=\\sqrt{4}=2$.",
+    "id": "4e01fe51-54a9-4e6e-b78a-9b360eba58a9"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the standard deviation of $1, 2, 3, 4, 5$.",
+    "options": [
+      "2.5",
+      "$\\sqrt{2}$",
+      "$\\sqrt{3}$",
+      "$\\sqrt{10}$"
+    ],
+    "correctAnswer": "$\\sqrt{2}$",
+    "explanation": "Mean $=3$. Squared deviations: $4,1,0,1,4$, sum $=10$. Variance $=\\frac{10}{5}=2$, so SD $=\\sqrt{2}$.",
+    "id": "a482c93f-da3f-4f2c-acf1-c9a937616f0a"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Find the inter-quartile range of the ten scores $5, 6, 8, 9, 10, 12, 13, 15, 16, 20$.",
+    "options": [],
+    "correctAnswer": "7",
+    "explanation": "Lower half $5,6,8,9,10$ gives $Q_{1}=8$. Upper half $12,13,15,16,20$ gives $Q_{3}=15$. IQR $=15-8=7$.",
+    "id": "d441a6f2-86f3-425a-a566-810402df888f"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The lower quartile of a set of data is 22 and the inter-quartile range is 14. Find the upper quartile.",
+    "options": [
+      "8",
+      "28",
+      "36",
+      "44"
+    ],
+    "correctAnswer": "36",
+    "explanation": "$Q_{3}=Q_{1}+\\text{IQR}=22+14=36$.",
+    "id": "85dafddf-44be-4958-94a0-db3b159427f5"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In a test, the mean mark is 12 and the standard deviation is 3. How many standard deviations above the mean is a mark of 18?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "$\\frac{18-12}{3}=2$.",
+    "id": "35e2ca18-da02-4778-b3ce-eb16048807b4"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the variance of $7, 9, 10, 12, 12$.",
+    "options": [
+      "18",
+      "4.5",
+      "3.2",
+      "3.6"
+    ],
+    "correctAnswer": "3.6",
+    "explanation": "Mean $=\\frac{50}{5}=10$. Squared deviations: $9,1,0,4,4$, sum $=18$. Variance $=\\frac{18}{5}=3.6$.",
+    "id": "380d5682-e06a-4ac6-b440-223295734e57"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The values $10, 20, 30$ occur with frequencies $1, 2, 1$ respectively. Find the variance.",
+    "options": [],
+    "correctAnswer": "50",
+    "explanation": "Mean $=\\frac{10+40+30}{4}=20$. $\\sum f(x-20)^{2}=100+0+100=200$. Variance $=\\frac{200}{4}=50$.",
+    "id": "42aad79b-d96f-4a26-b0a0-5dacb5ad8653"
+  }
+]

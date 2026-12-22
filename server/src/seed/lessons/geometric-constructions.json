@@ -1,0 +1,30 @@
+{
+  "title": "Geometric Constructions",
+  "contentMarkdown": "**Why this matters:** A carpenter in Aba marking a square corner on a plank, or a tailor cutting a perfect triangle, relies on the same tools you use in class: a ruler and a pair of compasses. Knowing why each step works helps you score full marks in BECE.\n\n## Key ideas\n\n- Constructions use only a ruler (straight edge), a pair of compasses, a pencil and sometimes a protractor.\n- To bisect an angle means to divide it into two equal parts; bisecting $90^\\circ$ gives $45^\\circ$ and bisecting $60^\\circ$ gives $30^\\circ$.\n- The perpendicular bisector of a line cuts it into two equal parts at $90^\\circ$, and every point on it is the same distance from both ends of the line.\n- An angle of $60^\\circ$ comes from an equilateral triangle: all sides equal, all angles $60^\\circ$.\n- A triangle can be built from three sides only if the two shorter sides add up to more than the longest side.\n- Angles can be combined: $60^\\circ + 30^\\circ = 90^\\circ$, $90^\\circ + 45^\\circ = 135^\\circ$.\n\n## How to do it\n\n1. To construct $60^\\circ$, draw a line, place the compass point at A and draw an arc cutting the line. With the same radius, draw a second arc from that point to cut the first. Join A to the crossing.\n2. To bisect an angle, draw an arc from the vertex cutting both arms. From each cut point, draw arcs of equal radius to meet inside the angle. Join the vertex to the meeting point. Three arcs are needed.\n3. To construct $90^\\circ$, build $60^\\circ$ and $120^\\circ$ arcs then bisect the angle between them, or use the perpendicular bisector method.\n4. To bisect a line PQ, open the compass more than half of PQ, draw arcs from P and from Q (same radius) above and below, and join the two crossing points.\n5. To construct a triangle with sides 5, 6 and 7 cm, draw the 7 cm base, then draw arcs of radius 5 cm from one end and 6 cm from the other. They cross at the third vertex.\n6. To get angles such as $45^\\circ$, $30^\\circ$ or $15^\\circ$, bisect $90^\\circ$, $60^\\circ$ or $30^\\circ$. Example: $60^\\circ \\to 30^\\circ \\to 15^\\circ$ takes two bisections.\n\n## Common mistakes\n\n- **Changing the compass radius between arcs when constructing $60^\\circ$.** — The two arcs must use the same radius, otherwise the triangle is not equilateral and the angle is not $60^\\circ$.\n- **Trying to build a triangle with sides 3, 4 and 8 cm.** — The arcs will never meet because $3 + 4 < 8$. Check the triangle rule first.\n- **Using arcs of different radii when bisecting.** — The two arcs from the arm points must have equal radius so the meeting point is exactly in the middle.\n\n## Quick check\n\n1. What is half of a $90^\\circ$ angle? *(Answer: $45^\\circ$)*\n2. How many bisections turn $60^\\circ$ into $15^\\circ$? *(Answer: 2)*\n3. Can a triangle with sides 4 cm, 5 cm and 10 cm be constructed? *(Answer: No, because $4 + 5 < 10$)*",
+  "workedExamples": [
+    {
+      "problem": "An angle of $90^\\circ$ is bisected and the $45^\\circ$ result is bisected again. What angle is obtained?",
+      "steps": [
+        "First bisection: $90^\\circ \\div 2 = 45^\\circ$.",
+        "Second bisection: $45^\\circ \\div 2 = 22.5^\\circ$."
+      ],
+      "answer": "$22.5^\\circ$"
+    },
+    {
+      "problem": "Can a triangle be constructed with sides 5 cm, 7 cm and 13 cm?",
+      "steps": [
+        "The two shorter sides add to $5 + 7 = 12$ cm.",
+        "12 cm is less than the longest side, 13 cm, so the arcs will not meet."
+      ],
+      "answer": "No, it cannot be constructed"
+    },
+    {
+      "problem": "A $60^\\circ$ angle is constructed at the end of a line and bisected. Another $90^\\circ$ angle is built next to it. Find the angle formed by the $30^\\circ$ half and the $90^\\circ$ angle placed side by side.",
+      "steps": [
+        "The bisected half gives $30^\\circ$.",
+        "Side by side: $30^\\circ + 90^\\circ = 120^\\circ$."
+      ],
+      "answer": "$120^\\circ$"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The three-figure bearing of due East is",
+    "options": [
+      "090°",
+      "180°",
+      "270°",
+      "009°"
+    ],
+    "correctAnswer": "090°",
+    "explanation": "North is 000°, East is 090°, South 180°, West 270°.",
+    "id": "0c69ad56-bff9-4fc3-9ce7-a657f1d41eff"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The three-figure bearing of due South is",
+    "options": [
+      "090°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Turning clockwise from North through East reaches South at 180°.",
+    "id": "c5205055-c859-4c93-8a67-ec8b6a4092e3"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The three-figure bearing of due West is",
+    "options": [
+      "090°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correctAnswer": "270°",
+    "explanation": "West is three quarters of a full turn from North: 270°.",
+    "id": "45ce6c40-d03f-43bc-8526-05746168461a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the three-figure bearing of North-East?",
+    "options": [
+      "090°",
+      "135°",
+      "225°",
+      "045°"
+    ],
+    "correctAnswer": "045°",
+    "explanation": "North-East is halfway between North (0) and East (90), so 45 (written 045°).",
+    "id": "10960c37-2a22-4d79-b57e-c902e4943b97"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Bearings are measured",
+    "options": [
+      "clockwise from North",
+      "anticlockwise from North",
+      "clockwise from East",
+      "anticlockwise from East"
+    ],
+    "correctAnswer": "clockwise from North",
+    "explanation": "A bearing is always measured clockwise from the North line.",
+    "id": "1fb60dab-be07-4104-8b4e-15e676ba299b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The bearing of B from A is 040°. The bearing of A from B is",
+    "options": [
+      "140°",
+      "220°",
+      "320°",
+      "040°"
+    ],
+    "correctAnswer": "220°",
+    "explanation": "Back bearing $=40+180=220$.",
+    "id": "7a8abda6-7039-4186-a1d0-30c64421163a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The bearing of Q from P is 090°. The bearing of P from Q is",
+    "options": [
+      "180°",
+      "090°",
+      "270°",
+      "000°"
+    ],
+    "correctAnswer": "270°",
+    "explanation": "Back bearing $=90+180=270$.",
+    "id": "6568a5a9-4238-4376-89a3-d5249ff08cbb"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The angle $65^\\circ$ written as a three-figure bearing is",
+    "options": [
+      "65°",
+      "650°",
+      "605°",
+      "065°"
+    ],
+    "correctAnswer": "065°",
+    "explanation": "Three-figure bearings always have three digits, so a leading zero is added.",
+    "id": "d2ea14e1-bab9-4b39-9cd4-92f55749ddf8"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "What is the three-figure bearing of South-East? Give the angle in degrees.",
+    "options": [],
+    "correctAnswer": "135",
+    "explanation": "South-East is halfway between East (90) and South (180): 135.",
+    "id": "2d2c4b96-4cbe-4edc-b9b1-4916798ac01b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The three-figure bearing of North-West is",
+    "options": [
+      "315°",
+      "225°",
+      "135°",
+      "045°"
+    ],
+    "correctAnswer": "315°",
+    "explanation": "North-West is halfway between West (270) and North (360): 315°.",
+    "id": "44679b7e-0b52-4918-b572-59072f6ae0c4"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The bearing of Y from X is 250°. Find the bearing of X from Y in degrees.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "Since 250 is more than 180, subtract: $250-180=70$ (written 070°).",
+    "id": "c063f932-7ccd-47d2-ad8b-7ef4ba7bb74b"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The bearing of Town B from Town A is 135°. Find the bearing of A from B in degrees.",
+    "options": [],
+    "correctAnswer": "315",
+    "explanation": "Back bearing $=135+180=315$.",
+    "id": "5f4f586d-b154-4aa0-93ce-052138e56548"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The bearing of L from K is 300°. Find the bearing of K from L in degrees.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "$300-180=120$.",
+    "id": "1839613b-a94e-43b0-9721-eeaea038556d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The bearing of B from A is 075°. The bearing of A from B is",
+    "options": [
+      "105°",
+      "255°",
+      "285°",
+      "075°"
+    ],
+    "correctAnswer": "255°",
+    "explanation": "Add 180: $75+180=255$.",
+    "id": "d2d7b818-5f8b-480d-9789-b7da1c312894"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The bearing of Q from P is 310°. Find the bearing of P from Q in degrees.",
+    "options": [],
+    "correctAnswer": "130",
+    "explanation": "$310-180=130$.",
+    "id": "9f0f3dce-42e7-45fd-a066-64b372808b2c"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A boat sails 6 km due east and then 8 km due north. How far is it from its starting point? Give your answer in km.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "The two legs meet at a right angle, so distance $=\\sqrt{36+64}=10$ km.",
+    "id": "30a88a2c-8384-4a58-af36-46a2d9383276"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A man faces due North and turns clockwise through 120°. What bearing is he now facing? Give the angle in degrees.",
+    "options": [],
+    "correctAnswer": "120",
+    "explanation": "Bearings are measured clockwise from North, so the bearing is 120 (written 120°).",
+    "id": "d9fec971-66b9-4eb9-ac21-9d5066e69247"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Town B is due South of Town A. The bearing of A from B is",
+    "options": [
+      "180°",
+      "090°",
+      "000°",
+      "270°"
+    ],
+    "correctAnswer": "000°",
+    "explanation": "A is due North of B, and North is 000°.",
+    "id": "5298e732-736e-46f7-9835-d00dd7731396"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "The bearing of B from A is 200°. Find the bearing of A from B in degrees.",
+    "options": [],
+    "correctAnswer": "20",
+    "explanation": "$200-180=20$ (written 020°).",
+    "id": "ae2a4930-31f5-4ed9-91c1-94521dbad907"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The bearing S30°E written as a three-figure bearing is",
+    "options": [
+      "030°",
+      "210°",
+      "120°",
+      "150°"
+    ],
+    "correctAnswer": "150°",
+    "explanation": "Start at South (180°) and turn 30° towards East (anticlockwise): $180-30=150$.",
+    "id": "ba342a63-e5d1-4f54-971c-13c681da50fd"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write the bearing S40°W as a three-figure bearing. Give the angle in degrees.",
+    "options": [],
+    "correctAnswer": "220",
+    "explanation": "Start at South (180°) and turn 40° towards West (clockwise): $180+40=220$.",
+    "id": "0cdc2914-1889-49a1-ad54-5ef9e444cafa"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Write the bearing N50°W as a three-figure bearing. Give the angle in degrees.",
+    "options": [],
+    "correctAnswer": "310",
+    "explanation": "Start at North (360°) and turn 50° towards West: $360-50=310$.",
+    "id": "c74c06cd-354a-4ed6-b690-900a6bde0357"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A man walks 12 km due West and then 5 km due North. How far is he from his starting point? Give your answer in km.",
+    "options": [],
+    "correctAnswer": "13",
+    "explanation": "West and North are at right angles: $\\sqrt{144+25}=\\sqrt{169}=13$ km.",
+    "id": "a04045a5-1513-46f6-b77b-dc61eb614341"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A ship sails 20 km on a bearing of 090° and then 15 km on a bearing of 000°. How far is it from its starting point? Give your answer in km.",
+    "options": [],
+    "correctAnswer": "25",
+    "explanation": "East then North are at right angles: $\\sqrt{400+225}=\\sqrt{625}=25$ km.",
+    "id": "cf9da3d4-9f18-4b38-87ea-70981dfa1b2b"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "The bearing of B from A is 060°. The bearing of C from B is 150°. Find angle ABC in degrees.",
+    "options": [],
+    "correctAnswer": "90",
+    "explanation": "Bearing of A from B $=60+180=240$. Angle ABC is the difference between 240 and 150: $240-150=90$.",
+    "id": "f183692a-5e93-44db-8f86-8a5b9337489e"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "From a point A, the bearing of B is 075° and the bearing of C is 140°. Find angle BAC in degrees.",
+    "options": [],
+    "correctAnswer": "65",
+    "explanation": "Both bearings are measured from the same North line at A: $140-75=65$.",
+    "id": "ac5b4208-993a-4258-a93c-18755fc9e69c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The bearing of Q from P is 065° and the bearing of R from Q is 180°. Angle PQR is",
+    "options": [
+      "65°",
+      "115°",
+      "245°",
+      "25°"
+    ],
+    "correctAnswer": "65°",
+    "explanation": "Bearing of P from Q $=65+180=245$. Angle PQR $=245-180=65°$.",
+    "id": "ccbe812f-2b0d-46ba-85c9-8d4e86aaf812"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Town B is 8 km East and 6 km South of Town A. How far is B from A in a straight line? Give your answer in km.",
+    "options": [],
+    "correctAnswer": "10",
+    "explanation": "The East and South distances meet at a right angle: $\\sqrt{64+36}=10$ km.",
+    "id": "7ef4fc22-9a54-4bb2-86b2-65f96940137c"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Two roads leave a junction on bearings 025° and 160°. Find the angle between the roads in degrees.",
+    "options": [],
+    "correctAnswer": "135",
+    "explanation": "Both bearings are from the same North line: $160-25=135$.",
+    "id": "af1448d5-a5a3-4a7d-882c-c61266ad5e65"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An okada rider goes 3 km on a bearing of 090° and then 4 km on a bearing of 000°. His distance from his starting point is",
+    "options": [
+      "7 km",
+      "5 km",
+      "25 km",
+      "12 km"
+    ],
+    "correctAnswer": "5 km",
+    "explanation": "East and North meet at 90°, so $\\sqrt{9+16}=5$ km.",
+    "id": "6eb2d60f-18df-4401-9288-7bd6b8c47f0f"
+  }
+]

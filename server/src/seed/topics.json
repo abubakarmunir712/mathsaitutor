@@ -65,6 +65,209 @@
       ]
     },
     {
+      "slug": "algebra-basics",
+      "title": "Algebra basics",
+      "classLevel": "JSS1",
+      "strand": "Algebraic processes",
+      "description": "Using letters for numbers, like and unlike terms, and simplifying algebraic expressions.",
+      "subtopics": [
+        "Use of letters and symbols",
+        "Coefficients and constants",
+        "Like and unlike terms",
+        "Collection of like terms",
+        "Simplification of algebraic expressions"
+      ],
+      "prerequisites": [
+        "directed-numbers",
+        "fractions"
+      ],
+      "diagnostic": true,
+      "orderIndex": 3,
+      "exams": []
+    },
+    {
+      "slug": "place-value-roman-numerals",
+      "title": "Place Value and Roman Numerals",
+      "classLevel": "JSS1",
+      "strand": "Number and numeration",
+      "description": "Learn the value of each digit in numbers up to millions, write numbers in expanded form, and read and write Roman numerals.",
+      "subtopics": [
+        "Place value up to millions",
+        "Reading and writing large numbers",
+        "Expanded form",
+        "Roman numerals I to M",
+        "Changing Roman numerals to numbers and back"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 4
+    },
+    {
+      "slug": "decimals",
+      "title": "Decimals",
+      "classLevel": "JSS1",
+      "strand": "Number and numeration",
+      "description": "Understand the place value of decimals, do the four operations with decimals, and change between fractions and decimals.",
+      "subtopics": [
+        "Place value of decimals",
+        "Comparing and ordering decimals",
+        "Adding and subtracting decimals",
+        "Multiplying and dividing decimals",
+        "Converting fractions to decimals and back"
+      ],
+      "prerequisites": [
+        "fractions",
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 5
+    },
+    {
+      "slug": "squares-square-roots",
+      "title": "Squares and Square Roots",
+      "classLevel": "JSS1",
+      "strand": "Number and numeration",
+      "description": "Find squares and square roots of whole numbers, use factorisation to find roots, and solve simple word problems.",
+      "subtopics": [
+        "Squares of numbers",
+        "Perfect squares",
+        "Square roots from the table of squares",
+        "Square roots by factorisation",
+        "Word problems with squares and roots"
+      ],
+      "prerequisites": [
+        "whole-number-operations",
+        "factors-hcf-lcm"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 6
+    },
+    {
+      "slug": "number-patterns",
+      "title": "Number Patterns and Sequences",
+      "classLevel": "JSS1",
+      "strand": "Algebraic processes",
+      "description": "Spot patterns in odd, even, square and triangular numbers, find the next terms, state the rule in words and meet the nth-term idea.",
+      "subtopics": [
+        "Odd and even numbers",
+        "Square and triangular numbers",
+        "Finding the next terms",
+        "Stating the rule in words",
+        "The nth term in simple form"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 7
+    },
+    {
+      "slug": "lines-angles-introduction",
+      "title": "Lines and Angles",
+      "classLevel": "JSS1",
+      "strand": "Geometry and mensuration",
+      "description": "Learn types of lines and angles, and find unknown angles on a straight line, at a point and between crossing lines.",
+      "subtopics": [
+        "Types of lines",
+        "Types of angles",
+        "Angles on a straight line and at a point",
+        "Vertically opposite angles",
+        "Complementary and supplementary angles"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 8
+    },
+    {
+      "slug": "plane-shapes-symmetry",
+      "title": "Plane Shapes and Symmetry",
+      "classLevel": "JSS1",
+      "strand": "Geometry and mensuration",
+      "description": "Learn the properties of triangles, quadrilaterals and circles, and find lines of symmetry and the order of rotational symmetry.",
+      "subtopics": [
+        "Types of triangles",
+        "Types of quadrilaterals",
+        "Parts of a circle",
+        "Lines of symmetry",
+        "Order of rotational symmetry"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 9
+    },
+    {
+      "slug": "measurement-units",
+      "title": "Measurement and Units",
+      "classLevel": "JSS1",
+      "strand": "Geometry and mensuration",
+      "description": "Change between units of length, mass, capacity and time, read the clock in 12-hour and 24-hour time, and find perimeter in everyday situations.",
+      "subtopics": [
+        "Units of length",
+        "Units of mass",
+        "Units of capacity",
+        "Time and the 24-hour clock",
+        "Perimeter in real life"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 10
+    },
+    {
+      "slug": "data-tally-bar-charts",
+      "title": "Data, Tally Charts and Bar Charts",
+      "classLevel": "JSS1",
+      "strand": "Statistics",
+      "description": "Collect data with tally marks, build frequency tables, read bar charts and pictograms, and find the mode and range.",
+      "subtopics": [
+        "Collecting data and tally marks",
+        "Frequency tables",
+        "Reading bar charts",
+        "Pictograms",
+        "Mode and range"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 11
+    },
+    {
+      "slug": "money-and-bills",
+      "title": "Money, Bills and Budgets",
+      "classLevel": "JSS1",
+      "strand": "Commercial arithmetic",
+      "description": "Work with naira and kobo, shopping bills and change, simple budgets, and compare prices using unit price.",
+      "subtopics": [
+        "Naira and kobo",
+        "Shopping bills and change",
+        "Simple budgets",
+        "Unit price",
+        "Comparing prices"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 12
+    },
+    {
       "slug": "directed-numbers",
       "title": "Directed (negative) numbers",
       "classLevel": "JSS2",
@@ -81,7 +284,7 @@
         "whole-number-operations"
       ],
       "diagnostic": true,
-      "orderIndex": 3,
+      "orderIndex": 13,
       "exams": []
     },
     {
@@ -100,7 +303,7 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "orderIndex": 4,
+      "orderIndex": 14,
       "exams": [
         "jamb"
       ]
@@ -123,31 +326,10 @@
         "fractions"
       ],
       "diagnostic": false,
-      "orderIndex": 5,
+      "orderIndex": 15,
       "exams": [
         "jamb"
       ]
-    },
-    {
-      "slug": "algebra-basics",
-      "title": "Algebra basics",
-      "classLevel": "JSS1",
-      "strand": "Algebraic processes",
-      "description": "Using letters for numbers, like and unlike terms, and simplifying algebraic expressions.",
-      "subtopics": [
-        "Use of letters and symbols",
-        "Coefficients and constants",
-        "Like and unlike terms",
-        "Collection of like terms",
-        "Simplification of algebraic expressions"
-      ],
-      "prerequisites": [
-        "directed-numbers",
-        "fractions"
-      ],
-      "diagnostic": true,
-      "orderIndex": 6,
-      "exams": []
     },
     {
       "slug": "expansion-substitution",
@@ -165,7 +347,7 @@
         "algebra-basics"
       ],
       "diagnostic": false,
-      "orderIndex": 7,
+      "orderIndex": 16,
       "exams": []
     },
     {
@@ -186,117 +368,7 @@
         "fractions"
       ],
       "diagnostic": true,
-      "orderIndex": 8,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "linear-inequalities",
-      "title": "Linear inequalities",
-      "classLevel": "SS1",
-      "strand": "Algebraic processes",
-      "description": "Inequality symbols, solving linear inequalities and showing them on a number line.",
-      "subtopics": [
-        "Inequality symbols",
-        "Solving simple inequalities",
-        "Reversing the sign when multiplying by a negative",
-        "Representing inequalities on a number line"
-      ],
-      "prerequisites": [
-        "linear-equations",
-        "directed-numbers"
-      ],
-      "diagnostic": false,
-      "orderIndex": 9,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "factorisation",
-      "title": "Factorisation",
-      "classLevel": "JSS3",
-      "strand": "Algebraic processes",
-      "description": "Taking out common factors, grouping, factorising simple quadratics and the difference of two squares.",
-      "subtopics": [
-        "Common factor method",
-        "Factorisation by grouping",
-        "Factorisation of simple quadratic expressions",
-        "Difference of two squares"
-      ],
-      "prerequisites": [
-        "factors-hcf-lcm",
-        "expansion-substitution"
-      ],
-      "diagnostic": true,
-      "orderIndex": 10,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "simultaneous-linear-equations",
-      "title": "Simultaneous linear equations",
-      "classLevel": "JSS3",
-      "strand": "Algebraic processes",
-      "description": "Solving two linear equations together by elimination, substitution and graphs.",
-      "subtopics": [
-        "Elimination method",
-        "Substitution method",
-        "Graphical method",
-        "Word problems"
-      ],
-      "prerequisites": [
-        "linear-equations"
-      ],
-      "diagnostic": false,
-      "orderIndex": 11,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "indices",
-      "title": "Indices",
-      "classLevel": "SS1",
-      "strand": "Number and numeration",
-      "description": "The laws of indices including zero, negative and fractional indices.",
-      "subtopics": [
-        "Meaning of indices",
-        "Laws of indices",
-        "Zero indices",
-        "Negative indices",
-        "Fractional indices",
-        "Simplification using indices"
-      ],
-      "prerequisites": [
-        "directed-numbers",
-        "fractions"
-      ],
-      "diagnostic": true,
-      "orderIndex": 12,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "logarithms-basics",
-      "title": "Introduction to logarithms",
-      "classLevel": "SS1",
-      "strand": "Number and numeration",
-      "description": "What a logarithm is, the link between indices and logarithms, and the laws of logarithms.",
-      "subtopics": [
-        "Relationship between indices and logarithms",
-        "Laws of logarithms",
-        "Common logarithms",
-        "Logarithmic calculations"
-      ],
-      "prerequisites": [
-        "indices"
-      ],
-      "diagnostic": false,
-      "orderIndex": 13,
+      "orderIndex": 17,
       "exams": [
         "jamb"
       ]
@@ -319,7 +391,7 @@
         "expansion-substitution"
       ],
       "diagnostic": false,
-      "orderIndex": 14,
+      "orderIndex": 18,
       "exams": [
         "jamb"
       ]
@@ -339,97 +411,6 @@
         "Properties of quadrilaterals and polygons"
       ],
       "prerequisites": [
-        "whole-number-operations"
-      ],
-      "diagnostic": false,
-      "orderIndex": 15,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "basic-trigonometry",
-      "title": "Basic trigonometry (SOH-CAH-TOA)",
-      "classLevel": "JSS3",
-      "strand": "Geometry and mensuration",
-      "description": "Sine, cosine and tangent in right-angled triangles, Pythagoras' theorem, and finding unknown sides and angles.",
-      "subtopics": [
-        "Pythagoras' theorem",
-        "Sine, cosine and tangent",
-        "SOH-CAH-TOA",
-        "Finding unknown sides",
-        "Finding unknown angles",
-        "Angles of elevation and depression"
-      ],
-      "prerequisites": [
-        "angles-polygons",
-        "linear-equations"
-      ],
-      "diagnostic": false,
-      "orderIndex": 16,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "area-perimeter",
-      "title": "Perimeter and area of plane shapes",
-      "classLevel": "JSS3",
-      "strand": "Geometry and mensuration",
-      "description": "Perimeter and area of rectangles, triangles, parallelograms, trapeziums, circles and compound shapes.",
-      "subtopics": [
-        "Perimeter",
-        "Area of rectangles and triangles",
-        "Area of parallelograms and trapeziums",
-        "Area and circumference of circles",
-        "Compound shapes"
-      ],
-      "prerequisites": [
-        "whole-number-operations",
-        "fractions"
-      ],
-      "diagnostic": false,
-      "orderIndex": 17,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "solids-basics",
-      "title": "Surface area and volume basics",
-      "classLevel": "SS1",
-      "strand": "Geometry and mensuration",
-      "description": "Surface area and volume of cubes, cuboids and prisms.",
-      "subtopics": [
-        "Surface area of cubes and cuboids",
-        "Volume of cubes and cuboids",
-        "Volume of prisms",
-        "Units of volume and capacity"
-      ],
-      "prerequisites": [
-        "area-perimeter"
-      ],
-      "diagnostic": false,
-      "orderIndex": 18,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "averages-data",
-      "title": "Averages and data presentation",
-      "classLevel": "JSS3",
-      "strand": "Statistics",
-      "description": "Frequency tables, bar and pie charts, and the mean, median and mode of ungrouped data.",
-      "subtopics": [
-        "Frequency tables",
-        "Bar charts and pie charts",
-        "Mean",
-        "Median",
-        "Mode"
-      ],
-      "prerequisites": [
-        "fractions",
         "whole-number-operations"
       ],
       "diagnostic": false,
@@ -460,6 +441,669 @@
       ]
     },
     {
+      "slug": "profit-loss-simple-interest",
+      "title": "Profit, Loss and Simple Interest",
+      "classLevel": "JSS2",
+      "strand": "Commercial arithmetic",
+      "description": "Work out profit, loss, percentage profit or loss, discount and simple interest in everyday buying, selling and saving situations.",
+      "subtopics": [
+        "Cost price, selling price, profit and loss",
+        "Percentage profit and percentage loss",
+        "Discount and marked price",
+        "Simple interest I = PRT/100",
+        "Finding principal, rate or time"
+      ],
+      "prerequisites": [
+        "ratio-percentages"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 21
+    },
+    {
+      "slug": "geometric-constructions",
+      "title": "Geometric Constructions",
+      "classLevel": "JSS2",
+      "strand": "Geometry and mensuration",
+      "description": "Use a ruler and a pair of compasses to bisect lines and angles and to construct angles and triangles from given measurements.",
+      "subtopics": [
+        "Bisecting a line and perpendicular bisector",
+        "Bisecting an angle",
+        "Constructing 60 and 90 degree angles",
+        "Constructing 45 and 30 degree angles",
+        "Constructing triangles from given sides"
+      ],
+      "prerequisites": [
+        "angles-polygons"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 22
+    },
+    {
+      "slug": "pie-charts-bar-graphs",
+      "title": "Pie Charts and Bar Graphs",
+      "classLevel": "JSS2",
+      "strand": "Statistics",
+      "description": "Read bar graphs and tables, find percentages of totals, and calculate the angle of each sector for a pie chart.",
+      "subtopics": [
+        "Reading bar graphs",
+        "Reading data from tables",
+        "Percentage of a total",
+        "Sector angles of a pie chart",
+        "Finding amounts from sector angles"
+      ],
+      "prerequisites": [
+        "ratio-percentages"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 23
+    },
+    {
+      "slug": "word-problems-linear-equations",
+      "title": "Word Problems and Linear Equations",
+      "classLevel": "JSS2",
+      "strand": "Algebraic processes",
+      "description": "Turn word problems about ages, money, consecutive numbers and perimeter into linear equations and solve them.",
+      "subtopics": [
+        "Forming equations from sentences",
+        "Age problems",
+        "Consecutive numbers",
+        "Money problems",
+        "Perimeter problems"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "algebra-basics"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 24
+    },
+    {
+      "slug": "speed-distance-time",
+      "title": "Speed, Distance and Time",
+      "classLevel": "JSS2",
+      "strand": "Commercial arithmetic",
+      "description": "Use speed, distance and time relationships, convert between km/h and m/s, and solve average speed and meeting problems.",
+      "subtopics": [
+        "Speed = distance / time",
+        "Distance and time formulas",
+        "Converting km/h and m/s",
+        "Average speed for two-part journeys",
+        "Meeting and overtaking"
+      ],
+      "prerequisites": [
+        "ratio-percentages"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 25
+    },
+    {
+      "slug": "factorisation",
+      "title": "Factorisation",
+      "classLevel": "JSS3",
+      "strand": "Algebraic processes",
+      "description": "Taking out common factors, grouping, factorising simple quadratics and the difference of two squares.",
+      "subtopics": [
+        "Common factor method",
+        "Factorisation by grouping",
+        "Factorisation of simple quadratic expressions",
+        "Difference of two squares"
+      ],
+      "prerequisites": [
+        "factors-hcf-lcm",
+        "expansion-substitution"
+      ],
+      "diagnostic": true,
+      "orderIndex": 26,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "simultaneous-linear-equations",
+      "title": "Simultaneous linear equations",
+      "classLevel": "JSS3",
+      "strand": "Algebraic processes",
+      "description": "Solving two linear equations together by elimination, substitution and graphs.",
+      "subtopics": [
+        "Elimination method",
+        "Substitution method",
+        "Graphical method",
+        "Word problems"
+      ],
+      "prerequisites": [
+        "linear-equations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 27,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "basic-trigonometry",
+      "title": "Basic trigonometry (SOH-CAH-TOA)",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Sine, cosine and tangent in right-angled triangles, Pythagoras' theorem, and finding unknown sides and angles.",
+      "subtopics": [
+        "Pythagoras' theorem",
+        "Sine, cosine and tangent",
+        "SOH-CAH-TOA",
+        "Finding unknown sides",
+        "Finding unknown angles",
+        "Angles of elevation and depression"
+      ],
+      "prerequisites": [
+        "angles-polygons",
+        "linear-equations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 28,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "area-perimeter",
+      "title": "Perimeter and area of plane shapes",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Perimeter and area of rectangles, triangles, parallelograms, trapeziums, circles and compound shapes.",
+      "subtopics": [
+        "Perimeter",
+        "Area of rectangles and triangles",
+        "Area of parallelograms and trapeziums",
+        "Area and circumference of circles",
+        "Compound shapes"
+      ],
+      "prerequisites": [
+        "whole-number-operations",
+        "fractions"
+      ],
+      "diagnostic": false,
+      "orderIndex": 29,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "averages-data",
+      "title": "Averages and data presentation",
+      "classLevel": "JSS3",
+      "strand": "Statistics",
+      "description": "Frequency tables, bar and pie charts, and the mean, median and mode of ungrouped data.",
+      "subtopics": [
+        "Frequency tables",
+        "Bar charts and pie charts",
+        "Mean",
+        "Median",
+        "Mode"
+      ],
+      "prerequisites": [
+        "fractions",
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 30,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "pythagoras-theorem",
+      "title": "Pythagoras' Theorem",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Use a squared plus b squared equals c squared to find the hypotenuse or a shorter side, recognise Pythagorean triples and solve ladder and diagonal problems.",
+      "subtopics": [
+        "Parts of a right-angled triangle",
+        "Finding the hypotenuse",
+        "Finding a shorter side",
+        "Pythagorean triples",
+        "Ladder and diagonal word problems"
+      ],
+      "prerequisites": [
+        "area-perimeter",
+        "angles-polygons"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 31
+    },
+    {
+      "slug": "congruent-similar-triangles",
+      "title": "Congruent and Similar Triangles",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Use the SSS, SAS, ASA and RHS conditions to test congruence, and use scale factors to find unknown sides, perimeters and areas of similar triangles.",
+      "subtopics": [
+        "Congruent triangles",
+        "Conditions SSS, SAS, ASA and RHS",
+        "Similar triangles and scale factor",
+        "Finding unknown sides",
+        "Ratio of areas of similar shapes"
+      ],
+      "prerequisites": [
+        "angles-polygons",
+        "ratio-percentages"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 32
+    },
+    {
+      "slug": "circles-circumference-area",
+      "title": "Circles: Circumference and Area",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Name the parts of a circle, find circumference and area using pi, and calculate arc lengths and sector areas.",
+      "subtopics": [
+        "Parts of a circle",
+        "Circumference of a circle",
+        "Area of a circle",
+        "Arc length",
+        "Area of a sector"
+      ],
+      "prerequisites": [
+        "area-perimeter",
+        "fractions"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 33
+    },
+    {
+      "slug": "bearings",
+      "title": "Bearings",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Describe directions using three-figure bearings and compass points, find back bearings and solve simple distance and direction problems.",
+      "subtopics": [
+        "Compass directions",
+        "Three-figure bearings",
+        "Back bearings",
+        "Angle facts with North lines",
+        "Distance and bearing word problems"
+      ],
+      "prerequisites": [
+        "angles-polygons",
+        "pythagoras-theorem"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 34
+    },
+    {
+      "slug": "change-of-subject",
+      "title": "Changing the Subject of a Formula",
+      "classLevel": "JSS3",
+      "strand": "Algebraic processes",
+      "description": "Rearrange formulae so that a chosen letter stands alone, including formulae with squares and square roots, then substitute values.",
+      "subtopics": [
+        "Making a letter the subject using +, -, x and /",
+        "Formulae with squares and square roots",
+        "Formulae with brackets and fractions",
+        "Substituting after rearranging"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "expansion-substitution"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 35
+    },
+    {
+      "slug": "algebraic-fractions",
+      "title": "Algebraic Fractions",
+      "classLevel": "JSS3",
+      "strand": "Algebraic processes",
+      "description": "Simplify, add, subtract, multiply and divide fractions containing letters, and solve equations that involve fractions.",
+      "subtopics": [
+        "Simplifying algebraic fractions",
+        "Adding and subtracting with simple denominators",
+        "Multiplying and dividing algebraic fractions",
+        "Solving equations with fractions"
+      ],
+      "prerequisites": [
+        "fractions",
+        "factorisation",
+        "linear-equations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 36
+    },
+    {
+      "slug": "standard-form",
+      "title": "Standard Form",
+      "classLevel": "JSS3",
+      "strand": "Number and numeration",
+      "description": "Write large and small numbers as A x 10^n, convert both ways, and multiply and divide numbers in standard form.",
+      "subtopics": [
+        "Writing large numbers in standard form",
+        "Writing small numbers in standard form",
+        "Converting back to ordinary numbers",
+        "Multiplying and dividing in standard form"
+      ],
+      "prerequisites": [
+        "approximation-basics",
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 37
+    },
+    {
+      "slug": "volume-prisms-cylinders",
+      "title": "Volume and Surface Area of Prisms and Cylinders",
+      "classLevel": "JSS3",
+      "strand": "Geometry and mensuration",
+      "description": "Find the volume of cuboids, cubes, triangular prisms and cylinders, convert capacity between cm3 and litres, and find surface areas.",
+      "subtopics": [
+        "Volume of cuboids and cubes",
+        "Volume of triangular prisms",
+        "Volume of cylinders",
+        "Capacity and litres",
+        "Surface area of cuboids and cylinders"
+      ],
+      "prerequisites": [
+        "area-perimeter",
+        "expansion-substitution"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 38
+    },
+    {
+      "slug": "linear-inequalities",
+      "title": "Linear inequalities",
+      "classLevel": "SS1",
+      "strand": "Algebraic processes",
+      "description": "Inequality symbols, solving linear inequalities and showing them on a number line.",
+      "subtopics": [
+        "Inequality symbols",
+        "Solving simple inequalities",
+        "Reversing the sign when multiplying by a negative",
+        "Representing inequalities on a number line"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "directed-numbers"
+      ],
+      "diagnostic": false,
+      "orderIndex": 39,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "indices",
+      "title": "Indices",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "The laws of indices including zero, negative and fractional indices.",
+      "subtopics": [
+        "Meaning of indices",
+        "Laws of indices",
+        "Zero indices",
+        "Negative indices",
+        "Fractional indices",
+        "Simplification using indices"
+      ],
+      "prerequisites": [
+        "directed-numbers",
+        "fractions"
+      ],
+      "diagnostic": true,
+      "orderIndex": 40,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "logarithms-basics",
+      "title": "Introduction to logarithms",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "What a logarithm is, the link between indices and logarithms, and the laws of logarithms.",
+      "subtopics": [
+        "Relationship between indices and logarithms",
+        "Laws of logarithms",
+        "Common logarithms",
+        "Logarithmic calculations"
+      ],
+      "prerequisites": [
+        "indices"
+      ],
+      "diagnostic": false,
+      "orderIndex": 41,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "solids-basics",
+      "title": "Surface area and volume basics",
+      "classLevel": "SS1",
+      "strand": "Geometry and mensuration",
+      "description": "Surface area and volume of cubes, cuboids and prisms.",
+      "subtopics": [
+        "Surface area of cubes and cuboids",
+        "Volume of cubes and cuboids",
+        "Volume of prisms",
+        "Units of volume and capacity"
+      ],
+      "prerequisites": [
+        "area-perimeter"
+      ],
+      "diagnostic": false,
+      "orderIndex": 42,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "number-bases",
+      "title": "Number bases",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Converting between base ten and other bases, and doing arithmetic in bases such as two, five and eight.",
+      "subtopics": [
+        "Converting from base ten to other bases",
+        "Converting other bases to base ten",
+        "Converting between non-decimal bases",
+        "Addition, subtraction and multiplication in other bases",
+        "Solving for an unknown base"
+      ],
+      "prerequisites": [
+        "whole-number-operations",
+        "indices"
+      ],
+      "diagnostic": false,
+      "orderIndex": 43,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "surds",
+      "title": "Surds",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Simplifying, adding, multiplying and rationalising surds.",
+      "subtopics": [
+        "Simplifying surds",
+        "Adding and subtracting surds",
+        "Multiplying and dividing surds",
+        "Rationalising the denominator",
+        "Conjugates"
+      ],
+      "prerequisites": [
+        "indices"
+      ],
+      "diagnostic": false,
+      "orderIndex": 44,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "sets",
+      "title": "Sets and Venn diagrams",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Set notation, types of sets, union, intersection, complement, and solving word problems with two or three sets.",
+      "subtopics": [
+        "Set notation and types of sets",
+        "Subsets and power sets",
+        "Union, intersection and complement",
+        "Venn diagrams with two sets",
+        "Venn diagrams with three sets",
+        "Word problems"
+      ],
+      "prerequisites": [
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "orderIndex": 45,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "variation",
+      "title": "Variation",
+      "classLevel": "SS1",
+      "strand": "Algebraic processes",
+      "description": "Direct, inverse, joint and partial variation, finding constants and solving problems.",
+      "subtopics": [
+        "Direct variation",
+        "Inverse variation",
+        "Joint variation",
+        "Partial variation",
+        "Finding the constant of variation",
+        "Word problems"
+      ],
+      "prerequisites": [
+        "linear-equations",
+        "ratio-percentages"
+      ],
+      "diagnostic": false,
+      "orderIndex": 46,
+      "exams": [
+        "jamb"
+      ]
+    },
+    {
+      "slug": "modular-arithmetic",
+      "title": "Modular Arithmetic",
+      "classLevel": "SS1",
+      "strand": "Number and numeration",
+      "description": "Work with remainders and clock arithmetic: reduce numbers modulo n, add and multiply in modulo n, solve simple congruences and answer days-of-the-week problems.",
+      "subtopics": [
+        "Remainders and the meaning of mod",
+        "Clock arithmetic",
+        "Addition and multiplication modulo n",
+        "Solving simple congruences",
+        "Days of the week problems"
+      ],
+      "prerequisites": [
+        "factors-hcf-lcm",
+        "whole-number-operations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 47
+    },
+    {
+      "slug": "compound-interest-depreciation",
+      "title": "Compound Interest and Depreciation",
+      "classLevel": "SS1",
+      "strand": "Commercial arithmetic",
+      "description": "Compare simple and compound interest, use A = P(1 + r/100)^n, and solve problems on appreciation, depreciation and hire purchase.",
+      "subtopics": [
+        "Simple interest revision",
+        "Compound interest formula",
+        "Appreciation and depreciation",
+        "Finding principal, rate or time",
+        "Hire purchase basics"
+      ],
+      "prerequisites": [
+        "ratio-percentages",
+        "indices"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 48
+    },
+    {
+      "slug": "frequency-distribution-histograms",
+      "title": "Frequency Distributions and Histograms",
+      "classLevel": "SS1",
+      "strand": "Statistics",
+      "description": "Build and read frequency tables, work with class intervals and boundaries, find the mean, median and mode from tables, use cumulative frequency and find histogram bar heights.",
+      "subtopics": [
+        "Frequency tables and tallies",
+        "Class intervals and class boundaries",
+        "Mean, median and mode from a table",
+        "Cumulative frequency",
+        "Histograms and frequency density"
+      ],
+      "prerequisites": [
+        "averages-data"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 49
+    },
+    {
+      "slug": "geometric-transformations",
+      "title": "Geometric Transformations",
+      "classLevel": "SS1",
+      "strand": "Geometry and mensuration",
+      "description": "Find the image of points under reflection, rotation, translation and enlargement, using coordinates and the rules for each transformation.",
+      "subtopics": [
+        "Reflection in axes and lines",
+        "Rotation about a point",
+        "Translation by a vector",
+        "Enlargement and scale factor",
+        "Combining transformations"
+      ],
+      "prerequisites": [
+        "coordinates-graphs",
+        "angles-polygons"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 50
+    },
+    {
+      "slug": "deductive-geometry",
+      "title": "Deductive Geometry: Angle Properties",
+      "classLevel": "SS1",
+      "strand": "Geometry and mensuration",
+      "description": "Find unknown angles using the properties of parallel lines, triangles, isosceles and equilateral triangles, and polygons, giving a reason for each step.",
+      "subtopics": [
+        "Angles on lines and at a point",
+        "Parallel lines and transversals",
+        "Triangle angle properties and exterior angle",
+        "Isosceles and equilateral triangles",
+        "Interior and exterior angles of polygons"
+      ],
+      "prerequisites": [
+        "angles-polygons"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 51
+    },
+    {
       "slug": "ss2-approximation-errors",
       "title": "Approximation and errors",
       "classLevel": "SS2",
@@ -477,7 +1121,7 @@
         "ratio-percentages"
       ],
       "diagnostic": true,
-      "orderIndex": 21,
+      "orderIndex": 52,
       "exams": [
         "jamb"
       ]
@@ -500,7 +1144,7 @@
         "logarithms-basics"
       ],
       "diagnostic": true,
-      "orderIndex": 22,
+      "orderIndex": 53,
       "exams": [
         "jamb"
       ]
@@ -526,7 +1170,7 @@
         "indices"
       ],
       "diagnostic": true,
-      "orderIndex": 23,
+      "orderIndex": 54,
       "exams": [
         "jamb"
       ]
@@ -550,7 +1194,7 @@
         "linear-equations"
       ],
       "diagnostic": true,
-      "orderIndex": 24,
+      "orderIndex": 55,
       "exams": [
         "jamb"
       ]
@@ -574,7 +1218,7 @@
         "coordinates-graphs"
       ],
       "diagnostic": true,
-      "orderIndex": 25,
+      "orderIndex": 56,
       "exams": [
         "jamb"
       ]
@@ -596,7 +1240,7 @@
         "ss2-quadratic-equations"
       ],
       "diagnostic": true,
-      "orderIndex": 26,
+      "orderIndex": 57,
       "exams": [
         "jamb"
       ]
@@ -620,7 +1264,7 @@
         "linear-equations"
       ],
       "diagnostic": true,
-      "orderIndex": 27,
+      "orderIndex": 58,
       "exams": [
         "jamb"
       ]
@@ -643,7 +1287,7 @@
         "ss2-coordinate-geometry"
       ],
       "diagnostic": true,
-      "orderIndex": 28,
+      "orderIndex": 59,
       "exams": [
         "jamb"
       ]
@@ -666,7 +1310,7 @@
         "angles-polygons"
       ],
       "diagnostic": true,
-      "orderIndex": 29,
+      "orderIndex": 60,
       "exams": [
         "jamb"
       ]
@@ -689,7 +1333,7 @@
         "basic-trigonometry"
       ],
       "diagnostic": true,
-      "orderIndex": 30,
+      "orderIndex": 61,
       "exams": [
         "jamb"
       ]
@@ -713,7 +1357,7 @@
         "area-perimeter"
       ],
       "diagnostic": true,
-      "orderIndex": 31,
+      "orderIndex": 62,
       "exams": [
         "jamb"
       ]
@@ -738,7 +1382,7 @@
         "averages-data"
       ],
       "diagnostic": true,
-      "orderIndex": 32,
+      "orderIndex": 63,
       "exams": [
         "jamb"
       ]
@@ -762,99 +1406,7 @@
         "fractions"
       ],
       "diagnostic": true,
-      "orderIndex": 33,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "number-bases",
-      "title": "Number bases",
-      "classLevel": "SS1",
-      "strand": "Number and numeration",
-      "description": "Converting between base ten and other bases, and doing arithmetic in bases such as two, five and eight.",
-      "subtopics": [
-        "Converting from base ten to other bases",
-        "Converting other bases to base ten",
-        "Converting between non-decimal bases",
-        "Addition, subtraction and multiplication in other bases",
-        "Solving for an unknown base"
-      ],
-      "prerequisites": [
-        "whole-number-operations",
-        "indices"
-      ],
-      "diagnostic": false,
-      "orderIndex": 34,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "surds",
-      "title": "Surds",
-      "classLevel": "SS1",
-      "strand": "Number and numeration",
-      "description": "Simplifying, adding, multiplying and rationalising surds.",
-      "subtopics": [
-        "Simplifying surds",
-        "Adding and subtracting surds",
-        "Multiplying and dividing surds",
-        "Rationalising the denominator",
-        "Conjugates"
-      ],
-      "prerequisites": [
-        "indices"
-      ],
-      "diagnostic": false,
-      "orderIndex": 35,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "sets",
-      "title": "Sets and Venn diagrams",
-      "classLevel": "SS1",
-      "strand": "Number and numeration",
-      "description": "Set notation, types of sets, union, intersection, complement, and solving word problems with two or three sets.",
-      "subtopics": [
-        "Set notation and types of sets",
-        "Subsets and power sets",
-        "Union, intersection and complement",
-        "Venn diagrams with two sets",
-        "Venn diagrams with three sets",
-        "Word problems"
-      ],
-      "prerequisites": [
-        "whole-number-operations"
-      ],
-      "diagnostic": false,
-      "orderIndex": 36,
-      "exams": [
-        "jamb"
-      ]
-    },
-    {
-      "slug": "variation",
-      "title": "Variation",
-      "classLevel": "SS1",
-      "strand": "Algebraic processes",
-      "description": "Direct, inverse, joint and partial variation, finding constants and solving problems.",
-      "subtopics": [
-        "Direct variation",
-        "Inverse variation",
-        "Joint variation",
-        "Partial variation",
-        "Finding the constant of variation",
-        "Word problems"
-      ],
-      "prerequisites": [
-        "linear-equations",
-        "ratio-percentages"
-      ],
-      "diagnostic": false,
-      "orderIndex": 37,
+      "orderIndex": 64,
       "exams": [
         "jamb"
       ]
@@ -878,7 +1430,7 @@
         "ss2-quadratic-equations"
       ],
       "diagnostic": false,
-      "orderIndex": 38,
+      "orderIndex": 65,
       "exams": [
         "jamb"
       ]
@@ -902,7 +1454,7 @@
         "linear-equations"
       ],
       "diagnostic": false,
-      "orderIndex": 39,
+      "orderIndex": 66,
       "exams": [
         "jamb"
       ]
@@ -926,7 +1478,7 @@
         "directed-numbers"
       ],
       "diagnostic": false,
-      "orderIndex": 40,
+      "orderIndex": 67,
       "exams": [
         "jamb"
       ]
@@ -950,7 +1502,7 @@
         "ss2-coordinate-geometry"
       ],
       "diagnostic": false,
-      "orderIndex": 41,
+      "orderIndex": 68,
       "exams": [
         "jamb"
       ]
@@ -972,7 +1524,7 @@
         "differentiation"
       ],
       "diagnostic": false,
-      "orderIndex": 42,
+      "orderIndex": 69,
       "exams": [
         "jamb"
       ]
@@ -996,10 +1548,155 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "orderIndex": 43,
+      "orderIndex": 70,
       "exams": [
         "jamb"
       ]
+    },
+    {
+      "slug": "vectors",
+      "title": "Vectors",
+      "classLevel": "SS3",
+      "strand": "Geometry and mensuration",
+      "description": "Column vectors, magnitude, addition and subtraction, scalar multiples, position vectors, parallel vectors and midpoints.",
+      "subtopics": [
+        "Column vectors and notation",
+        "Magnitude of a vector",
+        "Addition, subtraction and scalar multiples",
+        "Position vectors and $\\overrightarrow{AB}$",
+        "Parallel vectors",
+        "Midpoint of a line"
+      ],
+      "prerequisites": [
+        "ss2-coordinate-geometry",
+        "directed-numbers"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 71
+    },
+    {
+      "slug": "measures-of-dispersion",
+      "title": "Measures of Dispersion",
+      "classLevel": "SS3",
+      "strand": "Statistics",
+      "description": "Range, variance and standard deviation for ungrouped and simple grouped data, plus quartiles and the inter-quartile range.",
+      "subtopics": [
+        "Range",
+        "Variance",
+        "Standard deviation",
+        "Quartiles and inter-quartile range",
+        "Simple frequency tables"
+      ],
+      "prerequisites": [
+        "ss2-statistics",
+        "averages-data"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 72
+    },
+    {
+      "slug": "functions-relations",
+      "title": "Functions and Relations",
+      "classLevel": "SS3",
+      "strand": "Algebraic processes",
+      "description": "Domain, range and mappings, evaluating f(x), composite functions and inverses of linear functions.",
+      "subtopics": [
+        "Relations and mappings",
+        "Domain and range",
+        "Evaluating f(x)",
+        "Composite functions",
+        "Inverse of a linear function"
+      ],
+      "prerequisites": [
+        "expansion-substitution",
+        "ss2-quadratic-equations"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 73
+    },
+    {
+      "slug": "loci",
+      "title": "Loci",
+      "classLevel": "SS3",
+      "strand": "Geometry and mensuration",
+      "description": "Loci of points at a fixed distance, equidistant from two points or two lines, and intersections of loci.",
+      "subtopics": [
+        "Fixed distance from a point or line",
+        "Equidistant from two points",
+        "Equidistant from two lines",
+        "Intersection of loci"
+      ],
+      "prerequisites": [
+        "ss2-circle-geometry",
+        "ss2-coordinate-geometry"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 74
+    },
+    {
+      "slug": "trig-identities-graphs",
+      "title": "Trigonometric Identities and Graphs",
+      "classLevel": "SS3",
+      "strand": "Geometry and mensuration",
+      "description": "Use sin^2+cos^2=1 and tan=sin/cos, exact values of 30, 45 and 60 degrees, solve simple trig equations from 0 to 360 degrees, and read amplitude and period from sine and cosine graphs.",
+      "subtopics": [
+        "Basic identities",
+        "Exact values of 30, 45, 60 degrees",
+        "Signs in the four quadrants",
+        "Solving trig equations 0-360 degrees",
+        "Amplitude and period of sin and cos graphs"
+      ],
+      "prerequisites": [
+        "ss2-trigonometry",
+        "basic-trigonometry"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 75
+    },
+    {
+      "slug": "kinematics-motion",
+      "title": "Kinematics: Velocity and Acceleration",
+      "classLevel": "SS3",
+      "strand": "Calculus",
+      "description": "Use derivatives to find velocity and acceleration from displacement, and the constant-acceleration formulas for motion in a straight line.",
+      "subtopics": [
+        "Velocity as ds/dt",
+        "Acceleration as dv/dt",
+        "Particle at rest",
+        "Constant acceleration formulas",
+        "Distance and braking problems"
+      ],
+      "prerequisites": [
+        "differentiation"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 76
+    },
+    {
+      "slug": "maxima-minima-rates-of-change",
+      "title": "Maxima, Minima and Rates of Change",
+      "classLevel": "SS3",
+      "strand": "Calculus",
+      "description": "Find stationary points, classify them with the second derivative, solve maximum and minimum word problems and rates of change.",
+      "subtopics": [
+        "Stationary points",
+        "Second-derivative test",
+        "Maximum and minimum values",
+        "Area, profit and volume problems",
+        "Rates of change"
+      ],
+      "prerequisites": [
+        "differentiation"
+      ],
+      "diagnostic": false,
+      "exams": [],
+      "orderIndex": 77
     }
   ]
 }

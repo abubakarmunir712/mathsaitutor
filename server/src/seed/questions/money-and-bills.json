@@ -1,0 +1,362 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many kobo are there in ₦1?",
+    "options": [
+      "10",
+      "50",
+      "100",
+      "1000"
+    ],
+    "correctAnswer": "100",
+    "explanation": "100 kobo = ₦1.",
+    "id": "396ff99c-61e6-4e50-87c5-72fd697e96b0"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Change ₦5 to kobo.",
+    "options": [
+      "500 kobo",
+      "50 kobo",
+      "5000 kobo",
+      "5 kobo"
+    ],
+    "correctAnswer": "500 kobo",
+    "explanation": "5 x 100 = 500.",
+    "id": "bcc08ffd-464c-4a7b-9a5d-eee5f727a7b6"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "3 pens cost ₦50 each. Find the total cost in naira.",
+    "options": [],
+    "correctAnswer": "150",
+    "explanation": "3 x 50 = 150.",
+    "id": "62038694-159b-45db-91a5-2d09b5e76392"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Tunde pays ₦500 for an item that costs ₦350. His change is",
+    "options": [
+      "₦850",
+      "₦250",
+      "₦150",
+      "₦50"
+    ],
+    "correctAnswer": "₦150",
+    "explanation": "500 - 350 = 150.",
+    "id": "5b2e4eea-d4d9-47bc-9a46-564f89bb541f"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Find the total of a bill with ₦120, ₦80 and ₦50. Give your answer in naira.",
+    "options": [],
+    "correctAnswer": "250",
+    "explanation": "120 + 80 + 50 = 250.",
+    "id": "656ef8c6-b5db-48b1-af5e-cfe975b90e9c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The money you get back when you pay more than the cost is called",
+    "options": [
+      "profit",
+      "change",
+      "budget",
+      "interest"
+    ],
+    "correctAnswer": "change",
+    "explanation": "That money is called change.",
+    "id": "4611a66a-5fbb-49ce-b724-6d6b42f40588"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "Change 250 kobo to naira. Give your answer in naira.",
+    "options": [],
+    "correctAnswer": "2.5",
+    "explanation": "250 / 100 = 2.5.",
+    "id": "50136a54-586b-46df-9d3b-e4157a08fead"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Ada pays ₦1,000 for goods that cost ₦730. Find her change in naira.",
+    "options": [
+      "₦370",
+      "₦230",
+      "₦270",
+      "₦1,730"
+    ],
+    "correctAnswer": "₦270",
+    "explanation": "1000 - 730 = 270.",
+    "id": "b518d403-6e00-4a02-aff9-95cccc60a08a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The unit price of an item is",
+    "options": [
+      "the price of one item",
+      "the price of all the items",
+      "the amount paid",
+      "the change received"
+    ],
+    "correctAnswer": "the price of one item",
+    "explanation": "Unit price is the price of one item.",
+    "id": "3af22fe2-2a3d-44d8-a188-8ba77766849e"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "6 sachets of pure water cost ₦300. Find the price of one sachet in naira.",
+    "options": [],
+    "correctAnswer": "50",
+    "explanation": "300 / 6 = 50.",
+    "id": "07ddd3e6-f257-45d3-b7ce-03867dd8b0e3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A bill has 3 kg of rice at ₦1,200 per kg and 2 tins of tomato at ₦300 each. Find the total in naira.",
+    "options": [
+      "₦3,600",
+      "₦4,800",
+      "₦3,900",
+      "₦4,200"
+    ],
+    "correctAnswer": "₦4,200",
+    "explanation": "3 x 1200 = 3600, 2 x 300 = 600, and 3600 + 600 = 4200.",
+    "id": "d9651568-d477-4ab2-b9d2-276812c8ec68"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A bill comes to ₦4,200. Bisi pays with ₦5,000. How much change in naira should she get?",
+    "options": [
+      "₦900",
+      "₦700",
+      "₦800",
+      "₦9,200"
+    ],
+    "correctAnswer": "₦800",
+    "explanation": "5000 - 4200 = 800.",
+    "id": "fc6a4a3d-195d-46df-b441-61be654fcb1c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which is the better buy: 5 kg of rice for ₦6,000, or 2 kg of rice for ₦2,600?",
+    "options": [
+      "5 kg for ₦6,000",
+      "2 kg for ₦2,600",
+      "They cost the same per kg",
+      "Cannot tell"
+    ],
+    "correctAnswer": "5 kg for ₦6,000",
+    "explanation": "6000 / 5 = ₦1,200 per kg, and 2600 / 2 = ₦1,300 per kg. The first is cheaper.",
+    "id": "7c3ac6de-f836-4b33-8c99-da5f1457c4bb"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "12 eggs cost ₦2,400. Find the cost of 5 eggs in naira.",
+    "options": [],
+    "correctAnswer": "1000",
+    "explanation": "One egg = 2400 / 12 = 200. Five eggs = 5 x 200 = 1000.",
+    "id": "ce3b5029-754d-4fe4-a65f-4a56f352dcc7"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kemi earns ₦45,000 in a month and spends ₦28,500. How much does she save in naira?",
+    "options": [
+      "₦17,500",
+      "₦73,500",
+      "₦15,500",
+      "₦16,500"
+    ],
+    "correctAnswer": "₦16,500",
+    "explanation": "45000 - 28500 = 16500.",
+    "id": "cd39675b-0b7a-4338-beb1-47c9e9e9477a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "₦12.50 is the same as how many kobo?",
+    "options": [
+      "125",
+      "1250",
+      "12500",
+      "12.5"
+    ],
+    "correctAnswer": "1250",
+    "explanation": "12.50 x 100 = 1250 kobo.",
+    "id": "70167e0b-f92f-4058-88d3-e1497f33df1d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ngozi buys 8 notebooks at ₦150 each and a pen for ₦70. Find the total cost in naira.",
+    "options": [
+      "₦1,200",
+      "₦1,270",
+      "₦1,350",
+      "₦1,070"
+    ],
+    "correctAnswer": "₦1,270",
+    "explanation": "8 x 150 = 1200, and 1200 + 70 = 1270.",
+    "id": "bc4592cc-ad88-4690-a305-2958385434cf"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "6 bottles of drink cost ₦1,500 altogether. At the same price, find the cost of 15 bottles in naira.",
+    "options": [],
+    "correctAnswer": "3750",
+    "explanation": "One bottle = 1500 / 6 = 250. 15 x 250 = 3750.",
+    "id": "68fcc46e-5ce1-49ab-9062-f82a0e291e32"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which is cheaper per mango: 4 mangoes for ₦600, or 6 mangoes for ₦840?",
+    "options": [
+      "4 mangoes for ₦600",
+      "6 mangoes for ₦840",
+      "They are equal",
+      "Cannot tell"
+    ],
+    "correctAnswer": "6 mangoes for ₦840",
+    "explanation": "600 / 4 = 150 each, and 840 / 6 = 140 each. The second is cheaper.",
+    "id": "ad68c335-f62b-44ef-a248-de33cf6d806d"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "Add ₦1,250.50 and ₦749.50. Give your answer in naira.",
+    "options": [],
+    "correctAnswer": "2000",
+    "explanation": "1250.50 + 749.50 = 2000.00.",
+    "id": "fa9dc4ae-8475-4a9c-b170-b7d2a22b09bb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A man earns ₦80,000. He spends ₦30,000 on rent, ₦25,000 on food and ₦10,000 on transport. How much is left?",
+    "options": [
+      "₦25,000",
+      "₦15,000",
+      "₦35,000",
+      "₦5,000"
+    ],
+    "correctAnswer": "₦15,000",
+    "explanation": "30000 + 25000 + 10000 = 65000. 80000 - 65000 = 15000.",
+    "id": "e67de563-0fe5-40b4-a623-ef74b5d6f480"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "An okada fare is ₦300 each way. How much in naira is spent on fares in 5 days of going to school and coming back?",
+    "options": [
+      "₦3,000",
+      "₦600",
+      "₦1,500",
+      "₦300"
+    ],
+    "correctAnswer": "₦3,000",
+    "explanation": "Each day: 2 x 300 = 600. Five days: 5 x 600 = 3000.",
+    "id": "38887d55-fa97-4946-9325-fd3d60f5af17"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Mrs Ade buys 2.5 kg of beans at ₦1,600 per kg. Find the cost in naira.",
+    "options": [
+      "₦3,200",
+      "₦4,100",
+      "₦1,600",
+      "₦4,000"
+    ],
+    "correctAnswer": "₦4,000",
+    "explanation": "2.5 x 1600 = 4000.",
+    "id": "d6b35b98-7817-401e-93cb-afc79792baf4"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A shirt costs ₦3,500 and trousers cost ₦4,800. The shop takes ₦1,000 off the total. How much does Seun pay in naira?",
+    "options": [],
+    "correctAnswer": "7300",
+    "explanation": "3500 + 4800 = 8300. 8300 - 1000 = 7300.",
+    "id": "2631a5e4-1b9c-4556-83d6-490d88450110"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A pack of 24 sachets costs ₦1,200. Find the price of one sachet in kobo.",
+    "options": [],
+    "correctAnswer": "5000",
+    "explanation": "1200 / 24 = ₦50, and 50 x 100 = 5000 kobo.",
+    "id": "7fdd8aa8-3a18-46a1-b004-cc206608837b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which is the best buy for soap?",
+    "options": [
+      "A: 3 for ₦450",
+      "B: 5 for ₦700",
+      "C: 4 for ₦580",
+      "D: 2 for ₦310"
+    ],
+    "correctAnswer": "B: 5 for ₦700",
+    "explanation": "A: 150 each. B: 140 each. C: 145 each. D: 155 each. B is cheapest.",
+    "id": "e2300209-2d17-4496-b9bf-b94a5493abb6"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Dayo has ₦20,000. He spends ₦6,500 on food, ₦7,250 on transport and ₦3,000 on data. How much is left in naira?",
+    "options": [],
+    "correctAnswer": "3250",
+    "explanation": "6500 + 7250 + 3000 = 16750. 20000 - 16750 = 3250.",
+    "id": "01f2edab-cd84-4ecb-b6a8-f27749103fef"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "Tola buys 3 notebooks at ₦250 each and 2 pens at ₦75 each. She pays ₦1,000. Find her change in naira.",
+    "options": [],
+    "correctAnswer": "100",
+    "explanation": "3 x 250 = 750, 2 x 75 = 150, total 900. 1000 - 900 = 100.",
+    "id": "a817b9d1-7e6d-46ef-85bc-7c636fb035d4"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "4 cups of garri cost ₦1,000. How many cups can be bought for ₦2,750?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "9"
+    ],
+    "correctAnswer": "11",
+    "explanation": "One cup = ₦250. 2750 / 250 = 11.",
+    "id": "f6176e49-01f6-49da-b2b1-9c92647b71b1"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A trader buys 10 baskets of tomatoes at ₦2,000 each and sells all of them for ₦26,000. Find her profit in naira.",
+    "options": [],
+    "correctAnswer": "6000",
+    "explanation": "Cost = 10 x 2000 = 20000. Profit = 26000 - 20000 = 6000.",
+    "id": "c25fee80-b9d4-42f7-8595-2b87f76ba369"
+  }
+]

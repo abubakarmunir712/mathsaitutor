@@ -1,0 +1,342 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which instrument is used to draw an arc in a construction?",
+    "options": [
+      "Pair of compasses",
+      "Protractor",
+      "Set square",
+      "Ruler"
+    ],
+    "correctAnswer": "Pair of compasses",
+    "explanation": "Arcs are drawn with a pair of compasses.",
+    "id": "98c3f6ef-fc41-430e-9e15-6b6d4fee9fab"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A $90^\\circ$ angle is bisected. Find the size of each part in degrees.",
+    "options": [],
+    "correctAnswer": "45",
+    "explanation": "90 ÷ 2 = 45.",
+    "id": "adf12821-7e98-4034-bfc6-4e8682c39a85"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A $60^\\circ$ angle is bisected. Find the size of each part in degrees.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "60 ÷ 2 = 30.",
+    "id": "3efd62e1-e175-4a0d-b33b-6f08531ed69c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Each angle of an equilateral triangle is:",
+    "options": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "All three angles are equal and add to 180, so each is 180 ÷ 3 = 60.",
+    "id": "0ec608ef-c5c2-4d6d-bf1d-91de59295832"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A $120^\\circ$ angle is bisected. Find the size of each part in degrees.",
+    "options": [],
+    "correctAnswer": "60",
+    "explanation": "120 ÷ 2 = 60.",
+    "id": "a95996b4-eed2-40d2-a53a-b2a50c6693c6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The sum of the angles of any triangle is:",
+    "options": [
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$180^\\circ$",
+      "$270^\\circ$"
+    ],
+    "correctAnswer": "$180^\\circ$",
+    "explanation": "The angles of a triangle always add up to 180 degrees.",
+    "id": "6c6c3967-66f7-42dd-aec3-2fd965c19827"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A line segment 10 cm long is bisected. Find the length of each part in cm.",
+    "options": [],
+    "correctAnswer": "5",
+    "explanation": "10 ÷ 2 = 5 cm.",
+    "id": "3f6621d3-8b17-4da8-aefc-5279878a360b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The perpendicular bisector of a line segment meets the segment at an angle of:",
+    "options": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctAnswer": "$90^\\circ$",
+    "explanation": "Perpendicular means at right angles, which is 90 degrees.",
+    "id": "e893422b-0aee-4ec3-9ce7-ece543d742bb"
+  },
+  {
+    "difficulty": 1,
+    "type": "short_answer",
+    "prompt": "A $30^\\circ$ angle is bisected. Find the size of each part in degrees.",
+    "options": [],
+    "correctAnswer": "15",
+    "explanation": "30 ÷ 2 = 15.",
+    "id": "bb4f80d6-3e69-4aee-b88f-392da82fe1d9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "To construct $60^\\circ$, the radius of the second arc compared with the first arc is:",
+    "options": [
+      "Twice as long",
+      "Half as long",
+      "Any size",
+      "The same"
+    ],
+    "correctAnswer": "The same",
+    "explanation": "Both arcs must use the same compass opening so that the triangle formed is equilateral.",
+    "id": "69ed4990-09bb-437b-b6f8-52b7a19646de"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A $60^\\circ$ angle and a $90^\\circ$ angle are constructed side by side, sharing one arm. Find the total angle in degrees.",
+    "options": [],
+    "correctAnswer": "150",
+    "explanation": "60 + 90 = 150.",
+    "id": "2f145a0b-67dd-4ec5-a03b-22ceaba142f7"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Can a triangle with sides 5 cm, 7 cm and 13 cm be constructed?",
+    "options": [
+      "Yes, because 5 + 7 + 13 is large",
+      "No, because 5 + 7 < 13",
+      "Yes, because all sides are different",
+      "No, because 13 is not an even number"
+    ],
+    "correctAnswer": "No, because 5 + 7 < 13",
+    "explanation": "The two shorter sides must add to more than the longest. 5 + 7 = 12, which is less than 13.",
+    "id": "b681d984-1f23-45a6-b3dd-5c8dc1b32669"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which set of side lengths (in cm) can form a triangle?",
+    "options": [
+      "3, 4, 8",
+      "5, 6, 10",
+      "2, 3, 5",
+      "4, 4, 9"
+    ],
+    "correctAnswer": "5, 6, 10",
+    "explanation": "5 + 6 = 11 > 10, so the triangle exists. The other sets fail: 3+4=7<8, 2+3=5 is not more than 5, 4+4=8<9.",
+    "id": "2de674ce-65d6-4b16-8714-7c0df0efb4bd"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A triangle has two sides of 6 cm that include an angle of $60^\\circ$. Find the length of the third side in cm.",
+    "options": [],
+    "correctAnswer": "6",
+    "explanation": "The base angles are equal and add to 120, so each is 60. All angles are 60, so the triangle is equilateral and the third side is 6 cm.",
+    "id": "faf4cefc-cb80-441c-a01b-91d35862f388"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "How many times must $60^\\circ$ be bisected to get $15^\\circ$?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "60 → 30 → 15, which is two bisections.",
+    "id": "c16be62e-4133-430e-9920-b57065b497e6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the minimum number of arcs needed to bisect an angle?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "One arc from the vertex cutting both arms, then two arcs of equal radius from those cut points meeting inside the angle: 3 arcs.",
+    "id": "561d7a9d-31b3-4723-90b2-5ee597a610f3"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "A compass is opened to 4 cm and an arc is drawn from a point O. How far, in cm, is every point on the arc from O?",
+    "options": [],
+    "correctAnswer": "4",
+    "explanation": "Every point on an arc is the same distance from the centre as the radius, 4 cm.",
+    "id": "890a1ede-75d9-47e9-95d6-cb54df7fc741"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A point lies on the perpendicular bisector of AB and is 5 cm from A. How far is it from B?",
+    "options": [
+      "5 cm",
+      "10 cm",
+      "2.5 cm",
+      "0 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "explanation": "Every point on the perpendicular bisector is equally far from both ends, so it is 5 cm from B.",
+    "id": "2166b322-1423-4eeb-960a-2fd1f4e84175"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An equilateral triangle of side 7 cm is constructed. Find its perimeter in cm.",
+    "options": [],
+    "correctAnswer": "21",
+    "explanation": "3 × 7 = 21 cm.",
+    "id": "a520f674-659d-4fbc-a5cb-8a927f48208b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these angles cannot be constructed exactly by bisecting and combining $60^\\circ$ and $90^\\circ$ angles?",
+    "options": [
+      "$75^\\circ$",
+      "$45^\\circ$",
+      "$50^\\circ$",
+      "$22.5^\\circ$"
+    ],
+    "correctAnswer": "$50^\\circ$",
+    "explanation": "75 = 60 + 15, 45 is half of 90, 22.5 is a quarter of 90. 50 cannot be formed by these steps.",
+    "id": "e5877483-da02-49bb-8c3a-abaa208499a0"
+  },
+  {
+    "difficulty": 2,
+    "type": "short_answer",
+    "prompt": "An angle of $84^\\circ$ is bisected. Find the size of each part in degrees.",
+    "options": [],
+    "correctAnswer": "42",
+    "explanation": "84 ÷ 2 = 42.",
+    "id": "a4bd568d-00d3-4e2e-9e42-a3013f1999da"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "To construct a triangle given its three sides, after drawing the base you should:",
+    "options": [
+      "Measure angles with a protractor at both ends",
+      "Bisect the base only",
+      "Draw arcs from both ends of the base using the other two side lengths",
+      "Draw a circle with the base as radius and join it"
+    ],
+    "correctAnswer": "Draw arcs from both ends of the base using the other two side lengths",
+    "explanation": "The third vertex is where arcs of the other two side lengths, drawn from the ends of the base, cross.",
+    "id": "cfbf5ff2-b267-455c-8d0a-03df72b13d4c"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A triangle is constructed with base angles $60^\\circ$ and $45^\\circ$. Find the third angle in degrees.",
+    "options": [],
+    "correctAnswer": "75",
+    "explanation": "180 - 60 - 45 = 75.",
+    "id": "d435e502-96d0-4fa0-a04f-9919aacdc200"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A triangle is constructed with angles $60^\\circ$ and $90^\\circ$. Find the third angle in degrees.",
+    "options": [],
+    "correctAnswer": "30",
+    "explanation": "180 - 60 - 90 = 30.",
+    "id": "3b05a88d-e3e5-4c4b-9eb9-ccfbbc4dea09"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "How many times must a $90^\\circ$ angle be bisected to obtain $22.5^\\circ$?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "90 → 45 → 22.5, which is two bisections.",
+    "id": "24a134c0-900e-41ff-98be-4a8f7c1abbc6"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "A right-angled triangle has hypotenuse 13 cm and one other side 5 cm. Find the length of the third side in cm.",
+    "options": [],
+    "correctAnswer": "12",
+    "explanation": "By Pythagoras: 13² - 5² = 169 - 25 = 144, so the side is 12 cm.",
+    "id": "06540b8b-afac-4783-a462-f0da2f31759d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An equilateral triangle of side 8 cm is constructed and the perpendicular bisector of one side is drawn. Into what lengths does it cut that side?",
+    "options": [
+      "8 cm and 8 cm",
+      "2 cm and 6 cm",
+      "3 cm and 5 cm",
+      "4 cm and 4 cm"
+    ],
+    "correctAnswer": "4 cm and 4 cm",
+    "explanation": "A perpendicular bisector cuts the line into two equal parts: 8 ÷ 2 = 4 cm each.",
+    "id": "4e710a51-5d63-4015-98b9-3d9703d2bfae"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "In triangle PQR, PQ = PR and angle P is $40^\\circ$. Find angle Q in degrees.",
+    "options": [],
+    "correctAnswer": "70",
+    "explanation": "Base angles are equal. (180 - 40) ÷ 2 = 70.",
+    "id": "42c9bb11-a36e-4c32-8bac-0e5d62cb4773"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The angle $135^\\circ$ can be constructed by adding $90^\\circ$ to:",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$45^\\circ$",
+    "explanation": "135 - 90 = 45, which is the bisector of a right angle.",
+    "id": "59347919-6d89-44d5-b645-4275bfb75ed0"
+  },
+  {
+    "difficulty": 3,
+    "type": "short_answer",
+    "prompt": "What is the minimum number of arcs needed to construct an equilateral triangle on a given base AB using a compass (do not count the base)?",
+    "options": [],
+    "correctAnswer": "2",
+    "explanation": "One arc from A and one arc from B (same radius AB) cross at the third vertex: 2 arcs.",
+    "id": "b519c843-e925-4492-a8ad-362458169b15"
+  }
+]

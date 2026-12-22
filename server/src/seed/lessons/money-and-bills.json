@@ -1,0 +1,32 @@
+{
+  "title": "Money, Bills and Budgets",
+  "contentMarkdown": "**Why this matters:** Every time you buy sachet water, pay an okada fare or help your mother at the market, you are using money mathematics. Knowing how to check a bill, count change and compare prices keeps you from losing money.\n\n## Key ideas\n\n- Nigerian money is naira (₦) and kobo. $100\\text{ kobo} = ₦1$.\n- A shopping bill lists each item, its price and the total cost. Cost of several items $=$ number of items $\\times$ price of one.\n- Change $=$ money paid $-$ total bill.\n- Unit price is the price of one item or one unit, found by dividing the total price by the number of items.\n- A budget is a plan for how you will spend your money. Income minus spending gives the savings or balance.\n\n## How to do it\n\n1. To change naira to kobo, multiply by 100. Example: $₦2.50 = 250$ kobo. To change kobo to naira, divide by 100.\n2. To find the cost of several items, multiply. Example: 4 books at ₦150 each cost $4 \\times 150 = ₦600$.\n3. To find the total of a bill, add the cost of every item. Example: ₦600 + ₦250 + ₦120 = ₦970.\n4. To find the change, subtract the bill from the money paid. Example: pay ₦1,000 for ₦970, change $= ₦30$.\n5. To compare prices, find the unit price of each offer and pick the smaller one. Example: 3 for ₦450 is ₦150 each. 5 for ₦700 is ₦140 each, so it is cheaper.\n6. For a budget, add all the spending and subtract it from the income to see what is left.\n\n## Common mistakes\n\n- **Choosing the offer with the smaller total price.** — A smaller total may buy fewer items. Compare the price of one item to find the real best buy.\n- **Mixing naira and kobo in one sum.** — Change both to the same unit first, such as ₦3 and 50 kobo is ₦3.50.\n- **Forgetting to count every item on the bill.** — Tick each item as you add it so none is missed.\n\n## Quick check\n\n1. How many kobo are in ₦4? *(Answer: 400)*\n2. You pay ₦500 for items costing ₦385. What is your change? *(Answer: ₦115)*\n3. 5 pens cost ₦400. What is the price of one pen? *(Answer: ₦80)*",
+  "workedExamples": [
+    {
+      "problem": "Mama Tunde buys 3 tins of milk at ₦450 each and 2 loaves of bread at ₦600 each. She pays ₦3,000. Find her change.",
+      "steps": [
+        "Milk: $3 \\times 450 = 1350$. Bread: $2 \\times 600 = 1200$.",
+        "Total bill: $1350 + 1200 = 2550$.",
+        "Change: $3000 - 2550 = 450$."
+      ],
+      "answer": "₦450"
+    },
+    {
+      "problem": "Which is the better buy: 4 mangoes for ₦600 or 6 mangoes for ₦840?",
+      "steps": [
+        "First offer: $600 \\div 4 = ₦150$ each.",
+        "Second offer: $840 \\div 6 = ₦140$ each.",
+        "₦140 is less than ₦150."
+      ],
+      "answer": "6 mangoes for ₦840"
+    },
+    {
+      "problem": "Chidi earns ₦60,000 a month. He spends ₦22,000 on rent, ₦18,500 on food and ₦9,000 on transport. How much is left?",
+      "steps": [
+        "Add the spending: $22000 + 18500 + 9000 = 49500$.",
+        "Subtract from income: $60000 - 49500 = 10500$."
+      ],
+      "answer": "₦10,500"
+    }
+  ]
+}

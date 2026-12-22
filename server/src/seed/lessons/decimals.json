@@ -1,0 +1,33 @@
+{
+  "title": "Decimals",
+  "contentMarkdown": "**Why this matters:** When you buy 2.5 kg of rice, pay ₦150.75 for a trip or read 1.5 litres on a bottle of water, you are using decimals. They let us show amounts that fall between whole numbers, and they are everywhere in money and measurement.\n\n## Key ideas\n\n- A decimal point separates whole numbers from parts. After the point the places are tenths, hundredths and thousandths.\n- In 4.37 the 3 is 3 tenths and the 7 is 7 hundredths.\n- Adding zeros at the end of a decimal does not change its value: 0.5 = 0.50 = 0.500.\n- A fraction becomes a decimal by dividing the top by the bottom: $\\frac{3}{8} = 3 \\div 8 = 0.375$.\n- A decimal becomes a fraction by writing it over 10, 100 or 1000, then simplifying: $0.6 = \\frac{6}{10} = \\frac{3}{5}$.\n\n## How to do it\n\n1. To add or subtract, line up the decimal points and fill gaps with zeros. For example 12.5 + 7.75 becomes 12.50 + 7.75 = 20.25.\n2. To multiply, ignore the points and multiply as whole numbers. Then count the decimal places in both numbers and put that many in the answer. For 0.4 x 0.3: $4 \\times 3 = 12$, two places, so 0.12.\n3. To multiply by 10, 100 or 1000, move the point 1, 2 or 3 places right.\n4. To divide by a decimal, multiply both numbers by 10, 100 and so on, until the number you divide by is whole. For $4.8 \\div 0.6$ we get $48 \\div 6 = 8$.\n5. To compare decimals, write them with the same number of places, then compare as whole numbers.\n6. To change a fraction to a decimal, divide the numerator by the denominator.\n\n## Common mistakes\n\n- **Thinking 0.45 is bigger than 0.5 because 45 is bigger than 5.** — Compare place by place. 0.45 and 0.50: the tenths are 4 and 5, so 0.5 is bigger.\n- **Not lining up the points when adding, e.g. 2.5 + 0.25 = 0.50.** — Always write the points under each other: 2.50 + 0.25 = 2.75.\n- **Forgetting the decimal places after multiplying, e.g. 0.4 x 0.3 = 1.2.** — Count the places. There are two in total, so the answer is 0.12.\n\n## Quick check\n\n1. Write $\\frac{1}{4}$ as a decimal. *(Answer: 0.25)*\n2. Work out 3.2 + 1.85. *(Answer: 5.05)*\n3. Work out 0.5 x 0.2. *(Answer: 0.1)*",
+  "workedExamples": [
+    {
+      "problem": "Work out $4.75 + 2.6$.",
+      "steps": [
+        "Line up the points: 4.75 and 2.60.",
+        "Add hundredths: 5 + 0 = 5. Tenths: 7 + 6 = 13, write 3 carry 1.",
+        "Units: 4 + 2 + 1 = 7."
+      ],
+      "answer": "7.35"
+    },
+    {
+      "problem": "Change $\\frac{3}{8}$ to a decimal.",
+      "steps": [
+        "Divide the top by the bottom: $3 \\div 8$.",
+        "$8$ goes into 30 three times (24), remainder 6. Then 60 gives 7 (56), remainder 4. Then 40 gives 5.",
+        "So the answer is 0.375."
+      ],
+      "answer": "0.375"
+    },
+    {
+      "problem": "A bag of garri costs ₦1,250.50. Musa buys 3 bags. How much does he pay?",
+      "steps": [
+        "Multiply $1250.5 \\times 3$.",
+        "$1250 \\times 3 = 3750$ and $0.5 \\times 3 = 1.5$.",
+        "Add: $3750 + 1.5 = 3751.5$."
+      ],
+      "answer": "₦3,751.50"
+    }
+  ]
+}
