@@ -25,11 +25,10 @@ export class AuthController {
   constructor(private readonly auth: AuthService) {}
 
   @Post('register')
-  async register(@Body() body: unknown, @Res({ passthrough: true }) res: Response) {
-    const r = await this.auth.register(validate(registerSchema, body));
-    if (r.verified) setCookie(res, r.token);
-    // verified: false means a link was emailed and they must open it before signing in
-    return { ok: true, verified: r.verified };
+  async register(@Body() body: unknown) {
+    await this.auth.register(validate(registerSchema, body));
+    // A link was emailed; they must open it before they can sign in.
+    return { ok: true, verified: false };
   }
 
   @Post('verify-email')

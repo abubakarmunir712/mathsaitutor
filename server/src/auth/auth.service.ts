@@ -9,6 +9,7 @@ import { config } from '../config.js';
 import { AppError } from '../common/errors.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { CreditsService } from '../credits/credits.service.js';
+import { describeAllowed, emailAllowed, type SignupPolicy } from './signup-policy.js';
 import { MailService } from '../mail/mail.service.js';
 
 /** Every class from JSS1 to SS3 can sign up. */
@@ -20,10 +21,8 @@ export const registerSchema = z.object({
     .string()
     .trim()
     .toLowerCase()
-    .min(3, 'Enter an email or username')
     .max(120)
-    .regex(/^[a-z0-9._@+-]+$/, 'Use only letters, numbers and . _ @ + -')
-    .refine((v) => !v.includes('@') || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v), 'That email address does not look right'),
+    .regex(/^[^@\s]+@[^@\s]+\.[^@\s]+$/, 'Enter a valid email address'),
   password: z.string().min(6, 'Password must be at least 6 characters').max(100),
   classLevel: z.enum(CLASS_LEVELS, { message: 'Choose your class' }),
 });
@@ -38,7 +37,7 @@ export const resetSchema = z.object({
 const TOKEN_TTL = { verify: 24 * 60 * 60 * 1000, reset: 60 * 60 * 1000 } as const;
 const RESEND_COOLDOWN = 60 * 1000;
 const hashToken = (t: string) => createHash('sha256').update(t).digest('hex');
-/** Only real email addresses can get mail; plain usernames are accepted as before. */
+/** Accounts made before sign-up required an email may have a plain username; they can't get mail. */
 const isEmail = (v: string) => v.includes('@');
 
 export const loginSchema = z.object({
@@ -60,7 +59,16 @@ export class AuthService {
     this.pricing = new PricingStore(prisma);
   }
 
+  async signupPolicy(): Promise<SignupPolicy> {
+    const row = await this.prisma.signupPolicy.findUnique({ where: { id: 1 } });
+    return row?.mode === 'only' ? { mode: 'only', allowed: row.allowed } : { mode: 'all', allowed: [] };
+  }
+
   async register(input: z.infer<typeof registerSchema>) {
+    const policy = await this.signupPolicy();
+    if (!emailAllowed(input.email, policy)) {
+      throw new AppError(HttpStatus.FORBIDDEN, 'email_not_allowed', `Sign-up is open to these emails only: ${describeAllowed(policy.allowed)}. Please use one of them.`);
+    }
     const exists = await this.prisma.user.findUnique({ where: { email: input.email } });
     if (exists) throw new AppError(HttpStatus.CONFLICT, 'email_taken', 'That email or username is already registered. Try logging in.');
     const passwordHash = await bcrypt.hash(input.password, 10);
@@ -70,7 +78,7 @@ export class AuthService {
           name: input.name,
           email: input.email,
           passwordHash,
-          emailVerifiedAt: isEmail(input.email) ? null : new Date(),
+          emailVerifiedAt: null,
           profile: { create: { classLevel: input.classLevel } },
         },
       });
@@ -78,7 +86,6 @@ export class AuthService {
       if (bonus > 0) await this.credits.grant(u.id, 'signup_bonus', bonus, { note: 'Welcome bonus' }, tx);
       return u;
     });
-    if (user.emailVerifiedAt) return { verified: true as const, token: await this.sign(user.id, user.role) };
     await this.sendLink(user, 'verify');
     return { verified: false as const };
   }

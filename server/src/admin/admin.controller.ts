@@ -2,6 +2,7 @@ import { Body, Controller, Delete, Get, HttpCode, Param, ParseUUIDPipe, Post, Pu
 import { SkipThrottle } from '@nestjs/throttler';
 import { CurrentUser, type AuthUser } from '../common/auth.js';
 import { validate } from '../common/validate.js';
+import { signupPolicySchema } from '../auth/signup-policy.js';
 import { AdminGuard } from './admin.guard.js';
 import {
   adjustSchema,
@@ -87,6 +88,16 @@ export class AdminController {
   @Put('packages/:id')
   savePackage(@CurrentUser() me: AuthUser, @Param('id', ParseUUIDPipe) id: string, @Body() body: unknown) {
     return this.admin.savePackage(me.id, id, validate(packageSchema, body));
+  }
+
+  @Get('signup-policy')
+  signupPolicy() {
+    return this.admin.signupPolicy();
+  }
+
+  @Put('signup-policy')
+  saveSignupPolicy(@CurrentUser() me: AuthUser, @Body() body: unknown) {
+    return this.admin.saveSignupPolicy(me.id, validate(signupPolicySchema, body));
   }
 
   @Get('pricing')

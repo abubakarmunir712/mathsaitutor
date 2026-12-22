@@ -107,7 +107,7 @@ export function Register() {
           <input className={inputClass} autoComplete="name" required minLength={2} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
         </Field>
         <Field label={t.auth.email}>
-          <input className={inputClass} autoComplete="username" autoCapitalize="none" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
+          <input className={inputClass} type="email" autoComplete="email" autoCapitalize="none" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
         </Field>
         <Field label={t.auth.password} hint="At least 6 characters">
           <input className={inputClass} type="password" autoComplete="new-password" required minLength={6} value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} />
@@ -234,7 +234,6 @@ export function ForgotPassword() {
           <Button type="submit" loading={m.isPending}>
             Send reset link
           </Button>
-          <p className="text-sm text-slate-600">Signed up with a username instead of an email? Ask your teacher or the admin to reset it.</p>
         </form>
       )}
       <p className="mt-6 text-center">

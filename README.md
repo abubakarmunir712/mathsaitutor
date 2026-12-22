@@ -103,7 +103,7 @@ npm run admin -- reset-password student@email.com NewPass123
 npm run admin -- make-admin teacher@email.com
 ```
 
-Students who signed up with an email confirm it by an emailed link before their first sign-in and can reset a forgotten password by email (links come from `MAIL_FROM` via Resend; the admin reset above still works, and is the only route for accounts made with a username instead of an email).
+Sign-up needs an email address (admins can limit which email providers may sign up under Sign-ups in the console). Students confirm it by an emailed link before their first sign-in and can reset a forgotten password by email (links come from `MAIL_FROM` via Resend; the admin reset above still works, and is the only route for older accounts made with a username instead of an email).
 
 ## How the key rules work
 

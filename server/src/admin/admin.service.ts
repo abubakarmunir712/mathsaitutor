@@ -1,6 +1,7 @@
 import { HttpStatus, Injectable } from '@nestjs/common';
 import bcrypt from 'bcryptjs';
 import { z } from 'zod';
+import { signupPolicySchema } from '../auth/signup-policy.js';
 import { config } from '../config.js';
 import { forgetSuspension } from '../common/auth.js';
 import { AppError, badRequest, notFound } from '../common/errors.js';
@@ -462,6 +463,17 @@ export class AdminService {
         return { feature: a.feature, calls: a._count, inputTokens, outputTokens, costUsd, costNgn: costUsd * settings.usdToNgn, credits: creditsForCost(costUsd, settings) };
       }),
     };
+  }
+
+  async signupPolicy() {
+    const row = await this.prisma.signupPolicy.findUnique({ where: { id: 1 } });
+    return { mode: row?.mode === 'only' ? 'only' : 'all', allowed: row?.allowed ?? [] };
+  }
+
+  async saveSignupPolicy(adminId: string, input: z.infer<typeof signupPolicySchema>) {
+    await this.prisma.signupPolicy.upsert({ where: { id: 1 }, create: { id: 1, ...input }, update: input });
+    await this.audit(adminId, 'signup_policy_changed', input.mode === 'all' ? 'Anyone can sign up' : `Only: ${input.allowed.join(', ')}`);
+    return this.signupPolicy();
   }
 
   async saveSettings(adminId: string, input: PricingSettings) {

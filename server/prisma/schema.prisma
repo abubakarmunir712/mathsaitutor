@@ -452,3 +452,12 @@ model AuthToken {
 
   @@index([userId, kind])
 }
+
+/// Who may create a student account: anyone ("all"), or only emails matching the list ("only").
+/// An entry is a domain (gmail.com) or one full address. A single row, id 1; no row means anyone.
+model SignupPolicy {
+  id        Int      @id @default(1)
+  mode      String   @default("all")
+  allowed   String[]
+  updatedAt DateTime @updatedAt
+}

@@ -37,6 +37,7 @@ const AdminBundles = lazy(() => import('./pages/admin/Packages'))
 const AdminCredits = lazy(() => import('./pages/admin/CreditTools'))
 const AdminPricing = lazy(() => import('./pages/admin/Pricing'))
 const AdminActivity = lazy(() => import('./pages/admin/Activity'))
+const AdminSignups = lazy(() => import('./pages/admin/Signups'))
 const AdminAdmins = lazy(() => import('./pages/admin/Admins'))
 const DiagnosticResult = lazy(() => import('./pages/Diagnostic').then((m) => ({ default: m.DiagnosticResult })))
 
@@ -86,6 +87,7 @@ export default function App() {
             <Route path="credits" element={<AdminCredits />} />
             <Route path="pricing" element={<AdminPricing />} />
             <Route path="activity" element={<AdminActivity />} />
+            <Route path="signups" element={<AdminSignups />} />
             <Route path="admins" element={<AdminAdmins />} />
           </Route>
           <Route element={<RequireAuth><Layout /></RequireAuth>}>

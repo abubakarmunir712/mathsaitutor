@@ -8,7 +8,7 @@ export const t = {
     loginTitle: 'Welcome back',
     registerTitle: 'Create your account',
     name: 'Your name',
-    email: 'Email or username',
+    email: 'Email',
     password: 'Password',
     classLevel: 'Your class',
     login: 'Log in',

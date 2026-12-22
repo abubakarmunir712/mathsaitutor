@@ -29,6 +29,7 @@ export const ACTION_LABEL: Record<string, string> = {
   payment_rechecked: 'Payment re-checked',
   bundle_created: 'Bundle created',
   bundle_changed: 'Bundle changed',
+  signup_policy_changed: 'Sign-up rules changed',
   billing_changed: 'Billing settings changed',
   model_price_changed: 'Model price changed',
   model_price_removed: 'Model price removed',

@@ -15,6 +15,7 @@ const NAV = [
   { to: '/admin/credits', label: 'Give credits', icon: 'send' },
   { to: '/admin/pricing', label: 'AI pricing', icon: 'bulb' },
   { to: '/admin/activity', label: 'Activity log', icon: 'clock' },
+  { to: '/admin/signups', label: 'Sign-ups', icon: 'target' },
   { to: '/admin/admins', label: 'Admins', icon: 'lock' },
 ]
 
