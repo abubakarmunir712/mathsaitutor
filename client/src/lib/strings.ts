@@ -17,7 +17,7 @@ export const t = {
     haveAccount: 'Already have an account?',
     freeCredits: 'You get free credits when you join.',
     logout: 'Log out',
-    forgot: 'Forgot your password? Ask your teacher or the Maths AI Tutor admin to reset it.',
+    forgot: 'Forgot your password?',
   },
   errors: {
     generic: 'Something went wrong. Please try again.',

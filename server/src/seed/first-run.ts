@@ -32,9 +32,9 @@ try {
     const passwordHash = await bcrypt.hash(config.ADMIN_PASSWORD, 10);
     const existing = await prisma.user.findUnique({ where: { email: config.ADMIN_EMAIL } });
     if (existing) {
-      await prisma.user.update({ where: { id: existing.id }, data: { role: 'admin', passwordHash } });
+      await prisma.user.update({ where: { id: existing.id }, data: { role: 'admin', passwordHash, emailVerifiedAt: new Date() } });
     } else {
-      await prisma.user.create({ data: { name: config.ADMIN_NAME, email: config.ADMIN_EMAIL, passwordHash, role: 'admin' } });
+      await prisma.user.create({ data: { name: config.ADMIN_NAME, email: config.ADMIN_EMAIL, passwordHash, role: 'admin', emailVerifiedAt: new Date() } });
     }
     console.log(`First run: created the admin account ${config.ADMIN_EMAIL}. You can now remove ADMIN_PASSWORD from .env.`);
   }

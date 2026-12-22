@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { JwtModule } from '@nestjs/jwt';
 import { config } from '../config.js';
 import { AuthController } from './auth.controller.js';
+import { MailService } from '../mail/mail.service.js';
 import { AuthService } from './auth.service.js';
 
 @Module({
@@ -13,6 +14,6 @@ import { AuthService } from './auth.service.js';
     }),
   ],
   controllers: [AuthController],
-  providers: [AuthService],
+  providers: [AuthService, MailService],
 })
 export class AuthModule {}

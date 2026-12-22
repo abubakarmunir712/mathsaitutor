@@ -37,6 +37,9 @@ const schema = z.object({
   ADMIN_NAME: z.string().trim().default('Administrator'),
   ADMIN_EMAIL: z.string().trim().toLowerCase().default(''),
   ADMIN_PASSWORD: z.string().default(''),
+  // Transactional email (verification and password reset) via Resend. Without a key the links are printed to the log (development only).
+  RESEND_API_KEY: z.string().default(''),
+  MAIL_FROM: z.string().trim().default(''),
   MAX_UPLOAD_MB: int(4),
   RATE_LIMIT_PER_MIN: int(30),
   AI_RATE_LIMIT_PER_MIN: int(8),
@@ -58,6 +61,8 @@ const checked = schema
     if (v.NODE_ENV !== 'production') return;
     if (v.JWT_SECRET.length < 32) bad('JWT_SECRET', 'must be at least 32 characters in production (generate one with: openssl rand -hex 32)');
     if (!v.CLIENT_URL.startsWith('https://')) bad('CLIENT_URL', 'must start with https:// in production');
+    if (!v.RESEND_API_KEY) bad('RESEND_API_KEY', 'is required in production (students confirm their email and reset passwords by email)');
+    if (!v.MAIL_FROM) bad('MAIL_FROM', 'is required in production, e.g. no-reply@yourdomain.com');
     if (!v.GEMINI_API_KEY) bad('GEMINI_API_KEY', 'is required in production');
   })
   .safeParse(process.env);

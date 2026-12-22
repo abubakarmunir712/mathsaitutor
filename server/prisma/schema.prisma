@@ -1,7 +1,7 @@
 generator client {
-  provider     = "prisma-client"
-  output       = "../src/generated/prisma"
-  moduleFormat = "esm"
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
   // Pinned so the output never depends on whether tsconfig.json exists yet (it does not during `npm ci` in Docker).
   importFileExtension = "js"
 }
@@ -69,17 +69,20 @@ enum PaymentStatus {
 }
 
 model User {
-  id            String    @id @default(uuid()) @db.Uuid
-  name          String
-  email         String    @unique
-  passwordHash  String
-  role          Role      @default(student)
-  creditBalance Int       @default(0)
+  id              String    @id @default(uuid()) @db.Uuid
+  name            String
+  email           String    @unique
+  passwordHash    String
+  role            Role      @default(student)
+  creditBalance   Int       @default(0)
   /// Set when an admin suspends the account; the student can't sign in or use the app.
-  suspendedAt   DateTime?
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
+  suspendedAt     DateTime?
+  /// Set when the student opens the link we emailed. Usernames without an @ can't receive mail and are set at sign-up.
+  emailVerifiedAt DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
 
+  authTokens         AuthToken[]
   profile            StudentProfile?
   diagnosticAttempts DiagnosticAttempt[]
   answers            AttemptAnswer[]
@@ -96,12 +99,12 @@ model User {
 }
 
 model StudentProfile {
-  id         String     @id @default(uuid()) @db.Uuid
-  userId     String     @unique @db.Uuid
-  classLevel ClassLevel
+  id             String     @id @default(uuid()) @db.Uuid
+  userId         String     @unique @db.Uuid
+  classLevel     ClassLevel
   // When the class was chosen or last moved up: drives the "new school year" prompt.
-  classUpdatedAt DateTime @default(now())
-  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  classUpdatedAt DateTime   @default(now())
+  user           User       @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
 model Topic {
@@ -433,4 +436,19 @@ model AdminAction {
 
   @@index([createdAt])
   @@index([targetUserId, createdAt])
+}
+
+/// One-time links sent by email: confirm an address ("verify") or set a new password ("reset"). Only a hash is stored.
+model AuthToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  kind      String
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, kind])
 }

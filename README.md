@@ -103,7 +103,7 @@ npm run admin -- reset-password student@email.com NewPass123
 npm run admin -- make-admin teacher@email.com
 ```
 
-Password reset is admin-only in the MVP (no email sending yet).
+Students who signed up with an email confirm it by an emailed link before their first sign-in and can reset a forgotten password by email (links come from `MAIL_FROM` via Resend; the admin reset above still works, and is the only route for accounts made with a username instead of an email).
 
 ## How the key rules work
 
@@ -186,6 +186,7 @@ Fill in these lines in `.env` (the rest can stay as they are):
 | `JWT_SECRET` | `openssl rand -hex 32` (the API refuses to start with a short one) |
 | `GEMINI_API_KEY` | your key, ideally on a billing-enabled project |
 | `PAYSTACK_SECRET_KEY`, `PAYSTACK_PUBLIC_KEY` | the **live** keys at launch (test keys until then) |
+| `RESEND_API_KEY`, `MAIL_FROM` | email for confirmation and password-reset links (required in production). `MAIL_FROM` must be on a domain you have verified in Resend, e.g. `no-reply@mathsaitutor.com` |
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD` | your first admin account (password at least 10 characters) |
 
 The first start takes a few minutes: it builds the images, applies the database migrations, loads the lessons and about 1,800 questions, and creates the admin account. Watch it with `docker compose logs -f api`. It is ready when the log shows `API listening`.
@@ -248,6 +249,5 @@ Students are minors, so the app stores only name, email/username, class, hashed 
 
 - Gemini key is on the free tier (15 requests/min): enable billing before launch or students will see "busy" messages at peak times.
 - The Docker images were written and checked (compose file, both production builds, the server booting in production mode, migrations and first-run from an empty database) but not built on a machine with a Docker daemon yet. Watch the first `docker compose up --build`.
-- Password reset by email (currently admin CLI).
 - Students pick any class from JSS1 to SS3 when they sign up, and the diagnostic test covers their own class. Each class has 13 topics. At the start of each school year (1 September) they are offered a move up to the next class. JAMB prep is open to every student. WAEC and NECO show as "coming soon".
 - PWA/offline mode, analytics, Sentry — not yet added.
