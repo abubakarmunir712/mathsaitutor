@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $m = n + p$, make $n$ the subject.",
+    "options": [
+      "$n = m - p$",
+      "$n = m + p$",
+      "$n = p - m$",
+      "$n = mp$"
+    ],
+    "correctAnswer": "$n = m - p$",
+    "explanation": "Subtract $p$ from both sides: $n = m - p$.",
+    "id": "74d61233-891a-4f4b-8bc7-ece243196dc2"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Given $F = ma$, make $m$ the subject.",
+    "options": [
+      "$m = F + a$",
+      "$m = \\frac{F}{a}$",
+      "$m = \\frac{a}{F}$",
+      "$m = F - a$"
+    ],
+    "correctAnswer": "$m = \\frac{F}{a}$",
+    "explanation": "Divide both sides by $a$: $m = \\frac{F}{a}$.",
+    "id": "41c0e2f9-37b3-4af9-adee-c71a949aeca6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Given $y = x - 4$, find $x$ when $y = 3$.",
+    "options": [
+      "$-1$",
+      "$12$",
+      "$7$",
+      "$1$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$x = y + 4 = 3 + 4 = 7$.",
+    "id": "dc638797-40c5-4411-8185-a1b1c3d8e064"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Given $V = lwh$, make $h$ the subject.",
+    "options": [
+      "$h = \\frac{V}{l + w}$",
+      "$h = \\frac{lw}{V}$",
+      "$h = V - lw$",
+      "$h = \\frac{V}{lw}$"
+    ],
+    "correctAnswer": "$h = \\frac{V}{lw}$",
+    "explanation": "Divide both sides by $lw$: $h = \\frac{V}{lw}$.",
+    "id": "07af1873-1f59-4882-9255-5736ac7014b9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Given $y = 5x$, find $x$ when $y = 35$.",
+    "options": [
+      "$7$",
+      "$175$",
+      "$30$",
+      "$40$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$x = \\frac{y}{5} = \\frac{35}{5} = 7$.",
+    "id": "2527eb88-3820-41cf-acc5-bb3d4f751b35"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Given $s = \\frac{d}{t}$, make $t$ the subject.",
+    "options": [
+      "$t = s - d$",
+      "$t = \\frac{d}{s}$",
+      "$t = \\frac{s}{d}$",
+      "$t = d - s$"
+    ],
+    "correctAnswer": "$t = \\frac{d}{s}$",
+    "explanation": "Multiply by $t$: $st = d$. Then divide by $s$: $t = \\frac{d}{s}$.",
+    "id": "67bd4d56-bc8a-4b4b-81a6-116720f48f97"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $y = mx + c$.",
+    "options": [
+      "$x = \\frac{y + c}{m}$",
+      "$x = \\frac{y}{m} + c$",
+      "$x = \\frac{y - c}{m}$",
+      "$x = m(y - c)$"
+    ],
+    "correctAnswer": "$x = \\frac{y - c}{m}$",
+    "explanation": "Subtract $c$: $y - c = mx$. Divide by $m$: $x = \\frac{y - c}{m}$.",
+    "id": "c840170b-b8ad-47a6-a4c2-d6501d28efbc"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $w$ the subject of $P = 2l + 2w$.",
+    "options": [
+      "$w = P - 2l$",
+      "$w = \\frac{P}{2} - 2l$",
+      "$w = \\frac{P + 2l}{2}$",
+      "$w = \\frac{P - 2l}{2}$"
+    ],
+    "correctAnswer": "$w = \\frac{P - 2l}{2}$",
+    "explanation": "$2w = P - 2l$, so $w = \\frac{P - 2l}{2}$.",
+    "id": "bfc784e7-90be-4c0a-a191-a27ab3b85738"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $h$ the subject of $V = \\frac{1}{3}\\pi r^{2}h$.",
+    "options": [
+      "$h = \\frac{3V}{\\pi r^{2}}$",
+      "$h = \\frac{V}{3\\pi r^{2}}$",
+      "$h = \\frac{\\pi r^{2}}{3V}$",
+      "$h = 3V - \\pi r^{2}$"
+    ],
+    "correctAnswer": "$h = \\frac{3V}{\\pi r^{2}}$",
+    "explanation": "Multiply by 3: $3V = \\pi r^{2}h$. Divide by $\\pi r^{2}$: $h = \\frac{3V}{\\pi r^{2}}$.",
+    "id": "f65c820c-071e-411f-be43-aa7568e1f69a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $\\frac{x}{a} = \\frac{b}{c}$.",
+    "options": [
+      "$x = a + \\frac{b}{c}$",
+      "$x = \\frac{ab}{c}$",
+      "$x = ab - c$",
+      "$x = \\frac{a - b}{c}$"
+    ],
+    "correctAnswer": "$x = \\frac{ab}{c}$",
+    "explanation": "Multiply both sides by $a$: $x = \\frac{ab}{c}$.",
+    "id": "1e29d371-6dbe-440f-b734-ac007dec604f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $x$ the subject of $y = \\sqrt{x} + 2$.",
+    "options": [
+      "$x = y^{2} - 4$",
+      "$x = (y + 2)^{2}$",
+      "$x = (y - 2)^{2}$",
+      "$x = \\sqrt{y - 2}$"
+    ],
+    "correctAnswer": "$x = (y - 2)^{2}$",
+    "explanation": "$\\sqrt{x} = y - 2$. Square both sides: $x = (y - 2)^{2}$.",
+    "id": "00dd70f5-73e4-4c05-a512-b979702f8b49"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Given $F = \\frac{9C}{5} + 32$, find $C$ when $F = 77$.",
+    "options": [
+      "$45$",
+      "$81$",
+      "$5$",
+      "$25$"
+    ],
+    "correctAnswer": "$25$",
+    "explanation": "$\\frac{9C}{5} = 77 - 32 = 45$, so $9C = 225$ and $C = 25$.",
+    "id": "c95e61fa-1018-487a-9a96-d80d634ef477"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $c$ the subject of $a = \\frac{b + c}{d}$.",
+    "options": [
+      "$c = ad - b$",
+      "$c = ad + b$",
+      "$c = b - ad$",
+      "$c = \\frac{a - b}{d}$"
+    ],
+    "correctAnswer": "$c = ad - b$",
+    "explanation": "Multiply by $d$: $ad = b + c$. So $c = ad - b$.",
+    "id": "671ff343-72ec-4fa7-9c64-cd90ba88118c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $a$ the subject of $s = ut + \\frac{1}{2}at^{2}$.",
+    "options": [
+      "$a = \\frac{2s - ut}{t^{2}}$",
+      "$a = \\frac{2(s - ut)}{t^{2}}$",
+      "$a = \\frac{s - ut}{2t^{2}}$",
+      "$a = \\frac{2(s + ut)}{t^{2}}$"
+    ],
+    "correctAnswer": "$a = \\frac{2(s - ut)}{t^{2}}$",
+    "explanation": "$s - ut = \\frac{1}{2}at^{2}$, so $a = \\frac{2(s - ut)}{t^{2}}$.",
+    "id": "319ae2fc-a900-4d69-9371-8a7bc50dafda"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Make $y$ the subject of $x = \\frac{y}{z} - w$.",
+    "options": [
+      "$y = z(x - w)$",
+      "$y = \\frac{x + w}{z}$",
+      "$y = z(x + w)$",
+      "$y = zx + w$"
+    ],
+    "correctAnswer": "$y = z(x + w)$",
+    "explanation": "$x + w = \\frac{y}{z}$, so $y = z(x + w)$.",
+    "id": "73ec9bb8-1a15-49a5-85e3-c4119a3aa7b7"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $n$ the subject of $m = \\frac{3n}{n + 2}$.",
+    "options": [
+      "$n = \\frac{2m}{m - 3}$",
+      "$n = \\frac{2m}{3 + m}$",
+      "$n = \\frac{3}{m + 2}$",
+      "$n = \\frac{2m}{3 - m}$"
+    ],
+    "correctAnswer": "$n = \\frac{2m}{3 - m}$",
+    "explanation": "$mn + 2m = 3n$, so $2m = 3n - mn = n(3 - m)$ and $n = \\frac{2m}{3 - m}$.",
+    "id": "cdc55b24-9e02-4bcc-ad0e-35408fd3cbc0"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $q$ the subject of $p = \\frac{q}{q - 1}$.",
+    "options": [
+      "$q = \\frac{p}{p - 1}$",
+      "$q = \\frac{p}{p + 1}$",
+      "$q = \\frac{p - 1}{p}$",
+      "$q = \\frac{p}{1 - p}$"
+    ],
+    "correctAnswer": "$q = \\frac{p}{p - 1}$",
+    "explanation": "$pq - p = q$, so $pq - q = p$, $q(p - 1) = p$ and $q = \\frac{p}{p - 1}$.",
+    "id": "120db937-a475-4638-be60-702ee3e403e7"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $m$ the subject of $v = \\sqrt{\\frac{2E}{m}}$.",
+    "options": [
+      "$m = \\frac{v^{2}}{2E}$",
+      "$m = \\frac{2E}{v^{2}}$",
+      "$m = \\frac{2E}{v}$",
+      "$m = 2E - v^{2}$"
+    ],
+    "correctAnswer": "$m = \\frac{2E}{v^{2}}$",
+    "explanation": "Square: $v^{2} = \\frac{2E}{m}$. So $m = \\frac{2E}{v^{2}}$.",
+    "id": "c0875f88-5e17-4581-a652-2f1e14904234"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $L$ the subject of $T = 2\\sqrt{\\frac{L}{g}}$.",
+    "options": [
+      "$L = \\frac{gT^{2}}{2}$",
+      "$L = \\frac{T^{2}}{4g}$",
+      "$L = \\frac{gT^{2}}{4}$",
+      "$L = \\frac{4g}{T^{2}}$"
+    ],
+    "correctAnswer": "$L = \\frac{gT^{2}}{4}$",
+    "explanation": "$\\frac{T}{2} = \\sqrt{\\frac{L}{g}}$. Square: $\\frac{T^{2}}{4} = \\frac{L}{g}$, so $L = \\frac{gT^{2}}{4}$.",
+    "id": "ac04f9c0-462d-4f44-bbc6-d541862d8273"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Make $P$ the subject of $A = P + \\frac{PRT}{100}$.",
+    "options": [
+      "$P = \\frac{100A}{100 - RT}$",
+      "$P = \\frac{A}{100 + RT}$",
+      "$P = \\frac{100A}{RT}$",
+      "$P = \\frac{100A}{100 + RT}$"
+    ],
+    "correctAnswer": "$P = \\frac{100A}{100 + RT}$",
+    "explanation": "$A = P\\left(1 + \\frac{RT}{100}\\right) = P\\cdot\\frac{100 + RT}{100}$, so $P = \\frac{100A}{100 + RT}$.",
+    "id": "4e9140bf-cf2d-47cc-a283-77b548968ccf"
+  }
+]

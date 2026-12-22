@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 36000 in standard form.",
+    "options": [
+      "$3.6 \\times 10^{4}$",
+      "$36 \\times 10^{3}$",
+      "$3.6 \\times 10^{3}$",
+      "$0.36 \\times 10^{5}$"
+    ],
+    "correctAnswer": "$3.6 \\times 10^{4}$",
+    "explanation": "Move the point 4 places left: $3.6 \\times 10^{4}$.",
+    "id": "6ded83c2-d924-41ec-8755-9029a733fa21"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 0.0047 in standard form.",
+    "options": [
+      "$4.7 \\times 10^{3}$",
+      "$4.7 \\times 10^{-3}$",
+      "$4.7 \\times 10^{-2}$",
+      "$47 \\times 10^{-4}$"
+    ],
+    "correctAnswer": "$4.7 \\times 10^{-3}$",
+    "explanation": "Move the point 3 places right: $4.7 \\times 10^{-3}$.",
+    "id": "fcbbd101-ac49-43df-b8ab-910fb168df37"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write $5.1 \\times 10^{3}$ as an ordinary number.",
+    "options": [
+      "$51000$",
+      "$510$",
+      "$5100$",
+      "$51$"
+    ],
+    "correctAnswer": "$5100$",
+    "explanation": "Move the point 3 places right: 5100.",
+    "id": "7ca780df-08a5-441e-ba90-1644cdf1f59e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write $9 \\times 10^{-4}$ as a decimal.",
+    "options": [
+      "$0.009$",
+      "$0.00009$",
+      "$0.09$",
+      "$0.0009$"
+    ],
+    "correctAnswer": "$0.0009$",
+    "explanation": "Move the point 4 places left: 0.0009.",
+    "id": "e3812eb0-3e53-4253-a333-62b69bad4e50"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which of these is equal to $3.07 \\times 10^{5}$?",
+    "options": [
+      "$307000$",
+      "$30700$",
+      "$3070000$",
+      "$3700000$"
+    ],
+    "correctAnswer": "$307000$",
+    "explanation": "Move the point 5 places right: 307000.",
+    "id": "f3ba8f35-e24d-480f-a1a6-1ec114ef647e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Write 0.6 in standard form.",
+    "options": [
+      "$6 \\times 10^{1}$",
+      "$6 \\times 10^{-1}$",
+      "$0.6 \\times 10^{0}$",
+      "$6 \\times 10^{-2}$"
+    ],
+    "correctAnswer": "$6 \\times 10^{-1}$",
+    "explanation": "$0.6 = 6 \\div 10 = 6 \\times 10^{-1}$.",
+    "id": "305bd802-cb99-4075-9f84-ed4f280729a5"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Write 12500000 in standard form.",
+    "options": [
+      "$1.25 \\times 10^{6}$",
+      "$12.5 \\times 10^{6}$",
+      "$1.25 \\times 10^{7}$",
+      "$1.25 \\times 10^{8}$"
+    ],
+    "correctAnswer": "$1.25 \\times 10^{7}$",
+    "explanation": "The point moves 7 places: $1.25 \\times 10^{7}$.",
+    "id": "908ced00-22fe-4760-9e58-cc283771f937"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(3 \\times 10^{5}) \\times (4 \\times 10^{2})$ in standard form.",
+    "options": [
+      "$12 \\times 10^{7}$",
+      "$1.2 \\times 10^{7}$",
+      "$7 \\times 10^{7}$",
+      "$1.2 \\times 10^{8}$"
+    ],
+    "correctAnswer": "$1.2 \\times 10^{8}$",
+    "explanation": "$12 \\times 10^{7} = 1.2 \\times 10^{8}$.",
+    "id": "502110b5-9aa6-45b3-b4d0-0ac3c8d6a317"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(6 \\times 10^{7}) \\div (3 \\times 10^{3})$ in standard form.",
+    "options": [
+      "$2 \\times 10^{4}$",
+      "$2 \\times 10^{10}$",
+      "$2 \\times 10^{5}$",
+      "$3 \\times 10^{4}$"
+    ],
+    "correctAnswer": "$2 \\times 10^{4}$",
+    "explanation": "$6 \\div 3 = 2$ and $10^{7 - 3} = 10^{4}$.",
+    "id": "ffd5ef3d-8a0a-4f80-b9ab-4335793d018f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $3 \\times 10^{4} + 5 \\times 10^{3}$ in standard form.",
+    "options": [
+      "$3.5 \\times 10^{3}$",
+      "$3.5 \\times 10^{4}$",
+      "$8 \\times 10^{4}$",
+      "$8 \\times 10^{7}$"
+    ],
+    "correctAnswer": "$3.5 \\times 10^{4}$",
+    "explanation": "$30000 + 5000 = 35000 = 3.5 \\times 10^{4}$.",
+    "id": "a9ed9040-b469-4780-939c-b75518c0daeb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these is the greatest?",
+    "options": [
+      "$9.5 \\times 10^{-3}$",
+      "$6 \\times 10^{-4}$",
+      "$4.1 \\times 10^{-2}$",
+      "$8 \\times 10^{-3}$"
+    ],
+    "correctAnswer": "$4.1 \\times 10^{-2}$",
+    "explanation": "$4.1 \\times 10^{-2} = 0.041$; the others are 0.0095, 0.0006 and 0.008.",
+    "id": "8920a630-502d-4622-a6fa-34a3bdcf5bd8"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Write 0.0000062 in standard form.",
+    "options": [
+      "$6.2 \\times 10^{-5}$",
+      "$6.2 \\times 10^{6}$",
+      "$62 \\times 10^{-7}$",
+      "$6.2 \\times 10^{-6}$"
+    ],
+    "correctAnswer": "$6.2 \\times 10^{-6}$",
+    "explanation": "Move the point 6 places right: $6.2 \\times 10^{-6}$.",
+    "id": "68faced8-8023-4f18-94e2-1b37a06b5654"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "One coin has mass $5 \\times 10^{-3}$ kg. Find the mass of 2000 coins in standard form (kg).",
+    "options": [
+      "$1 \\times 10^{1}$",
+      "$1 \\times 10^{2}$",
+      "$1 \\times 10^{-5}$",
+      "$1 \\times 10^{0}$"
+    ],
+    "correctAnswer": "$1 \\times 10^{1}$",
+    "explanation": "$5 \\times 10^{-3} \\times 2 \\times 10^{3} = 10 \\times 10^{0} = 1 \\times 10^{1}$ kg.",
+    "id": "fbb78ebb-6568-4830-ab0d-fd0da294e091"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Calculate $(5 \\times 10^{-2}) \\times (4 \\times 10^{6})$ in standard form.",
+    "options": [
+      "$2 \\times 10^{4}$",
+      "$2 \\times 10^{5}$",
+      "$2 \\times 10^{-12}$",
+      "$9 \\times 10^{4}$"
+    ],
+    "correctAnswer": "$2 \\times 10^{5}$",
+    "explanation": "$20 \\times 10^{4} = 2 \\times 10^{5}$.",
+    "id": "f1930039-dfe9-45df-b8c3-5aa3f0d8d7da"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "There are 86400 seconds in a day. Write this in standard form.",
+    "options": [
+      "$8.64 \\times 10^{3}$",
+      "$8.64 \\times 10^{5}$",
+      "$8.64 \\times 10^{4}$",
+      "$86.4 \\times 10^{3}$"
+    ],
+    "correctAnswer": "$8.64 \\times 10^{4}$",
+    "explanation": "Move the point 4 places: $8.64 \\times 10^{4}$.",
+    "id": "b472a60a-edd0-498c-9066-15ced49fb7ae"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Calculate $(3 \\times 10^{-2})^{2}$ in standard form.",
+    "options": [
+      "$9 \\times 10^{-2}$",
+      "$6 \\times 10^{-4}$",
+      "$6 \\times 10^{-2}$",
+      "$9 \\times 10^{-4}$"
+    ],
+    "correctAnswer": "$9 \\times 10^{-4}$",
+    "explanation": "$3^{2} = 9$ and $(10^{-2})^{2} = 10^{-4}$.",
+    "id": "fb88dc61-18eb-4916-aff6-125b7c56084a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Calculate $\\frac{(4 \\times 10^{5})(6 \\times 10^{3})}{8 \\times 10^{4}}$ in standard form.",
+    "options": [
+      "$3 \\times 10^{4}$",
+      "$3 \\times 10^{3}$",
+      "$3 \\times 10^{5}$",
+      "$3 \\times 10^{6}$"
+    ],
+    "correctAnswer": "$3 \\times 10^{4}$",
+    "explanation": "Numerator: $24 \\times 10^{8}$. Divide by $8 \\times 10^{4}$: $3 \\times 10^{4}$.",
+    "id": "779755cd-339d-4017-b370-4ab0b051d31a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Calculate $8.4 \\times 10^{-3} - 4 \\times 10^{-4}$ in standard form.",
+    "options": [
+      "$4.4 \\times 10^{-3}$",
+      "$8 \\times 10^{-3}$",
+      "$8 \\times 10^{-4}$",
+      "$4.4 \\times 10^{-4}$"
+    ],
+    "correctAnswer": "$8 \\times 10^{-3}$",
+    "explanation": "$0.0084 - 0.0004 = 0.008 = 8 \\times 10^{-3}$.",
+    "id": "e6f7742b-b89d-439a-9ee5-ef70a8b9275b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Calculate $0.025 \\times (4 \\times 10^{5})$ in standard form.",
+    "options": [
+      "$1 \\times 10^{3}$",
+      "$1 \\times 10^{5}$",
+      "$1 \\times 10^{4}$",
+      "$1 \\times 10^{7}$"
+    ],
+    "correctAnswer": "$1 \\times 10^{4}$",
+    "explanation": "$2.5 \\times 10^{-2} \\times 4 \\times 10^{5} = 10 \\times 10^{3} = 1 \\times 10^{4}$.",
+    "id": "4139056c-8e21-4d6a-a573-6d9ab96ce6ac"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Light travels at $3 \\times 10^{5}$ km/s. The Sun is $1.5 \\times 10^{8}$ km away. How long, in seconds, does light take to reach the Earth, in standard form?",
+    "options": [
+      "$5 \\times 10^{3}$",
+      "$2 \\times 10^{2}$",
+      "$4.5 \\times 10^{13}$",
+      "$5 \\times 10^{2}$"
+    ],
+    "correctAnswer": "$5 \\times 10^{2}$",
+    "explanation": "Time $= \\frac{1.5 \\times 10^{8}}{3 \\times 10^{5}} = 0.5 \\times 10^{3} = 5 \\times 10^{2}$ s.",
+    "id": "00082c7c-95c3-4b7b-9366-ba4888f743f3"
+  }
+]

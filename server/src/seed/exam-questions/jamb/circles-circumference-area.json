@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the circumference of a circle of radius 7 cm. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$22\\text{ cm}$",
+      "$44\\text{ cm}$",
+      "$88\\text{ cm}$",
+      "$154\\text{ cm}$"
+    ],
+    "correctAnswer": "$44\\text{ cm}$",
+    "explanation": "$C=2\\pi r=2\\times\\frac{22}{7}\\times7=44$ cm.",
+    "id": "aa87df28-3015-44d8-90f3-50e9516b815c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the area of a circle of radius 7 cm. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$44\\text{ cm}^2$",
+      "$308\\text{ cm}^2$",
+      "$49\\text{ cm}^2$",
+      "$154\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$154\\text{ cm}^2$",
+    "explanation": "$A=\\pi r^2=\\frac{22}{7}\\times49=154\\text{ cm}^2$.",
+    "id": "46f0441e-1e5e-483f-bf79-0a98cca75815"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The circumference of a circle is 44 cm. Find its radius. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$7\\text{ cm}$",
+      "$14\\text{ cm}$",
+      "$22\\text{ cm}$",
+      "$3.5\\text{ cm}$"
+    ],
+    "correctAnswer": "$7\\text{ cm}$",
+    "explanation": "$2\\pi r=44\\Rightarrow r=\\frac{44\\times7}{2\\times22}=7$ cm.",
+    "id": "8c7e3227-3ba6-441e-a8aa-24124a5ea7de"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find, in terms of $\\pi$, the area of a circle of radius 10 cm.",
+    "options": [
+      "$20\\pi\\text{ cm}^2$",
+      "$10\\pi\\text{ cm}^2$",
+      "$100\\pi\\text{ cm}^2$",
+      "$50\\pi\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$100\\pi\\text{ cm}^2$",
+    "explanation": "$A=\\pi r^2=\\pi\\times100=100\\pi\\text{ cm}^2$.",
+    "id": "d6fa547b-23f9-4c3c-a442-752e1bc1cd1a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find, in terms of $\\pi$, the circumference of a circle of diameter 9 cm.",
+    "options": [
+      "$18\\pi\\text{ cm}$",
+      "$81\\pi\\text{ cm}$",
+      "$4.5\\pi\\text{ cm}$",
+      "$9\\pi\\text{ cm}$"
+    ],
+    "correctAnswer": "$9\\pi\\text{ cm}$",
+    "explanation": "$C=\\pi d=9\\pi$ cm.",
+    "id": "e4371657-5ac0-4721-bf46-e3089bc378b1"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the circumference of a circle of radius 3.5 cm. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$11\\text{ cm}$",
+      "$22\\text{ cm}$",
+      "$44\\text{ cm}$",
+      "$38.5\\text{ cm}$"
+    ],
+    "correctAnswer": "$22\\text{ cm}$",
+    "explanation": "$C=2\\times\\frac{22}{7}\\times3.5=22$ cm.",
+    "id": "6edd71a3-e6c5-43f1-a7ff-62f4e1649cf4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A sector of a circle has radius 14 cm and angle $90^\\circ$. Find its area. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$616\\text{ cm}^2$",
+      "$308\\text{ cm}^2$",
+      "$154\\text{ cm}^2$",
+      "$77\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$154\\text{ cm}^2$",
+    "explanation": "$A=\\frac{90}{360}\\times\\frac{22}{7}\\times14^2=\\frac14\\times616=154\\text{ cm}^2$.",
+    "id": "80a43acd-e34a-4dba-92a5-dcb98f8993fb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the length of an arc that subtends an angle of $60^\\circ$ at the centre of a circle of radius 21 cm. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$22\\text{ cm}$",
+      "$44\\text{ cm}$",
+      "$11\\text{ cm}$",
+      "$66\\text{ cm}$"
+    ],
+    "correctAnswer": "$22\\text{ cm}$",
+    "explanation": "Full circumference $=2\\times\\frac{22}{7}\\times21=132$. Arc $=\\frac{60}{360}\\times132=22$ cm.",
+    "id": "e53e6074-4033-46e7-a8c3-ed90f34ede20"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A sector of a circle of radius 7 cm has area $38.5\\text{ cm}^2$. Find the angle of the sector. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctAnswer": "$90^\\circ$",
+    "explanation": "Circle area $=154$. Fraction $=\\frac{38.5}{154}=\\frac14$, so angle $=\\frac14\\times360^\\circ=90^\\circ$.",
+    "id": "be5dc4f6-0529-4645-94dd-5d9b642a1e0c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the perimeter of a semicircle of diameter 14 cm. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$22\\text{ cm}$",
+      "$58\\text{ cm}$",
+      "$44\\text{ cm}$",
+      "$36\\text{ cm}$"
+    ],
+    "correctAnswer": "$36\\text{ cm}$",
+    "explanation": "Curved part $=\\frac12\\pi d=\\frac12\\times\\frac{22}{7}\\times14=22$. Add the diameter: $22+14=36$ cm.",
+    "id": "87239699-b3eb-4816-ae1b-98b6a142b377"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A wheel has radius 35 cm. How many complete revolutions does it make in covering 2.2 km? Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$1000$",
+      "$100$",
+      "$500$",
+      "$10000$"
+    ],
+    "correctAnswer": "$1000$",
+    "explanation": "One revolution $=2\\times\\frac{22}{7}\\times35=220$ cm. $2.2\\text{ km}=220000$ cm, and $220000\\div220=1000$.",
+    "id": "05ae458a-1324-4ae1-9035-391344dc019b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A circular ring has outer radius 9 cm and inner radius 5 cm. Find its area in terms of $\\pi$.",
+    "options": [
+      "$16\\pi\\text{ cm}^2$",
+      "$106\\pi\\text{ cm}^2$",
+      "$56\\pi\\text{ cm}^2$",
+      "$4\\pi\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$56\\pi\\text{ cm}^2$",
+    "explanation": "$A=\\pi(9^2-5^2)=\\pi(81-25)=56\\pi\\text{ cm}^2$.",
+    "id": "57e700a3-2f91-4825-98a5-b8ea6f243b3f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The circumference of a circle is $10\\pi$ cm. Find its area in terms of $\\pi$.",
+    "options": [
+      "$100\\pi\\text{ cm}^2$",
+      "$10\\pi\\text{ cm}^2$",
+      "$5\\pi\\text{ cm}^2$",
+      "$25\\pi\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$25\\pi\\text{ cm}^2$",
+    "explanation": "$2\\pi r=10\\pi\\Rightarrow r=5$, so $A=\\pi\\times25=25\\pi\\text{ cm}^2$.",
+    "id": "325df451-5870-4db8-bb37-6023b91a48c0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The area of a circle is $49\\pi\\text{ cm}^2$. Find its circumference in terms of $\\pi$.",
+    "options": [
+      "$14\\pi\\text{ cm}$",
+      "$7\\pi\\text{ cm}$",
+      "$49\\pi\\text{ cm}$",
+      "$28\\pi\\text{ cm}$"
+    ],
+    "correctAnswer": "$14\\pi\\text{ cm}$",
+    "explanation": "$\\pi r^2=49\\pi\\Rightarrow r=7$, so $C=2\\pi\\times7=14\\pi$ cm.",
+    "id": "ad993747-8642-47a3-a85f-bca13d32f332"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the perimeter of a sector of radius 14 cm and angle $90^\\circ$. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$22\\text{ cm}$",
+      "$50\\text{ cm}$",
+      "$36\\text{ cm}$",
+      "$64\\text{ cm}$"
+    ],
+    "correctAnswer": "$50\\text{ cm}$",
+    "explanation": "Arc $=\\frac14\\times2\\times\\frac{22}{7}\\times14=22$. Perimeter $=22+14+14=50$ cm.",
+    "id": "bbca9046-e1af-41aa-bcb9-93229435d8ba"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A circle is drawn inside a square of side 28 cm so that it touches all four sides. Find the area of the part of the square outside the circle. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$616\\text{ cm}^2$",
+      "$784\\text{ cm}^2$",
+      "$168\\text{ cm}^2$",
+      "$336\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$168\\text{ cm}^2$",
+    "explanation": "Square $=784$. Circle radius 14: $\\frac{22}{7}\\times196=616$. Difference $=168\\text{ cm}^2$.",
+    "id": "e24cf77b-e982-4a9e-94b6-167445fbd1a4"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The radius of a circle is increased by $10\\%$. By what percentage does its area increase?",
+    "options": [
+      "$21\\%$",
+      "$10\\%$",
+      "$20\\%$",
+      "$11\\%$"
+    ],
+    "correctAnswer": "$21\\%$",
+    "explanation": "New area $=\\pi(1.1r)^2=1.21\\pi r^2$, an increase of $21\\%$.",
+    "id": "86e5172a-5571-45d1-92cf-e8574d71c37b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The circumference of a circular pond increases from 44 m to 66 m. Find the increase in its radius. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$7\\text{ m}$",
+      "$10.5\\text{ m}$",
+      "$1.75\\text{ m}$",
+      "$3.5\\text{ m}$"
+    ],
+    "correctAnswer": "$3.5\\text{ m}$",
+    "explanation": "Old radius $=7$ m; new radius $=\\frac{66\\times7}{44}=10.5$ m. Increase $=3.5$ m.",
+    "id": "378f6504-30c4-4d5c-a952-336e41af2c05"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The arc of a sector of angle $120^\\circ$ is 44 cm long. Find the area of the sector. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$1386\\text{ cm}^2$",
+      "$154\\text{ cm}^2$",
+      "$462\\text{ cm}^2$",
+      "$924\\text{ cm}^2$"
+    ],
+    "correctAnswer": "$462\\text{ cm}^2$",
+    "explanation": "Full circumference $=3\\times44=132$, so $r=21$. Area $=\\frac13\\times\\frac{22}{7}\\times441=462\\text{ cm}^2$.",
+    "id": "bcd1ac60-de9b-466b-9b7c-ab27e8f2d47c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A circular track has an inner radius of 21 m and a width of 7 m. Find the area of the track. Take $\\pi=\\frac{22}{7}$.",
+    "options": [
+      "$1386\\text{ m}^2$",
+      "$1078\\text{ m}^2$",
+      "$2464\\text{ m}^2$",
+      "$154\\text{ m}^2$"
+    ],
+    "correctAnswer": "$1078\\text{ m}^2$",
+    "explanation": "Outer radius $=28$. Area $=\\frac{22}{7}(28^2-21^2)=\\frac{22}{7}\\times343=1078\\text{ m}^2$.",
+    "id": "b36e6b2e-f748-47af-b08c-1a8a9a4f8602"
+  }
+]

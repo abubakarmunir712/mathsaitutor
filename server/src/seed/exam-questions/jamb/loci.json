@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The locus of a point that moves so that it is always at a fixed distance from a fixed point is",
+    "options": [
+      "a circle",
+      "a straight line",
+      "a parabola",
+      "a pair of parallel lines"
+    ],
+    "correctAnswer": "a circle",
+    "explanation": "All points at a fixed distance from a fixed point form a circle centred on that point.",
+    "id": "ef93d359-5e35-4385-93b7-1079f4410907"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The locus of points equidistant from two parallel lines is",
+    "options": [
+      "a line perpendicular to both",
+      "a circle",
+      "a pair of lines meeting at a point",
+      "a parallel line midway between them"
+    ],
+    "correctAnswer": "a parallel line midway between them",
+    "explanation": "The points equally far from both lines lie on the line parallel to them, halfway between.",
+    "id": "b4724875-3546-4257-885e-e7c8404342ba"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The locus of points equidistant from two intersecting lines is",
+    "options": [
+      "one line parallel to both",
+      "a circle",
+      "a pair of perpendicular lines bisecting the angles between them",
+      "a single line"
+    ],
+    "correctAnswer": "a pair of perpendicular lines bisecting the angles between them",
+    "explanation": "The two angle bisectors of the pair of lines are perpendicular to each other.",
+    "id": "28991c53-0b1f-4106-a963-6b81bda0712e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A point moves so that it is at most 3 cm from a fixed point $O$. What is the area of the region it can occupy, in cm$^2$?",
+    "options": [
+      "$3\\pi$",
+      "$9\\pi$",
+      "$6\\pi$",
+      "$27\\pi$"
+    ],
+    "correctAnswer": "$9\\pi$",
+    "explanation": "The region is a disc of radius 3: $\\pi r^2=9\\pi$.",
+    "id": "a70770ea-19bd-42ff-b263-19bb5ac8e82b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A point moves on one side of a straight line $l$ so that it is always 3 cm from $l$. Its locus is",
+    "options": [
+      "a circle of radius 3 cm",
+      "a line parallel to $l$, 3 cm from it",
+      "a line perpendicular to $l$",
+      "a line through $l$ at $45^\\circ$"
+    ],
+    "correctAnswer": "a line parallel to $l$, 3 cm from it",
+    "explanation": "Points at constant distance from a line on one side lie on a parallel line.",
+    "id": "a03afb3f-7174-4e2d-b0d4-5e76569bf69a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The tip of the minute hand of a clock moves along",
+    "options": [
+      "a circle",
+      "a straight line",
+      "a parabola",
+      "an ellipse that is not a circle"
+    ],
+    "correctAnswer": "a circle",
+    "explanation": "The tip stays a fixed distance from the centre of the clock, so its locus is a circle.",
+    "id": "e7b5f4d0-5586-44d6-9730-2c67f6392387"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$A$ and $B$ are 8 cm apart. Two points are each 5 cm from both $A$ and $B$. What is the distance between these two points?",
+    "options": [
+      "$3$ cm",
+      "$5$ cm",
+      "$8$ cm",
+      "$6$ cm"
+    ],
+    "correctAnswer": "$6$ cm",
+    "explanation": "They lie on the perpendicular bisector of $AB$, each at $\\sqrt{25-16}=3$ cm from the midpoint on opposite sides: $3+3=6$ cm.",
+    "id": "62d115bf-5f52-458e-8dd4-d3f9791b8f8f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the equation of the locus of points equidistant from $A(-3,0)$ and $B(5,0)$.",
+    "options": [
+      "$x=4$",
+      "$x=2$",
+      "$x=1$",
+      "$x=-1$"
+    ],
+    "correctAnswer": "$x=1$",
+    "explanation": "It is the perpendicular bisector through the midpoint $(1,0)$ and vertical, so $x=1$.",
+    "id": "893daded-2b72-4502-96be-8047e108dded"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the locus of points equidistant from the lines $y=2$ and $y=8$.",
+    "options": [
+      "$y=6$",
+      "$y=3$",
+      "$y=5$",
+      "$y=4$"
+    ],
+    "correctAnswer": "$y=5$",
+    "explanation": "The mid-line is $y=\\frac{2+8}{2}=5$.",
+    "id": "b233111f-1e39-45c9-bb4f-4b88b60ca590"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The locus of points 4 units from the origin has equation",
+    "options": [
+      "$x^{2}+y^{2}=4$",
+      "$x^{2}+y^{2}=16$",
+      "$x+y=4$",
+      "$x^{2}+y^{2}=8$"
+    ],
+    "correctAnswer": "$x^{2}+y^{2}=16$",
+    "explanation": "Distance 4 from $(0,0)$ means $\\sqrt{x^2+y^2}=4$, so $x^2+y^2=16$.",
+    "id": "78625dca-96ce-430a-9bae-8405260bf72d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the locus of points equidistant from $P(0,2)$ and $Q(0,-2)$.",
+    "options": [
+      "The $x$-axis, $y=0$",
+      "The $y$-axis, $x=0$",
+      "The line $y=2$",
+      "The line $x=2$"
+    ],
+    "correctAnswer": "The $x$-axis, $y=0$",
+    "explanation": "The midpoint is $(0,0)$ and $PQ$ is vertical, so the bisector is horizontal: $y=0$.",
+    "id": "1c4e955d-381f-49b7-966f-c3069e028d42"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A right-angled triangle has sides 5 cm, 12 cm and 13 cm. The point equidistant from its three vertices is at what distance from each vertex?",
+    "options": [
+      "$6$ cm",
+      "$5$ cm",
+      "$13$ cm",
+      "$6.5$ cm"
+    ],
+    "correctAnswer": "$6.5$ cm",
+    "explanation": "The point is the midpoint of the hypotenuse, so the distance is $\\frac{13}{2}=6.5$ cm.",
+    "id": "8cd864d5-575e-41b2-9aba-f5f4343fc04d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A line is 4 cm from the centre of a circle of radius 5 cm. Find the length of the chord cut off by the circle.",
+    "options": [
+      "$3$ cm",
+      "$9$ cm",
+      "$8$ cm",
+      "$6$ cm"
+    ],
+    "correctAnswer": "$6$ cm",
+    "explanation": "Half-chord $=\\sqrt{25-16}=3$, so the chord is $6$ cm.",
+    "id": "d21da09f-a52d-4f1f-bb5c-953455a500d0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Points are 4 cm from a fixed point $O$ and also 2 cm from a fixed point $O'$, where $OO'=6$ cm. How many such points are there?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "The circles of radii 4 and 2 have centres 6 apart, and $4+2=6$, so they touch at exactly one point.",
+    "id": "dfef40d0-018b-4efe-af20-679a32767821"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two circles with radii 3 cm and 7 cm have centres 10 cm apart. How many points do they have in common?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "$3+7=10$, so the circles touch externally at one point.",
+    "id": "40e4223b-9b79-40ec-9ea1-d51973165624"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The locus of points equidistant from the $x$-axis and the $y$-axis is",
+    "options": [
+      "$y=x$ and $y=-x$",
+      "$y=x$ only",
+      "$y=0$",
+      "$xy=1$"
+    ],
+    "correctAnswer": "$y=x$ and $y=-x$",
+    "explanation": "Distance to the axes is $|y|$ and $|x|$. Setting $|y|=|x|$ gives $y=x$ or $y=-x$.",
+    "id": "16658ddf-fae1-40f8-8e95-47ea0afb215e"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the equation of the locus of points equidistant from $A(0,0)$ and $B(6,8)$.",
+    "options": [
+      "$3x+4y=25$",
+      "$3x+4y=50$",
+      "$4x+3y=25$",
+      "$3x+4y=10$"
+    ],
+    "correctAnswer": "$3x+4y=25$",
+    "explanation": "$x^2+y^2=(x-6)^2+(y-8)^2$ gives $12x+16y=100$, i.e. $3x+4y=25$.",
+    "id": "a134e548-7dd8-49f9-9785-aee18884e36e"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the equation of the locus of points equidistant from $A(1,1)$ and $B(5,3)$.",
+    "options": [
+      "$2x+y=4$",
+      "$x+2y=8$",
+      "$x+2y=4$",
+      "$2x+y=8$"
+    ],
+    "correctAnswer": "$2x+y=8$",
+    "explanation": "$(x-1)^2+(y-1)^2=(x-5)^2+(y-3)^2$ gives $-2x-2y+2=-10x-6y+34$, so $8x+4y=32$, i.e. $2x+y=8$.",
+    "id": "8cd92abd-b9cf-42a6-acd9-553213e9a4ae"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The locus $x^{2}+y^{2}=25$ meets the line $x=4$ at two points. How far apart are they?",
+    "options": [
+      "$3$ units",
+      "$8$ units",
+      "$6$ units",
+      "$10$ units"
+    ],
+    "correctAnswer": "$6$ units",
+    "explanation": "$16+y^2=25$ gives $y=\\pm3$, so the points are $(4,3)$ and $(4,-3)$, $6$ units apart.",
+    "id": "06f95661-f8a6-4e0e-9fe9-3f6fa17592c1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two straight lines meet at $80^\\circ$. A point moves so that it is equidistant from both lines within that $80^\\circ$ angle. What angle does its locus make with each line?",
+    "options": [
+      "$80^\\circ$",
+      "$40^\\circ$",
+      "$20^\\circ$",
+      "$160^\\circ$"
+    ],
+    "correctAnswer": "$40^\\circ$",
+    "explanation": "The locus is the angle bisector, which divides $80^\\circ$ into two equal angles of $40^\\circ$.",
+    "id": "b62aed9d-5ad3-454d-86c1-9d129e0873cf"
+  }
+]

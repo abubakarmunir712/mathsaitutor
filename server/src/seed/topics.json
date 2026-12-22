@@ -457,7 +457,9 @@
         "ratio-percentages"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 21
     },
     {
@@ -477,7 +479,9 @@
         "angles-polygons"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 22
     },
     {
@@ -497,7 +501,9 @@
         "ratio-percentages"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 23
     },
     {
@@ -538,7 +544,9 @@
         "ratio-percentages"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 25
     },
     {
@@ -672,7 +680,9 @@
         "angles-polygons"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 31
     },
     {
@@ -693,7 +703,9 @@
         "ratio-percentages"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 32
     },
     {
@@ -714,7 +726,9 @@
         "fractions"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 33
     },
     {
@@ -735,7 +749,9 @@
         "pythagoras-theorem"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 34
     },
     {
@@ -755,7 +771,9 @@
         "expansion-substitution"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 35
     },
     {
@@ -776,7 +794,9 @@
         "linear-equations"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 36
     },
     {
@@ -796,7 +816,9 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 37
     },
     {
@@ -817,7 +839,9 @@
         "expansion-substitution"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 38
     },
     {
@@ -1018,7 +1042,9 @@
         "whole-number-operations"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 47
     },
     {
@@ -1039,7 +1065,9 @@
         "indices"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 48
     },
     {
@@ -1059,7 +1087,9 @@
         "averages-data"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 49
     },
     {
@@ -1080,7 +1110,9 @@
         "angles-polygons"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 50
     },
     {
@@ -1100,7 +1132,9 @@
         "angles-polygons"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 51
     },
     {
@@ -1572,7 +1606,9 @@
         "directed-numbers"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 71
     },
     {
@@ -1593,7 +1629,9 @@
         "averages-data"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 72
     },
     {
@@ -1614,7 +1652,9 @@
         "ss2-quadratic-equations"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 73
     },
     {
@@ -1634,7 +1674,9 @@
         "ss2-coordinate-geometry"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 74
     },
     {
@@ -1655,7 +1697,9 @@
         "basic-trigonometry"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 75
     },
     {
@@ -1695,7 +1739,9 @@
         "differentiation"
       ],
       "diagnostic": false,
-      "exams": [],
+      "exams": [
+        "jamb"
+      ],
       "orderIndex": 77
     }
   ]

@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $\\cos 30^\\circ$?",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{2}}{2}$",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
+    "correctAnswer": "$\\frac{\\sqrt{3}}{2}$",
+    "explanation": "$\\cos 30^\\circ=\\frac{\\sqrt{3}}{2}$.",
+    "id": "e77eab0e-4b02-4f52-90cc-b7e0cc0c95ba"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $\\sqrt{2}\\sin 45^\\circ$.",
+    "options": [
+      "$\\sqrt{2}$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$1$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "$\\sin 45^\\circ=\\frac{1}{\\sqrt{2}}$, so $\\sqrt{2}\\times\\frac{1}{\\sqrt{2}}=1$.",
+    "id": "25abecd1-29f5-49ad-8e0c-abe823c3349d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the value of $\\sin^{2}25^\\circ+\\cos^{2}25^\\circ$?",
+    "options": [
+      "$0$",
+      "$25$",
+      "$1$",
+      "$2$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "By the identity $\\sin^2\\theta+\\cos^2\\theta=1$, the value is 1.",
+    "id": "ffef850d-db78-40b4-8455-c90c78a6a4d4"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In which quadrant are both $\\sin\\theta$ and $\\cos\\theta$ negative?",
+    "options": [
+      "First",
+      "Third",
+      "Second",
+      "Fourth"
+    ],
+    "correctAnswer": "Third",
+    "explanation": "In the third quadrant ($180^\\circ$ to $270^\\circ$) only tangent is positive; sine and cosine are both negative.",
+    "id": "2cdb240c-882a-4f7d-ae7f-2b13c20ea1b0"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The graph of $y=\\cos x$ repeats itself after every",
+    "options": [
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$180^\\circ$",
+      "$720^\\circ$"
+    ],
+    "correctAnswer": "$360^\\circ$",
+    "explanation": "The period of $\\cos x$ is $360^\\circ$.",
+    "id": "4aae8fa6-2ba2-4593-99d4-1243f46a9800"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the maximum value of $y=4\\sin x$?",
+    "options": [
+      "$4$",
+      "$1$",
+      "$2$",
+      "$8$"
+    ],
+    "correctAnswer": "$4$",
+    "explanation": "$\\sin x$ has maximum 1, so $4\\sin x$ has maximum $4$.",
+    "id": "18fe78f2-084a-4da7-8058-32c21745b6a3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\tan\\theta\\cos\\theta$.",
+    "options": [
+      "$-\\sin\\theta$",
+      "$2\\sin\\theta$",
+      "$1$",
+      "$\\sin\\theta$"
+    ],
+    "correctAnswer": "$\\sin\\theta$",
+    "explanation": "$\\tan\\theta\\cos\\theta=\\frac{\\sin\\theta}{\\cos\\theta}\\times\\cos\\theta=\\sin\\theta$.",
+    "id": "c1bd5f53-743b-4790-8c65-f83741c52ade"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $\\sin 150^\\circ$.",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{\\sqrt{3}}{2}$"
+    ],
+    "correctAnswer": "$\\frac{1}{2}$",
+    "explanation": "$\\sin 150^\\circ=\\sin(180^\\circ-150^\\circ)=\\sin 30^\\circ=\\frac{1}{2}$.",
+    "id": "d961cb0d-b639-470e-95d4-1a57cea80907"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $\\cos 300^\\circ$.",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{\\sqrt{3}}{2}$"
+    ],
+    "correctAnswer": "$\\frac{1}{2}$",
+    "explanation": "$300^\\circ$ is in the fourth quadrant where cosine is positive; $\\cos 300^\\circ=\\cos 60^\\circ=\\frac{1}{2}$.",
+    "id": "44f892ff-33db-491e-95d7-755007672193"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $\\sin x=\\frac{\\sqrt{3}}{2}$ for $0^\\circ\\le x\\le 180^\\circ$.",
+    "options": [
+      "$30^\\circ$ and $150^\\circ$",
+      "$60^\\circ$ and $120^\\circ$",
+      "$60^\\circ$ and $300^\\circ$",
+      "$120^\\circ$ and $240^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$ and $120^\\circ$",
+    "explanation": "$\\sin 60^\\circ=\\frac{\\sqrt{3}}{2}$. Sine is positive in quadrant 2 also: $180^\\circ-60^\\circ=120^\\circ$.",
+    "id": "89452df6-0494-438c-be0c-3a0b132d40f1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the value of $\\tan 120^\\circ$.",
+    "options": [
+      "$-\\sqrt{3}$",
+      "$\\sqrt{3}$",
+      "$-\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
+    "correctAnswer": "$-\\sqrt{3}$",
+    "explanation": "$120^\\circ$ is in quadrant 2 where tangent is negative; $\\tan 120^\\circ=-\\tan 60^\\circ=-\\sqrt{3}$.",
+    "id": "3a067999-dd76-4cfe-8b71-e05576cd040e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the period of $y=\\cos 3x$?",
+    "options": [
+      "$3^\\circ$",
+      "$360^\\circ$",
+      "$1080^\\circ$",
+      "$120^\\circ$"
+    ],
+    "correctAnswer": "$120^\\circ$",
+    "explanation": "Period $=\\frac{360^\\circ}{3}=120^\\circ$.",
+    "id": "2c20a7f0-3476-4287-993a-a66652883750"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the amplitude of $y=-5\\sin x$?",
+    "options": [
+      "$-5$",
+      "$1$",
+      "$0$",
+      "$5$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "Amplitude is the absolute value of the coefficient, $|-5|=5$.",
+    "id": "4ac074d3-4dc6-4eb4-9c46-487188be5c60"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $(\\sin\\theta+\\cos\\theta)^{2}-2\\sin\\theta\\cos\\theta$.",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$-1$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "Expanding gives $\\sin^2\\theta+2\\sin\\theta\\cos\\theta+\\cos^2\\theta-2\\sin\\theta\\cos\\theta=\\sin^2\\theta+\\cos^2\\theta=1$.",
+    "id": "16c008db-6217-4803-8293-b5552749286a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$\\theta$ is in the second quadrant and $\\cos\\theta=-\\frac{4}{5}$. Find $\\sin\\theta$.",
+    "options": [
+      "$-\\frac{3}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{9}{25}$"
+    ],
+    "correctAnswer": "$\\frac{3}{5}$",
+    "explanation": "$\\sin^2\\theta=1-\\frac{16}{25}=\\frac{9}{25}$, so $\\sin\\theta=\\pm\\frac{3}{5}$; sine is positive in quadrant 2, so $\\frac{3}{5}$.",
+    "id": "fb53f17b-480b-400c-929c-7f5d8cb0602d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $2\\cos x=-\\sqrt{3}$ for $0^\\circ\\le x\\le 360^\\circ$.",
+    "options": [
+      "$150^\\circ$ and $210^\\circ$",
+      "$30^\\circ$ and $330^\\circ$",
+      "$120^\\circ$ and $240^\\circ$",
+      "$150^\\circ$ and $330^\\circ$"
+    ],
+    "correctAnswer": "$150^\\circ$ and $210^\\circ$",
+    "explanation": "$\\cos x=-\\frac{\\sqrt{3}}{2}$; reference angle $30^\\circ$; cosine negative in quadrants 2 and 3: $180^\\circ-30^\\circ=150^\\circ$ and $180^\\circ+30^\\circ=210^\\circ$.",
+    "id": "5480e810-dea1-400e-acb8-7695c97502aa"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $2\\sin^{2}x=1$ for $0^\\circ<x<90^\\circ$.",
+    "options": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$45^\\circ$",
+    "explanation": "$\\sin^2x=\\frac{1}{2}$, so $\\sin x=\\frac{1}{\\sqrt{2}}$ (positive for acute $x$), giving $x=45^\\circ$.",
+    "id": "c57c73ad-5c37-443d-81e5-0fc2f66319b5"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "$\\theta$ is acute and $\\tan\\theta=\\frac{5}{12}$. Find $\\sin\\theta$.",
+    "options": [
+      "$\\frac{12}{13}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{7}{13}$",
+      "$\\frac{5}{13}$"
+    ],
+    "correctAnswer": "$\\frac{5}{13}$",
+    "explanation": "Opposite 5, adjacent 12, hypotenuse $\\sqrt{25+144}=13$. So $\\sin\\theta=\\frac{5}{13}$.",
+    "id": "971d00ce-b4cf-4332-a3a0-18d388f7b8d1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the minimum value of $y=5-2\\cos x$.",
+    "options": [
+      "$7$",
+      "$-3$",
+      "$3$",
+      "$-2$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "The minimum occurs when $\\cos x=1$: $y=5-2=3$.",
+    "id": "820a6829-472b-462e-9575-fbd7402ff73c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $\\sin x=\\cos x$ for $0^\\circ<x<360^\\circ$.",
+    "options": [
+      "$45^\\circ$ and $135^\\circ$",
+      "$45^\\circ$ and $225^\\circ$",
+      "$45^\\circ$ and $315^\\circ$",
+      "$135^\\circ$ and $315^\\circ$"
+    ],
+    "correctAnswer": "$45^\\circ$ and $225^\\circ$",
+    "explanation": "Dividing by $\\cos x$: $\\tan x=1$. Tangent is positive in quadrants 1 and 3: $x=45^\\circ$ and $180^\\circ+45^\\circ=225^\\circ$.",
+    "id": "5cef89ce-9e4d-46e8-a053-197afc059fa0"
+  }
+]

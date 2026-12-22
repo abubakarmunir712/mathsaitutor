@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A trader buys a lamp for ₦700 and sells it for ₦840. Find her profit.",
+    "options": [
+      "₦70",
+      "₦120",
+      "₦140",
+      "₦1,540"
+    ],
+    "correctAnswer": "₦140",
+    "explanation": "Profit = SP − CP = 840 − 700 = ₦140.",
+    "id": "1a8cfae0-b646-47c4-a803-493080a0ee9f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A man buys a radio for ₦950 and sells it for ₦800. Find his loss.",
+    "options": [
+      "₦150",
+      "₦100",
+      "₦1,750",
+      "₦850"
+    ],
+    "correctAnswer": "₦150",
+    "explanation": "Loss = CP − SP = 950 − 800 = ₦150.",
+    "id": "bc17c62b-1b53-4d24-abdf-8df37b83e3c4"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A seller buys a bag for ₦1,200 and makes a profit of ₦350. Find the selling price.",
+    "options": [
+      "₦850",
+      "₦1,350",
+      "₦1,450",
+      "₦1,550"
+    ],
+    "correctAnswer": "₦1,550",
+    "explanation": "SP = CP + profit = 1,200 + 350 = ₦1,550.",
+    "id": "e68cb445-bba0-4e0b-9dbe-e8a56b21b170"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the simple interest on ₦2,000 at 5% per annum for 3 years.",
+    "options": [
+      "₦100",
+      "₦300",
+      "₦200",
+      "₦3,000"
+    ],
+    "correctAnswer": "₦300",
+    "explanation": "$I=\\frac{PRT}{100}=\\frac{2000\\times5\\times3}{100}=300$, so ₦300.",
+    "id": "2272fed7-e53d-4831-b13b-324b14b60871"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A shirt is marked ₦6,000 and a discount of ₦450 is given. Find the selling price.",
+    "options": [
+      "₦6,450",
+      "₦5,450",
+      "₦5,550",
+      "₦5,000"
+    ],
+    "correctAnswer": "₦5,550",
+    "explanation": "Selling price = 6,000 − 450 = ₦5,550.",
+    "id": "ad2bd504-308d-4f94-b6d5-a9f817e3fdf7"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Which expression gives the percentage loss?",
+    "options": [
+      "$\\frac{\\text{loss}}{\\text{cost price}}\\times100\\%$",
+      "$\\frac{\\text{loss}}{\\text{selling price}}\\times100\\%$",
+      "$\\frac{\\text{cost price}}{\\text{loss}}\\times100\\%$",
+      "$\\frac{\\text{selling price}}{\\text{cost price}}\\times100\\%$"
+    ],
+    "correctAnswer": "$\\frac{\\text{loss}}{\\text{cost price}}\\times100\\%$",
+    "explanation": "Percentage loss is always calculated on the cost price: loss divided by cost price, times 100.",
+    "id": "f5f3b504-c646-450f-99c7-9cc5f71b97ef"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader buys an item for ₦800 and sells it for ₦1,000. Find the percentage profit.",
+    "options": [
+      "20%",
+      "200%",
+      "80%",
+      "25%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "Profit = 1,000 − 800 = 200. $\\frac{200}{800}\\times100=25\\%$.",
+    "id": "2186dcf3-0089-4f2a-a440-c726c4d24239"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A seller buys goods for ₦2,400 and sells them at a loss of 15%. Find the selling price.",
+    "options": [
+      "₦360",
+      "₦2,040",
+      "₦2,760",
+      "₦2,250"
+    ],
+    "correctAnswer": "₦2,040",
+    "explanation": "SP = 85% of 2,400 = $0.85\\times2400$ = ₦2,040.",
+    "id": "77e07512-0cf2-49b5-96b0-f9c9ca94054e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A television marked ₦15,000 is sold at a discount of 12%. Find the selling price.",
+    "options": [
+      "₦1,800",
+      "₦14,880",
+      "₦13,200",
+      "₦12,000"
+    ],
+    "correctAnswer": "₦13,200",
+    "explanation": "Discount = 12% of 15,000 = 1,800. SP = 15,000 − 1,800 = ₦13,200.",
+    "id": "232e6783-5164-49ea-8afd-0e03eb43cd2e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the simple interest on ₦30,000 at 4% per annum for $2\\frac{1}{2}$ years.",
+    "options": [
+      "₦3,000",
+      "₦2,400",
+      "₦3,600",
+      "₦2,500"
+    ],
+    "correctAnswer": "₦3,000",
+    "explanation": "$I=\\frac{30000\\times4\\times2.5}{100}=3000$, so ₦3,000.",
+    "id": "b326f98b-0c26-4cbd-9865-121059fbf64c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The simple interest on a sum for 3 years at 6% per annum is ₦1,350. Find the sum.",
+    "options": [
+      "₦243",
+      "₦4,050",
+      "₦8,100",
+      "₦7,500"
+    ],
+    "correctAnswer": "₦7,500",
+    "explanation": "$P=\\frac{100I}{RT}=\\frac{100\\times1350}{6\\times3}=7500$, so ₦7,500.",
+    "id": "83fd47fa-ca33-4ac2-aff2-bf7fb02d9772"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "At what rate per annum will ₦12,000 earn ₦2,400 simple interest in 4 years?",
+    "options": [
+      "4%",
+      "5%",
+      "20%",
+      "6%"
+    ],
+    "correctAnswer": "5%",
+    "explanation": "$R=\\frac{100I}{PT}=\\frac{100\\times2400}{12000\\times4}=5$, so 5%.",
+    "id": "cbba84fe-712a-49be-8d28-5cd3ee0fb6c8"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For how many years must ₦15,000 be invested at 8% simple interest per annum to earn ₦3,600?",
+    "options": [
+      "2 years",
+      "4 years",
+      "3 years",
+      "30 years"
+    ],
+    "correctAnswer": "3 years",
+    "explanation": "$T=\\frac{100I}{PR}=\\frac{100\\times3600}{15000\\times8}=3$ years.",
+    "id": "24a52fb8-ca97-477f-b362-c26c91bc7be1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the amount when ₦16,000 is invested for 3 years at 5% simple interest per annum.",
+    "options": [
+      "₦18,400",
+      "₦2,400",
+      "₦18,000",
+      "₦16,800"
+    ],
+    "correctAnswer": "₦18,400",
+    "explanation": "$I=\\frac{16000\\times5\\times3}{100}=2400$. Amount = 16,000 + 2,400 = ₦18,400.",
+    "id": "f6927033-4b60-4144-ad19-423fed3cc965"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader sells a bag at ₦4,200 and makes a profit of 40%. Find the cost price.",
+    "options": [
+      "₦2,520",
+      "₦1,680",
+      "₦5,880",
+      "₦3,000"
+    ],
+    "correctAnswer": "₦3,000",
+    "explanation": "SP = 140% of CP, so CP = $\\frac{4200}{1.4}$ = ₦3,000.",
+    "id": "cd0af2c6-d489-48e9-912e-2bfbd83fa8c1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A man sells a bicycle for ₦7,650 at a loss of 15%. Find the cost price.",
+    "options": [
+      "₦8,797",
+      "₦9,000",
+      "₦8,800",
+      "₦7,000"
+    ],
+    "correctAnswer": "₦9,000",
+    "explanation": "SP = 85% of CP, so CP = $\\frac{7650}{0.85}$ = ₦9,000.",
+    "id": "0b418fee-0cdd-4d88-8557-df79ac74e3c6"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A shop marks a coat at ₦20,000 and gives a 10% discount. The shop still makes a profit of 20%. Find the cost price.",
+    "options": [
+      "₦16,000",
+      "₦18,000",
+      "₦15,000",
+      "₦16,667"
+    ],
+    "correctAnswer": "₦15,000",
+    "explanation": "SP = 90% of 20,000 = 18,000. SP = 120% of CP, so CP = 18,000 ÷ 1.2 = ₦15,000.",
+    "id": "df98a8c8-a748-4b65-9f3f-553b2a287354"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A sum of money doubles itself in 8 years at simple interest. Find the rate per annum.",
+    "options": [
+      "12.5%",
+      "8%",
+      "10%",
+      "12%"
+    ],
+    "correctAnswer": "12.5%",
+    "explanation": "Interest = principal, so $P=\\frac{P\\times R\\times8}{100}$, giving $R=\\frac{100}{8}=12.5\\%$.",
+    "id": "f1b63bdd-02b9-4c56-81e8-e6fca6b5d65f"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A woman invests ₦10,000 at 6% and ₦20,000 at 4%, both simple interest per annum. Find the total interest after 2 years.",
+    "options": [
+      "₦1,400",
+      "₦2,000",
+      "₦1,700",
+      "₦2,800"
+    ],
+    "correctAnswer": "₦2,800",
+    "explanation": "First: $\\frac{10000\\times6\\times2}{100}=1200$. Second: $\\frac{20000\\times4\\times2}{100}=1600$. Total = ₦2,800.",
+    "id": "e82ae468-ea5f-45e4-83e6-2a302fe3454d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A trader sells two articles at ₦1,200 each. On one he makes 20% profit and on the other 20% loss. What is his overall result?",
+    "options": [
+      "A profit of ₦100",
+      "A loss of ₦100",
+      "No profit and no loss",
+      "A loss of ₦200"
+    ],
+    "correctAnswer": "A loss of ₦100",
+    "explanation": "First CP = 1,200 ÷ 1.2 = 1,000. Second CP = 1,200 ÷ 0.8 = 1,500. Total CP = 2,500, total SP = 2,400. Loss = ₦100.",
+    "id": "0fc851ef-5e81-4280-be71-e6b2150047cc"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Differentiate $y=x^{3}-6x$ with respect to $x$.",
+    "options": [
+      "$3x^{2}-6$",
+      "$x^{2}-6$",
+      "$3x^{2}-6x$",
+      "$3x^{2}$"
+    ],
+    "correctAnswer": "$3x^{2}-6$",
+    "explanation": "Differentiate term by term: $3x^2-6$.",
+    "id": "ef705555-d9ad-4e56-b27d-8039f8abd5dc"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the value of $x$ at the stationary point of $y=x^{2}+6x$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$-6$",
+      "$-3$"
+    ],
+    "correctAnswer": "$-3$",
+    "explanation": "$\\frac{dy}{dx}=2x+6=0$, so $x=-3$.",
+    "id": "0a16ead8-d28c-4653-ac1b-17b907911285"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the minimum value of $y=x^{2}-2x+5$.",
+    "options": [
+      "$5$",
+      "$1$",
+      "$4$",
+      "$-4$"
+    ],
+    "correctAnswer": "$4$",
+    "explanation": "$\\frac{dy}{dx}=2x-2=0$ gives $x=1$; $y=1-2+5=4$.",
+    "id": "024f673a-86af-42ed-bb40-6c9f7ac8fed0"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find $\\frac{d^{2}y}{dx^{2}}$ for $y=x^{3}-3x^{2}$.",
+    "options": [
+      "$3x^{2}-6x$",
+      "$6x-6$",
+      "$6x$",
+      "$6$"
+    ],
+    "correctAnswer": "$6x-6$",
+    "explanation": "$\\frac{dy}{dx}=3x^2-6x$, so $\\frac{d^2y}{dx^2}=6x-6$.",
+    "id": "3e633237-24b1-4e4e-aa01-19be4d234b57"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the rate of change of $y=x^{2}+5x$ with respect to $x$ when $x=1$.",
+    "options": [
+      "$6$",
+      "$7$",
+      "$5$",
+      "$2$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$\\frac{dy}{dx}=2x+5=7$ at $x=1$.",
+    "id": "debd3448-ffda-4df8-9f2d-2c28de8c969f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "At a stationary point, $\\frac{d^{2}y}{dx^{2}}<0$. What kind of point is it?",
+    "options": [
+      "A maximum point",
+      "A minimum point",
+      "A point of inflexion that is a minimum",
+      "A point where the curve is straight"
+    ],
+    "correctAnswer": "A maximum point",
+    "explanation": "A negative second derivative means the curve is concave down, so it is a maximum.",
+    "id": "35087a84-7037-4036-92b8-6f483e015fec"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the values of $x$ at the stationary points of $y=x^{3}-27x$.",
+    "options": [
+      "$x=3$ only",
+      "$x=9$ and $x=-9$",
+      "$x=0$ and $x=3$",
+      "$x=3$ and $x=-3$"
+    ],
+    "correctAnswer": "$x=3$ and $x=-3$",
+    "explanation": "$3x^2-27=0$ gives $x^2=9$, so $x=\\pm3$.",
+    "id": "0fe30e3e-d468-4193-9fa1-645288820434"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the maximum value of $y=6x-x^{2}$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$18$"
+    ],
+    "correctAnswer": "$9$",
+    "explanation": "$6-2x=0$ gives $x=3$; $y=18-9=9$. $y''=-2<0$ so it is a maximum.",
+    "id": "cc4e54df-e64a-413e-8c62-610f68d1d46e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the maximum value of $y=12x-2x^{2}$.",
+    "options": [
+      "$36$",
+      "$6$",
+      "$18$",
+      "$12$"
+    ],
+    "correctAnswer": "$18$",
+    "explanation": "$12-4x=0$ gives $x=3$; $y=36-18=18$.",
+    "id": "d51466e6-5244-4305-9e5d-eb4aeaff18f8"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "For $y=x^{3}-3x^{2}-9x$, what is the nature of the stationary point at $x=-1$?",
+    "options": [
+      "Minimum",
+      "Maximum",
+      "Point of inflexion",
+      "Not a stationary point"
+    ],
+    "correctAnswer": "Maximum",
+    "explanation": "$y'=3x^2-6x-9=3+6-9=0$ at $x=-1$. $y''=6x-6=-12<0$, so it is a maximum.",
+    "id": "e903fc43-6e78-4ee8-9404-283a8b344991"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two positive numbers have product 36. What is the least possible value of their sum?",
+    "options": [
+      "$12$",
+      "$13$",
+      "$18$",
+      "$37$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "Sum $S=x+\\frac{36}{x}$; $S'=1-\\frac{36}{x^2}=0$ gives $x=6$. The numbers are 6 and 6, so $S=12$.",
+    "id": "54c6106d-b10a-489d-95ef-133bd6df0b69"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The volume of water in a tank is $V=2t^{2}+3t$ litres after $t$ minutes. Find the rate of change of $V$ when $t=5$.",
+    "options": [
+      "$13$ litres per minute",
+      "$53$ litres per minute",
+      "$10$ litres per minute",
+      "$23$ litres per minute"
+    ],
+    "correctAnswer": "$23$ litres per minute",
+    "explanation": "$\\frac{dV}{dt}=4t+3=23$ at $t=5$.",
+    "id": "c9ccd5a8-96d5-41cd-bd7d-1ae9e2c69f97"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A particle moves so that $s=5t^{2}-2t$ metres after $t$ seconds. Find its velocity when $t=3$.",
+    "options": [
+      "$45$ m/s",
+      "$13$ m/s",
+      "$30$ m/s",
+      "$28$ m/s"
+    ],
+    "correctAnswer": "$28$ m/s",
+    "explanation": "$v=\\frac{ds}{dt}=10t-2=28$ at $t=3$.",
+    "id": "f4832cae-4ee6-4ee7-9333-e436706f6003"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A rectangular plot has perimeter 60 m. What is its greatest possible area?",
+    "options": [
+      "$200$ m$^2$",
+      "$900$ m$^2$",
+      "$225$ m$^2$",
+      "$450$ m$^2$"
+    ],
+    "correctAnswer": "$225$ m$^2$",
+    "explanation": "Sides $x$ and $30-x$: $A=30x-x^2$; $A'=30-2x=0$ gives $x=15$; $A=225$.",
+    "id": "a29453c7-9219-4e2f-a018-42fa82d1f1e9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A trader's profit is $P=100x-5x^{2}$ (in naira) for $x$ items. Find the maximum profit.",
+    "options": [
+      "₦$1000$",
+      "₦$500$",
+      "₦$100$",
+      "₦$250$"
+    ],
+    "correctAnswer": "₦$500$",
+    "explanation": "$P'=100-10x=0$ gives $x=10$; $P=1000-500=500$.",
+    "id": "68538153-ad05-4eee-b751-e9e81f4386d2"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two numbers differ by 6. Find the least possible value of their product.",
+    "options": [
+      "$-9$",
+      "$0$",
+      "$-6$",
+      "$9$"
+    ],
+    "correctAnswer": "$-9$",
+    "explanation": "Numbers $x$ and $x+6$: $P=x^2+6x$; $P'=2x+6=0$ gives $x=-3$; $P=9-18=-9$.",
+    "id": "004941c5-3248-4771-830e-9f135d3adfec"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the local maximum value of $y=2x^{3}-9x^{2}+12x$.",
+    "options": [
+      "$5$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "$y'=6x^2-18x+12=6(x-1)(x-2)=0$. $y''=12x-18$ is negative at $x=1$, so a maximum there: $y=2-9+12=5$.",
+    "id": "6d5a2060-5708-462e-9582-20a93ff1b91c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A rectangle has area $64\\text{ m}^{2}$. What is the least possible perimeter?",
+    "options": [
+      "$16$ m",
+      "$40$ m",
+      "$64$ m",
+      "$32$ m"
+    ],
+    "correctAnswer": "$32$ m",
+    "explanation": "Sides $x$ and $\\frac{64}{x}$: $P=2x+\\frac{128}{x}$; $P'=2-\\frac{128}{x^2}=0$ gives $x=8$; $P=16+16=32$.",
+    "id": "013d4793-3976-42b6-b4fc-c84128b734db"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "An open box is made from a square sheet of side 12 cm by cutting a square of side $x$ cm from each corner and folding up. Find the greatest volume.",
+    "options": [
+      "$144$ cm$^3$",
+      "$108$ cm$^3$",
+      "$128$ cm$^3$",
+      "$64$ cm$^3$"
+    ],
+    "correctAnswer": "$128$ cm$^3$",
+    "explanation": "$V=x(12-2x)^2$; $V'=(12-2x)(12-6x)=0$ gives $x=2$ (as $x=6$ gives $V=0$). $V=2\\times8^2=128$.",
+    "id": "faf62dd8-9c57-454f-a11c-ba7987d59ea5"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The radius of a circle increases at $0.2$ cm/s. Find the rate at which its area is increasing when $r=5$ cm.",
+    "options": [
+      "$\\pi$ cm$^2$/s",
+      "$2\\pi$ cm$^2$/s",
+      "$10\\pi$ cm$^2$/s",
+      "$0.2\\pi$ cm$^2$/s"
+    ],
+    "correctAnswer": "$2\\pi$ cm$^2$/s",
+    "explanation": "$\\frac{dA}{dt}=\\frac{dA}{dr}\\times\\frac{dr}{dt}=2\\pi r\\times0.2=2\\pi(5)(0.2)=2\\pi$.",
+    "id": "c3cffad2-2910-463e-8436-43b0bdb0d342"
+  }
+]

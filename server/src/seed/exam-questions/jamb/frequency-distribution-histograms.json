@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the mode of 4, 5, 5, 6, 5, 7, 4.",
+    "options": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "$7$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "The score 5 occurs three times, more than any other, so the mode is 5.",
+    "id": "246c1126-227a-490d-a809-55f0637bee2b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "In the data 2, 3, 3, 4, 3, 3, 5, how many times does the score 3 occur?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$2$",
+      "$4$"
+    ],
+    "correctAnswer": "$4$",
+    "explanation": "Counting gives four 3's, so the frequency of 3 is 4.",
+    "id": "d8992d9e-8dee-44ea-95bd-188de50fbe9e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the median of 2, 4, 7, 9, 10, 12, 15.",
+    "options": [
+      "$7$",
+      "$10$",
+      "$9$",
+      "$8.4$"
+    ],
+    "correctAnswer": "$9$",
+    "explanation": "There are 7 values in order. The middle (4th) value is 9.",
+    "id": "8bb4be34-d7fd-449e-a1d6-2732451d4570"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the upper class boundary of the class interval 40 - 49?",
+    "options": [
+      "$49$",
+      "$49.5$",
+      "$50$",
+      "$40.5$"
+    ],
+    "correctAnswer": "$49.5$",
+    "explanation": "Boundaries lie halfway between classes, so the class 40 - 49 has boundaries 39.5 and 49.5.",
+    "id": "cdaeb704-27e1-43da-9a44-c6b0b627c140"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the mean of 3, 5, 7, 9, 11.",
+    "options": [
+      "$9$",
+      "$7$",
+      "$5$",
+      "$35$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "Sum $=35$, number of values $=5$, mean $=35\\div5=7$.",
+    "id": "63ba708d-969c-469a-b493-4b22190accb7"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The frequencies of five classes are 6, 9, 12, 8 and 5. What is the total frequency?",
+    "options": [
+      "$40$",
+      "$39$",
+      "$12$",
+      "$45$"
+    ],
+    "correctAnswer": "$40$",
+    "explanation": "$6+9+12+8+5=40$.",
+    "id": "c41dd020-d819-4a96-b86a-a1a84c5a9375"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Scores 2, 3, 4, 5 have frequencies 3, 4, 2, 1 respectively. Find the mean.",
+    "options": [
+      "$3.5$",
+      "$3.0$",
+      "$2.9$",
+      "$3.1$"
+    ],
+    "correctAnswer": "$3.1$",
+    "explanation": "$\\sum fx=6+12+8+5=31$ and $\\sum f=10$. Mean $=31\\div10=3.1$.",
+    "id": "cb83730c-9021-433f-b2cd-b968e16133c3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Scores 1, 2, 3, 4, 5 have frequencies 2, 5, 6, 4, 3 respectively. Find the median.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$3$",
+      "$3.5$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Total $=20$. The 10th and 11th values are needed. Cumulative frequencies: 2, 7, 13, ... so both lie in the score 3. Median $=3$.",
+    "id": "c24549f9-3cd7-41a9-a614-e89fdd6d7228"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the class mark (midpoint) of the class interval 15 - 24.",
+    "options": [
+      "$20$",
+      "$19$",
+      "$19.5$",
+      "$9.5$"
+    ],
+    "correctAnswer": "$19.5$",
+    "explanation": "Midpoint $=\\frac{15+24}{2}=19.5$.",
+    "id": "fb09a070-027a-4761-a940-1e102f22d9b9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The frequencies of the first four classes are 4, 7, 9 and 5. What is the cumulative frequency at the end of the third class?",
+    "options": [
+      "$9$",
+      "$20$",
+      "$16$",
+      "$25$"
+    ],
+    "correctAnswer": "$20$",
+    "explanation": "$4+7+9=20$.",
+    "id": "08155767-1642-4bf3-af67-73fefa526e75"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The classes 0 - 4, 5 - 9 and 10 - 14 have frequencies 3, 4 and 3. Using class marks 2, 7 and 12, estimate the mean.",
+    "options": [
+      "$7$",
+      "$6.5$",
+      "$7.5$",
+      "$21$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$\\sum fx=3(2)+4(7)+3(12)=70$, $\\sum f=10$. Mean $=7$.",
+    "id": "50bdbc29-8d6a-43d4-8448-d18602fed4fb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The classes 1 - 10, 11 - 20, 21 - 30 and 31 - 40 have frequencies 5, 9, 12 and 4. How many students scored 21 or more?",
+    "options": [
+      "$12$",
+      "$14$",
+      "$17$",
+      "$16$"
+    ],
+    "correctAnswer": "$16$",
+    "explanation": "Classes 21 - 30 and 31 - 40: $12+4=16$.",
+    "id": "10d7c757-3562-44a2-bc0f-28cf5532f761"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The mean of 5 numbers is 12. When one number is removed, the mean of the remaining four is 10. What number was removed?",
+    "options": [
+      "$22$",
+      "$10$",
+      "$2$",
+      "$20$"
+    ],
+    "correctAnswer": "$20$",
+    "explanation": "Original sum $=60$. Remaining sum $=40$. Removed number $=60-40=20$.",
+    "id": "e1716473-cd17-48e9-83c8-0506cc378d92"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The classes 1 - 10, 11 - 20 and 21 - 30 have frequencies 6, 14 and 11. Which is the modal class?",
+    "options": [
+      "$1 - 10$",
+      "$21 - 30$",
+      "$11 - 20$",
+      "$10 - 20$"
+    ],
+    "correctAnswer": "$11 - 20$",
+    "explanation": "The highest frequency, 14, belongs to the class 11 - 20.",
+    "id": "7b2a6cbc-71e0-4523-88ba-5883e476fc76"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the lower class boundary of the class interval 25 - 34?",
+    "options": [
+      "$25$",
+      "$24.5$",
+      "$24$",
+      "$25.5$"
+    ],
+    "correctAnswer": "$24.5$",
+    "explanation": "The boundary is halfway between 24 and 25, which is 24.5.",
+    "id": "2dbc69d6-43c1-43a2-a2d9-39e8ffc1ce95"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Scores 3, 4, 5, 6 have frequencies 2, $x$, 5 and 3 respectively and the mean is 4.5. Find $x$.",
+    "options": [
+      "$8$",
+      "$6$",
+      "$5$",
+      "$10$"
+    ],
+    "correctAnswer": "$8$",
+    "explanation": "$\\sum fx=6+4x+25+18=49+4x$ and $\\sum f=10+x$. So $49+4x=4.5(10+x)=45+4.5x$, giving $0.5x=4$ and $x=8$.",
+    "id": "9ced7812-3a63-4ee2-aa6e-ebf8dcd8d68a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a histogram with unequal class widths, the class 10 - 30 has frequency 50. What is the height (frequency density) of its bar?",
+    "options": [
+      "$2.5$",
+      "$5$",
+      "$50$",
+      "$25$"
+    ],
+    "correctAnswer": "$2.5$",
+    "explanation": "Frequency density $=\\frac{\\text{frequency}}{\\text{class width}}=\\frac{50}{20}=2.5$.",
+    "id": "55e0222c-35c5-409c-9477-1d80bc6c7388"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The classes 0 - 9, 10 - 19, 20 - 29 and 30 - 39 have frequencies 6, 14, 20 and 10. Estimate the median using $L+\\frac{\\frac{N}{2}-F}{f}\\times c$ with class boundaries.",
+    "options": [
+      "$24.5$",
+      "$25$",
+      "$19.5$",
+      "$22$"
+    ],
+    "correctAnswer": "$22$",
+    "explanation": "$N=50$, so $\\frac{N}{2}=25$. Median class is 20 - 29 with $L=19.5$, $F=20$, $f=20$, $c=10$. Median $=19.5+\\frac{5}{20}\\times10=22$.",
+    "id": "de981a59-af17-4e16-a4cd-71787353cef9"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The mean of 10 numbers is 15 and the mean of 5 other numbers is 18. Find the mean of all 15 numbers.",
+    "options": [
+      "$16.5$",
+      "$17$",
+      "$16$",
+      "$15.5$"
+    ],
+    "correctAnswer": "$16$",
+    "explanation": "Total $=10(15)+5(18)=150+90=240$. Mean $=240\\div15=16$.",
+    "id": "b176e4e2-02fa-460d-866b-c8326ca0fb8d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a histogram the bar for the class 30 - 50 has frequency density 2.4. What is the frequency of that class?",
+    "options": [
+      "$12$",
+      "$48$",
+      "$24$",
+      "$72$"
+    ],
+    "correctAnswer": "$48$",
+    "explanation": "Frequency $=$ density $\\times$ width $=2.4\\times20=48$.",
+    "id": "31dd7cca-c7d5-45ae-8255-17733d6759b6"
+  }
+]

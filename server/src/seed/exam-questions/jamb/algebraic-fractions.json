@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{4a}{8}$.",
+    "options": [
+      "$\\frac{a}{2}$",
+      "$\\frac{a}{4}$",
+      "$\\frac{1}{2a}$",
+      "$2a$"
+    ],
+    "correctAnswer": "$\\frac{a}{2}$",
+    "explanation": "Divide top and bottom by 4: $\\frac{a}{2}$.",
+    "id": "0e9e8b61-7d03-4c24-a4b4-c062b8d1811b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{12m}{4m}$.",
+    "options": [
+      "$3m$",
+      "$3$",
+      "$8$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "$12 \\div 4 = 3$ and $m$ cancels, leaving $3$.",
+    "id": "2fabbc06-4772-4e09-9535-49c0b83e7945"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x}{3} \\times \\frac{6}{5}$.",
+    "options": [
+      "$\\frac{x}{5}$",
+      "$\\frac{6x}{8}$",
+      "$\\frac{2x}{5}$",
+      "$\\frac{5x}{18}$"
+    ],
+    "correctAnswer": "$\\frac{2x}{5}$",
+    "explanation": "$\\frac{6x}{15} = \\frac{2x}{5}$.",
+    "id": "ba90e73d-56b9-4123-8646-6d0362ef55a2"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Solve $\\frac{x}{6} = 2$.",
+    "options": [
+      "$3$",
+      "$8$",
+      "$4$",
+      "$12$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "Multiply both sides by 6: $x = 12$.",
+    "id": "85448165-74c6-4b62-b392-7f350e6eff91"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{ab}{b}$.",
+    "options": [
+      "$a$",
+      "$b$",
+      "$ab$",
+      "$1$"
+    ],
+    "correctAnswer": "$a$",
+    "explanation": "Cancel $b$: result is $a$.",
+    "id": "7c9af23d-31b2-4ccc-8310-9e0d0933bfd6"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{5x}{6} - \\frac{x}{6}$.",
+    "options": [
+      "$\\frac{x}{3}$",
+      "$\\frac{2x}{3}$",
+      "$\\frac{x}{6}$",
+      "$4x$"
+    ],
+    "correctAnswer": "$\\frac{2x}{3}$",
+    "explanation": "$\\frac{4x}{6} = \\frac{2x}{3}$.",
+    "id": "d6f69c74-08a0-41f8-b776-0bada627d022"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x + 2}{4} + \\frac{x - 2}{4}$.",
+    "options": [
+      "$\\frac{x}{4}$",
+      "$x$",
+      "$\\frac{x}{2}$",
+      "$\\frac{x + 4}{4}$"
+    ],
+    "correctAnswer": "$\\frac{x}{2}$",
+    "explanation": "$\\frac{2x}{4} = \\frac{x}{2}$.",
+    "id": "82b485ff-0e07-4df8-b716-d74055d6b532"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x^{2} + 5x + 6}{x + 2}$.",
+    "options": [
+      "$x + 6$",
+      "$x + 2$",
+      "$5x + 3$",
+      "$x + 3$"
+    ],
+    "correctAnswer": "$x + 3$",
+    "explanation": "Factorise: $(x + 2)(x + 3)$. Cancel $(x + 2)$ to get $x + 3$.",
+    "id": "13032311-f60f-446c-85c4-b99983b2398a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{3}{x} \\times \\frac{x^{2}}{6}$.",
+    "options": [
+      "$\\frac{x}{2}$",
+      "$\\frac{1}{2x}$",
+      "$2x$",
+      "$\\frac{x^{3}}{2}$"
+    ],
+    "correctAnswer": "$\\frac{x}{2}$",
+    "explanation": "$\\frac{3x^{2}}{6x} = \\frac{x}{2}$.",
+    "id": "e5a6667e-9e03-48c0-895f-2cde085c8c10"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{2a}{3} \\div \\frac{a}{6}$.",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$4$",
+      "$4a$",
+      "$\\frac{a^{2}}{9}$"
+    ],
+    "correctAnswer": "$4$",
+    "explanation": "$\\frac{2a}{3} \\times \\frac{6}{a} = \\frac{12a}{3a} = 4$.",
+    "id": "7ded7d60-f421-488e-a269-758a3bdb5df6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $\\frac{x - 1}{3} = 4$.",
+    "options": [
+      "$11$",
+      "$5$",
+      "$13$",
+      "$15$"
+    ],
+    "correctAnswer": "$13$",
+    "explanation": "$x - 1 = 12$, so $x = 13$.",
+    "id": "e624467f-9374-4d93-ad47-0d619a39a6b4"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express $\\frac{1}{x} + \\frac{1}{y}$ as a single fraction.",
+    "options": [
+      "$\\frac{2}{x + y}$",
+      "$\\frac{1}{xy}$",
+      "$\\frac{1}{x + y}$",
+      "$\\frac{x + y}{xy}$"
+    ],
+    "correctAnswer": "$\\frac{x + y}{xy}$",
+    "explanation": "Common denominator $xy$: $\\frac{y + x}{xy}$.",
+    "id": "54d909ab-69c7-401a-9b71-37ee86d2ae20"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $\\frac{3}{x} = \\frac{1}{4}$.",
+    "options": [
+      "$12$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{3}$",
+      "$7$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "Cross-multiply: $x = 3 \\times 4 = 12$.",
+    "id": "337025fe-cb7a-4455-84b3-6afd1c168391"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Express $\\frac{x}{2} - \\frac{x - 3}{4}$ as a single fraction.",
+    "options": [
+      "$\\frac{x - 3}{4}$",
+      "$\\frac{x + 3}{4}$",
+      "$\\frac{x - 3}{2}$",
+      "$\\frac{3x - 3}{4}$"
+    ],
+    "correctAnswer": "$\\frac{x + 3}{4}$",
+    "explanation": "$\\frac{2x - (x - 3)}{4} = \\frac{2x - x + 3}{4} = \\frac{x + 3}{4}$.",
+    "id": "4b9c0dfd-dc21-46f4-ad72-62b364dd56ad"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $\\frac{2}{x} + \\frac{1}{x} = \\frac{1}{2}$.",
+    "options": [
+      "$3$",
+      "$\\frac{3}{2}$",
+      "$6$",
+      "$5$"
+    ],
+    "correctAnswer": "$6$",
+    "explanation": "$\\frac{3}{x} = \\frac{1}{2}$, so $x = 6$.",
+    "id": "c5a45a57-18cb-463c-a908-d72e6addb42b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $\\frac{x + 2}{x - 1} = 3$.",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$5$",
+      "$-\\frac{5}{2}$",
+      "$\\frac{5}{2}$"
+    ],
+    "correctAnswer": "$\\frac{5}{2}$",
+    "explanation": "$x + 2 = 3x - 3$, so $5 = 2x$ and $x = \\frac{5}{2}$.",
+    "id": "3686b9f9-c272-4ae6-bc05-bc10a6684945"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Express $\\frac{2}{x - 1} - \\frac{1}{x + 1}$ as a single fraction.",
+    "options": [
+      "$\\frac{x + 3}{x^{2} - 1}$",
+      "$\\frac{x + 1}{x^{2} - 1}$",
+      "$\\frac{1}{x - 2}$",
+      "$\\frac{x + 3}{2x}$"
+    ],
+    "correctAnswer": "$\\frac{x + 3}{x^{2} - 1}$",
+    "explanation": "$\\frac{2(x + 1) - (x - 1)}{(x - 1)(x + 1)} = \\frac{x + 3}{x^{2} - 1}$.",
+    "id": "74a5ce49-9b2d-4696-906e-dcf7d29c3c7c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x^{2} - x - 6}{x^{2} - 9}$.",
+    "options": [
+      "$\\frac{x - 2}{x + 3}$",
+      "$\\frac{x + 2}{x + 3}$",
+      "$\\frac{x + 2}{x - 3}$",
+      "$\\frac{x - 6}{9}$"
+    ],
+    "correctAnswer": "$\\frac{x + 2}{x + 3}$",
+    "explanation": "$\\frac{(x - 3)(x + 2)}{(x - 3)(x + 3)} = \\frac{x + 2}{x + 3}$.",
+    "id": "bfaa7b06-1df0-4bc8-9656-5c33c46efe5d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the positive value of $x$ for which $\\frac{1}{x} + \\frac{1}{x + 1} = \\frac{5}{6}$.",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$6$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "Test $x = 2$: $\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$. (Algebraically $5x^{2} - 7x - 6 = 0$, giving $x = 2$.)",
+    "id": "06e67011-7fc0-49b4-b36a-0804af16bdf0"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Simplify $\\frac{x^{2} - y^{2}}{x + y} \\div \\frac{x - y}{3}$.",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$x - y$",
+      "$3(x + y)$",
+      "$3$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "$\\frac{(x - y)(x + y)}{x + y} = x - y$. Then $(x - y) \\times \\frac{3}{x - y} = 3$.",
+    "id": "ebee29ef-7ab6-4dec-b325-3a692e631cc3"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Angles on a straight line are $128^\\circ$ and $x$. Find $x$.",
+    "options": [
+      "$52^\\circ$",
+      "$62^\\circ$",
+      "$232^\\circ$",
+      "$128^\\circ$"
+    ],
+    "correctAnswer": "$52^\\circ$",
+    "explanation": "Angles on a straight line sum to $180^\\circ$: $x=180-128=52^\\circ$.",
+    "id": "efdee581-1970-46d8-8cc8-aa9ae1a239b9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two straight lines cross and one of the angles formed is $65^\\circ$. What is the size of the angle vertically opposite to it?",
+    "options": [
+      "$115^\\circ$",
+      "$25^\\circ$",
+      "$295^\\circ$",
+      "$65^\\circ$"
+    ],
+    "correctAnswer": "$65^\\circ$",
+    "explanation": "Vertically opposite angles are equal, so the angle is $65^\\circ$.",
+    "id": "864260c8-012b-42f1-91b7-61c529ba6cec"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two angles of a triangle are $72^\\circ$ and $58^\\circ$. Find the third angle.",
+    "options": [
+      "$130^\\circ$",
+      "$60^\\circ$",
+      "$50^\\circ$",
+      "$40^\\circ$"
+    ],
+    "correctAnswer": "$50^\\circ$",
+    "explanation": "$180-(72+58)=180-130=50^\\circ$.",
+    "id": "1f6b34b9-704a-4d92-a355-f232d7193748"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Three angles of a quadrilateral are $85^\\circ$, $95^\\circ$ and $110^\\circ$. Find the fourth angle.",
+    "options": [
+      "$80^\\circ$",
+      "$70^\\circ$",
+      "$60^\\circ$",
+      "$290^\\circ$"
+    ],
+    "correctAnswer": "$70^\\circ$",
+    "explanation": "Angles of a quadrilateral sum to $360^\\circ$: $360-(85+95+110)=360-290=70^\\circ$.",
+    "id": "c870870a-250d-46ce-98bb-014348e28b41"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. One of a pair of alternate angles is $75^\\circ$. Find the other.",
+    "options": [
+      "$105^\\circ$",
+      "$75^\\circ$",
+      "$15^\\circ$",
+      "$85^\\circ$"
+    ],
+    "correctAnswer": "$75^\\circ$",
+    "explanation": "Alternate angles between parallel lines are equal, so it is $75^\\circ$.",
+    "id": "824064e5-d19a-4d29-8108-79c0b0311514"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The apex angle of an isosceles triangle is $80^\\circ$. Find each base angle.",
+    "options": [
+      "$50^\\circ$",
+      "$80^\\circ$",
+      "$100^\\circ$",
+      "$40^\\circ$"
+    ],
+    "correctAnswer": "$50^\\circ$",
+    "explanation": "Base angles are equal: $\\frac{180-80}{2}=50^\\circ$.",
+    "id": "525c64ad-24fc-4f42-ad6f-bb00695a65a2"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the sum of the interior angles of a hexagon.",
+    "options": [
+      "$540^\\circ$",
+      "$900^\\circ$",
+      "$360^\\circ$",
+      "$720^\\circ$"
+    ],
+    "correctAnswer": "$720^\\circ$",
+    "explanation": "$(n-2)\\times180=(6-2)\\times180=720^\\circ$.",
+    "id": "31fd251b-79a3-467d-85dc-85b93f7d9865"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the size of each exterior angle of a regular polygon with 9 sides.",
+    "options": [
+      "$140^\\circ$",
+      "$45^\\circ$",
+      "$40^\\circ$",
+      "$20^\\circ$"
+    ],
+    "correctAnswer": "$40^\\circ$",
+    "explanation": "Exterior angles sum to $360^\\circ$: $\\frac{360}{9}=40^\\circ$.",
+    "id": "69254f08-e601-4e76-9769-2a5da4cc7125"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Each exterior angle of a regular polygon is $24^\\circ$. How many sides does it have?",
+    "options": [
+      "$12$",
+      "$14$",
+      "$15$",
+      "$16$"
+    ],
+    "correctAnswer": "$15$",
+    "explanation": "$n=\\frac{360}{24}=15$.",
+    "id": "f3629c4e-bd61-41da-9a58-e9c1f98f068b"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Each interior angle of a regular polygon is $150^\\circ$. How many sides does it have?",
+    "options": [
+      "$10$",
+      "$12$",
+      "$15$",
+      "$8$"
+    ],
+    "correctAnswer": "$12$",
+    "explanation": "Exterior angle $=180-150=30^\\circ$, so $n=\\frac{360}{30}=12$.",
+    "id": "00595962-7415-4bc8-a4a7-659d4dbee42d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the size of each interior angle of a regular nonagon (9 sides).",
+    "options": [
+      "$140^\\circ$",
+      "$120^\\circ$",
+      "$135^\\circ$",
+      "$40^\\circ$"
+    ],
+    "correctAnswer": "$140^\\circ$",
+    "explanation": "Exterior angle $=\\frac{360}{9}=40^\\circ$, so interior $=180-40=140^\\circ$.",
+    "id": "9aa4c2e0-2110-42c5-9d2d-5c1ab3e4c4cb"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two co-interior angles between parallel lines are $(3x+10)^\\circ$ and $(2x+20)^\\circ$. Find $x$.",
+    "options": [
+      "$28$",
+      "$36$",
+      "$32$",
+      "$30$"
+    ],
+    "correctAnswer": "$30$",
+    "explanation": "Co-interior angles sum to $180^\\circ$: $5x+30=180$, so $x=30$.",
+    "id": "ecaa3e88-3a04-4b44-93a0-01341a2c8965"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The exterior angle of a triangle is $(5x)^\\circ$ and the two interior opposite angles are $(x+20)^\\circ$ and $60^\\circ$. Find $x$.",
+    "options": [
+      "$16$",
+      "$25$",
+      "$24$",
+      "$20$"
+    ],
+    "correctAnswer": "$20$",
+    "explanation": "Exterior angle equals the sum of the interior opposite angles: $5x=x+20+60$, so $4x=80$ and $x=20$.",
+    "id": "943a7054-02e4-49dd-92cf-55677a024ec3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "In triangle $ABC$, $AB=AC$, angle $B=(3x-10)^\\circ$ and angle $C=50^\\circ$. Find $x$.",
+    "options": [
+      "$15$",
+      "$40$",
+      "$20$",
+      "$25$"
+    ],
+    "correctAnswer": "$20$",
+    "explanation": "Base angles of an isosceles triangle are equal: $3x-10=50$, so $x=20$.",
+    "id": "3a73f654-4e85-4a7a-b5b9-baee914b95bd"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Four angles of a pentagon are $105^\\circ$, $110^\\circ$, $95^\\circ$ and $100^\\circ$. Find the fifth angle.",
+    "options": [
+      "$120^\\circ$",
+      "$130^\\circ$",
+      "$140^\\circ$",
+      "$410^\\circ$"
+    ],
+    "correctAnswer": "$130^\\circ$",
+    "explanation": "Sum for a pentagon $=540^\\circ$. Known angles sum to $410^\\circ$, so the fifth is $540-410=130^\\circ$.",
+    "id": "99c90016-a5b6-47df-8c59-19a014c16aa7"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The sum of the interior angles of a polygon is $2340^\\circ$. How many sides does it have?",
+    "options": [
+      "$15$",
+      "$13$",
+      "$14$",
+      "$16$"
+    ],
+    "correctAnswer": "$15$",
+    "explanation": "$(n-2)\\times180=2340$, so $n-2=13$ and $n=15$.",
+    "id": "d8d5ffd0-84cb-46a5-91de-cc073c182799"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Each interior angle of a regular polygon exceeds its exterior angle by $100^\\circ$. How many sides does it have?",
+    "options": [
+      "$9$",
+      "$8$",
+      "$10$",
+      "$12$"
+    ],
+    "correctAnswer": "$9$",
+    "explanation": "Let the exterior angle be $e$: $180-e=e+100$, so $e=40^\\circ$ and $n=\\frac{360}{40}=9$.",
+    "id": "05a85ce2-15ab-481a-b86e-7a9527c2a813"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In triangle $PQR$, $PQ=PR$. The side $QR$ is extended to $S$ beyond $R$ and angle $PRS=115^\\circ$. Find angle $QPR$.",
+    "options": [
+      "$65^\\circ$",
+      "$115^\\circ$",
+      "$60^\\circ$",
+      "$50^\\circ$"
+    ],
+    "correctAnswer": "$50^\\circ$",
+    "explanation": "Angle $PRQ=180-115=65^\\circ$ (angles on a straight line). Angle $PQR=65^\\circ$ (isosceles). Angle $QPR=180-130=50^\\circ$.",
+    "id": "87f49bdd-755c-4a2c-b36b-c72db76537a3"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two parallel lines are cut by a transversal. A pair of alternate angles are $(5x-30)^\\circ$ and $(2x+30)^\\circ$. Find the size of each angle.",
+    "options": [
+      "$20^\\circ$",
+      "$110^\\circ$",
+      "$70^\\circ$",
+      "$80^\\circ$"
+    ],
+    "correctAnswer": "$70^\\circ$",
+    "explanation": "Alternate angles are equal: $5x-30=2x+30$, so $x=20$. Each angle is $2(20)+30=70^\\circ$.",
+    "id": "2c075f19-86e6-4d31-93ab-3015dd46e717"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In triangle $ABC$, $AB=AC$ and angle $A=40^\\circ$. The point $D$ lies on $AC$ such that $BD=BC$. Find angle $ABD$.",
+    "options": [
+      "$40^\\circ$",
+      "$30^\\circ$",
+      "$70^\\circ$",
+      "$20^\\circ$"
+    ],
+    "correctAnswer": "$30^\\circ$",
+    "explanation": "Base angles: $\\angle ABC=\\angle C=70^\\circ$. Since $BD=BC$, $\\angle BDC=\\angle C=70^\\circ$, so $\\angle CBD=180-140=40^\\circ$. Then $\\angle ABD=70-40=30^\\circ$.",
+    "id": "58f86e9e-8f83-4cbd-b3ad-36dd8f7f67e5"
+  }
+]

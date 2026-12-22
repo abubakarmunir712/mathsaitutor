@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the three-figure bearing of due east?",
+    "options": [
+      "$000^\\circ$",
+      "$090^\\circ$",
+      "$180^\\circ$",
+      "$270^\\circ$"
+    ],
+    "correctAnswer": "$090^\\circ$",
+    "explanation": "Bearings are measured clockwise from north: north is $000^\\circ$, east is $090^\\circ$.",
+    "id": "dcdba1ef-cc47-4b76-8ad3-572cc1918d0c"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the bearing of south-west?",
+    "options": [
+      "$135^\\circ$",
+      "$315^\\circ$",
+      "$045^\\circ$",
+      "$225^\\circ$"
+    ],
+    "correctAnswer": "$225^\\circ$",
+    "explanation": "South is $180^\\circ$ and west is $270^\\circ$; south-west is halfway: $225^\\circ$.",
+    "id": "dca1c918-a2fc-4b14-8e22-4b135f56a797"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "What is the bearing of due west?",
+    "options": [
+      "$270^\\circ$",
+      "$090^\\circ$",
+      "$180^\\circ$",
+      "$315^\\circ$"
+    ],
+    "correctAnswer": "$270^\\circ$",
+    "explanation": "Clockwise from north: east $090^\\circ$, south $180^\\circ$, west $270^\\circ$.",
+    "id": "b409018c-f925-4ba0-9be4-9b6e59da8753"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The bearing of $B$ from $A$ is $060^\\circ$. Find the bearing of $A$ from $B$.",
+    "options": [
+      "$120^\\circ$",
+      "$300^\\circ$",
+      "$240^\\circ$",
+      "$030^\\circ$"
+    ],
+    "correctAnswer": "$240^\\circ$",
+    "explanation": "Back bearing: $60^\\circ+180^\\circ=240^\\circ$.",
+    "id": "de2f1358-8eb1-4e2a-97a0-486c0993a6d7"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express $N40^\\circ E$ as a three-figure bearing.",
+    "options": [
+      "$320^\\circ$",
+      "$050^\\circ$",
+      "$140^\\circ$",
+      "$040^\\circ$"
+    ],
+    "correctAnswer": "$040^\\circ$",
+    "explanation": "$N40^\\circ E$ is $40^\\circ$ clockwise from north, i.e. $040^\\circ$.",
+    "id": "da27407c-64f0-43e8-8306-2e34e834d094"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Express $S30^\\circ E$ as a three-figure bearing.",
+    "options": [
+      "$120^\\circ$",
+      "$150^\\circ$",
+      "$210^\\circ$",
+      "$330^\\circ$"
+    ],
+    "correctAnswer": "$150^\\circ$",
+    "explanation": "Start at south ($180^\\circ$) and turn $30^\\circ$ towards east: $180^\\circ-30^\\circ=150^\\circ$.",
+    "id": "fa8b9de4-45cc-403f-ae3e-1086fae03707"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The bearing of $B$ from $A$ is $130^\\circ$. Find the bearing of $A$ from $B$.",
+    "options": [
+      "$050^\\circ$",
+      "$230^\\circ$",
+      "$310^\\circ$",
+      "$130^\\circ$"
+    ],
+    "correctAnswer": "$310^\\circ$",
+    "explanation": "Back bearing: $130^\\circ+180^\\circ=310^\\circ$.",
+    "id": "cd330f18-9ad9-4ab1-a449-2ad0222ac2f6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The bearing of $Q$ from $P$ is $285^\\circ$. Find the bearing of $P$ from $Q$.",
+    "options": [
+      "$105^\\circ$",
+      "$075^\\circ$",
+      "$195^\\circ$",
+      "$285^\\circ$"
+    ],
+    "correctAnswer": "$105^\\circ$",
+    "explanation": "Since $285^\\circ>180^\\circ$, subtract: $285^\\circ-180^\\circ=105^\\circ$.",
+    "id": "7ee1eb53-3f97-4b66-b87a-6d9aa70cf465"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The bearing of town $X$ from town $Y$ is $072^\\circ$. Find the bearing of $Y$ from $X$.",
+    "options": [
+      "$108^\\circ$",
+      "$252^\\circ$",
+      "$288^\\circ$",
+      "$162^\\circ$"
+    ],
+    "correctAnswer": "$252^\\circ$",
+    "explanation": "$72^\\circ+180^\\circ=252^\\circ$.",
+    "id": "3a0cde1d-af90-4f3b-8b69-7cc631bfc375"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A ship sails 24 km due north and then 7 km due west. How far is it from its starting point?",
+    "options": [
+      "$31\\text{ km}$",
+      "$17\\text{ km}$",
+      "$23\\text{ km}$",
+      "$25\\text{ km}$"
+    ],
+    "correctAnswer": "$25\\text{ km}$",
+    "explanation": "Distance$^2=24^2+7^2=576+49=625$, so distance $=25$ km.",
+    "id": "70fc06e3-6232-438a-9d59-02c63c6cc670"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Town $B$ is 10 km east and 10 km north of town $A$. Find the bearing of $B$ from $A$.",
+    "options": [
+      "$045^\\circ$",
+      "$135^\\circ$",
+      "$090^\\circ$",
+      "$315^\\circ$"
+    ],
+    "correctAnswer": "$045^\\circ$",
+    "explanation": "Equal north and east displacements give a $45^\\circ$ angle from north: $045^\\circ$.",
+    "id": "7c908e6d-771b-4967-aba9-fc4d007360a2"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Town $B$ is 5 km east and 5 km south of town $A$. Find the bearing of $B$ from $A$.",
+    "options": [
+      "$045^\\circ$",
+      "$225^\\circ$",
+      "$135^\\circ$",
+      "$315^\\circ$"
+    ],
+    "correctAnswer": "$135^\\circ$",
+    "explanation": "$B$ lies south-east of $A$, halfway between $090^\\circ$ and $180^\\circ$: $135^\\circ$.",
+    "id": "b9b7e155-c504-4101-a34c-7b3adea296b7"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "From point $A$, the bearing of $B$ is $040^\\circ$ and the bearing of $C$ is $100^\\circ$. Find $\\angle BAC$.",
+    "options": [
+      "$140^\\circ$",
+      "$40^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "$\\angle BAC=100^\\circ-40^\\circ=60^\\circ$.",
+    "id": "410a9c23-b21a-43c9-a3a6-805b2b9a6095"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "From a point $O$, town $A$ is on a bearing of $070^\\circ$ at 6 km and town $B$ is on a bearing of $160^\\circ$ at 8 km. Find $AB$.",
+    "options": [
+      "$10\\text{ km}$",
+      "$14\\text{ km}$",
+      "$12\\text{ km}$",
+      "$2\\text{ km}$"
+    ],
+    "correctAnswer": "$10\\text{ km}$",
+    "explanation": "$\\angle AOB=160^\\circ-70^\\circ=90^\\circ$, so $AB^2=6^2+8^2=100$ and $AB=10$ km.",
+    "id": "8af87f41-630b-4208-85b3-2f961f582c83"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A boat sails 20 km on a bearing of $030^\\circ$. How far east of its starting point is it?",
+    "options": [
+      "$10\\sqrt{3}\\text{ km}$",
+      "$10\\text{ km}$",
+      "$20\\text{ km}$",
+      "$5\\text{ km}$"
+    ],
+    "correctAnswer": "$10\\text{ km}$",
+    "explanation": "East distance $=20\\sin30^\\circ=20\\times\\frac12=10$ km.",
+    "id": "10eadbbe-7cf7-480c-a8a7-7250ac28ce12"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The bearing of $B$ from $A$ is $050^\\circ$ and the bearing of $C$ from $B$ is $110^\\circ$. Find $\\angle ABC$.",
+    "options": [
+      "$60^\\circ$",
+      "$110^\\circ$",
+      "$120^\\circ$",
+      "$130^\\circ$"
+    ],
+    "correctAnswer": "$120^\\circ$",
+    "explanation": "The bearing of $A$ from $B$ is $230^\\circ$. $\\angle ABC=230^\\circ-110^\\circ=120^\\circ$.",
+    "id": "89214fab-717d-4b4f-8b10-06051fa59066"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Town $Q$ is on a bearing of $065^\\circ$ from town $P$ and town $R$ is on a bearing of $155^\\circ$ from $Q$. If $PQ=12$ km and $QR=5$ km, find $PR$.",
+    "options": [
+      "$13\\text{ km}$",
+      "$17\\text{ km}$",
+      "$7\\text{ km}$",
+      "$60\\text{ km}$"
+    ],
+    "correctAnswer": "$13\\text{ km}$",
+    "explanation": "Angle between $QP$ ($245^\\circ$) and $QR$ ($155^\\circ$) is $90^\\circ$. $PR^2=144+25=169$, so $PR=13$ km.",
+    "id": "d091e569-36a9-4415-8028-173569190017"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A point $Q$ is 10 km from $P$ on a bearing of $120^\\circ$. How far south of $P$ is $Q$?",
+    "options": [
+      "$5\\sqrt{3}\\text{ km}$",
+      "$10\\text{ km}$",
+      "$10\\sqrt{3}\\text{ km}$",
+      "$5\\text{ km}$"
+    ],
+    "correctAnswer": "$5\\text{ km}$",
+    "explanation": "The bearing $120^\\circ$ is $60^\\circ$ from south. South distance $=10\\cos60^\\circ=5$ km.",
+    "id": "3ce478f1-aaa8-49cb-9f1f-8955c31eb29a"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two ships leave a port at the same time. One sails 40 km on a bearing of $000^\\circ$ and the other sails 30 km on a bearing of $090^\\circ$. How far apart are they?",
+    "options": [
+      "$70\\text{ km}$",
+      "$10\\text{ km}$",
+      "$50\\text{ km}$",
+      "$35\\text{ km}$"
+    ],
+    "correctAnswer": "$50\\text{ km}$",
+    "explanation": "The directions are at right angles: distance$^2=40^2+30^2=2500$, so distance $=50$ km.",
+    "id": "8da52e85-2c65-41b2-aaec-707768a0c0fa"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The bearing of $B$ from $A$ is $040^\\circ$, $AB=BC$, and the bearing of $C$ from $B$ is $140^\\circ$. Find the bearing of $C$ from $A$.",
+    "options": [
+      "$050^\\circ$",
+      "$090^\\circ$",
+      "$130^\\circ$",
+      "$140^\\circ$"
+    ],
+    "correctAnswer": "$090^\\circ$",
+    "explanation": "Bearing of $A$ from $B$ is $220^\\circ$, so $\\angle ABC=220^\\circ-140^\\circ=80^\\circ$. The base angles are $\\frac{180-80}{2}=50^\\circ$, so the bearing of $C$ from $A$ is $40^\\circ+50^\\circ=90^\\circ$.",
+    "id": "4e6385ed-563b-48aa-84e1-b8943b517990"
+  }
+]

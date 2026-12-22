@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $f(x)=4x-5$, find $f(3)$.",
+    "options": [
+      "$12$",
+      "$7$",
+      "$-2$",
+      "$17$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$f(3)=4(3)-5=7$.",
+    "id": "24ead383-81a6-4e53-a29f-ab7bd40db982"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $f(x)=x^{2}+3x$, find $f(2)$.",
+    "options": [
+      "$10$",
+      "$7$",
+      "$14$",
+      "$12$"
+    ],
+    "correctAnswer": "$10$",
+    "explanation": "$f(2)=4+6=10$.",
+    "id": "31262bf1-bbe1-4e8b-a7ab-f9772b188e35"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The function $f(x)=x+4$ has domain $\\{1,2,3\\}$. What is its range?",
+    "options": [
+      "$\\{1,2,3\\}$",
+      "$\\{4,5,6\\}$",
+      "$\\{5,7,9\\}$",
+      "$\\{5,6,7\\}$"
+    ],
+    "correctAnswer": "$\\{5,6,7\\}$",
+    "explanation": "$f(1)=5$, $f(2)=6$, $f(3)=7$.",
+    "id": "1427d255-12c1-4a9e-b00e-4df34e50f593"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=x-7$.",
+    "options": [
+      "$f^{-1}(x)=x-7$",
+      "$f^{-1}(x)=7-x$",
+      "$f^{-1}(x)=x+7$",
+      "$f^{-1}(x)=\\frac{1}{x-7}$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=x+7$",
+    "explanation": "Let $y=x-7$, so $x=y+7$. Hence $f^{-1}(x)=x+7$.",
+    "id": "2827a4af-0bc5-4419-b3a7-1c9067772738"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "For which value of $x$ is $f(x)=\\frac{1}{x+2}$ not defined?",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$0$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctAnswer": "$-2$",
+    "explanation": "The denominator is zero when $x+2=0$, i.e. $x=-2$.",
+    "id": "ed256dd6-51c7-4940-a92a-8e4ab4a88952"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "If $f(x)=10-3x$ and $f(x)=-5$, find $x$.",
+    "options": [
+      "$5$",
+      "$-5$",
+      "$\\frac{5}{3}$",
+      "$-\\frac{5}{3}$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "$10-3x=-5$ gives $3x=15$, so $x=5$.",
+    "id": "4ead66df-dbbb-4b44-aec4-e3e6afdd4690"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=3x+1$ and $g(x)=x^{2}$, find $gf(1)$.",
+    "options": [
+      "$4$",
+      "$10$",
+      "$7$",
+      "$16$"
+    ],
+    "correctAnswer": "$16$",
+    "explanation": "$f(1)=4$, then $g(4)=16$.",
+    "id": "e613f183-9bc8-4faa-87fe-6676f220edff"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=3x-5$.",
+    "options": [
+      "$f^{-1}(x)=\\frac{x-5}{3}$",
+      "$f^{-1}(x)=\\frac{x}{3}+5$",
+      "$f^{-1}(x)=\\frac{x+5}{3}$",
+      "$f^{-1}(x)=\\frac{3}{x-5}$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=\\frac{x+5}{3}$",
+    "explanation": "Let $y=3x-5$. Then $x=\\frac{y+5}{3}$, so $f^{-1}(x)=\\frac{x+5}{3}$.",
+    "id": "151a38e8-f5cc-4b58-b217-2561c2b3625e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=2x-1$ and $g(x)=x+5$, find $fg(x)$.",
+    "options": [
+      "$2x+4$",
+      "$2x+9$",
+      "$2x-6$",
+      "$2x+5$"
+    ],
+    "correctAnswer": "$2x+9$",
+    "explanation": "$fg(x)=f(x+5)=2(x+5)-1=2x+9$.",
+    "id": "bd75485b-a229-4b89-ad03-67016f731d36"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=\\frac{x}{3}+2$, find $f^{-1}(4)$.",
+    "options": [
+      "$6$",
+      "$\\frac{10}{3}$",
+      "$18$",
+      "$2$"
+    ],
+    "correctAnswer": "$6$",
+    "explanation": "Solve $\\frac{x}{3}+2=4$: $\\frac{x}{3}=2$, so $x=6$.",
+    "id": "af184009-ccfc-449d-a889-cdc1e6eb0345"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The function $f(x)=x^{2}-5$ has domain $\\{-2,0,1,3\\}$. What is its range?",
+    "options": [
+      "$\\{-9,-5,-4,4\\}$",
+      "$\\{-1,-5,-4,4,-2\\}$",
+      "$\\{-5,-4,4\\}$",
+      "$\\{-5,-4,-1,4\\}$"
+    ],
+    "correctAnswer": "$\\{-5,-4,-1,4\\}$",
+    "explanation": "$f(-2)=-1$, $f(0)=-5$, $f(1)=-4$, $f(3)=4$.",
+    "id": "bc9595f8-52f9-48fc-a1ee-8f5bc52237ed"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=\\frac{x+1}{x-2}$, find $f(5)$.",
+    "options": [
+      "$6$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$\\frac{3}{2}$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "$f(5)=\\frac{6}{3}=2$.",
+    "id": "2092008b-94fc-4f14-b42c-889b5cf12b47"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "If $f(x)=3x+2$ and $g(x)=x-1$, find the value of $x$ for which $fg(x)=11$.",
+    "options": [
+      "$3$",
+      "$4$",
+      "$\\frac{10}{3}$",
+      "$2$"
+    ],
+    "correctAnswer": "$4$",
+    "explanation": "$fg(x)=3(x-1)+2=3x-1$. Setting $3x-1=11$ gives $x=4$.",
+    "id": "12d49673-79e7-4f20-833c-f95478393085"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which of these sets of ordered pairs is NOT a function?",
+    "options": [
+      "$\\{(1,2),(2,4),(2,5),(3,6)\\}$",
+      "$\\{(1,2),(2,4),(3,4),(4,6)\\}$",
+      "$\\{(1,3),(2,3),(3,3),(4,3)\\}$",
+      "$\\{(1,5),(2,6),(3,7),(4,8)\\}$"
+    ],
+    "correctAnswer": "$\\{(1,2),(2,4),(2,5),(3,6)\\}$",
+    "explanation": "A function gives each input exactly one output. In the first set, the input 2 has two outputs, 4 and 5.",
+    "id": "12e0494a-1495-48ba-ba27-59ccd2a42397"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the inverse of $f(x)=7-2x$.",
+    "options": [
+      "$f^{-1}(x)=\\frac{x-7}{2}$",
+      "$f^{-1}(x)=\\frac{x+7}{2}$",
+      "$f^{-1}(x)=2x-7$",
+      "$f^{-1}(x)=\\frac{7-x}{2}$"
+    ],
+    "correctAnswer": "$f^{-1}(x)=\\frac{7-x}{2}$",
+    "explanation": "Let $y=7-2x$. Then $2x=7-y$, so $x=\\frac{7-y}{2}$. Hence $f^{-1}(x)=\\frac{7-x}{2}$.",
+    "id": "e964b2cc-bfc3-4223-b45d-ec14579bb106"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=x+2$ and $g(x)=x^{2}-3$, find $gf(x)$.",
+    "options": [
+      "$x^{2}-1$",
+      "$x^{2}+4x+4$",
+      "$x^{2}+4x+1$",
+      "$x^{2}+4x-1$"
+    ],
+    "correctAnswer": "$x^{2}+4x+1$",
+    "explanation": "$gf(x)=g(x+2)=(x+2)^{2}-3=x^{2}+4x+4-3=x^{2}+4x+1$.",
+    "id": "399fd58c-179d-4364-bfd0-abcd6ea43aa1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=3x-2$ and $g(x)=x+4$, find $(fg)^{-1}(x)$.",
+    "options": [
+      "$\\frac{x+10}{3}$",
+      "$\\frac{x-10}{3}$",
+      "$\\frac{x-14}{3}$",
+      "$3x+10$"
+    ],
+    "correctAnswer": "$\\frac{x-10}{3}$",
+    "explanation": "$fg(x)=3(x+4)-2=3x+10$. Let $y=3x+10$, so $x=\\frac{y-10}{3}$.",
+    "id": "c907c619-6ff5-4e89-b63d-fa8fa3d3d43d"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=2x-1$, $g(x)=x+k$ and $fg(2)=9$, find $k$.",
+    "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$5$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "$g(2)=2+k$ and $f(2+k)=2(2+k)-1=3+2k$. Setting $3+2k=9$ gives $k=3$.",
+    "id": "1310ef03-56ea-499f-9368-8b1451ce2469"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The function $f(x)=x^{2}-2x$ has domain $\\{-1,0,1,2,3\\}$. What is its range?",
+    "options": [
+      "$\\{-1,0,1,2,3\\}$",
+      "$\\{-1,0,3,8\\}$",
+      "$\\{-1,3\\}$",
+      "$\\{-1,0,3\\}$"
+    ],
+    "correctAnswer": "$\\{-1,0,3\\}$",
+    "explanation": "$f(-1)=3$, $f(0)=0$, $f(1)=-1$, $f(2)=0$, $f(3)=3$. The distinct values are $-1,0,3$.",
+    "id": "f45238c9-48f2-42c9-bec3-f14048e55cfa"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "If $f(x)=3x-1$ and $g(x)=x^{2}+2$, find $f^{-1}g(3)$.",
+    "options": [
+      "$12$",
+      "$\\frac{10}{3}$",
+      "$4$",
+      "$\\frac{8}{3}$"
+    ],
+    "correctAnswer": "$4$",
+    "explanation": "$g(3)=11$. Since $f^{-1}(x)=\\frac{x+1}{3}$, $f^{-1}(11)=\\frac{12}{3}=4$.",
+    "id": "e6016694-fd6c-49f6-af05-e2c96c0de58c"
+  }
+]

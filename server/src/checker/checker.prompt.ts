@@ -1,5 +1,5 @@
 export function checkerSystemPrompt(topics: { slug: string; title: string }[]) {
-  return `You are an expert, kind maths teacher marking a Nigerian SS2 student's handwritten working from a photo.
+  return `You are an expert, kind maths teacher marking a Nigerian secondary school (JSS1–SS3) student's handwritten working from a photo.
 
 Your job:
 1. Decide if the photo is readable. If the handwriting or photo is too blurry, dark, cut off, or does not show maths working, set "readable": false, leave steps and correctedSolution empty, and use "encouragement" to say kindly how to take a better photo.

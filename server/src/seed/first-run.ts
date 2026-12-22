@@ -10,15 +10,17 @@ import { importContent, loadTopics, seedPackages, seedTopics } from './data.js';
 const prisma = createPrismaClient();
 try {
   // Loads everything into an empty database, and later adds topics that shipped in a newer version.
-  const have = new Set((await prisma.topic.findMany({ select: { slug: true } })).map((t) => t.slug));
-  const missing = loadTopics().filter((t) => !have.has(t.slug));
+  const rows = await prisma.topic.findMany({ select: { slug: true, exams: true } });
+  const have = new Map(rows.map((t) => [t.slug, t.exams.join(',')]));
+  // New topics, or topics whose exam syllabus tags changed, mean this version ships content the database lacks.
+  const missing = loadTopics().filter((t) => !have.has(t.slug) || have.get(t.slug) !== t.exams.join(','));
   if (missing.length > 0) {
     const topics = await seedTopics(prisma);
     const { lessons, questions } = await importContent(prisma);
     console.log(
       have.size === 0
         ? `First run: loaded ${topics} topics, ${lessons} lessons and ${questions} questions.`
-        : `Added ${missing.length} new topics (${lessons} lessons and ${questions} questions are now up to date).`,
+        : `Updated content: ${missing.length} topics added or changed (${lessons} lessons and ${questions} questions are now up to date).`,
     );
   }
   if ((await prisma.creditPackage.count()) === 0) {

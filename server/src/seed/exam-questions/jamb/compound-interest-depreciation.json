@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the simple interest on ₦30,000 at 4% per annum for 2 years.",
+    "options": [
+      "₦2,400",
+      "₦1,200",
+      "₦4,800",
+      "₦32,400"
+    ],
+    "correctAnswer": "₦2,400",
+    "explanation": "$I=\\frac{PRT}{100}=\\frac{30000\\times4\\times2}{100}=₦2,400$.",
+    "id": "63f77104-3b09-4a63-80c5-3a549ef0fcf9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Increase ₦8,000 by 25%.",
+    "options": [
+      "₦2,000",
+      "₦8,250",
+      "₦9,000",
+      "₦10,000"
+    ],
+    "correctAnswer": "₦10,000",
+    "explanation": "$25\\%$ of ₦8,000 is ₦2,000, so the new value is ₦10,000.",
+    "id": "454c3e9d-7dff-4d19-a4bd-8b7bb2aae027"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Decrease ₦6,000 by 15%.",
+    "options": [
+      "₦900",
+      "₦5,400",
+      "₦5,100",
+      "₦6,900"
+    ],
+    "correctAnswer": "₦5,100",
+    "explanation": "$15\\%$ of ₦6,000 is ₦900, so the new value is $6000-900=₦5,100$.",
+    "id": "8c1b12ac-cbb9-4fb4-9c2e-32bb122f818a"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the amount when ₦20,000 is invested at 10% compound interest per annum for 1 year.",
+    "options": [
+      "₦2,000",
+      "₦22,000",
+      "₦24,000",
+      "₦20,200"
+    ],
+    "correctAnswer": "₦22,000",
+    "explanation": "$A=20000\\times1.1=₦22,000$.",
+    "id": "8dce730a-1b63-4982-8aaf-0fd8d9d7c054"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A machine bought for $P$ naira depreciates by $r\\%$ each year. Its value after $n$ years is given by",
+    "options": [
+      "$P\\left(1+\\frac{r}{100}\\right)^n$",
+      "$P\\left(1-\\frac{r}{100}\\right)^n$",
+      "$P\\left(1-\\frac{nr}{100}\\right)^2$",
+      "$P-\\frac{r}{100}n$"
+    ],
+    "correctAnswer": "$P\\left(1-\\frac{r}{100}\\right)^n$",
+    "explanation": "Each year the value is multiplied by $\\left(1-\\frac{r}{100}\\right)$, so after $n$ years it is $P\\left(1-\\frac{r}{100}\\right)^n$.",
+    "id": "5614c5dd-0cff-4f5f-b0be-e528d0fb8d92"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the total amount when ₦4,000 is invested at 5% simple interest per annum for 3 years.",
+    "options": [
+      "₦4,600",
+      "₦600",
+      "₦4,150",
+      "₦4,630"
+    ],
+    "correctAnswer": "₦4,600",
+    "explanation": "$I=\\frac{4000\\times5\\times3}{100}=₦600$. Amount $=4000+600=₦4,600$.",
+    "id": "9ce18ae4-7d3e-4dbe-a675-90c93bba9eb6"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the amount when ₦40,000 is invested at 5% compound interest per annum for 2 years.",
+    "options": [
+      "₦44,000",
+      "₦44,400",
+      "₦4,100",
+      "₦44,100"
+    ],
+    "correctAnswer": "₦44,100",
+    "explanation": "$A=40000\\times1.05^2=40000\\times1.1025=₦44,100$.",
+    "id": "811f3755-b198-430c-b2eb-5e03401a6eed"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the compound interest on ₦50,000 at 10% per annum for 2 years.",
+    "options": [
+      "₦10,000",
+      "₦60,500",
+      "₦10,500",
+      "₦11,000"
+    ],
+    "correctAnswer": "₦10,500",
+    "explanation": "$A=50000\\times1.21=₦60,500$. Interest $=60500-50000=₦10,500$.",
+    "id": "c975d017-c666-4ca4-9531-7c8e224006a3"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A car bought for ₦2,000,000 depreciates by 10% each year on its value at the start of the year. Find its value after 2 years.",
+    "options": [
+      "₦1,600,000",
+      "₦1,800,000",
+      "₦1,620,000",
+      "₦1,640,000"
+    ],
+    "correctAnswer": "₦1,620,000",
+    "explanation": "Value $=2000000\\times0.9^2=2000000\\times0.81=₦1,620,000$.",
+    "id": "8b834b25-11f5-4e9a-a6ad-fb4e0abb0984"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The simple interest on ₦12,000 for 2 years is ₦3,600. Find the rate per annum.",
+    "options": [
+      "10%",
+      "15%",
+      "18%",
+      "30%"
+    ],
+    "correctAnswer": "15%",
+    "explanation": "$R=\\frac{100I}{PT}=\\frac{100\\times3600}{12000\\times2}=15\\%$.",
+    "id": "fd9b8d47-34bf-4805-8b8f-838fb7b5a768"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "₦5,000 is invested at 8% simple interest per annum and earns ₦1,200. For how many years was it invested?",
+    "options": [
+      "3 years",
+      "2 years",
+      "4 years",
+      "5 years"
+    ],
+    "correctAnswer": "3 years",
+    "explanation": "$T=\\frac{100I}{PR}=\\frac{100\\times1200}{5000\\times8}=3$ years.",
+    "id": "812afd98-e0d7-4385-b411-58060220dc49"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The population of a town is 50,000 and increases by 20% each year. What is the population after 2 years?",
+    "options": [
+      "70,000",
+      "60,000",
+      "74,000",
+      "72,000"
+    ],
+    "correctAnswer": "72,000",
+    "explanation": "Population $=50000\\times1.2^2=50000\\times1.44=72{,}000$.",
+    "id": "75c23c07-342a-4abe-b160-abcb1ed4c961"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "At 10% compound interest per annum, a sum grows to ₦12,100 after 2 years. Find the original sum.",
+    "options": [
+      "₦10,500",
+      "₦9,680",
+      "₦9,900",
+      "₦10,000"
+    ],
+    "correctAnswer": "₦10,000",
+    "explanation": "$P\\times1.21=12100$, so $P=12100\\div1.21=₦10,000$.",
+    "id": "5d3adf5c-0724-4bf8-a9a5-e4da894062b9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A fan has a cash price of ₦90,000. On hire purchase a customer pays a deposit of ₦20,000 and 10 instalments of ₦8,000. How much more than the cash price does the customer pay?",
+    "options": [
+      "₦100,000",
+      "₦80,000",
+      "₦10,000",
+      "₦20,000"
+    ],
+    "correctAnswer": "₦10,000",
+    "explanation": "Total $=20000+10\\times8000=₦100,000$. Extra $=100000-90000=₦10,000$.",
+    "id": "77aa341a-1e9f-4c4d-acda-427ee1dd62dd"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the difference between the compound interest and the simple interest on ₦20,000 at 5% per annum for 2 years.",
+    "options": [
+      "₦500",
+      "₦50",
+      "₦100",
+      "₦25"
+    ],
+    "correctAnswer": "₦50",
+    "explanation": "SI $=\\frac{20000\\times5\\times2}{100}=₦2,000$. CI $=20000\\times1.05^2-20000=₦2,050$. Difference $=₦50$.",
+    "id": "dfec9e03-65af-4818-92b9-a66c3b6262db"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A generator costing ₦500,000 depreciates by 20% each year on its value at the start of the year. What is its value after 3 years?",
+    "options": [
+      "₦256,000",
+      "₦200,000",
+      "₦300,000",
+      "₦320,000"
+    ],
+    "correctAnswer": "₦256,000",
+    "explanation": "Value $=500000\\times0.8^3=500000\\times0.512=₦256,000$.",
+    "id": "b484c664-f0a6-49f3-9ea9-aaa191aff58e"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A sum is invested at 10% compound interest per annum. After 2 years the interest earned is ₦21,000. Find the sum invested.",
+    "options": [
+      "₦100,000",
+      "₦105,000",
+      "₦210,000",
+      "₦110,000"
+    ],
+    "correctAnswer": "₦100,000",
+    "explanation": "Interest $=P(1.21-1)=0.21P=21000$, so $P=₦100,000$.",
+    "id": "902b6cd7-5af9-4f2c-84dc-8f1fcc46a6e2"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "₦60,000 is invested at 10% compound interest per annum. Find the interest earned in the third year alone.",
+    "options": [
+      "₦6,600",
+      "₦6,000",
+      "₦19,860",
+      "₦7,260"
+    ],
+    "correctAnswer": "₦7,260",
+    "explanation": "After 2 years: $60000\\times1.21=₦72,600$. Interest in year 3 $=10\\%$ of $72600=₦7,260$.",
+    "id": "937a982d-325c-42bb-a6de-e6977d866b0c"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A laptop has a cash price of ₦150,000. On hire purchase, the deposit is 20% of the cash price and the rest is paid in 8 monthly instalments of ₦17,500. How much more is paid on hire purchase than the cash price?",
+    "options": [
+      "₦140,000",
+      "₦30,000",
+      "₦20,000",
+      "₦17,500"
+    ],
+    "correctAnswer": "₦20,000",
+    "explanation": "Deposit $=0.2\\times150000=₦30,000$. Instalments $=8\\times17500=₦140,000$. Total $=₦170,000$. Extra $=170000-150000=₦20,000$.",
+    "id": "12df0348-158b-4389-86b0-f01043dc7da1"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A machine depreciates by 10% each year. After 2 years it is worth ₦405,000. What was its original value?",
+    "options": [
+      "₦450,000",
+      "₦500,000",
+      "₦486,000",
+      "₦506,250"
+    ],
+    "correctAnswer": "₦500,000",
+    "explanation": "$P\\times0.9^2=405000$, so $P=405000\\div0.81=₦500,000$.",
+    "id": "94bdb9aa-9191-4f22-9b01-51b7ec122de4"
+  }
+]

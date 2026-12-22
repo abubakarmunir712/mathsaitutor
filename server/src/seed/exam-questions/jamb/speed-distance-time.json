@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A cyclist covers 150 km in 3 hours. Find his speed.",
+    "options": [
+      "$450\\text{ km/h}$",
+      "$30\\text{ km/h}$",
+      "$50\\text{ km/h}$",
+      "$53\\text{ km/h}$"
+    ],
+    "correctAnswer": "$50\\text{ km/h}$",
+    "explanation": "Speed = distance ÷ time = 150 ÷ 3 = 50 km/h.",
+    "id": "fa7febf2-e86d-40a9-8414-cbe7bc8bf11d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A lorry travels at 60 km/h for 4 hours. How far does it travel?",
+    "options": [
+      "$240\\text{ km}$",
+      "$15\\text{ km}$",
+      "$64\\text{ km}$",
+      "$120\\text{ km}$"
+    ],
+    "correctAnswer": "$240\\text{ km}$",
+    "explanation": "Distance = speed × time = 60 × 4 = 240 km.",
+    "id": "83d7f09c-256a-471e-93d5-afd786061755"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How long does a bus take to cover 180 km at 45 km/h?",
+    "options": [
+      "$3\\text{ hours}$",
+      "$5\\text{ hours}$",
+      "$8100\\text{ hours}$",
+      "$4\\text{ hours}$"
+    ],
+    "correctAnswer": "$4\\text{ hours}$",
+    "explanation": "Time = distance ÷ speed = 180 ÷ 45 = 4 hours.",
+    "id": "07064fa5-43f3-4da8-ba50-6df31233e762"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Convert $36$ km/h to m/s.",
+    "options": [
+      "$36\\text{ m/s}$",
+      "$10\\text{ m/s}$",
+      "$100\\text{ m/s}$",
+      "$129.6\\text{ m/s}$"
+    ],
+    "correctAnswer": "$10\\text{ m/s}$",
+    "explanation": "$36\\times\\frac{1000}{3600}=10$ m/s.",
+    "id": "9a91e6dc-c377-41b9-a21e-37635238fc5b"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Convert $15$ m/s to km/h.",
+    "options": [
+      "$4.2\\text{ km/h}$",
+      "$45\\text{ km/h}$",
+      "$54\\text{ km/h}$",
+      "$90\\text{ km/h}$"
+    ],
+    "correctAnswer": "$54\\text{ km/h}$",
+    "explanation": "$15\\times3.6=54$ km/h.",
+    "id": "0f614bd8-4a71-45fc-a574-0b45d93aa93e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A car moves at 80 km/h for 30 minutes. How far does it travel?",
+    "options": [
+      "$40\\text{ km}$",
+      "$2400\\text{ km}$",
+      "$160\\text{ km}$",
+      "$50\\text{ km}$"
+    ],
+    "correctAnswer": "$40\\text{ km}$",
+    "explanation": "30 minutes = 0.5 hour. Distance = 80 × 0.5 = 40 km.",
+    "id": "027328c3-b31e-40a9-a599-bcf232ec329a"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "How many hours does a train need to cover 420 km at 70 km/h?",
+    "options": [
+      "$5$",
+      "$7$",
+      "$29400$",
+      "$6$"
+    ],
+    "correctAnswer": "$6$",
+    "explanation": "Time = 420 ÷ 70 = 6 hours.",
+    "id": "49026d47-5cee-4a11-966b-148545cbeb7e"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A motorist travels at 90 km/h for 40 minutes. How far does she go?",
+    "options": [
+      "$3600\\text{ km}$",
+      "$60\\text{ km}$",
+      "$90\\text{ km}$",
+      "$67.5\\text{ km}$"
+    ],
+    "correctAnswer": "$60\\text{ km}$",
+    "explanation": "40 minutes = $\\frac{2}{3}$ hour. Distance = $90\\times\\frac{2}{3}=60$ km.",
+    "id": "192eb951-5672-4d17-b625-9df8d5532aed"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A car travels 120 km at 40 km/h and then another 120 km at 60 km/h. Find the average speed for the whole journey.",
+    "options": [
+      "$50\\text{ km/h}$",
+      "$52\\text{ km/h}$",
+      "$48\\text{ km/h}$",
+      "$45\\text{ km/h}$"
+    ],
+    "correctAnswer": "$48\\text{ km/h}$",
+    "explanation": "Times: 3 h and 2 h, total 5 h. Total distance 240 km. Average = 240 ÷ 5 = 48 km/h.",
+    "id": "cbacab26-3cec-4720-b55a-6b509987a2c2"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two towns are 280 km apart. Two cars leave them at the same time, driving towards each other at 80 km/h and 60 km/h. After how many hours do they meet?",
+    "options": [
+      "$2$",
+      "$3.5$",
+      "$4$",
+      "$1.5$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "Closing speed = 80 + 60 = 140 km/h. Time = 280 ÷ 140 = 2 hours.",
+    "id": "a873cf7a-248a-4495-9fe6-60543ae02dab"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Two cyclists leave a point together in the same direction at 45 km/h and 65 km/h. How far apart are they after 3 hours?",
+    "options": [
+      "$330\\text{ km}$",
+      "$20\\text{ km}$",
+      "$180\\text{ km}$",
+      "$60\\text{ km}$"
+    ],
+    "correctAnswer": "$60\\text{ km}$",
+    "explanation": "Relative speed = 65 − 45 = 20 km/h. Gap = 20 × 3 = 60 km.",
+    "id": "f585726c-931d-496b-91b8-951f9337defd"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Convert $90$ km/h to m/s.",
+    "options": [
+      "$32.4\\text{ m/s}$",
+      "$25\\text{ m/s}$",
+      "$324\\text{ m/s}$",
+      "$15\\text{ m/s}$"
+    ],
+    "correctAnswer": "$25\\text{ m/s}$",
+    "explanation": "$90\\div3.6=25$ m/s.",
+    "id": "fa1b022f-313c-4ecb-9da0-2f543471c237"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A train 150 m long moves at 15 m/s. How long does it take to pass a signal post?",
+    "options": [
+      "$2250\\text{ s}$",
+      "$0.1\\text{ s}$",
+      "$10\\text{ s}$",
+      "$165\\text{ s}$"
+    ],
+    "correctAnswer": "$10\\text{ s}$",
+    "explanation": "The train travels its own length: time = 150 ÷ 15 = 10 s.",
+    "id": "72278256-d896-4903-826c-f1499a9dd791"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A man walks 3 km at 6 km/h and then 2 km at 4 km/h. Find his average speed for the whole journey.",
+    "options": [
+      "$5\\text{ km/h}$",
+      "$4.8\\text{ km/h}$",
+      "$5.5\\text{ km/h}$",
+      "$10\\text{ km/h}$"
+    ],
+    "correctAnswer": "$5\\text{ km/h}$",
+    "explanation": "Times: 0.5 h and 0.5 h, total 1 h. Distance 5 km. Average = 5 km/h.",
+    "id": "a5070524-922c-416c-ace3-8cd047301c95"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A bus leaves at 8:00 a.m. and arrives at 10:30 a.m., travelling at a steady 60 km/h. Find the distance covered.",
+    "options": [
+      "$120\\text{ km}$",
+      "$180\\text{ km}$",
+      "$130\\text{ km}$",
+      "$150\\text{ km}$"
+    ],
+    "correctAnswer": "$150\\text{ km}$",
+    "explanation": "Time = 2.5 h. Distance = 60 × 2.5 = 150 km.",
+    "id": "86cb51f2-ced4-4caa-a220-520e43b518ec"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A truck leaves a town at 40 km/h. Two hours later a car leaves the same town along the same road at 80 km/h. How many hours after the car starts does it overtake the truck?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "When the car starts, the truck is 80 km ahead. Relative speed = 80 − 40 = 40 km/h. Time = 80 ÷ 40 = 2 hours.",
+    "id": "e3c9a6df-c92e-462a-b340-f66aeaea79cd"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A man drives to a town at 30 km/h and returns along the same road at 70 km/h. Find his average speed for the whole trip.",
+    "options": [
+      "$50\\text{ km/h}$",
+      "$40\\text{ km/h}$",
+      "$42\\text{ km/h}$",
+      "$45\\text{ km/h}$"
+    ],
+    "correctAnswer": "$42\\text{ km/h}$",
+    "explanation": "Take one-way distance 210 km. Times: 7 h and 3 h = 10 h. Total 420 km ÷ 10 h = 42 km/h.",
+    "id": "21bee5bc-da0f-4f0c-a1de-ae0bc53702d9"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A train 100 m long moves at 15 m/s. How long does it take to cross a platform 200 m long?",
+    "options": [
+      "$20\\text{ s}$",
+      "$13.3\\text{ s}$",
+      "$6.7\\text{ s}$",
+      "$15\\text{ s}$"
+    ],
+    "correctAnswer": "$20\\text{ s}$",
+    "explanation": "Distance = 100 + 200 = 300 m. Time = 300 ÷ 15 = 20 s.",
+    "id": "5fe105d0-503c-4855-af8b-866071be083b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A car covers one-third of a journey at 30 km/h and the remaining two-thirds at 60 km/h. Find the average speed.",
+    "options": [
+      "$50\\text{ km/h}$",
+      "$40\\text{ km/h}$",
+      "$42\\text{ km/h}$",
+      "$45\\text{ km/h}$"
+    ],
+    "correctAnswer": "$45\\text{ km/h}$",
+    "explanation": "Take 180 km: first 60 km takes 2 h, remaining 120 km takes 2 h. Average = 180 ÷ 4 = 45 km/h.",
+    "id": "6755f2ba-797f-43c0-8e11-f06d7b615aa5"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Two towns are 350 km apart. A car leaves the first at 8:00 a.m. at 50 km/h towards the second. Another leaves the second at 9:00 a.m. at 70 km/h towards the first. At what time do they meet?",
+    "options": [
+      "$11:00 a.m.$",
+      "$11:30 a.m.$",
+      "$12:00 noon$",
+      "$10:30 a.m.$"
+    ],
+    "correctAnswer": "$11:30 a.m.$",
+    "explanation": "By 9:00 a.m. the first car has gone 50 km, leaving 300 km. Closing speed = 120 km/h, so 300 ÷ 120 = 2.5 h after 9:00 a.m., i.e. 11:30 a.m.",
+    "id": "e82ab116-34d2-41d1-8952-004e58bfc506"
+  }
+]

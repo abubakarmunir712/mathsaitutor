@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the volume of a cuboid 6 cm by 5 cm by 2 cm, in $\\text{cm}^{3}$.",
+    "options": [
+      "$60$",
+      "$30$",
+      "$26$",
+      "$120$"
+    ],
+    "correctAnswer": "$60$",
+    "explanation": "$6 \\times 5 \\times 2 = 60$.",
+    "id": "3c0b82df-6991-49ef-83b3-afdf9eed0579"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the volume of a cube of side 5 cm, in $\\text{cm}^{3}$.",
+    "options": [
+      "$15$",
+      "$125$",
+      "$25$",
+      "$625$"
+    ],
+    "correctAnswer": "$125$",
+    "explanation": "$5^{3} = 125$.",
+    "id": "00ed7c89-5410-4bcf-ade8-0b8a14d20ea9"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "How many $\\text{cm}^{3}$ are in 3 litres?",
+    "options": [
+      "$30$",
+      "$300$",
+      "$3000$",
+      "$30000$"
+    ],
+    "correctAnswer": "$3000$",
+    "explanation": "$1\\ \\text{litre} = 1000\\ \\text{cm}^{3}$, so $3 \\times 1000 = 3000$.",
+    "id": "133089f1-19fe-46c3-8c13-fb0ae68f3c1e"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Change $4500\\ \\text{cm}^{3}$ to litres.",
+    "options": [
+      "$0.45$",
+      "$45$",
+      "$4500$",
+      "$4.5$"
+    ],
+    "correctAnswer": "$4.5$",
+    "explanation": "$4500 \\div 1000 = 4.5$ litres.",
+    "id": "2d58254d-e571-4246-ba8d-057dfc4a437f"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A cuboid has a base area of $15\\ \\text{cm}^{2}$ and a height of 4 cm. Find its volume in $\\text{cm}^{3}$.",
+    "options": [
+      "$60$",
+      "$19$",
+      "$30$",
+      "$11$"
+    ],
+    "correctAnswer": "$60$",
+    "explanation": "Volume = base area $\\times$ height $= 15 \\times 4 = 60$.",
+    "id": "06771d99-af27-49ea-9244-f8e2780b8906"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find the total surface area of a cube of side 3 cm, in $\\text{cm}^{2}$.",
+    "options": [
+      "$27$",
+      "$54$",
+      "$36$",
+      "$18$"
+    ],
+    "correctAnswer": "$54$",
+    "explanation": "$6 \\times 3^{2} = 54$.",
+    "id": "35b939f3-9d43-4259-92dd-08db0de8bf1d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cylinder has radius 7 cm and height 3 cm. Using $\\pi = \\frac{22}{7}$, find its volume in $\\text{cm}^{3}$.",
+    "options": [
+      "$154$",
+      "$66$",
+      "$462$",
+      "$1386$"
+    ],
+    "correctAnswer": "$462$",
+    "explanation": "$\\frac{22}{7} \\times 7^{2} \\times 3 = 22 \\times 7 \\times 3 = 462$.",
+    "id": "09b31d60-0d16-4323-87e6-e6f35ee33179"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cylinder has radius 2 cm and height 10 cm. Using $\\pi = 3.14$, find its volume in $\\text{cm}^{3}$.",
+    "options": [
+      "$62.8$",
+      "$31.4$",
+      "$251.2$",
+      "$125.6$"
+    ],
+    "correctAnswer": "$125.6$",
+    "explanation": "$3.14 \\times 2^{2} \\times 10 = 3.14 \\times 40 = 125.6$.",
+    "id": "833de2b9-5c81-4e6c-b179-ca328ce835c9"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cuboid tank measures 40 cm by 25 cm by 20 cm. Find its capacity in litres.",
+    "options": [
+      "$20$",
+      "$2$",
+      "$200$",
+      "$0.2$"
+    ],
+    "correctAnswer": "$20$",
+    "explanation": "$40 \\times 25 \\times 20 = 20000\\ \\text{cm}^{3} = 20$ litres.",
+    "id": "c503c20e-1487-4243-855f-053373b96346"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A triangular prism has a triangular cross-section with base 5 cm and height 6 cm. The prism is 8 cm long. Find its volume in $\\text{cm}^{3}$.",
+    "options": [
+      "$240$",
+      "$120$",
+      "$60$",
+      "$30$"
+    ],
+    "correctAnswer": "$120$",
+    "explanation": "Area of triangle $= \\frac{1}{2} \\times 5 \\times 6 = 15$. Volume $= 15 \\times 8 = 120$.",
+    "id": "4d74261c-63ed-47ac-b22f-3e73d00c06d1"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cuboid is 9 cm long and 4 cm wide, and its volume is $180\\ \\text{cm}^{3}$. Find its height in cm.",
+    "options": [
+      "$6$",
+      "$45$",
+      "$5$",
+      "$8$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "$h = \\frac{180}{9 \\times 4} = \\frac{180}{36} = 5$.",
+    "id": "43f730dc-fb18-44bc-9ef6-6baf8e75ff72"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the curved surface area of a cylinder of radius 3.5 cm and height 10 cm, in $\\text{cm}^{2}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$110$",
+      "$385$",
+      "$770$",
+      "$220$"
+    ],
+    "correctAnswer": "$220$",
+    "explanation": "$2\\pi rh = 2 \\times \\frac{22}{7} \\times 3.5 \\times 10 = 220$.",
+    "id": "772763f9-53b9-40e2-88d3-75a809b5a229"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The total surface area of a cube is $150\\ \\text{cm}^{2}$. Find the length of one side in cm.",
+    "options": [
+      "$5$",
+      "$25$",
+      "$10$",
+      "$15$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "$6a^{2} = 150$, so $a^{2} = 25$ and $a = 5$.",
+    "id": "944d5d02-41c7-4bd5-b72d-278154410fe0"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A water tank is a cuboid 2 m by 1 m by 1.5 m. Given $1\\ \\text{m}^{3} = 1000$ litres, find its capacity in litres.",
+    "options": [
+      "$300$",
+      "$3000$",
+      "$30000$",
+      "$30$"
+    ],
+    "correctAnswer": "$3000$",
+    "explanation": "$2 \\times 1 \\times 1.5 = 3\\ \\text{m}^{3} = 3000$ litres.",
+    "id": "286a8657-1dd8-4020-8f6d-4c2f60a7ec0f"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A cube of side 6 cm has the same volume as a cuboid 9 cm by 8 cm by $h$ cm. Find $h$.",
+    "options": [
+      "$4$",
+      "$6$",
+      "$3$",
+      "$2$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Cube: $6^{3} = 216$. Then $9 \\times 8 \\times h = 72h = 216$, so $h = 3$.",
+    "id": "99c6a305-6316-41fb-97d1-21ca79828851"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A cylinder has radius 3.5 cm and volume $770\\ \\text{cm}^{3}$. Using $\\pi = \\frac{22}{7}$, find its height in cm.",
+    "options": [
+      "$10$",
+      "$40$",
+      "$5$",
+      "$20$"
+    ],
+    "correctAnswer": "$20$",
+    "explanation": "$\\frac{22}{7} \\times 3.5^{2} \\times h = 38.5h = 770$, so $h = 20$.",
+    "id": "b10358eb-2b6d-4c84-8211-93e76b830c37"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A cylindrical tank has radius 7 m and height 5 m. Using $\\pi = \\frac{22}{7}$ and $1\\ \\text{m}^{3} = 1000$ litres, find its capacity in litres.",
+    "options": [
+      "$770000$",
+      "$77000$",
+      "$385000$",
+      "$7700000$"
+    ],
+    "correctAnswer": "$770000$",
+    "explanation": "Volume $= \\frac{22}{7} \\times 49 \\times 5 = 770\\ \\text{m}^{3} = 770000$ litres.",
+    "id": "ea59fbbb-d50d-41f0-aeac-b6a079fca1c5"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A full cuboid container 11 cm by 7 cm by 6 cm is emptied into a cylinder of radius 7 cm. Using $\\pi = \\frac{22}{7}$, find the height of water in the cylinder in cm.",
+    "options": [
+      "$6$",
+      "$3$",
+      "$1$",
+      "$9$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Volume $= 11 \\times 7 \\times 6 = 462$. Base area $= \\frac{22}{7} \\times 49 = 154$. Height $= \\frac{462}{154} = 3$.",
+    "id": "c97f9a4c-5cec-42f3-9b93-87e729d29a01"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the total surface area of a closed cylinder of radius 7 cm and height 10 cm, in $\\text{cm}^{2}$. Use $\\pi = \\frac{22}{7}$.",
+    "options": [
+      "$594$",
+      "$440$",
+      "$748$",
+      "$1540$"
+    ],
+    "correctAnswer": "$748$",
+    "explanation": "$2\\pi r(r + h) = 2 \\times \\frac{22}{7} \\times 7 \\times 17 = 44 \\times 17 = 748$.",
+    "id": "d685ebb2-491d-45e2-97ab-d989227c1adc"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A triangular prism has volume $360\\ \\text{cm}^{3}$ and length 12 cm. Its triangular cross-section has base 6 cm. Find the height of the triangle in cm.",
+    "options": [
+      "$5$",
+      "$20$",
+      "$15$",
+      "$10$"
+    ],
+    "correctAnswer": "$10$",
+    "explanation": "$\\frac{1}{2} \\times 6 \\times h \\times 12 = 36h = 360$, so $h = 10$.",
+    "id": "0c4179c1-6289-45cf-8f96-e155558cb5d0"
+  }
+]

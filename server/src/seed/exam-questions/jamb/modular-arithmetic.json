@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find $38 \\bmod 7$.",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$2$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "$38=5\\times7+3$, so the remainder is 3.",
+    "id": "6eb04b75-3413-4d2f-b808-132f3d878d9d"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $6+9$ in modulo 7.",
+    "options": [
+      "$2$",
+      "$0$",
+      "$15$",
+      "$1$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "$6+9=15$ and $15=2\\times7+1$, so the answer is 1.",
+    "id": "d811ba22-22e5-4ead-9afd-2d1f27e795a2"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "On a 12-hour clock it is 8 o'clock. What time will it be 7 hours later?",
+    "options": [
+      "2 o'clock",
+      "4 o'clock",
+      "3 o'clock",
+      "15 o'clock"
+    ],
+    "correctAnswer": "3 o'clock",
+    "explanation": "$8+7=15$ and $15 \\bmod 12=3$, so it will be 3 o'clock.",
+    "id": "bc6f6bf4-7904-40ae-8393-0e970e6db959"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Evaluate $5\\times4$ in modulo 6.",
+    "options": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$20$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "$5\\times4=20=3\\times6+2$, so the answer is 2.",
+    "id": "be35f461-9648-4603-879b-872a58930944"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Today is Friday. What day of the week will it be 10 days from today?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "correctAnswer": "Monday",
+    "explanation": "$10 \\bmod 7=3$. Three days after Friday is Monday.",
+    "id": "fa0f5b35-c274-4c7d-8857-358eb50fb2ca"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Find $x$ if $52\\equiv x \\pmod 9$ and $0\\le x<9$.",
+    "options": [
+      "$7$",
+      "$6$",
+      "$5$",
+      "$8$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$52=5\\times9+7$, so $x=7$.",
+    "id": "df911f84-0d15-454b-8269-88866ecaef46"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $7\\times9$ in modulo 8.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$6$",
+      "$7$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$7\\times9=63=7\\times8+7$, so the answer is 7.",
+    "id": "5db92d53-3989-4847-b614-5ec93f63d20c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $4-9$ in modulo 7, giving an answer from 0 to 6.",
+    "options": [
+      "$5$",
+      "$3$",
+      "$2$",
+      "$4$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "$4-9=-5$ and $-5+7=2$, so the answer is 2.",
+    "id": "e2e456bb-f281-43b6-9415-5bf0a25f5f38"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $x+5\\equiv2 \\pmod 8$ for $0\\le x<8$.",
+    "options": [
+      "$3$",
+      "$2$",
+      "$5$",
+      "$7$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "$x\\equiv2-5=-3\\equiv5 \\pmod 8$. Check: $5+5=10\\equiv2$.",
+    "id": "a030e9e2-56e8-4748-9436-5e2dbc625901"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Solve $4x\\equiv3 \\pmod 7$ for $0\\le x<7$.",
+    "options": [
+      "$2$",
+      "$6$",
+      "$4$",
+      "$5$"
+    ],
+    "correctAnswer": "$6$",
+    "explanation": "Try values: $4\\times6=24=3\\times7+3$, so $x=6$. The smaller values 1 to 5 give 4, 1, 5, 2, 6, none equal to 3.",
+    "id": "a9676d9a-1d0f-48ab-beb4-678d182579f5"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find the remainder when $2^7$ is divided by 5.",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "$2^7=128=25\\times5+3$, so the remainder is 3.",
+    "id": "a41a9fb2-d862-4556-9dcc-fa7ace515f66"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Today is Tuesday. What day of the week will it be 45 days from today?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Saturday",
+      "Friday"
+    ],
+    "correctAnswer": "Friday",
+    "explanation": "$45 \\bmod 7=3$. Three days after Tuesday is Friday.",
+    "id": "83c9b590-276c-4919-806b-3284f3a1cf67"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A 12-hour clock shows 11 o'clock. What hour will it show 30 hours later?",
+    "options": [
+      "6 o'clock",
+      "7 o'clock",
+      "4 o'clock",
+      "5 o'clock"
+    ],
+    "correctAnswer": "5 o'clock",
+    "explanation": "$11+30=41$ and $41 \\bmod 12=5$.",
+    "id": "7c53583d-55f7-4f91-b266-1a3a8f5eddf5"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Evaluate $25+37$ in modulo 9.",
+    "options": [
+      "$7$",
+      "$0$",
+      "$8$",
+      "$62$"
+    ],
+    "correctAnswer": "$8$",
+    "explanation": "$25+37=62=6\\times9+8$, so the answer is 8.",
+    "id": "a7711367-3c04-4d66-9374-c069ce70e89c"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Find $(14\\times15)\\bmod 11$.",
+    "options": [
+      "$10$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
+    "correctAnswer": "$1$",
+    "explanation": "$14\\times15=210=19\\times11+1$. Alternatively $14\\equiv3$, $15\\equiv4$, and $3\\times4=12\\equiv1$.",
+    "id": "c9436a18-ad75-4274-88f9-dc45cc8edca8"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Solve $5x+3\\equiv2 \\pmod 9$ for $0\\le x<9$.",
+    "options": [
+      "$7$",
+      "$5$",
+      "$3$",
+      "$8$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "$5x\\equiv-1\\equiv8 \\pmod 9$. Since $5\\times7=35=3\\times9+8$, $x=7$.",
+    "id": "df61c369-4032-4134-ad3e-81f967d15a70"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the smallest positive integer $n$ such that $n\\equiv2 \\pmod 5$ and $n\\equiv3 \\pmod 7$.",
+    "options": [
+      "$17$",
+      "$12$",
+      "$10$",
+      "$22$"
+    ],
+    "correctAnswer": "$17$",
+    "explanation": "Numbers that are $2 \\pmod 5$: 2, 7, 12, 17, ... Their remainders mod 7 are 2, 0, 5, 3. So $n=17$.",
+    "id": "e4ca3cf7-9fc7-4c40-8c4a-624ca50aa821"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "What is the last digit of $3^{21}$?",
+    "options": [
+      "$1$",
+      "$7$",
+      "$9$",
+      "$3$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "Last digits of powers of 3 repeat 3, 9, 7, 1 (period 4). $21=5\\times4+1$, so the last digit is 3.",
+    "id": "f0cef7d5-41a2-43c7-9af5-b95de16cbdea"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In a non-leap year, 1 January falls on a Wednesday. On what day does 1 March fall?",
+    "options": [
+      "Friday",
+      "Sunday",
+      "Saturday",
+      "Thursday"
+    ],
+    "correctAnswer": "Saturday",
+    "explanation": "From 1 January to 1 March is $31+28=59$ days. $59 \\bmod 7=3$. Three days after Wednesday is Saturday.",
+    "id": "86990790-6987-4311-959d-a11f06c6affc"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Find the remainder when $5^{101}$ is divided by 6.",
+    "options": [
+      "$1$",
+      "$5$",
+      "$0$",
+      "$4$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "$5\\equiv-1 \\pmod 6$, so $5^{101}\\equiv(-1)^{101}=-1\\equiv5$.",
+    "id": "c7500d65-2109-46d3-8f73-d7419cfa8d23"
+  }
+]

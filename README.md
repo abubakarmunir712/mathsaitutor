@@ -57,7 +57,7 @@ Tests: `cd server && npm test` (marking, mastery scoring, learning path, checker
 
 ## Content: topics, lessons, question bank
 
-- **Topics** — `server/src/seed/topics.json`, authored from `docs/cirriculum.pdf`: the 13 SS2 core topics, the 21 JSS1–SS1 foundations they depend on, and 10 extra topics from the JAMB UTME syllabus (number bases, surds, sets, variation, polynomials, binary operations, matrices, differentiation, integration, permutations), with the prerequisite graph (e.g. Quadratic equations → Factorisation → Factors/HCF → Whole-number operations). `diagnostic: true` marks topics in the diagnostic test; `exams: ["jamb"]` marks topics on the JAMB syllabus.
+- **Topics** — `server/src/seed/topics.json`, authored from `docs/cirriculum.pdf`: 78 topics, 13 for each class from JSS1 to SS3, each with a lesson and practice questions (the topics on the JAMB UTME syllabus also have a JAMB-style bank). New topics added in a later version are loaded automatically when the server starts, with the prerequisite graph (e.g. Quadratic equations → Factorisation → Factors/HCF → Whole-number operations). `diagnostic: true` marks topics in the diagnostic test; `exams: ["jamb"]` marks topics on the JAMB syllabus.
 - **Lessons** — one static lesson per topic in `seed/lessons/<slug>.json` (Markdown + LaTeX + worked examples). Generated once with Gemini, human-reviewable, then imported. They are **not** generated per request.
 - **Question bank** — `seed/questions/<slug>.json`, 20–26 per topic, mixed MCQ / numeric short-answer, difficulty 1–3. Every generated question is independently re-solved by the model and kept only if both answers agree. Marking is deterministic (no AI at runtime).
 - **JAMB bank** — `seed/exam-questions/jamb/<slug>.json`: original four-option questions in UTME style, written to match the syllabus, style and difficulty of past papers but never copied from them (past papers belong to the exam body). Same verification as above; each has a worked solution. Tagged `exams = {jamb}` in the DB.
@@ -249,5 +249,5 @@ Students are minors, so the app stores only name, email/username, class, hashed 
 - Gemini key is on the free tier (15 requests/min): enable billing before launch or students will see "busy" messages at peak times.
 - The Docker images were written and checked (compose file, both production builds, the server booting in production mode, migrations and first-run from an empty database) but not built on a machine with a Docker daemon yet. Watch the first `docker compose up --build`.
 - Password reset by email (currently admin CLI).
-- Only SS2 can register for now (the diagnostic test is SS2-based); the data model supports JSS1–SS3 (`ClassLevel`). JAMB prep is open to every student. WAEC and NECO show as "coming soon".
+- Students pick any class from JSS1 to SS3 when they sign up, and the diagnostic test covers their own class. Each class has 13 topics. At the start of each school year (1 September) they are offered a move up to the next class. JAMB prep is open to every student. WAEC and NECO show as "coming soon".
 - PWA/offline mode, analytics, Sentry — not yet added.

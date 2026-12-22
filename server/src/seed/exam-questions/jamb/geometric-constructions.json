@@ -1,0 +1,282 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A $70^\\circ$ angle is bisected. Find the size of each part.",
+    "options": [
+      "$70^\\circ$",
+      "$140^\\circ$",
+      "$35^\\circ$",
+      "$30^\\circ$"
+    ],
+    "correctAnswer": "$35^\\circ$",
+    "explanation": "Bisecting divides the angle into two equal parts: $70^\\circ\\div2=35^\\circ$.",
+    "id": "c6079e73-0ea1-4556-9eb1-8e4d207c4db8"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "To construct the perpendicular bisector of a line segment, the compasses are set to a radius that is:",
+    "options": [
+      "more than half the length of the segment",
+      "less than half the length of the segment",
+      "exactly the length of the segment only",
+      "any radius, even one too small to cross"
+    ],
+    "correctAnswer": "more than half the length of the segment",
+    "explanation": "The arcs from both ends must intersect, so the radius must be more than half the segment, and the same for both arcs.",
+    "id": "43c25c30-42b3-4b8b-b9b6-3e2b6f1c1234"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Each angle of an equilateral triangle is constructed as:",
+    "options": [
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "The three angles are equal and sum to $180^\\circ$, so each is $60^\\circ$.",
+    "id": "765b3add-0ab2-4f10-8783-ba8e0f8608a2"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Bisecting a right angle gives two angles each equal to:",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctAnswer": "$45^\\circ$",
+    "explanation": "$90^\\circ\\div2=45^\\circ$.",
+    "id": "32a7b14b-a2f6-41ce-ba18-8540720d3b46"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "A $150^\\circ$ angle is bisected. Find the size of each part.",
+    "options": [
+      "$50^\\circ$",
+      "$65^\\circ$",
+      "$75^\\circ$",
+      "$300^\\circ$"
+    ],
+    "correctAnswer": "$75^\\circ$",
+    "explanation": "$150^\\circ\\div2=75^\\circ$.",
+    "id": "a464af1b-54de-44b5-96c8-df9a86ff6b38"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Any point on the perpendicular bisector of a line PQ is:",
+    "options": [
+      "equidistant from P and Q",
+      "closer to P than to Q",
+      "closer to Q than to P",
+      "on the line PQ only"
+    ],
+    "correctAnswer": "equidistant from P and Q",
+    "explanation": "Every point on the perpendicular bisector is the same distance from both endpoints.",
+    "id": "a074bc24-6baf-4c13-ab40-f562a61cae07"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Which construction gives $30^\\circ$?",
+    "options": [
+      "Construct $90^\\circ$ and bisect it",
+      "Construct $60^\\circ$ and double it",
+      "Construct $45^\\circ$ and bisect it",
+      "Construct $60^\\circ$ and bisect it"
+    ],
+    "correctAnswer": "Construct $60^\\circ$ and bisect it",
+    "explanation": "$60^\\circ\\div2=30^\\circ$.",
+    "id": "137b74cc-d61c-48d0-86c2-63f04b67e8e2"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The angle $75^\\circ$ can be constructed by adding $60^\\circ$ to:",
+    "options": [
+      "$30^\\circ$",
+      "$15^\\circ$",
+      "$45^\\circ$",
+      "$25^\\circ$"
+    ],
+    "correctAnswer": "$15^\\circ$",
+    "explanation": "$75-60=15$, and $15^\\circ$ is obtained by bisecting $30^\\circ$, itself half of $60^\\circ$.",
+    "id": "c82b2a44-eb6b-4400-8ad7-302d3c2b7489"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The perpendicular bisector of a line AB, 14 cm long, meets AB at M. Find the length AM in cm.",
+    "options": [
+      "$14$",
+      "$28$",
+      "$7$",
+      "$10$"
+    ],
+    "correctAnswer": "$7$",
+    "explanation": "The bisector cuts AB into two equal parts: $14\\div2=7$ cm.",
+    "id": "9b05cea0-6f25-4a96-a8ef-cc7bb0c258fe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "When bisecting an angle, after the first arc cuts both arms, the next two arcs drawn from those points on the arms must have:",
+    "options": [
+      "the same radius and cross each other inside the angle",
+      "different radii",
+      "the same radius as the first arc and cross outside the angle",
+      "radius equal to the angle"
+    ],
+    "correctAnswer": "the same radius and cross each other inside the angle",
+    "explanation": "The two arcs use equal radii and meet at a point inside the angle; the line through the vertex and that point is the bisector.",
+    "id": "1226276d-510d-4af4-b64b-b67960762c00"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A triangle is constructed with all three sides equal to 4 cm. Find the size of each of its angles.",
+    "options": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctAnswer": "$60^\\circ$",
+    "explanation": "All sides are equal, so it is equilateral and each angle is $60^\\circ$.",
+    "id": "e8f88dcb-bce3-443b-8afc-c219a706e779"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "What is the minimum number of arcs needed to construct $60^\\circ$ at a point on a line (the first arc from the vertex and the second arc from where it cuts the line)?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctAnswer": "$2$",
+    "explanation": "One arc is drawn from the vertex, then another of the same radius from where it meets the line: 2 arcs.",
+    "id": "c1dc612e-267f-49b0-b099-24a435bf3e73"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A $90^\\circ$ angle at a point on a straight line is constructed by bisecting an angle of:",
+    "options": [
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$180^\\circ$",
+      "$360^\\circ$"
+    ],
+    "correctAnswer": "$180^\\circ$",
+    "explanation": "The straight angle at the point is $180^\\circ$, and half of it is $90^\\circ$.",
+    "id": "71860070-7d36-4bd6-a12e-9dd8474f899d"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "A triangle is constructed with sides 5 cm, 12 cm and 13 cm. Its largest angle is:",
+    "options": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$100^\\circ$"
+    ],
+    "correctAnswer": "$90^\\circ$",
+    "explanation": "$5^2+12^2=25+144=169=13^2$, so the triangle is right-angled.",
+    "id": "3de0f53b-b879-43f3-85b4-5e7a1c2cd498"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The angle $67.5^\\circ$ is obtained by bisecting:",
+    "options": [
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$150^\\circ$",
+      "$135^\\circ$"
+    ],
+    "correctAnswer": "$135^\\circ$",
+    "explanation": "$135\\div2=67.5$, and $135^\\circ=90^\\circ+45^\\circ$ is constructible.",
+    "id": "b29c5ec7-6c8c-470f-8653-2a4ea8346c9b"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "How many times must a $90^\\circ$ angle be bisected to obtain $11.25^\\circ$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correctAnswer": "$3$",
+    "explanation": "$90\\to45\\to22.5\\to11.25$: three bisections.",
+    "id": "683d3224-1cd1-475e-8c6c-b5b157e4d309"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A triangle ABC is constructed with AB = 9 cm, angle $A=60^\\circ$ and angle $B=60^\\circ$. Find its perimeter in cm.",
+    "options": [
+      "$18$",
+      "$24$",
+      "$27$",
+      "$30$"
+    ],
+    "correctAnswer": "$27$",
+    "explanation": "Angle $C=180-120=60^\\circ$, so the triangle is equilateral with each side 9 cm. Perimeter = 27 cm.",
+    "id": "5f6e08ad-4531-44da-be5f-20cbbdda6331"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In an isosceles triangle ABC with AB = AC, the perpendicular bisector of BC passes through:",
+    "options": [
+      "the vertex A",
+      "the midpoint of AB",
+      "the midpoint of AC",
+      "no vertex of the triangle"
+    ],
+    "correctAnswer": "the vertex A",
+    "explanation": "A is equidistant from B and C, so it lies on the perpendicular bisector of BC.",
+    "id": "4ed664a2-57c3-42f4-8992-944d2751da4e"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "In an equilateral triangle ABC of side 10 cm, the bisector of angle A meets BC at M. Find BM in cm.",
+    "options": [
+      "$10$",
+      "$8.66$",
+      "$2.5$",
+      "$5$"
+    ],
+    "correctAnswer": "$5$",
+    "explanation": "The angle bisector from A is also the perpendicular bisector of BC, so BM = 10 ÷ 2 = 5 cm.",
+    "id": "ef54f753-b71d-43d9-afbe-a9f5faccdd81"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "A $60^\\circ$ angle and a $90^\\circ$ angle are adjacent and share one arm. Find the angle between their two bisectors.",
+    "options": [
+      "$45^\\circ$",
+      "$75^\\circ$",
+      "$150^\\circ$",
+      "$37.5^\\circ$"
+    ],
+    "correctAnswer": "$75^\\circ$",
+    "explanation": "The bisectors lie $30^\\circ$ and $45^\\circ$ on either side of the common arm, so the angle between them is $30+45=75^\\circ$.",
+    "id": "57ed41b1-d177-4ed7-9fe2-4c8de019426a"
+  }
+]
