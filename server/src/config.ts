@@ -40,6 +40,9 @@ const schema = z.object({
   // Transactional email (verification and password reset) via Resend. Without a key the links are printed to the log (development only).
   RESEND_API_KEY: z.string().default(''),
   MAIL_FROM: z.string().trim().default(''),
+  // "Continue with Google" (OAuth). Both set = the button appears. Redirect URI to register: CLIENT_URL + /api/auth/google/callback
+  GOOGLE_CLIENT_ID: z.string().trim().default(''),
+  GOOGLE_CLIENT_SECRET: z.string().trim().default(''),
   MAX_UPLOAD_MB: int(4),
   RATE_LIMIT_PER_MIN: int(30),
   AI_RATE_LIMIT_PER_MIN: int(8),
@@ -58,6 +61,7 @@ const checked = schema
     const bad = (path: string, message: string) => ctx.addIssue({ code: 'custom', path: [path], message });
     if (v.ADMIN_EMAIL && !v.ADMIN_PASSWORD) bad('ADMIN_PASSWORD', 'is required when ADMIN_EMAIL is set');
     if (v.ADMIN_PASSWORD && v.ADMIN_PASSWORD.length < 10) bad('ADMIN_PASSWORD', 'must be at least 10 characters');
+    if (!!v.GOOGLE_CLIENT_ID !== !!v.GOOGLE_CLIENT_SECRET) bad('GOOGLE_CLIENT_SECRET', 'and GOOGLE_CLIENT_ID must be set together');
     if (v.NODE_ENV !== 'production') return;
     if (v.JWT_SECRET.length < 32) bad('JWT_SECRET', 'must be at least 32 characters in production (generate one with: openssl rand -hex 32)');
     if (!v.CLIENT_URL.startsWith('https://')) bad('CLIENT_URL', 'must start with https:// in production');

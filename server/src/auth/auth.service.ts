@@ -9,6 +9,7 @@ import { config } from '../config.js';
 import { AppError } from '../common/errors.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { CreditsService } from '../credits/credits.service.js';
+import type { GoogleProfile } from './google.js';
 import { describeAllowed, emailAllowed, type SignupPolicy } from './signup-policy.js';
 import { MailService } from '../mail/mail.service.js';
 
@@ -40,6 +41,8 @@ const hashToken = (t: string) => createHash('sha256').update(t).digest('hex');
 /** Accounts made before sign-up required an email may have a plain username; they can't get mail. */
 const isEmail = (v: string) => v.includes('@');
 
+export const classSchema = z.object({ classLevel: z.enum(CLASS_LEVELS, { message: 'Choose your class' }) });
+
 export const loginSchema = z.object({
   email: z.string().trim().toLowerCase().min(1, 'Enter your email or username'),
   password: z.string().min(1, 'Enter your password'),
@@ -65,29 +68,75 @@ export class AuthService {
   }
 
   async register(input: z.infer<typeof registerSchema>) {
-    const policy = await this.signupPolicy();
-    if (!emailAllowed(input.email, policy)) {
-      throw new AppError(HttpStatus.FORBIDDEN, 'email_not_allowed', `Sign-up is open to these emails only: ${describeAllowed(policy.allowed)}. Please use one of them.`);
-    }
+    await this.assertSignupAllowed(input.email);
     const exists = await this.prisma.user.findUnique({ where: { email: input.email } });
     if (exists) throw new AppError(HttpStatus.CONFLICT, 'email_taken', 'That email or username is already registered. Try logging in.');
-    const passwordHash = await bcrypt.hash(input.password, 10);
-    const user = await this.prisma.$transaction(async (tx) => {
+    const user = await this.createStudent({ name: input.name, email: input.email, passwordHash: await bcrypt.hash(input.password, 10), classLevel: input.classLevel });
+    await this.sendLink(user, 'verify');
+    return { verified: false as const };
+  }
+
+  private async createStudent(d: { name: string; email: string; passwordHash: string; classLevel: (typeof CLASS_LEVELS)[number]; googleId?: string }) {
+    return this.prisma.$transaction(async (tx) => {
       const u = await tx.user.create({
         data: {
-          name: input.name,
-          email: input.email,
-          passwordHash,
-          emailVerifiedAt: null,
-          profile: { create: { classLevel: input.classLevel } },
+          name: d.name,
+          email: d.email,
+          passwordHash: d.passwordHash,
+          // A Google account's email is already verified by Google; a typed one is confirmed by link.
+          emailVerifiedAt: d.googleId ? new Date() : null,
+          googleId: d.googleId,
+          profile: { create: { classLevel: d.classLevel } },
         },
       });
       const bonus = (await this.pricing.settings()).signupCredits;
       if (bonus > 0) await this.credits.grant(u.id, 'signup_bonus', bonus, { note: 'Welcome bonus' }, tx);
       return u;
     });
-    await this.sendLink(user, 'verify');
-    return { verified: false as const };
+  }
+
+  private async assertSignupAllowed(email: string) {
+    const policy = await this.signupPolicy();
+    if (!emailAllowed(email, policy)) {
+      throw new AppError(HttpStatus.FORBIDDEN, 'email_not_allowed', `Sign-up is open to these emails only: ${describeAllowed(policy.allowed)}. Please use one of them.`);
+    }
+  }
+
+  /**
+   * Google says who they are. Known Google id or email: sign in (an email match links the two, which is safe because
+   * Google verified the address). Otherwise they still have to pick a class, so we hand back a short-lived note.
+   */
+  async googleSignIn(g: GoogleProfile) {
+    const user = (await this.prisma.user.findUnique({ where: { googleId: g.sub } })) ?? (await this.prisma.user.findUnique({ where: { email: g.email } }));
+    if (!user) {
+      await this.assertSignupAllowed(g.email);
+      return { kind: 'needs_class' as const, pending: await this.jwt.signAsync({ purpose: 'google_pending', ...g }, { expiresIn: '15m' }) };
+    }
+    if (user.role === 'admin') throw new AppError(HttpStatus.FORBIDDEN, 'use_admin_login', 'Administrators sign in on the admin page.');
+    if (user.suspendedAt) throw suspended();
+    if (user.googleId && user.googleId !== g.sub) throw new AppError(HttpStatus.CONFLICT, 'google_mismatch', 'That email is linked to a different Google account.');
+    if (!user.googleId || !user.emailVerifiedAt) {
+      await this.prisma.user.update({ where: { id: user.id }, data: { googleId: g.sub, emailVerifiedAt: user.emailVerifiedAt ?? new Date() } });
+    }
+    return { kind: 'signed_in' as const, token: await this.sign(user.id, user.role) };
+  }
+
+  async googlePending(pending: string | undefined) {
+    try {
+      const p = await this.jwt.verifyAsync<{ purpose?: string } & GoogleProfile>(pending ?? '');
+      if (p.purpose !== 'google_pending') throw new Error('wrong token');
+      return { sub: p.sub, email: p.email, name: p.name };
+    } catch {
+      throw new AppError(HttpStatus.BAD_REQUEST, 'google_expired', 'Your Google sign-in timed out. Please try again.');
+    }
+  }
+
+  async googleComplete(pending: string | undefined, classLevel: (typeof CLASS_LEVELS)[number]) {
+    const g = await this.googlePending(pending);
+    await this.assertSignupAllowed(g.email);
+    if (await this.prisma.user.findUnique({ where: { email: g.email } })) throw new AppError(HttpStatus.CONFLICT, 'email_taken', 'That email is already registered. Try signing in.');
+    const user = await this.createStudent({ name: g.name, email: g.email, passwordHash: await bcrypt.hash(randomBytes(24).toString('hex'), 10), classLevel, googleId: g.sub });
+    return this.sign(user.id, user.role);
   }
 
   async login(input: z.infer<typeof loginSchema>) {

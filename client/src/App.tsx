@@ -5,7 +5,7 @@ import { ErrorState, PageSkeleton } from './components/ui'
 import { useMe } from './lib/auth'
 import { errorMessage } from './lib/api'
 import Landing from './pages/Landing'
-import { CheckEmail, ForgotPassword, Login, Register, ResetPassword, VerifyEmail } from './pages/AuthPages'
+import { CheckEmail, GoogleClass, ForgotPassword, Login, Register, ResetPassword, VerifyEmail } from './pages/AuthPages'
 
 const Home = lazy(() => import('./pages/Home'))
 const Privacy = lazy(() => import('./pages/Privacy'))
@@ -72,6 +72,7 @@ export default function App() {
           <Route path="/" element={<GuestOnly><Landing /></GuestOnly>} />
           <Route path="/login" element={<GuestOnly><Login /></GuestOnly>} />
           <Route path="/register" element={<GuestOnly><Register /></GuestOnly>} />
+          <Route path="/register/google" element={<GuestOnly><GoogleClass /></GuestOnly>} />
           <Route path="/check-email" element={<GuestOnly><CheckEmail /></GuestOnly>} />
           <Route path="/verify-email" element={<GuestOnly><VerifyEmail /></GuestOnly>} />
           <Route path="/forgot-password" element={<GuestOnly><ForgotPassword /></GuestOnly>} />

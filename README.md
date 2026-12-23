@@ -187,6 +187,7 @@ Fill in these lines in `.env` (the rest can stay as they are):
 | `GEMINI_API_KEY` | your key, ideally on a billing-enabled project |
 | `PAYSTACK_SECRET_KEY`, `PAYSTACK_PUBLIC_KEY` | the **live** keys at launch (test keys until then) |
 | `RESEND_API_KEY`, `MAIL_FROM` | email for confirmation and password-reset links (required in production). `MAIL_FROM` must be on a domain you have verified in Resend, e.g. `no-reply@mathsaitutor.com` |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | optional "Continue with Google". In Google Cloud: Authorised JavaScript origin `https://mathsaitutor.com`, Authorised redirect URI `https://mathsaitutor.com/api/auth/google/callback` |
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD` | your first admin account (password at least 10 characters) |
 
 The first start takes a few minutes: it builds the images, applies the database migrations, loads the lessons and about 1,800 questions, and creates the admin account. Watch it with `docker compose logs -f api`. It is ready when the log shows `API listening`.

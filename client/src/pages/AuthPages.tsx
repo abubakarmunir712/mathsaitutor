@@ -1,4 +1,4 @@
-import { useMutation, useQueryClient } from '@tanstack/react-query'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useState, type FormEvent } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router'
 import { Icon } from '../components/Icon'
@@ -64,6 +64,9 @@ export function Login() {
   }
   return (
     <AuthShell title={t.auth.loginTitle}>
+      <div className="mb-4 space-y-3">
+        <GoogleButton />
+      </div>
       <form onSubmit={submit} className="space-y-4">
         <Field label={t.auth.email}>
           <input className={inputClass} autoComplete="username" autoCapitalize="none" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
@@ -102,6 +105,9 @@ export function Register() {
   return (
     <AuthShell title={t.auth.registerTitle}>
       <Alert kind="info">{t.auth.freeCredits}</Alert>
+      <div className="mt-4 space-y-3">
+        <GoogleButton />
+      </div>
       <form onSubmit={submit} className="mt-4 space-y-4">
         <Field label={t.auth.name}>
           <input className={inputClass} autoComplete="name" required minLength={2} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
@@ -112,22 +118,7 @@ export function Register() {
         <Field label={t.auth.password} hint="At least 6 characters">
           <input className={inputClass} type="password" autoComplete="new-password" required minLength={6} value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} />
         </Field>
-        <fieldset>
-          <legend className="mb-1 text-sm font-semibold text-slate-700">{t.auth.classLevel}</legend>
-          <div className="grid grid-cols-3 gap-2">
-            {CLASSES.map((c) => (
-              <label
-                key={c}
-                className={`flex min-h-14 flex-col items-center justify-center rounded-xl border-2 px-2 text-center ${
-                  form.classLevel === c ? 'border-brand-600 bg-brand-50 text-brand-900' : 'border-slate-300 bg-white'
-                }`}
-              >
-                <input type="radio" name="classLevel" className="sr-only" value={c} required checked={form.classLevel === c} onChange={() => setForm({ ...form, classLevel: c })} />
-                <span className="font-bold">{c}</span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+        <ClassPicker value={form.classLevel} onChange={(c) => setForm({ ...form, classLevel: c })} />
         {m.isError && <Alert kind="error">{errorMessage(m.error)}</Alert>}
         <Button type="submit" loading={m.isPending}>
           {t.auth.register}
@@ -281,5 +272,104 @@ export function ResetPassword() {
         </form>
       )}
     </AuthShell>
+  )
+}
+
+const GOOGLE_ERRORS: Record<string, string> = {
+  cancelled: 'Google sign-in was cancelled.',
+  failed: 'Google sign-in did not work. Please try again.',
+  google_failed: 'Google sign-in did not work. Please try again.',
+  google_unverified: 'That Google email is not verified.',
+  google_mismatch: 'That email is linked to a different Google account.',
+  use_admin_login: 'Administrators sign in on the admin page.',
+  email_not_allowed: 'Sign-up is not open to that email address.',
+  account_suspended: 'This account has been suspended.',
+  off: 'Google sign-in is not turned on.',
+}
+
+/** "Continue with Google", shown only when the server has Google set up. */
+function GoogleButton() {
+  const q = useQuery({ queryKey: ['auth', 'providers'], queryFn: () => api<{ google: boolean }>('/auth/providers'), staleTime: Infinity })
+  const err = useSearchParams()[0].get('google')
+  return (
+    <>
+      {err && <Alert kind="error">{GOOGLE_ERRORS[err] ?? GOOGLE_ERRORS.failed}</Alert>}
+      {q.data?.google && (
+        <>
+          {/* A full page load, not a router link: the browser has to leave for Google and come back. */}
+          <a href="/api/auth/google" className={`${buttonClass('secondary')} gap-3`}>
+            <svg viewBox="0 0 48 48" className="h-5 w-5" aria-hidden="true">
+              <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.4 30.4 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z" />
+              <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.4-4.8 7.1l7.6 5.9c4.4-4.1 7-10.1 7-17.5z" />
+              <path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z" />
+              <path fill="#34A853" d="M24 48c6.5 0 12-2.1 16-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z" />
+            </svg>
+            Continue with Google
+          </a>
+          <p className="text-center text-sm text-slate-500">or use your email</p>
+        </>
+      )}
+    </>
+  )
+}
+
+/** New Google accounts still choose a class before their account is created. */
+export function GoogleClass() {
+  const qc = useQueryClient()
+  const navigate = useNavigate()
+  const who = useQuery({ queryKey: ['auth', 'google-pending'], queryFn: () => api<{ name: string; email: string }>('/auth/google/pending'), retry: false })
+  const [classLevel, setClassLevel] = useState('')
+  const m = useMutation({
+    mutationFn: () => api('/auth/google/complete', { method: 'POST', json: { classLevel } }),
+    onSuccess: async () => {
+      qc.clear()
+      await qc.fetchQuery({ queryKey: ['me'], queryFn: () => api('/me') })
+      navigate('/home', { replace: true })
+    },
+  })
+  return (
+    <AuthShell title="One last step">
+      {who.isError ? (
+        <div className="space-y-4">
+          <Alert kind="error">{errorMessage(who.error)}</Alert>
+          <Link to="/login" className={buttonClass()}>
+            {t.auth.login}
+          </Link>
+        </div>
+      ) : (
+        <form
+          className="space-y-4"
+          onSubmit={(e: FormEvent) => {
+            e.preventDefault()
+            m.mutate()
+          }}
+        >
+          <p className="text-slate-700">
+            Welcome{who.data ? `, ${who.data.name.split(' ')[0]}` : ''}! Signing up as <strong>{who.data?.email}</strong>. Which class are you in?
+          </p>
+          <ClassPicker value={classLevel} onChange={setClassLevel} />
+          {m.isError && <Alert kind="error">{errorMessage(m.error)}</Alert>}
+          <Button type="submit" loading={m.isPending} disabled={!classLevel}>
+            Start learning
+          </Button>
+        </form>
+      )}
+    </AuthShell>
+  )
+}
+
+function ClassPicker({ value, onChange }: { value: string; onChange: (c: string) => void }) {
+  return (
+    <fieldset>
+      <legend className="mb-1 text-sm font-semibold text-slate-700">{t.auth.classLevel}</legend>
+      <div className="grid grid-cols-3 gap-2">
+        {CLASSES.map((c) => (
+          <label key={c} className={`flex min-h-14 flex-col items-center justify-center rounded-xl border-2 px-2 text-center ${value === c ? 'border-brand-600 bg-brand-50 text-brand-900' : 'border-slate-300 bg-white'}`}>
+            <input type="radio" name="classLevel" className="sr-only" value={c} required checked={value === c} onChange={() => onChange(c)} />
+            <span className="font-bold">{c}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
   )
 }

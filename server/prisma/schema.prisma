@@ -79,6 +79,8 @@ model User {
   suspendedAt     DateTime?
   /// Set when the student opens the link we emailed. Usernames without an @ can't receive mail and are set at sign-up.
   emailVerifiedAt DateTime?
+  /// Google account id (the "sub" claim) once they have signed in with Google.
+  googleId        String?   @unique
   createdAt       DateTime  @default(now())
   updatedAt       DateTime  @updatedAt
 
